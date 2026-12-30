@@ -1,5 +1,29 @@
 use super::*;
+/// One simultaneous substitution shared by all expressions in a frame.
+/// The images are borrowed from the caller's typed entries.
+pub struct Binding<'a> {
+    values: BTreeMap<&'a str, &'a str>,
+    tokens: Table,
+}
+
 impl Machine {
+    pub fn sets(&self) -> &Sets {
+        &self.sets
+    }
+
+    pub fn signature(&self, pattern: &str) -> Result<&Table> {
+        Ok(&lookup(&self.patterns, pattern)?.slots)
+    }
+
+    pub fn has_context(&self, name: &str) -> bool {
+        self.contexts.contains_key(name)
+    }
+
+    /// A partial step, not a proof. The caller must check the frame's restrictions.
+    pub fn expand(&self, pattern: &str, binding: &Binding<'_>) -> Result<String> {
+        lookup(&self.patterns, pattern)?.fill(&binding.values)
+    }
+
     fn counterexample(
         &self,
         phase: &str,
@@ -29,7 +53,31 @@ impl Machine {
     /// Bind the typecode separately. Never interpret the body as a template.
     pub fn apply(&self, pattern: &str, context: &str, args: &[(&str, &str)]) -> Result<Report> {
         let p = lookup(&self.patterns, pattern)?;
-        let groups = lookup(&self.contexts, context)?;
+        lookup(&self.contexts, context)?;
+        let (binding, mut work) = match self.bind(&p.slots, args)? {
+            Ok(pair) => pair,
+            Err(report) => return Ok(report),
+        };
+        if let Some(report) = self.check_distinct(&binding, context, &p.groups, &mut work)? {
+            return Ok(report);
+        }
+        let output = p.fill(&binding.values)?;
+        work.fills = p.slots.rows.len();
+        Ok(Report {
+            valid: true,
+            reason: "ok".into(),
+            output: Some(output),
+            witness: BTreeMap::new(),
+            work,
+        })
+    }
+
+    /// Validate a whole ordered signature once, including premise-only variables.
+    pub fn bind<'a>(
+        &self,
+        slots: &Table,
+        args: &[(&'a str, &'a str)],
+    ) -> Result<std::result::Result<(Binding<'a>, Work), Report>> {
         let mut work = Work::default();
         let new = |n: &str| self.inputs[n].clone();
         let (mut given, mut other, mut identity) = (new("given"), new("other"), new("identity"));
@@ -51,14 +99,14 @@ impl Machine {
         if let Some(r) = self.counterexample(
             "binding",
             &[
-                ("slots", &p.slots),
+                ("slots", slots),
                 ("given", &given),
                 ("other", &other),
                 ("identity", &identity),
             ],
             &mut work,
         )? {
-            return Ok(r);
+            return Ok(Err(r));
         }
         let mut tokens = new("tokens");
         for &(v, _) in args {
@@ -74,13 +122,26 @@ impl Machine {
             &[("tokens", &tokens), ("alphabet", &self.inputs["alphabet"])],
             &mut work,
         )? {
-            return Ok(r);
+            return Ok(Err(r));
         }
-        if !p.groups.is_empty() {
+        Ok(Ok((Binding { values, tokens }, work)))
+    }
+
+    /// Run the existing finite-relation policy in the caller's active scope.
+    pub fn check_distinct(
+        &self,
+        binding: &Binding<'_>,
+        context: &str,
+        restrictions: &[Vec<String>],
+        work: &mut Work,
+    ) -> Result<Option<Report>> {
+        let groups = lookup(&self.contexts, context)?;
+        let new = |n: &str| self.inputs[n].clone();
+        if !restrictions.is_empty() {
             let uses = self.sets.evaluate(
                 &self.occurrences,
                 &[
-                    ("tokens", &tokens),
+                    ("tokens", &binding.tokens),
                     ("variables", &self.inputs["variables"]),
                 ],
             )?;
@@ -94,7 +155,7 @@ impl Machine {
             }
             // Produce one formal pair at a time. Only L1 joins the two
             // occurrence sets; it can stop before visiting the entire product.
-            for group in &p.groups {
+            for group in restrictions {
                 for (i, x) in group.iter().enumerate() {
                     for y in &group[i + 1..] {
                         work.obligations += 1;
@@ -119,24 +180,16 @@ impl Machine {
                                 ("right-group", &rg),
                                 ("diagonal", &self.inputs["diagonal"]),
                             ],
-                            &mut work,
+                            work,
                         )? {
                             r.witness.insert("first-formal".into(), x.clone());
                             r.witness.insert("second-formal".into(), y.clone());
-                            return Ok(r);
+                            return Ok(Some(r));
                         }
                     }
                 }
             }
         }
-        let output = p.fill(&values)?;
-        work.fills = p.slots.rows.len();
-        Ok(Report {
-            valid: true,
-            reason: "ok".into(),
-            output: Some(output),
-            witness: BTreeMap::new(),
-            work,
-        })
+        Ok(None)
     }
 }

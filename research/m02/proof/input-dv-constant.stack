@@ -1,0 +1,9 @@
+{sequence:expression}
+
+wff T
+
+wff T
+
+|- T
+
+|- ( T -> T )

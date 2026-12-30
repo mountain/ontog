@@ -1,0 +1,276 @@
+{
+  "proof_scaffold": {
+    "repository": "epistemic-frontier/proof-scaffold",
+    "version": "0.3.1",
+    "commit": "ae2bae2f984caf35765040ba9801d632e18b5109",
+    "path": "src/skfd/verifier/mmverify.py",
+    "sha256": "65c0e68edf5d5c46043599c0794be44a48f7143dff9da82f05e4cabe6ede93e5"
+  },
+  "mmverify_sha256": "a1586636b9f3b8378932e129a1a8299dab8ad39098eca22480583947d1f644b8",
+  "prelude": "$c wff setvar |- ( -> ) T $.\n$v P Q R u v w x $.\nwp $f wff P $.\nwq $f wff Q $.\nwr $f wff R $.\nwu $f wff u $.\nwv $f wff v $.\nww $f wff w $.\nsx $f setvar x $.\nwi $a wff ( P -> Q ) $.\ntt $a wff T $.\nempty $a wff $.\n${\n  premise $e |- P $.\n  implication $e |- ( P -> Q ) $.\n  mp $a |- Q $.\n  ${\n    $d P Q $.\n    mpd $a |- Q $.\n  $}\n$}\n",
+  "comparisons": 15,
+  "accepted": 7,
+  "probes": [
+    {
+      "case": "mp",
+      "claim": "|- w",
+      "proof": "first $e |- u $.\nsecond $e |- ( u -> w ) $.\ntest $p |- w $= wu ww first second mp $.\n",
+      "proof_scaffold": "ok",
+      "mmverify": "ok",
+      "m02_valid": true,
+      "reason": "ok",
+      "output": "|- w",
+      "witness": {}
+    },
+    {
+      "case": "mp",
+      "claim": "|- v",
+      "proof": "first $e |- u $.\nsecond $e |- ( u -> w ) $.\ntest $p |- v $= wu ww first second mp $.\n",
+      "proof_scaffold": "claim-mismatch",
+      "mmverify": "claim-mismatch",
+      "m02_valid": false,
+      "reason": "claim-mismatch",
+      "output": null,
+      "witness": {
+        "derived": "|- w"
+      }
+    },
+    {
+      "case": "mp-wrong",
+      "claim": "|- w",
+      "proof": "first $e |- u $.\nsecond $e |- ( v -> w ) $.\ntest $p |- w $= wu ww first second mp $.\n",
+      "proof_scaffold": "essential-mismatch",
+      "mmverify": "essential-mismatch",
+      "m02_valid": false,
+      "reason": "essential-mismatch",
+      "output": null,
+      "witness": {
+        "expected": "|- ( u -> w )",
+        "expected-token": "u",
+        "label": "implication",
+        "position": "2",
+        "received": "|- ( v -> w )",
+        "received-token": "v",
+        "slot": "4"
+      }
+    },
+    {
+      "case": "mp-first",
+      "claim": "|- w",
+      "proof": "first $e |- v $.\nsecond $e |- ( u -> w ) $.\ntest $p |- w $= wu ww first second mp $.\n",
+      "proof_scaffold": "essential-mismatch",
+      "mmverify": "essential-mismatch",
+      "m02_valid": false,
+      "reason": "essential-mismatch",
+      "output": null,
+      "witness": {
+        "expected": "|- u",
+        "expected-token": "u",
+        "label": "premise",
+        "position": "1",
+        "received": "|- v",
+        "received-token": "v",
+        "slot": "3"
+      }
+    },
+    {
+      "case": "mp-swap",
+      "claim": "|- w",
+      "proof": "first $e |- u $.\nsecond $e |- ( u -> w ) $.\ntest $p |- w $= wu ww second first mp $.\n",
+      "proof_scaffold": "essential-mismatch",
+      "mmverify": "essential-mismatch",
+      "m02_valid": false,
+      "reason": "essential-mismatch",
+      "output": null,
+      "witness": {
+        "expected": "|- u",
+        "expected-token": "u",
+        "label": "premise",
+        "position": "1",
+        "received": "|- ( u -> w )",
+        "received-token": "(",
+        "slot": "3"
+      }
+    },
+    {
+      "case": "bad-type",
+      "claim": "|- w",
+      "proof": "first $e |- u $.\nsecond $e |- ( u -> w ) $.\ntest $p |- w $= sx ww first second mp $.\n",
+      "proof_scaffold": "type-mismatch",
+      "mmverify": "type-mismatch",
+      "m02_valid": false,
+      "reason": "type-mismatch",
+      "output": null,
+      "witness": {
+        "formal": "P",
+        "label": "wp",
+        "received": "setvar x",
+        "slot": "1",
+        "sort": "wff"
+      }
+    },
+    {
+      "case": "short",
+      "claim": "|- w",
+      "proof": "first $e |- u $.\nsecond $e |- ( u -> w ) $.\ntest $p |- w $= ww first second mp $.\n",
+      "proof_scaffold": "stack-underflow",
+      "mmverify": "stack-underflow",
+      "m02_valid": false,
+      "reason": "stack-underflow",
+      "output": null,
+      "witness": {
+        "available": "3",
+        "required": "4"
+      }
+    },
+    {
+      "case": "self",
+      "claim": "|- R",
+      "proof": "first $e |- ( Q -> P ) $.\nsecond $e |- ( ( Q -> P ) -> R ) $.\ntest $p |- R $= wq wp wi wr first second mp $.\n",
+      "proof_scaffold": "ok",
+      "mmverify": "ok",
+      "m02_valid": true,
+      "reason": "ok",
+      "output": "|- R",
+      "witness": {}
+    },
+    {
+      "case": "empty",
+      "claim": "|- w",
+      "proof": "first $e |- $.\nsecond $e |- ( -> w ) $.\ntest $p |- w $= empty ww first second mp $.\n",
+      "proof_scaffold": "ok",
+      "mmverify": "ok",
+      "m02_valid": true,
+      "reason": "ok",
+      "output": "|- w",
+      "witness": {}
+    },
+    {
+      "case": "dv-ok",
+      "claim": "|- w",
+      "proof": "$d u w $. $d v w $.\nfirst $e |- ( u -> v ) $.\nsecond $e |- ( ( u -> v ) -> w ) $.\ntest $p |- w $= wu wv wi ww first second mpd $.\n",
+      "proof_scaffold": "ok",
+      "mmverify": "ok",
+      "m02_valid": true,
+      "reason": "ok",
+      "output": "|- w",
+      "witness": {}
+    },
+    {
+      "case": "dv-missing",
+      "claim": "|- w",
+      "proof": "$d u w $.\nfirst $e |- ( u -> v ) $.\nsecond $e |- ( ( u -> v ) -> w ) $.\ntest $p |- w $= wu wv wi ww first second mpd $.\n",
+      "proof_scaffold": "disjoint-failure",
+      "mmverify": "disjoint-failure",
+      "m02_valid": false,
+      "reason": "disjoint-failure",
+      "output": null,
+      "witness": {
+        "first-formal": "P",
+        "left": "v",
+        "pair": "1",
+        "right": "w",
+        "second-formal": "Q"
+      }
+    },
+    {
+      "case": "dv-overlap",
+      "claim": "|- v",
+      "proof": "$d u v w $.\nfirst $e |- ( u -> v ) $.\nsecond $e |- ( ( u -> v ) -> v ) $.\ntest $p |- v $= wu wv wi wv first second mpd $.\n",
+      "proof_scaffold": "disjoint-failure",
+      "mmverify": "disjoint-failure",
+      "m02_valid": false,
+      "reason": "disjoint-failure",
+      "output": null,
+      "witness": {
+        "first-formal": "P",
+        "left": "v",
+        "pair": "1",
+        "right": "v",
+        "second-formal": "Q"
+      }
+    },
+    {
+      "case": "dv-constant",
+      "claim": "|- T",
+      "proof": "first $e |- T $.\nsecond $e |- ( T -> T ) $.\ntest $p |- T $= tt tt first second mpd $.\n",
+      "proof_scaffold": "ok",
+      "mmverify": "ok",
+      "m02_valid": true,
+      "reason": "ok",
+      "output": "|- T",
+      "witness": {}
+    },
+    {
+      "case": "unit",
+      "claim": "|- T",
+      "proof": "unit $a |- T $.\ntest $p |- T $= unit $.\n",
+      "proof_scaffold": "ok",
+      "mmverify": "ok",
+      "m02_valid": true,
+      "reason": "ok",
+      "output": "|- T",
+      "witness": {}
+    },
+    {
+      "case": "wi",
+      "claim": "wff ( u -> v )",
+      "proof": "test $p wff ( u -> v ) $= wu wv wi $.\n",
+      "proof_scaffold": "ok",
+      "mmverify": "ok",
+      "m02_valid": true,
+      "reason": "ok",
+      "output": "wff ( u -> v )",
+      "witness": {}
+    }
+  ],
+  "differentials": [
+    {
+      "case": "mixed",
+      "claim": "|- w",
+      "proof": "first $e |- u $.\nsecond $e |- ( u -> w ) $.\ntest $p |- w $= wu first ww second mp $.\n",
+      "proof_scaffold": "ok",
+      "mmverify": "type-mismatch",
+      "m02_valid": true,
+      "reason": "ok",
+      "output": "|- w",
+      "witness": {},
+      "prelude": "$c wff |- ( -> ) $.\n$v P Q u w $.\n${\n  wp $f wff P $.\n  premise $e |- P $.\n  wq $f wff Q $.\n  implication $e |- ( P -> Q ) $.\n  mp $a |- Q $.\n$}\nwu $f wff u $.\nww $f wff w $.\n"
+    },
+    {
+      "case": "mixed-grouped",
+      "claim": "|- w",
+      "proof": "first $e |- u $.\nsecond $e |- ( u -> w ) $.\ntest $p |- w $= wu ww first second mp $.\n",
+      "proof_scaffold": "type-mismatch",
+      "mmverify": "ok",
+      "m02_valid": false,
+      "reason": "type-mismatch",
+      "output": null,
+      "witness": {
+        "formal": "Q",
+        "label": "wq",
+        "received": "|- u",
+        "slot": "3",
+        "sort": "wff"
+      },
+      "prelude": "$c wff |- ( -> ) $.\n$v P Q u w $.\n${\n  wp $f wff P $.\n  premise $e |- P $.\n  wq $f wff Q $.\n  implication $e |- ( P -> Q ) $.\n  mp $a |- Q $.\n$}\nwu $f wff u $.\nww $f wff w $.\n"
+    },
+    {
+      "case": "both",
+      "claim": "|- w",
+      "proof": "first $e |- u $.\nsecond $e |- ( v -> w ) $.\ntest $p |- w $= wu ww first second mpd $.\n",
+      "proof_scaffold": "disjoint-failure",
+      "mmverify": "essential-mismatch",
+      "m02_valid": false,
+      "reason": "disjoint-failure",
+      "output": null,
+      "witness": {
+        "first-formal": "P",
+        "left": "u",
+        "pair": "1",
+        "right": "w",
+        "second-formal": "Q"
+      }
+    }
+  ]
+}

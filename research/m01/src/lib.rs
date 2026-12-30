@@ -8,6 +8,7 @@ use std::{
     path::Path,
 };
 mod apply;
+pub use apply::Binding;
 mod link;
 mod pattern;
 use pattern::{canonical, Pattern};

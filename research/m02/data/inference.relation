@@ -1,0 +1,17 @@
+{marker:kind}｜{label:label}｜{expression:body}
+
+$f
+wp
+wff P
+
+$f
+wq
+wff Q
+
+$e
+premise
+antecedent
+
+$e
+implication
+conditional

@@ -1,0 +1,12 @@
+{relation:rules}｜{relation:distinct}｜{relation:cases}｜{schemeta:markers}｜{schemeta:steps}｜{relation:mandatory}｜{namespace:space}｜{stack:stack}｜{map:map}｜{relation:draws}
+
+assertions
+distinctness
+proofs
+markers
+steps
+mandatory
+proof
+empty
+substitution
+proposals

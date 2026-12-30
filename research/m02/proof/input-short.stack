@@ -1,0 +1,7 @@
+{sequence:expression}
+
+wff w
+
+|- u
+
+|- ( u -> w )

@@ -1,0 +1,16 @@
+{sampler:name}｜{assertion:assertion}｜{context:context}｜{vocabulary:root}
+
+mp
+mp
+none
+consistent
+
+separate
+separate
+all
+consistent
+
+guess
+mp
+none
+independent

@@ -1,0 +1,213 @@
+{
+  "check-order": [
+    {
+      "after": 4,
+      "attempts": 0,
+      "before": 4,
+      "bindings": [
+        [
+          "P",
+          "wff u"
+        ],
+        [
+          "Q",
+          "wff w"
+        ]
+      ],
+      "conclusions": 0,
+      "entries": 2,
+      "obligations": 1,
+      "output": null,
+      "premises": 0,
+      "reason": "disjoint-failure",
+      "tokens": 2,
+      "valid": false,
+      "visits": 148,
+      "witness": {
+        "first-formal": "P",
+        "left": "u",
+        "pair": "1",
+        "right": "w",
+        "second-formal": "Q"
+      }
+    },
+    {
+      "after": 4,
+      "attempts": 0,
+      "before": 4,
+      "bindings": [
+        [
+          "P",
+          "wff u"
+        ],
+        [
+          "Q",
+          "wff w"
+        ]
+      ],
+      "conclusions": 0,
+      "entries": 2,
+      "obligations": 0,
+      "output": null,
+      "premises": 2,
+      "reason": "essential-mismatch",
+      "tokens": 2,
+      "valid": false,
+      "visits": 118,
+      "witness": {
+        "expected": "|- ( u -> w )",
+        "expected-token": "u",
+        "label": "implication",
+        "position": "2",
+        "received": "|- ( v -> w )",
+        "received-token": "v",
+        "slot": "4"
+      }
+    }
+  ],
+  "duplicate": "duplicate or mistyped floating variable",
+  "local-fifo": "LIFO",
+  "missing-stage": "expected one binding",
+  "prefix": {
+    "after": 2,
+    "attempts": 0,
+    "before": 5,
+    "bindings": [
+      [
+        "P",
+        "wff u"
+      ],
+      [
+        "Q",
+        "wff w"
+      ]
+    ],
+    "conclusions": 1,
+    "entries": 2,
+    "obligations": 1,
+    "output": null,
+    "premises": 2,
+    "reason": "residual-stack",
+    "tokens": 2,
+    "valid": false,
+    "visits": 175,
+    "witness": {
+      "derived": "|- w"
+    }
+  },
+  "repeated": {
+    "after": 1,
+    "attempts": 0,
+    "before": 4,
+    "bindings": [
+      [
+        "P",
+        "wff u"
+      ],
+      [
+        "Q",
+        "wff w"
+      ]
+    ],
+    "conclusions": 1,
+    "entries": 2,
+    "obligations": 1,
+    "output": "|- w",
+    "premises": 2,
+    "reason": "ok",
+    "tokens": 2,
+    "valid": true,
+    "visits": 175,
+    "witness": {}
+  },
+  "scope": [
+    {
+      "after": 4,
+      "attempts": 0,
+      "before": 4,
+      "bindings": [
+        [
+          "P",
+          "wff ( u -> v )"
+        ],
+        [
+          "Q",
+          "wff w"
+        ]
+      ],
+      "conclusions": 0,
+      "entries": 2,
+      "obligations": 1,
+      "output": null,
+      "premises": 0,
+      "reason": "disjoint-failure",
+      "tokens": 6,
+      "valid": false,
+      "visits": 264,
+      "witness": {
+        "first-formal": "P",
+        "left": "v",
+        "pair": "1",
+        "right": "w",
+        "second-formal": "Q"
+      }
+    },
+    {
+      "after": 1,
+      "attempts": 0,
+      "before": 4,
+      "bindings": [
+        [
+          "P",
+          "wff ( u -> v )"
+        ],
+        [
+          "Q",
+          "wff w"
+        ]
+      ],
+      "conclusions": 1,
+      "entries": 2,
+      "obligations": 1,
+      "output": "|- w",
+      "premises": 2,
+      "reason": "ok",
+      "tokens": 6,
+      "valid": true,
+      "visits": 293,
+      "witness": {}
+    },
+    {
+      "after": 4,
+      "attempts": 0,
+      "before": 4,
+      "bindings": [
+        [
+          "P",
+          "wff ( u -> v )"
+        ],
+        [
+          "Q",
+          "wff w"
+        ]
+      ],
+      "conclusions": 0,
+      "entries": 2,
+      "obligations": 1,
+      "output": null,
+      "premises": 0,
+      "reason": "disjoint-failure",
+      "tokens": 6,
+      "valid": false,
+      "visits": 264,
+      "witness": {
+        "first-formal": "P",
+        "left": "v",
+        "pair": "1",
+        "right": "w",
+        "second-formal": "Q"
+      }
+    }
+  ],
+  "shared-fifo": "invalid primitive tasks"
+}

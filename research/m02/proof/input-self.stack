@@ -1,0 +1,9 @@
+{sequence:expression}
+
+wff ( Q -> P )
+
+wff R
+
+|- ( Q -> P )
+
+|- ( ( Q -> P ) -> R )

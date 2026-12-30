@@ -1,0 +1,9 @@
+{sequence:expression}
+
+wff ( u -> v )
+
+wff w
+
+|- ( u -> v )
+
+|- ( ( u -> v ) -> w )

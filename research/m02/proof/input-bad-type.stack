@@ -1,0 +1,9 @@
+{sequence:expression}
+
+setvar x
+
+wff w
+
+|- u
+
+|- ( u -> w )

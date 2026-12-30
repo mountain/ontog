@@ -1,0 +1,15 @@
+{relation:types}｜{relation:constants}｜{relation:variables}｜{relation:patterns}｜{relation:images}｜{relation:maps}｜{relation:cases}｜{relation:restrictions}｜{relation:contexts}｜{relation:active}｜{schemeta:checks}｜{relation:occurrences}｜{relation:draws}
+
+types
+constants
+declarations
+patterns
+images
+bindings
+applications
+restrictions
+contexts
+active
+checks
+occurring
+draws

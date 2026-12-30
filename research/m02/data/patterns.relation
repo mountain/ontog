@@ -1,0 +1,21 @@
+{pattern:name}｜{reading:reading}｜{template:expression}
+
+antecedent
+slots
+|- {wff:P}
+
+conditional
+slots
+|- ( {wff:P} -> {wff:Q} )
+
+consequent
+slots
+|- {wff:Q}
+
+implication
+tokens
+wff ( P -> Q )
+
+truth
+tokens
+|- T

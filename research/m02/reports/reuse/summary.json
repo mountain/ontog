@@ -1,0 +1,26 @@
+[
+  {
+    "base": 0,
+    "success": true,
+    "visits": 118,
+    "median_us": 9.0415
+  },
+  {
+    "base": 0,
+    "success": false,
+    "visits": 118,
+    "median_us": 9.196
+  },
+  {
+    "base": 16384,
+    "success": true,
+    "visits": 118,
+    "median_us": 9.0165
+  },
+  {
+    "base": 16384,
+    "success": false,
+    "visits": 118,
+    "median_us": 9.2005
+  }
+]

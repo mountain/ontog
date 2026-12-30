@@ -1,0 +1,29 @@
+{relation:result}｜{relation:reading}｜{relation:source}｜{template:argument}
+
+# Reference scope. slots is the union of the conclusion and all essential slots.
+mandatory
+join
+floating
+slots
+
+mandatory-pairs
+join
+members
+needed
+
+# At a call, align mandatory hypotheses with actual entries in declaration order.
+paired
+join
+parameters
+entries
+
+assignments
+project
+paired
+{variable:formal}｜{sequence:image}
+
+# An essential hypothesis must match the entire instantiated sequence.
+mismatch
+without
+expected
+received

@@ -1,0 +1,164 @@
+{
+  "cpu": 8,
+  "median_rss": {
+    "before_kib": 1560,
+    "loaded_kib": 3648,
+    "first_kib": 3648
+  },
+  "rows": [
+    {
+      "operation": "load",
+      "n": 21,
+      "heaps": 21,
+      "median_us": 6119.97,
+      "p95_us": 9013.571,
+      "extra_peak_bytes": 406907,
+      "net_bytes": 210440,
+      "allocated_bytes": 2979633,
+      "calls": 59704
+    },
+    {
+      "operation": "first",
+      "n": 21,
+      "heaps": 21,
+      "median_us": 33.217,
+      "p95_us": 40.134,
+      "extra_peak_bytes": 3742,
+      "net_bytes": 285,
+      "allocated_bytes": 12185,
+      "calls": 319
+    },
+    {
+      "operation": "mp",
+      "n": 360,
+      "heaps": 48,
+      "median_us": 9.591,
+      "p95_us": 13.009,
+      "extra_peak_bytes": 3742.0,
+      "net_bytes": 285.0,
+      "allocated_bytes": 12185.0,
+      "calls": 319.0
+    },
+    {
+      "operation": "mp-wrong",
+      "n": 360,
+      "heaps": 48,
+      "median_us": 9.7155,
+      "p95_us": 12.235,
+      "extra_peak_bytes": 3742.0,
+      "net_bytes": 952.0,
+      "allocated_bytes": 12558.0,
+      "calls": 325.0
+    },
+    {
+      "operation": "mp-first",
+      "n": 360,
+      "heaps": 48,
+      "median_us": 8.6295,
+      "p95_us": 9.91,
+      "extra_peak_bytes": 3742.0,
+      "net_bytes": 939.0,
+      "allocated_bytes": 11150.0,
+      "calls": 296.0
+    },
+    {
+      "operation": "bad-type",
+      "n": 360,
+      "heaps": 48,
+      "median_us": 6.9185,
+      "p95_us": 8.136,
+      "extra_peak_bytes": 3757.0,
+      "net_bytes": 887.0,
+      "allocated_bytes": 9116.0,
+      "calls": 239.0
+    },
+    {
+      "operation": "dv-ok",
+      "n": 360,
+      "heaps": 48,
+      "median_us": 15.956,
+      "p95_us": 19.839,
+      "extra_peak_bytes": 5325.0,
+      "net_bytes": 294.0,
+      "allocated_bytes": 19038.0,
+      "calls": 526.0
+    },
+    {
+      "operation": "dv-missing",
+      "n": 360,
+      "heaps": 48,
+      "median_us": 13.032,
+      "p95_us": 16.167,
+      "extra_peak_bytes": 5125.0,
+      "net_bytes": 891.0,
+      "allocated_bytes": 15460.0,
+      "calls": 445.0
+    },
+    {
+      "operation": "dv-overlap",
+      "n": 360,
+      "heaps": 48,
+      "median_us": 13.363,
+      "p95_us": 20.643,
+      "extra_peak_bytes": 5225.0,
+      "net_bytes": 891.0,
+      "allocated_bytes": 15935.0,
+      "calls": 463.0
+    },
+    {
+      "operation": "self",
+      "n": 360,
+      "heaps": 48,
+      "median_us": 10.4055,
+      "p95_us": 13.896,
+      "extra_peak_bytes": 4058.0,
+      "net_bytes": 294.0,
+      "allocated_bytes": 13777.0,
+      "calls": 348.0
+    },
+    {
+      "operation": "short",
+      "n": 360,
+      "heaps": 48,
+      "median_us": 0.595,
+      "p95_us": 0.88,
+      "extra_peak_bytes": 1056.0,
+      "net_bytes": 701.0,
+      "allocated_bytes": 1056.0,
+      "calls": 26.0
+    },
+    {
+      "operation": "wi",
+      "n": 360,
+      "heaps": 48,
+      "median_us": 8.1705,
+      "p95_us": 9.872,
+      "extra_peak_bytes": 3629.0,
+      "net_bytes": 295.0,
+      "allocated_bytes": 9783.0,
+      "calls": 266.0
+    },
+    {
+      "operation": "m01-mp",
+      "n": 360,
+      "heaps": 48,
+      "median_us": 4.7405,
+      "p95_us": 5.475,
+      "extra_peak_bytes": 2261.0,
+      "net_bytes": 6.0,
+      "allocated_bytes": 5823.0,
+      "calls": 127.0
+    },
+    {
+      "operation": "m01-wi",
+      "n": 360,
+      "heaps": 48,
+      "median_us": 6.1355,
+      "p95_us": 6.792,
+      "extra_peak_bytes": 2463.0,
+      "net_bytes": 16.0,
+      "allocated_bytes": 7577.0,
+      "calls": 188.0
+    }
+  ]
+}

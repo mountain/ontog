@@ -1,0 +1,744 @@
+{"cost": 9392, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 9361, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8873, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 9029, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8179, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 9136, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8143, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 174896, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 13368, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 9809, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8990, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8165, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 8760, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8198, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 8872, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8198, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 8710, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8722, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8950, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8596, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8061, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 8688, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 7966, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 8710, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8072, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 8618, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8519, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8788, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8638, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8061, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 8715, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8208, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 17713, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 11175, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 9021, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8983, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8801, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 13056, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 25713, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 9235, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8154, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 9139, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8391, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 8921, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8909, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8723, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8702, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8289, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 8689, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8188, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 8836, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 7886, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 8749, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8395, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8823, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8451, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8063, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 8604, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8081, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 8712, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8056, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 8510, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8695, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8724, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8472, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 7960, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 8669, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 7878, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 8899, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8051, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 8695, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8696, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8709, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8544, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8058, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 8329, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8110, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 8722, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8027, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 8740, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8550, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 9006, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8681, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8002, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 120296, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 10329, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 9011, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8111, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 8792, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8651, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8778, "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 8644, "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 7973, "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 24011, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 22993, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 21579, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 31782, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 25412, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 31543, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 27275, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 26763, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 34219, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 26917, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 25651, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 24093, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 22168, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 31933, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 26710, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 32210, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 25037, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 25881, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 24635, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 23095, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 94346, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 25086, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 24502, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 23016, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 100778, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 28418, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 26476, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 32522, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 27468, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 26928, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 20566, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 30958, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 24070, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 31947, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 29765, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 32615, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 25952, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 24366, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 71510, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 261373, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 27756, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 231185, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 28597, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 26266, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 32941, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 25769, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 23270, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 32372, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 27900, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 30707, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 31283, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 25227, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 23882, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 32228, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 26458, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 33377, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 22354, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 23486, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 28362, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 27077, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 24031, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 31351, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 28768, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 32822, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 32706, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 27652, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 25297, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 32085, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 25137, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 19737, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 60190, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 95174, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 31857, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 30533, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 28164, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 24400, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 31966, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 104449, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 26034, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 27120, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 26188, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 87366, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 27133, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 30591, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 32879, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 27901, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 31309, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 28499, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 22692, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 33107, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 27079, "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 37548, "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": 31736, "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "time", "cpu": 8}
+{"cost": [204956, 3457, 205895, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206179, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 0, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [205980, 3457, 206919, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 10865, 284], "count": 2, "inspected": 1, "mode": "early", "prefix": 16384, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1468391, 11957, 309], "count": 2, "inspected": 2, "mode": "late", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": [1467452, 3457, 1467651, 11597, 303], "count": 2, "inspected": 2, "mode": "pass", "prefix": 16384, "visits": 118, "method": "heap", "cpu": 8}
+{"cost": 22234, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 58361, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 14509, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 19217, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 8583, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 18584, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 8236, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 18156, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 18434, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 18191, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 18207, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 8144, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 18061, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 8191, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 18132, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 8123, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 18485, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 18684, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 18013, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 18161, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 8276, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 18087, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 8319, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 1657870, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 11248, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 18749, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 19395, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 18321, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 18155, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 8153, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 17993, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 8100, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 18139, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 16718, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 19188, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 18403, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 18119, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 18110, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 8020, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 17893, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 7983, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 18260, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 8165, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 17935, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 17988, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 17826, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 17918, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 8232, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 18040, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 8142, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 18007, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 8324, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 81852, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 20115, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 18304, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 18466, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 8194, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 17855, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 8109, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 17843, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 8148, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 18062, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 18055, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 18034, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 17941, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 8136, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 18106, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 8332, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 17931, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 8054, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 17959, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 17972, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 17874, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 18389, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 8008, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 17903, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 8033, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 17998, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 7869, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 17980, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 17978, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 18343, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 18134, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 8318, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 18129, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 8038, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 24272, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 9470, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 18090, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 18319, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 18276, "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 18135, "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "time", "cpu": 8}
+{"cost": 8040, "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": [209556, 3457, 210496, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211520, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211520, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211520, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211520, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211520, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211520, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211520, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211520, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211520, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211520, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211520, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211520, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211520, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211520, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211520, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211520, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211520, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211520, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211520, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211520, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211520, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211520, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211520, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211520, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211520, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211520, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211520, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211520, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211520, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211520, 27246, 659], "count": 16, "inspected": 16, "mode": "late", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 210387, 26885, 653], "count": 16, "inspected": 16, "mode": "pass", "prefix": 0, "visits": 188, "method": "heap", "cpu": 8}
+{"cost": [210580, 3457, 211519, 10865, 284], "count": 16, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": 191257, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 190398, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 11922, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 642837, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 19435, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 181173, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 25601, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 240433, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 182765, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 5297363, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 195602, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 13769, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 203050, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 12675, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 184024, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 10859, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 174048, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 325124, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 182441, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 199113, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 15922, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 211172, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 13775, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 276644, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 13156, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 213165, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 183430, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 176597, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 247015, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 13190, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 204982, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 12017, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 177072, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 10374, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 176365, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 181576, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 176130, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 287566, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 13518, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 181236, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 10051, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 225743, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 11640, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 176665, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 181791, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 176176, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 177472, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 9741, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 179239, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 9908, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 201081, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 11029, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 174098, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 182791, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 174426, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 200892, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 16244, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 182437, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 11471, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 176925, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 85728, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 248162, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 187510, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 178746, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 182868, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 10499, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 311975, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 14947, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 182085, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 10337, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 177248, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 182421, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 203406, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 376262, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 13123, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 181314, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 10009, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 314275, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 12333, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 267217, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 183027, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 232361, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 326998, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 12406, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 490463, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 12548, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 524082, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 31665, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": 178367, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 708160, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 185404, "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 185702, "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "time", "cpu": 8}
+{"cost": 10675, "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "time", "cpu": 8}
+{"cost": [291624, 3457, 292565, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293589, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293589, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293589, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293589, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293589, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293589, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293589, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293589, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293589, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293589, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293589, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293589, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293589, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293589, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293589, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293589, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293589, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293589, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293589, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293589, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293589, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293589, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293589, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293589, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293589, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293589, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293589, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293589, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293589, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293589, 289327, 6659], "count": 256, "inspected": 256, "mode": "late", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 285735, 288965, 6653], "count": 256, "inspected": 256, "mode": "pass", "prefix": 0, "visits": 1388, "method": "heap", "cpu": 8}
+{"cost": [292648, 3457, 293587, 10865, 284], "count": 256, "inspected": 1, "mode": "early", "prefix": 0, "visits": 113, "method": "heap", "cpu": 8}
