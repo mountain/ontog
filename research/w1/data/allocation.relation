@@ -1,0 +1,23 @@
+{word:clue}｜{role:referent}｜{word:duty}｜{role:role}
+
+# One hard case and one easy case, one per participant. No skill direction occurs here.
+
+easier
+a
+harder
+b
+
+easier
+b
+harder
+a
+
+harder
+a
+harder
+a
+
+harder
+b
+harder
+b

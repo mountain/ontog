@@ -1,0 +1,36 @@
+     Running unittests src/lib.rs (target/release/deps/ontog_w1-8f6f2dbd8b777c87)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/release/deps/ontog_w1-646306168331d7fb)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/sampling.rs (target/release/deps/sampling-12713ca5b8882c35)
+
+running 1 test
+Matched 1000 first hits and continuations from 1907 full draws.
+test complete_proposals_and_continuations ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.78s
+
+     Running tests/w1.rs (target/release/deps/w1-cbc9c1b442e55aae)
+
+running 5 tests
+test missing_model_and_invalid_inputs_are_distinct ... ok
+test independent_sources_conflict_and_repair ... ok
+test cache_is_scoped_and_lazy ... ok
+test same_answer_new_reason ... ok
+test bilingual_revisions_match_fresh_replay ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.25s
+
+   Doc-tests ontog_w1
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

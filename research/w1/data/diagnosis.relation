@@ -1,0 +1,17 @@
+{bool:known}｜{integer:count}｜{status:reading}
+
+false
+0
+no-model
+
+true
+0
+infeasible
+
+true
+1
+unique
+
+true
+2
+ambiguous

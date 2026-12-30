@@ -1,0 +1,10 @@
+{template:zh}｜{template:math}
+
+{n:weight} × {n:need} = {n:ownValue}
+{n:weight} × {n:need} = {n:ownValue}
+
+{n:peerWeight} × {n:peerNeed} = {n:peerValue}
+{n:peerWeight} × {n:peerNeed} = {n:peerValue}
+
+{n:ownValue} + {n:peerValue} = {n:score}
+{n:ownValue} + {n:peerValue} = {n:score}

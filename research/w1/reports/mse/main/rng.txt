@@ -1,0 +1,1 @@
+Compared 265682 complete RNG states, 264278 cuts and 1212 first hits.

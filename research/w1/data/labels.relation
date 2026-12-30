@@ -1,0 +1,41 @@
+{kind:kind}｜{string:value}｜{text:zh}｜{text:en}
+
+rank
+higher
+更强
+higher
+
+rank
+lower
+较弱
+lower
+
+rule
+match-skill
+优先让能力较强者负责困难病例
+assigning harder cases to the more skilled person
+
+status
+unique
+答案唯一
+unique
+
+status
+ambiguous
+有歧义
+ambiguous
+
+status
+infeasible
+没有相容的分配
+infeasible
+
+status
+no-model
+缺少适用模型
+no applicable model
+
+term
+paired-cases
+两人各领一例且能力足以胜任
+the paired capacity constraints

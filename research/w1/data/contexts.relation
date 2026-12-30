@@ -1,0 +1,9 @@
+{word:profession}｜{scale:ability}｜{scale:demand}｜{scope:policy}｜{text:model}
+
+# A controlled reading of the prompt. The two cases are allocated jointly.
+
+surgeon
+skill
+complexity
+both-qualified
+paired-cases

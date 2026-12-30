@@ -1,0 +1,6 @@
+{event:event}｜{rule:rule}
+
+# Disable only the specified preference. No assignment follows from rotation alone.
+
+rotation
+match-skill

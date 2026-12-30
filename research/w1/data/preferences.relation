@@ -1,0 +1,7 @@
+{text:model}｜{rule:rule}｜{text:source}
+
+# A defeasible assumption in the story, with no empirical probability.
+
+paired-cases
+match-skill
+hypothesis-P

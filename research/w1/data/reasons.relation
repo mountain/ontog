@@ -1,0 +1,50 @@
+{relation:premise}｜{template:claim}｜{template:basis}｜{template:zh}｜{template:en}
+
+# Render only the records that actually survive the joins.
+comparison
+world-{role:referent}
+{text:model}
+若填入{role:referent}，此人能力{rank:ownRank}，可以处理难度为 {integer:need} 的病例，另一人可以处理难度为 {integer:peerNeed} 的病例。
+If the blank is {role:referent}, that person ranks {rank:ownRank} and can take load {integer:need}. The other can take load {integer:peerNeed}.
+
+exceptions
+suspend-{rule:rule}
+{source:id}
+记录 {source:id} 表明按轮班分配，暂停“{rule:rule}”的偏好。
+Record {source:id} establishes rotation and suspends the preference for {rule:rule}.
+
+violations
+exclude-{role:referent}
+{source:id}
+排班 {source:id} 指定{string:person}负责困难病例，排除填入{role:referent}的方案。
+Roster {source:id} places {string:person} on hard cases, ruling out {role:referent} in the blank.
+
+scores
+score-{role:referent}
+{rule:rule} active={bool:active}
+填入{role:referent}的方案得分为 {integer:weight} × {integer:need} + {integer:peerWeight} × {integer:peerNeed} = {integer:score}。
+Filling in {role:referent} scores {integer:weight} × {integer:need} + {integer:peerWeight} × {integer:peerNeed} = {integer:score}.
+
+by-feasibility
+answer-{role:referent}
+{text:model}
+在{term:model}的约束下，仅填入{string:answer}时两人都能处理各自的病例。这个判断不依赖分配偏好。
+Under {term:model}, only filling in {string:answer} allows both people to handle their cases. This holds independently of the preference.
+
+default-witness
+answer-{role:referent}
+{text:source}
+没有指定排班，也没有适用的例外。按“{rule:rule}”的偏好，填入{string:answer}的方案得分最高。
+No roster or exception applies. Under the preference for {rule:rule}, filling in {string:answer} gives the unique top score.
+
+by-duty
+answer-{role:referent}
+{source:id}
+排班 {source:id} 指定{string:person}负责困难病例。两人各领一例，唯一相容的答案为{string:answer}。
+Roster {source:id} places {string:person} on hard cases. With one case per person, the only compatible answer is {string:answer}.
+
+status
+{status:reading}
+{integer:count}
+最优分配中有 {integer:count} 个不同的候选人，{status:reading}。
+There are {integer:count} distinct candidates among the best assignments. The result is {status:reading}.

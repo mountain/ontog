@@ -1,0 +1,99 @@
+{
+  "alone": {
+    "blocks_ms": [
+      2746.576837,
+      3040.065717,
+      3087.269317,
+      4111.579481,
+      2727.996228,
+      3519.598814,
+      3558.199324,
+      3279.177224,
+      5535.861628,
+      5163.470287
+    ],
+    "cpu_s": 40.687549,
+    "extra_ms": 0.0001045,
+    "hwm_kib": 4748,
+    "rss_after_kib": 4402.0,
+    "rss_before_kib": 4402.0,
+    "rss_delta_kib": 0.0,
+    "warm": {
+      "attempts": 262427,
+      "different_questions": 652,
+      "entered": 1390,
+      "max_attempts": 13664,
+      "median_attempts": 6.0,
+      "median_ms": 2.652109,
+      "p95_ms": 174.805821,
+      "phase_sum_ms": {
+        "answer": 7.357105,
+        "construct": 15438.332178,
+        "parse": 126.84577,
+        "solve_remaining": 3075.87049,
+        "verify": 18119.021015
+      },
+      "phase_us": {
+        "answer": 3.4125,
+        "construct": 491.2375,
+        "parse": 56.937,
+        "solve_remaining": 15.747,
+        "verify": 1360.5945
+      },
+      "prefix_cuts": 261037,
+      "rows": 2980,
+      "samples": 1200,
+      "skipped_slots": 240158,
+      "sum_ms": 36769.794857
+    }
+  },
+  "paired_block_median_pct": -3.8783522538945734,
+  "resident": {
+    "blocks_ms": [
+      2649.417545,
+      3059.849144,
+      4557.116955,
+      3418.18785,
+      2143.498456,
+      4224.421023,
+      3392.114083,
+      3322.597906,
+      5302.290564,
+      3346.153642
+    ],
+    "cpu_s": 39.617503000000006,
+    "extra_ms": 9.1792045,
+    "hwm_kib": 5240,
+    "rss_after_kib": 4946.0,
+    "rss_before_kib": 4394.0,
+    "rss_delta_kib": 552.0,
+    "warm": {
+      "attempts": 262427,
+      "different_questions": 652,
+      "entered": 1390,
+      "max_attempts": 13664,
+      "median_attempts": 6.0,
+      "median_ms": 2.593596,
+      "p95_ms": 168.152382,
+      "phase_sum_ms": {
+        "answer": 7.678008,
+        "construct": 15145.851929,
+        "parse": 101.143904,
+        "solve_remaining": 2758.600965,
+        "verify": 17399.923178
+      },
+      "phase_us": {
+        "answer": 3.5845,
+        "construct": 443.0265,
+        "parse": 57.499,
+        "solve_remaining": 15.502,
+        "verify": 1329.574
+      },
+      "prefix_cuts": 261037,
+      "rows": 2980,
+      "samples": 1200,
+      "skipped_slots": 240158,
+      "sum_ms": 35415.647168
+    }
+  }
+}

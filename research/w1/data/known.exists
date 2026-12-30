@@ -1,0 +1,5 @@
+{relation:source}｜{template:item}｜{template:result}
+
+applicable
+{scale:ability}
+{bool:known}

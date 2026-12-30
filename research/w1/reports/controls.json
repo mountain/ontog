@@ -1,0 +1,80 @@
+[
+  {
+    "control": "alternate-defeater",
+    "conclusions": [
+      [
+        "Xiao Li"
+      ],
+      [
+        "Xiao Li"
+      ],
+      [
+        "Xiao Zhang"
+      ],
+      [
+        "Xiao Li"
+      ],
+      [
+        "Xiao Li"
+      ]
+    ],
+    "worlds": 2
+  },
+  {
+    "control": "minimum-reading",
+    "conclusions": [
+      [
+        "Xiao Zhang"
+      ],
+      [],
+      [
+        "Xiao Zhang"
+      ],
+      [],
+      [
+        "Xiao Zhang"
+      ]
+    ],
+    "worlds": 2
+  },
+  {
+    "control": "only-one-feasible",
+    "conclusions": [
+      [
+        "Xiao Li"
+      ],
+      [
+        "Xiao Li"
+      ],
+      [],
+      [
+        "Xiao Li"
+      ],
+      [
+        "Xiao Li"
+      ]
+    ],
+    "worlds": 1
+  },
+  {
+    "control": "repeated-proof",
+    "conclusions": [
+      [
+        "Xiao Li"
+      ],
+      [],
+      [
+        "Xiao Zhang"
+      ],
+      [],
+      [
+        "Xiao Li"
+      ]
+    ],
+    "worlds": 3
+  },
+  {
+    "control": "negative-cycle",
+    "rejected": true
+  }
+]

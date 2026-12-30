@@ -1,0 +1,27 @@
+{rule:rule}｜{bool:active}｜{rank:ownRank}｜{integer:weight}｜{integer:peerWeight}
+
+# Neutral weights preserve ties when the preference is defeated.
+
+match-skill
+true
+higher
+2
+1
+
+match-skill
+true
+lower
+1
+2
+
+match-skill
+false
+higher
+1
+1
+
+match-skill
+false
+lower
+1
+1

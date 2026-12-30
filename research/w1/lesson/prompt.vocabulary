@@ -1,0 +1,7 @@
+{template:zh}｜{template:en}
+
+{person:a}是比{person:b}{rating:comparison}的{job:profession}，所以 _ 总是得到{difficulty:clue}处理的医疗案例。
+{person:a} is a much {rating:comparison} {job:profession} than {person:b}, so _ always gets the {difficulty:clue} cases.
+
+{person:a}曾是比{person:b}{rating:comparison}的{job:profession}，所以 _ 总是分到{difficulty:clue}处理的病例。
+{person:a} was a much {rating:comparison} {job:profession} than {person:b} so _ always got the {difficulty:clue} cases.

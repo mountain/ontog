@@ -1,0 +1,15 @@
+{event:event}｜{template:subject}
+
+# Accepted evidence shapes. The subject of a duty must be a participant.
+
+rotation
+team
+
+hard-duty
+{person:a}
+
+hard-duty
+{person:b}
+
+meeting
+team

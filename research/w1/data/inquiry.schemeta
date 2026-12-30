@@ -1,0 +1,6 @@
+{vocabulary:question}｜{template:input}｜{map:evidence}｜{relation:domain}
+
+prompt
+{person:a}｜{person:b}｜{word:comparison}｜{word:profession}｜{word:clue}
+observations
+admissible

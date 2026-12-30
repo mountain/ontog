@@ -1,0 +1,25 @@
+{operation:edit}｜{source:id}｜{scene:scene}｜{event:event}｜{string:person}
+
+put
+r1
+ward
+rotation
+team
+
+put
+d1
+ward
+hard-duty
+Xiao Li
+
+delete
+d1
+-
+-
+-
+
+delete
+r1
+-
+-
+-
