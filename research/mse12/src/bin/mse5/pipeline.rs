@@ -254,7 +254,7 @@ impl Suite {
         let mut rng = PyRandom::new(seed);
         let plan = if self.specialize {
             ex.prefix
-                .get_or_init(|| prefix::Plan::compile(&self.p.bundle().catalog, ex))
+                .get_or_init(|| prefix::Plan::compile(self.p.bundle(), ex))
                 .as_ref()
         } else {
             None

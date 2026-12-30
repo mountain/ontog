@@ -1,0 +1,7 @@
+{state:from}｜{test:require}｜{state:yes}｜{state:no}
+
+# A weaker, sound policy for comparison.
+start
+overlap
+keep
+cut

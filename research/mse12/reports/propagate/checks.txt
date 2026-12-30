@@ -1,0 +1,183 @@
+$ bash propagate.sh check
+Output directory ./target/propagation.jkbo6OM2
+    Finished `release` profile [optimized] target(s) in 0.04s
+     Running unittests src/bin/mse5/main.rs (target/release/deps/mse5-78e38d94db651509)
+
+running 5 tests
+test pipeline::prefix::tests::projections_follow_the_laws_and_refuse_uncertain_readings ... ok
+test pipeline::prefix::tests::changes_to_the_equations_change_the_projection ... ok
+test pipeline::prefix::tests::c2_is_lazy_and_both_derived_relations_round_trip ... ok
+test pipeline::prefix::tests::all_decimal_prefixes_cover_the_linear_domain ... ok
+Compared 265682 complete RNG states, 264278 cuts and 1212 first hits.
+test pipeline::prefix::tests::every_proposal_matches_the_unfiltered_engine ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.25s
+
+    Finished `release` profile [optimized] target(s) in 0.02s
+    Finished `release` profile [optimized] target(s) in 0.02s
+Matched 1212 cycles across all three builds.
+Verified C2 replay and pruning counters. Results in ./target/propagation.jkbo6OM2
+Verified data-only policies, solver starts, first hits and complete bilingual cycles
+
+$ bash five.sh check
+Compiling ontog-finite v0.1.0 (.)
+    Finished `release` profile [optimized] target(s) in 14.87s
+Verified 24 sampled questions from 4362 complete draws.
+Verified 1212 sampled questions from 265682 complete draws.
+allow-three-digits: 900 accepted from 10000 positive inputs
+allow-small-upper: 99 accepted from 10000 positive inputs
+allow-two-digits: 90 accepted from 10000 positive inputs
+allow-keys: 9 accepted from 10000 positive inputs
+allow-four-digits: 9999 accepted from 10000 positive inputs
+allow-partition: 30 accepted from 10000 positive inputs
+allow-five-primes: 27 accepted from 10000 positive inputs
+allow-chord: 81 accepted from 1936 positive inputs
+Passed 71,936 positive inputs and 18 nonpositive type checks.
+{"conflicting_question": 12, "empty": 12, "false_bilingual": 12, "false_duplicate": 24, "false_empty": 12, "false_extra": 34, "false_input": 24, "false_malformed": 24, "false_missing": 34, "false_sides": 2, "false_value": 84, "parse": 96, "solved_and_rendered": 84, "true": 84, "true_unordered": 34}
+Budget, unsupported, over-limit, eligibility, cardinality and bilingual schema checks passed.
+Fresh files in target/five.f7wKi4Ug
+
+$ bash replay.sh
+Finished `release` profile [optimized] target(s) in 0.03s
+    Finished `release` profile [optimized] target(s) in 0.02s
+5 baseline library digests verified.
+48 adapter checks passed.
+    Finished `release` profile [optimized] target(s) in 0.01s
+     Running unittests src/lib.rs (target/release/deps/ontog_finite-ae71e21572eb48f4)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/mse5/main.rs (target/release/deps/mse5-78e38d94db651509)
+
+running 5 tests
+test pipeline::prefix::tests::c2_is_lazy_and_both_derived_relations_round_trip ... ok
+test pipeline::prefix::tests::changes_to_the_equations_change_the_projection ... ok
+test pipeline::prefix::tests::projections_follow_the_laws_and_refuse_uncertain_readings ... ok
+test pipeline::prefix::tests::all_decimal_prefixes_cover_the_linear_domain ... ok
+test pipeline::prefix::tests::every_proposal_matches_the_unfiltered_engine ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.01s
+
+     Running unittests src/main.rs (target/release/deps/ontog_finite-bd4148dddc7f1e90)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/finite.rs (target/release/deps/finite-c3fa960bcf045258)
+
+running 6 tests
+test numeric_maximum_on_unordered_bag_and_typed_empty ... ok
+test zero_false_and_no_row_have_different_meanings ... ok
+test incomplete_search_never_looks_like_absence ... ok
+test all_divisors_and_trials ... ok
+test maximum_is_an_ordinary_input_even_after_reload ... ok
+test short_circuit_stays_local_to_one_consumer ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.55s
+
+     Running tests/lexicon.rs (target/release/deps/lexicon-c4b46a286c5e7c41)
+
+running 3 tests
+test ordinary_boolean_facts ... ok
+test layered_choice_mass_and_trace ... ok
+test canonical_integers_and_exact_opposites ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.50s
+
+     Running tests/live.rs (target/release/deps/live-4a90d0d4a2624b94)
+
+running 4 tests
+test a_link_cannot_bypass_the_wd1_deployment_check ... ok
+test a_failed_step_cannot_publish_partial_results ... ok
+test stopping_after_one_hit_never_requests_a_successor ... ok
+test a_session_exposes_ordinary_tables_and_reclaims_the_suffix ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests/operations.rs (target/release/deps/operations-96dd87380500c109)
+
+running 4 tests
+test empty_runtime_prototypes_follow_their_declared_operations ... ok
+test list_and_stack_preserve_every_occurrence_at_opposite_ends ... ok
+test updating_a_city_is_local_to_its_key_and_instance ... ok
+test set_identity_uses_the_complete_row ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests/sampling.rs (target/release/deps/sampling-4bb817dd78b4b786)
+
+running 2 tests
+test computed_relations_feed_the_existing_occurrence_reader ... ok
+test both_world_views_preserve_exact_mass_and_seeded_paths ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.37s
+
+   Doc-tests ontog_finite
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Compiling ontog-finite v0.1.0 (./target/old)
+    Finished `release` profile [optimized] target(s) in 10.63s
+54 CLI pairs matched, including 49 WD1 byte and counter comparisons, 13 seeded draws and 5 rejections without output.
+divisors n=360: 2956 steps matched
+largest-prime limit=100: 46332 steps matched
+nearest-prime limit=100: 953 steps matched
+has-divisor n=1000000: 17 steps matched
+divisor-count n=360: 3056 steps matched
+items.set batch=1: 5 steps matched
+items.stack batch=1: 6 steps matched
+cities-named english=Suzhou: 14 steps matched
+city province=jiangsu english=Suzhou: 9 steps matched
+largest-prime limit=1: 46 steps matched
+10 cases, 53394 transitions, 53404 states. All five tables and final counters match byte for byte.
+One executable verified add, append and put on input sets, live outputs and registers. Operation rows were queryable. Added revise and remember without recompilation. Eight invalid definitions and a non-advancing register failed with no stdout.
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.266s
+
+OK
+Only state edges changed. Prefix counts 1..24, running maxima 7/7/8/8, left-open interval and a bypassed join all verified.
+One binary verified saved facts, a new least reading, sparse inputs, changed stopping and 13 rejection cases.
+11 queries, 40 relocated restarts, 29 advances. WD1 bytes and five counters match. 6 seeded samples match, empty sampling rejected.
+Nested cut verified at steps 155/156. Both resumes kept the outer count 1, then reached 3 with 14 probes and 3 local cuts. Duplicate 12 retained.
+Task PC, binding, saved prefix and reuse as facts and a keyed map verified. Register 16 to 26 changed 24 to 34, end 360 to 45 stopped at the prefix. Nine invalid restarts rejected.
+Primitives, same-stem resolution, default named key, result projection, live header, eight invalid contracts and pin mismatch verified.
+Four structure kinds and a data-defined pile verified. 36 seeded draws, four restarts, composite keys, partial and inverse lookup, two duplicate-key rejections.
+Standalone mechanism package verified. WD1 reads all 20 edges in order.
+Same folds over different source kinds verified. Stack head 9, stack last 12, set length 3, set head 12.
+25 fold checks passed for length, null, head, last and minimum. Head and null stopped on the first occurrence. Empty selectors emitted no rows.
+Checked 2186 products, 721 signed pairs, 360 bilingual statements and both seeded samples.
+Bilingual queries, fresh relation files, counters and baseline checks passed.
+New files in target/check.BDrb3qQR
+Independent binomial sums and sieve verified 144 exact WD1 tables at 36 inclusive upper bounds. 20 positive terms, first excluded F(21) = 10946.
+fibonacci [(1, 1), (2, 1), (3, 2), (4, 3), (5, 5), (6, 8), (7, 13), (8, 21), (9, 34), (10, 55), (11, 89), (12, 144), (13, 233), (14, 377), (15, 610), (16, 987), (17, 1597), (18, 2584), (19, 4181), (20, 6765)]
+prime-terms [(3, 2), (4, 3), (5, 5), (7, 13), (11, 89), (13, 233), (17, 1597)]
+sixth-prime [(13, 233)]
+composite-at-prime [(19, 4181, 37, 113)]
+Rank 1..8, 22 bilingual forms, early stops, square boundary, two ones and 24 seeded positions verified.
+12 independent restarts agree on answers and counters. Both incomplete pairs were rejected.
+Swapping stack goals preserves the answer and changes successful factor witnesses from 1 to 11
+One executable accepted a Lucas seed, a different ordinal, and the equivalent list of steps.
+P1  1+3 exact   22 visited relations      1276 work     22.038 ms
+P2  1+3 exact   20 visited relations      2953 work     21.533 ms
+P3  1+3 exact   18 visited relations    447697 work    327.959 ms
+C1  1+3 exact   7 visited relations        55 work     34.522 ms
+C2  1+3 exact   13 visited relations       132 work     42.795 ms
+C3  1+3 exact   4 visited relations       114 work     34.107 ms
+L1  1+3 exact   6 visited relations      1677 work     27.579 ms
+L2  1+3 exact   13 visited relations      2094 work     43.190 ms
+L3  1+3 exact   18 visited relations     19491 work     74.756 ms
+D1  1+3 exact   17 visited relations      1095 work     44.334 ms
+D2  1+3 exact   6 visited relations       134 work     34.685 ms
+D3  1+3 exact   24 visited relations      7734 work     64.324 ms
+PASS  12 primary, 36 parameter changes, 96 bilingual checks, 4 stream/witness checks
+MSE-12 exact answers and work counters reproduced. Fresh timings in target/check.BDrb3qQR/mse
+D1 and D2 matched the independent dynamic programs at every total from 3 through 32.
+L3 index then witness | 6 identical rows | 2270 candidates | 19491 work
+L3 witness then index | 6 identical rows | 15998 candidates | 130648 work
+L2 with only the seed changed to (1,1) | (index,Fibonacci,prime) [(4, 3, 2), (6, 8, 7)]

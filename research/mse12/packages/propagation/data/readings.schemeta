@@ -1,0 +1,13 @@
+{kind:guard}｜{relation:bindings}｜{relation:projections}｜{relation:pruning}
+
+# A single range on the sole input.
+law
+line
+individual
+supported
+
+# A composed guard can propagate from two independent ranges.
+collect
+plane
+relative
+supported

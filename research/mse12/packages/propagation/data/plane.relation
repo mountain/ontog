@@ -1,0 +1,11 @@
+{edge:first}｜{edge:second}
+
+# Bind the two range variables in declaration order.
+lower
+lower
+
+next
+lower
+
+lower
+next

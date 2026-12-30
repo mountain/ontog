@@ -26,3 +26,6 @@ packages/primitives/data
 
 mechanism
 packages/mechanism/data
+
+propagation
+packages/propagation/data

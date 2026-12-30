@@ -1,0 +1,58 @@
+{
+  "default": {
+    "samples": 100,
+    "attempts": 248083,
+    "entered": 105,
+    "prefix_cuts": 247978,
+    "skipped_slots": 240158
+  },
+  "independent": {
+    "samples": 100,
+    "attempts": 248083,
+    "entered": 242,
+    "prefix_cuts": 247841,
+    "skipped_slots": 240158
+  },
+  "overlap": {
+    "samples": 100,
+    "attempts": 248083,
+    "entered": 419,
+    "prefix_cuts": 247664,
+    "skipped_slots": 232301
+  },
+  "duplicate_axis": {
+    "samples": 1,
+    "attempts": 3086,
+    "entered": 359,
+    "prefix_cuts": 0,
+    "skipped_slots": 0
+  },
+  "cycle": {
+    "samples": 1,
+    "attempts": 3086,
+    "entered": 359,
+    "prefix_cuts": 0,
+    "skipped_slots": 0
+  },
+  "reversed_cut": {
+    "samples": 1,
+    "attempts": 3086,
+    "entered": 359,
+    "prefix_cuts": 0,
+    "skipped_slots": 0
+  },
+  "nonlinear": {
+    "samples": 1,
+    "attempts": 3086,
+    "entered": 359,
+    "prefix_cuts": 0,
+    "skipped_slots": 0
+  },
+  "unpinned": {
+    "samples": 1,
+    "attempts": 3086,
+    "entered": 359,
+    "prefix_cuts": 0,
+    "skipped_slots": 0
+  }
+}

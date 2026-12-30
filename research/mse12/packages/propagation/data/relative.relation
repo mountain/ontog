@@ -1,0 +1,11 @@
+{slot:target}｜{slot:relative}
+
+# Absolute support for each slot, then support relative to an earlier binding.
+first
+zero
+
+second
+zero
+
+second
+first

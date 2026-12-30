@@ -1,0 +1,11 @@
+{state:from}｜{test:require}｜{state:yes}｜{state:no}
+
+start
+overlap
+check-step
+cut
+
+check-step
+congruent
+keep
+cut

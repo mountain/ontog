@@ -40,6 +40,11 @@ urn:ontog:packages:primitives
 trial-8
 sha256:4d2d411cec76f46818c3eed04fed0f883478268623f356aa9f37bf8c3c5d9c4c
 
+propagation
+urn:ontog:packages:propagation
+trial-10
+sha256:1e2ddc384b7bc00b258a7329a957ee87b821862802b1b0bd83dff41f5face5cb
+
 structure
 urn:ontog:packages:structure
 trial-8
