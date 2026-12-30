@@ -1,0 +1,81 @@
+application-plan.schemeta {
+    {relation:result}｜{relation:reading}｜{relation:source}｜{template:argument}
+
+    # Reference scope. slots is the union of the conclusion and all essential slots.
+    mandatory
+    join
+    floating
+    slots
+
+    mandatory-pairs
+    join
+    members
+    needed
+
+    # At a call, align mandatory hypotheses with actual entries in declaration order.
+    paired
+    join
+    parameters
+    entries
+
+    assignments
+    project
+    paired
+    {variable:formal}｜{sequence:image}
+
+    # An essential hypothesis must match the entire instantiated sequence.
+    mismatch
+    without
+    expected
+    received
+}
+
+entries.relation {
+    {integer:slot}｜{sequence:image}
+}
+
+expected.relation {
+    {sequence:expression}
+}
+
+floating.relation {
+    {integer:rank}｜{variable:formal}｜{type:sort}
+}
+
+markers.schemeta {
+    {marker:kind}｜{operation:reading}
+
+    $f
+    bind
+
+    $e
+    match
+}
+
+members.relation {
+    {group:group}｜{variable:formal}
+}
+
+parameters.relation {
+    {integer:slot}｜{variable:formal}
+}
+
+received.relation {
+    {sequence:expression}
+}
+
+steps.schemeta {
+    {operation:operation}｜{relation:source}
+
+    bind
+    assignments
+
+    distinct
+    mandatory-pairs
+
+    match
+    mismatch
+
+    conclude
+    conclusion
+}

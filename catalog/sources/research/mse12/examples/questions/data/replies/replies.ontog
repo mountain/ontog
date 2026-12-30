@@ -1,0 +1,83 @@
+reply-c1.article {
+    {template:zh}｜{template:en}
+
+    用从1到{integer:keys}的每个整数各作一次键，共能构成{integer:ways}棵二叉搜索树。
+    For the keys 1 through {integer:keys}, the number of distinct binary search trees is {integer:ways}.
+}
+
+reply-c2.article {
+    {template:zh}｜{template:en}
+
+    圆周上有{integer:points}个点，连接1号和{integer:partner}号后，含2号点的一侧配成{integer:left}对，另一侧配成{integer:right}对，分别有{integer:a}种和{integer:b}种配法，共有{integer:ways}种不交叉的完全配对。
+    On a circle with {integer:points} points, joining 1 to {integer:partner} leaves {integer:left} pairs on the side containing point 2 and {integer:right} on the other, giving {integer:a} × {integer:b} = {integer:ways} noncrossing perfect matchings.
+}
+
+reply-c3.article {
+    {template:zh}｜{template:en}
+
+    下标为{integer:i}的卡特兰数是{integer:n}，不超过{integer:limit}，它加一和减一所得的两个数有公因子2。
+    The Catalan number at index {integer:i} is {integer:n}, at most {integer:limit}, and the integers one below and one above it are both even.
+}
+
+reply-d1.article {
+    {template:zh}｜{template:en}
+
+    {integer:total}共有{integer:all}种无序分拆，其中至少含三个正部件的有{integer:atleast}种，至多含三个正部件的有{integer:atmost}种，若恰用三个非负部件则有{integer:padded}种。
+    For {integer:total}, the ordinary partition count is {integer:all}, with {integer:atleast} using at least three parts and {integer:atmost} using at most three, while the count with exactly three nonnegative parts is {integer:padded}.
+}
+
+reply-d2.article {
+    {template:zh}｜{template:en}
+
+    将{integer:total}无序分拆为每项至少是三的整数，计入单项分拆，共有{integer:ways}种。
+    Counting the single-part case, the number of partitions of {integer:total} into parts of size at least three is {integer:ways}.
+}
+
+reply-d3.article {
+    {template:zh}｜{template:en}
+
+    {integer:total}可以拆成五个互异质数之和，即{integer:a} + {integer:b} + {integer:c} + {integer:d} + {integer:e}。
+    One partition into five distinct primes is {integer:total} = {integer:a} + {integer:b} + {integer:c} + {integer:d} + {integer:e}.
+}
+
+reply-l1.article {
+    {template:zh}｜{template:en}
+
+    {integer:i}把椅子围成一圈，选出互不相邻的椅子共有{integer:n}种选法，不超过{integer:limit}种，其中选第一把有{integer:left}种，不选第一把有{integer:right}种。
+    For {integer:i} chairs in a circle, the count of nonadjacent selections is {integer:n} (at most {integer:limit}), with {integer:left} including the first chair and {integer:right} excluding it.
+}
+
+reply-l2.article {
+    {template:zh}｜{template:en}
+
+    下标为{integer:i}的卢卡斯数是{integer:n}，不超过{integer:limit}，减一得到质数{integer:p}。
+    The Lucas number at index {integer:i} is {integer:n}, at most {integer:limit}, and subtracting one gives the prime {integer:p}.
+}
+
+reply-l3.article {
+    {template:zh}｜{template:en}
+
+    下标为{integer:i}的卢卡斯数是{integer:n}，不超过{integer:limit}，它的质因子中模四余三的最小者是{integer:p}。
+    The Lucas number at index {integer:i} is {integer:n}, at most {integer:limit}, and its least prime factor congruent to three modulo four is {integer:p}.
+}
+
+reply-p1.article {
+    {template:zh}｜{template:en}
+
+    在不超过{integer:limit}的三位质数中，{integer:n}是各位数字均为质数的最大值。
+    The largest three-digit prime at most {integer:limit} whose digits are all prime is {integer:n}.
+}
+
+reply-p2.article {
+    {template:zh}｜{template:en}
+
+    在不超过{integer:limit}且能写成两个质数的平方和的质数中，最大的是{integer:n}。
+    The largest prime at most {integer:limit} expressible as the sum of the squares of two primes is {integer:n}.
+}
+
+reply-p3.article {
+    {template:zh}｜{template:en}
+
+    在不超过{integer:limit}的两位数中，{integer:n}有{integer:ways}种写成两个质数之和的分法，次序不计，在此范围内分法最多。
+    Among two-digit integers up to {integer:limit}, {integer:n} has the maximum number of representations as an unordered sum of two primes, with {integer:ways} in all.
+}

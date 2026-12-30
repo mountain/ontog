@@ -1,0 +1,209 @@
+choice.vocabulary {
+    {word:zh}｜{word:en}
+
+    ADBC
+    ADBC
+
+    AZBDCDC
+    AZBDCDC
+
+    ABACAC
+    ABACAC
+
+    AZBDCDC
+    AZBDCDC
+}
+
+expression.schemeta {
+    {relation:assemble}｜{relation:reuse}｜{relation:explain}｜{relation:inspect}
+
+    pieces
+    reusable
+    origins-of-slots
+    result-structure
+}
+
+interval.schemeta {
+    {relation:compare}｜{relation:align}｜{relation:reuse}｜{relation:explain}
+
+    comparison
+    from-left
+    prior-equality
+    justifications
+}
+
+landmarks.relation {
+    {name:theorem}
+
+    # Add a label to keep its proof graph after the last step.
+}
+
+lifecycle.schemeta {
+    {relation:retain}｜{relation:release}｜{relation:restore}
+
+    retained
+    released
+    origin
+}
+
+lifetimes.relation {
+    {state:part}｜{lifetime:until}
+
+    assertion
+    database
+
+    proof-source
+    database
+
+    dependencies
+    database
+
+    proof-graph
+    theorem
+
+    stack
+    theorem
+
+    saved-steps
+    theorem
+}
+
+plans.schemeta {
+    {schemeta:plan}
+
+    validation
+
+    application-plan
+
+    visibility-plan
+
+    sharing-plan
+
+    expression-plan
+
+    interval-plan
+
+    lifecycle-plan
+}
+
+proof-lines.relation {
+    {name:theorem}｜{name:label}
+
+    # The implicit A is old. C refers to lemma's first save.
+    lemma
+    (
+
+    lemma
+    merge
+
+    lemma
+    )
+
+    lemma
+    AZCB
+
+    # A now denotes fresh. D refers to test's own save, even across a lemma call.
+    test
+    (
+
+    test
+    lemma
+
+    test
+    merge
+
+    test
+    )
+
+    test
+    AZBDCDC
+}
+
+proposal.vocabulary {
+    {template:zh}｜{template:en}
+
+    ( lemma merge ) {choice:body}
+    ( lemma merge ) {choice:body}
+}
+
+sharing.schemeta {
+    {relation:save}｜{relation:read}｜{relation:explain}
+
+    record
+    restore
+    history
+}
+
+source.relation {
+    {marker:kind}｜{name:label}｜{sequence:body}
+
+    $c
+    -
+    |- T
+
+    $a
+    fact
+    |- T
+
+    ${
+    -
+    -
+
+    $e
+    left
+    |- T
+
+    $e
+    right
+    |- T
+
+    $a
+    merge
+    |- T
+
+    $}
+    -
+    -
+
+    ${
+    -
+    -
+
+    $e
+    old
+    |- T
+
+    $p
+    lemma
+    |- T
+
+    $}
+    -
+    -
+
+    ${
+    -
+    -
+
+    $e
+    fresh
+    |- T
+
+    $p
+    test
+    |- T
+
+    $}
+    -
+    -
+}
+
+visibility.schemeta {
+    {relation:statements}｜{relation:proofs}｜{relation:resolve}｜{relation:support}｜{vocabulary:proposal}
+
+    source
+    proof-lines
+    visible
+    support
+    proposal
+}

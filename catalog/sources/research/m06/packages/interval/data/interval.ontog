@@ -1,0 +1,100 @@
+boundaries.relation {
+    {boundary:side}｜{integer:cut}
+}
+
+demands.relation {
+    {integer:request}｜{role:role}｜{name:label}｜{source:consumer}｜{source:slot}｜{integer:producer}｜{integer:expected}｜{integer:received}｜{result:outcome}｜{source:root}｜{offset:position}
+}
+
+encounter.relation {
+    {shape:shape}
+}
+
+interval-equalities.relation {
+    {integer:left}｜{integer:lo}｜{integer:right}｜{integer:ro}｜{integer:width}｜{integer:proof}｜{reason:rule}｜{offset:cut}｜{source:prefix}｜{source:suffix}｜{integer:origin}
+}
+
+interval-goal.relation {
+    {integer:left}｜{integer:lo}｜{integer:right}｜{integer:ro}｜{integer:width}
+}
+
+interval-plan.schemeta {
+    {relation:result}｜{relation:reading}｜{relation:source}｜{template:argument}
+
+    # Which action can discharge the current interval?
+    comparison
+    join
+    encounter
+    policy-for-intervals
+
+    # Split both bodies at the chosen relative offset.
+    from-left
+    join
+    left-boundary
+    boundaries
+
+    from-right
+    join
+    right-boundary
+    boundaries
+
+    # Only a completed proof of the same two spans is eligible.
+    prior-equality
+    join
+    interval-goal
+    interval-equalities
+
+    # Control. Require a new derivation on every encounter.
+    prove-again
+    without
+    prior-equality
+    prior-equality
+
+    # Keep the current demand separate from the origin of the evidence.
+    witnessed
+    join
+    interval-uses
+    interval-equalities
+
+    justifications
+    join
+    witnessed
+    demands
+
+    brief-justifications
+    project
+    justifications
+    {integer:request}｜{integer:event}｜{method:path}｜{integer:proof}｜{integer:origin}
+}
+
+interval-uses.relation {
+    {integer:event}｜{integer:lhs}｜{integer:lhs-at}｜{integer:rhs}｜{integer:rhs-at}｜{integer:count}｜{method:path}｜{integer:proof}｜{integer:request}｜{source:parent}｜{integer:offset}
+}
+
+left-boundary.relation {
+    {boundary:side}
+
+    left
+}
+
+policy-for-intervals.relation {
+    {shape:shape}｜{operation:action}
+
+    empty
+    empty
+
+    identical
+    same
+
+    symbol
+    compare
+
+    pair
+    split
+}
+
+right-boundary.relation {
+    {boundary:side}
+
+    right
+}

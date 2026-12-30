@@ -1,0 +1,40 @@
+bindings.map {
+    {task:id}｜{role:role}｜{value:value}
+}
+
+keys.schemeta {
+    {relation:name}｜{role:key}
+
+    bindings.map
+    id
+
+    bindings.map
+    role
+
+    registers.map
+    owner
+
+    registers.map
+    role
+
+    returns.map
+    child
+}
+
+registers.map {
+    {task:owner}｜{role:role}｜{value:value}
+}
+
+results.list {
+    {template:columns}
+
+    # Bind columns to the schema of the public query.
+}
+
+returns.map {
+    {task:child}｜{task:reader}｜{state:each}｜{state:end}
+}
+
+tasks.stack {
+    {task:id}｜{task:owner}｜{relation:query}｜{state:pc}｜{integer:cursor}｜{task:source}
+}

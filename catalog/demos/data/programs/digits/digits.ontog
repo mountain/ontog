@@ -1,0 +1,168 @@
+# Digit dictionaries imported by both queue programs.
+
+digit-to-han.vocabulary {
+    {word:zh}｜{word:en}
+
+    0
+    零
+
+    1
+    一
+
+    2
+    二
+
+    3
+    三
+
+    4
+    四
+
+    5
+    五
+
+    6
+    六
+
+    7
+    七
+
+    8
+    八
+
+    9
+    九
+}
+
+digit.vocabulary {
+    {word:zh}｜{word:en}
+
+    0
+    0
+
+    1
+    1
+
+    2
+    2
+
+    3
+    3
+
+    4
+    4
+
+    5
+    5
+
+    6
+    6
+
+    7
+    7
+
+    8
+    8
+
+    9
+    9
+}
+
+han-digit.vocabulary {
+    {word:zh}｜{word:en}
+
+    零
+    零
+
+    一
+    一
+
+    二
+    二
+
+    三
+    三
+
+    四
+    四
+
+    五
+    五
+
+    六
+    六
+
+    七
+    七
+
+    八
+    八
+
+    九
+    九
+}
+
+han-to-digit.vocabulary {
+    {word:zh}｜{word:en}
+
+    零
+    0
+
+    一
+    1
+
+    二
+    2
+
+    三
+    3
+
+    四
+    4
+
+    五
+    5
+
+    六
+    6
+
+    七
+    7
+
+    八
+    8
+
+    九
+    9
+}
+
+next-digit.vocabulary {
+    {word:zh}｜{word:en}
+
+    0
+    1
+
+    1
+    2
+
+    2
+    3
+
+    3
+    4
+
+    4
+    5
+
+    5
+    6
+
+    6
+    7
+
+    7
+    8
+
+    8
+    9
+}

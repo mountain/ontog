@@ -1,0 +1,63 @@
+# The province distinguishes the two cities with the English name Suzhou.
+
+province.vocabulary {
+    {word:zh}｜{word:en}
+
+    江苏
+    Jiangsu
+
+    安徽
+    Anhui
+}
+
+address.vocabulary {
+    {template:zh}｜{template:en}
+
+    {province:p}{{p}-city:c}{{c}-district:d}
+    {{c}-district:d}, {{p}-city:c}, {province:p}
+}
+
+located.vocabulary {
+    {template:zh}｜{template:en}
+
+    {{c}-district:d}位于{province:p}{{p}-city:c}。
+    {{c}-district:d} is in {{p}-city:c}, {province:p}.
+}
+
+district-only.vocabulary {
+    {template:zh}｜{template:en}
+
+    {{{province:p}-city:c}-district:d}
+    {{{province:p}-city:c}-district:d}
+}
+
+anhui-city.vocabulary {
+    {word:zh}｜{word:en}
+
+    宿州
+    Suzhou
+}
+
+anhui-suzhou-district.vocabulary {
+    {word:zh}｜{word:en}
+
+    埇桥区
+    Yongqiao District
+}
+
+jiangsu-city.vocabulary {
+    {word:zh}｜{word:en}
+
+    苏州
+    Suzhou
+}
+
+jiangsu-suzhou-district.vocabulary {
+    {word:zh}｜{word:en}
+
+    姑苏区
+    Gusu District
+
+    吴中区
+    Wuzhong District
+}

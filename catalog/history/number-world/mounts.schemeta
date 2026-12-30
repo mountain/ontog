@@ -1,0 +1,13 @@
+{namespace:space}｜{directory:root}
+
+logic/bool
+packages/logic/bool/data
+
+math/integer
+packages/math/integer/data
+
+math/positive
+packages/math/positive/data
+
+lesson
+examples/questions/data

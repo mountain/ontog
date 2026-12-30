@@ -1,0 +1,78 @@
+by-truth.relation {
+    {template:zh}｜{template:en}
+
+    “{{prime}-integer:n} 是质数”的真值为{bool:prime}。
+    The statement “{{prime}-integer:n} is prime” is {bool:prime}.
+}
+
+description.relation {
+    {template:zh}｜{template:en}
+
+    “{integer:n} 是质数”的真值为{bool:prime}。
+    The statement “{integer:n} is prime” is {bool:prime}.
+}
+
+divisors.vocabulary {
+    {template:zh}｜{template:en}
+
+    {integer:n}的所有约数
+    All divisors of {integer:n}
+
+    求{integer:n}的所有正约数
+    Find all positive divisors of {integer:n}
+}
+
+factor.article {
+    {template:zh}｜{template:en}
+
+    {integer:d}是{integer:n}的约数吗？
+    Is {integer:d} a divisor of {integer:n}?
+}
+
+greatest-composite.article {
+    {template:zh}｜{template:en}
+
+    {integer:n}以内最大的合数
+    Largest composite at most {integer:n}
+}
+
+greatest.vocabulary {
+    {template:zh}｜{template:en}
+
+    {integer:n}以内最大的质数
+    Largest prime at most {integer:n}
+
+    求{integer:n}以内最大的质数
+    Find the largest prime at most {integer:n}
+}
+
+prime.article {
+    {template:zh}｜{template:en}
+
+    {integer:n}是质数吗？
+    Is {integer:n} prime?
+}
+
+requests.relation {
+    {name:question}｜{name:operation}｜{name:property}
+
+    divisors
+    all
+    divides
+
+    greatest
+    greatest
+    prime
+
+    greatest-composite
+    greatest
+    composite
+
+    prime
+    classify
+    prime
+
+    factor
+    decide
+    divides
+}

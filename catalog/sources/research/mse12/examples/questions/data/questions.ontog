@@ -1,0 +1,331 @@
+counterexamples.article {
+    {template:zh}｜{template:en}
+
+    斐波那契数列里下标是素数但本身是合数的有哪些？
+    Which Fibonacci numbers are composite at prime indices?
+}
+
+defaults.relation {
+    {relation:target}｜{role:role}｜{integer:value}
+
+    sixth-prime
+    limit
+    9999
+
+    nth-prime
+    limit
+    9999
+
+    composite-at-prime
+    limit
+    9999
+}
+
+divisor-count.article {
+    {template:zh}｜{template:en}
+
+    {integer:n}有多少个正约数？
+    How many positive divisors does {integer:n} have?
+}
+
+divisors.vocabulary {
+    {template:zh}｜{template:en}
+
+    {integer:n}的所有约数
+    All divisors of {integer:n}
+
+    求{integer:n}的所有正约数
+    Find all positive divisors of {integer:n}
+}
+
+exercises.relation {
+    {name:exercise}｜{name:question}｜{relation:solutions}｜{name:reply}｜{name:cardinality}
+
+    P1
+    mse-p1
+    exercise-p1
+    reply-p1
+    one
+
+    P2
+    mse-p2
+    exercise-p2
+    reply-p2
+    one
+
+    P3
+    mse-p3
+    exercise-p3
+    reply-p3
+    all
+
+    C1
+    mse-c1
+    exercise-c1
+    reply-c1
+    one
+
+    C2
+    mse-c2
+    exercise-c2
+    reply-c2
+    one
+
+    C3
+    mse-c3
+    exercise-c3
+    reply-c3
+    all
+
+    L1
+    mse-l1
+    exercise-l1
+    reply-l1
+    all
+
+    L2
+    mse-l2
+    exercise-l2
+    reply-l2
+    all
+
+    L3
+    mse-l3
+    exercise-l3
+    reply-l3
+    all
+
+    D1
+    mse-d1
+    exercise-d1
+    reply-d1
+    one
+
+    D2
+    mse-d2
+    exercise-d2
+    reply-d2
+    one
+
+    D3
+    mse-d3
+    exercise-d3
+    reply-d3
+    all
+}
+
+factor.article {
+    {template:zh}｜{template:en}
+
+    {integer:d}是{integer:n}的约数吗？
+    Is {integer:d} a divisor of {integer:n}?
+}
+
+greatest-composite.article {
+    {template:zh}｜{template:en}
+
+    {integer:limit}以内最大的合数
+    Largest composite at most {integer:limit}
+}
+
+greatest.vocabulary {
+    {template:zh}｜{template:en}
+
+    {integer:limit}以内最大的质数
+    Largest prime at most {integer:limit}
+
+    求{integer:limit}以内最大的质数
+    Find the largest prime at most {integer:limit}
+}
+
+legacy-circle.article {
+    {template:zh}｜{template:en}
+
+    圆周上依次编号的{integer:points}个点，指定1号与{integer:partner}号相连，两侧各有几对、各有几种配法，共有几种不交叉的完全配对？
+    On a circle of {integer:points} labelled points, join 1 to {integer:partner}. Give the pair counts and noncrossing matching counts on both sides and the total.
+}
+
+mse-c1.article {
+    {template:zh}｜{template:en}
+
+    用从1到{integer:keys}的每个整数各作一次键，能构成多少棵二叉搜索树？
+    How many binary search trees use each key from 1 through {integer:keys} exactly once?
+}
+
+mse-c2.article {
+    {template:zh}｜{template:en}
+
+    圆周上依次编号的{integer:points}个点，指定1号与{integer:partner}号相连。从含2号点的一侧说起，两侧各有几对、各有几种配法，共有几种不交叉的完全配对？
+    Number {integer:points} points consecutively around a circle and join 1 to {integer:partner}. Starting with the side containing point 2, give the pair counts and noncrossing matching counts on both sides and the total.
+}
+
+mse-c3.article {
+    {template:zh}｜{template:en}
+
+    正下标的卡特兰数中，哪些不超过{integer:limit}且加一与减一所得两数的最大公约数大于一？
+    For positive indices, which Catalan numbers up to {integer:limit} have a predecessor and successor with a common divisor greater than one?
+}
+
+mse-d1.article {
+    {template:zh}｜{template:en}
+
+    把{integer:total}无序分拆，任意个正部件、至少三个正部件、至多三个正部件、恰好三个非负部件各有几种？
+    Count partitions of {integer:total} with any number, at least three, or at most three positive parts, and with exactly three nonnegative parts.
+}
+
+mse-d2.article {
+    {template:zh}｜{template:en}
+
+    把{integer:total}无序分拆为每项至少是三的整数，允许单项，共有几种？
+    How many unordered partitions of {integer:total} have every part at least three, allowing a single part?
+}
+
+mse-d3.article {
+    {template:zh}｜{template:en}
+
+    把{integer:total}写成五个互异质数之和，按递增次序列出所有分拆。
+    List every partition of {integer:total} into five distinct primes, writing each in increasing order.
+}
+
+mse-l1.article {
+    {template:zh}｜{template:en}
+
+    至少三把椅子围成一圈，选出互不相邻的椅子，允许空选。总数不超过{integer:limit}时，按圈长列出总数以及首席选与不选的分项。
+    For cycles of at least three chairs with at most {integer:limit} nonadjacent subsets including the empty set, give the size and counts in total, with the first chair and without it.
+}
+
+mse-l2.article {
+    {template:zh}｜{template:en}
+
+    不超过{integer:limit}的卢卡斯数中，哪些减一后是质数？
+    Which Lucas numbers at most {integer:limit} become prime when decreased by one?
+}
+
+mse-l3.article {
+    {template:zh}｜{template:en}
+
+    不超过{integer:limit}且下标为偶数又不是三的倍数的卢卡斯数，各自模四余三的最小质因子是什么？
+    For Lucas numbers up to {integer:limit} at even indices not divisible by three, give the least prime factor congruent to three modulo four.
+}
+
+mse-p1.article {
+    {template:zh}｜{template:en}
+
+    不超过{integer:limit}且每一位都是质数的最大三位质数是多少？
+    What is the largest three-digit prime at most {integer:limit} whose digits are all prime?
+}
+
+mse-p2.article {
+    {template:zh}｜{template:en}
+
+    不超过{integer:limit}且能写成两个质数的平方和的最大质数是多少？
+    What is the largest prime at most {integer:limit} that is a sum of two prime squares?
+}
+
+mse-p3.article {
+    {template:zh}｜{template:en}
+
+    不超过{integer:limit}的两位数中，哪些写成两个质数之和的无序分法最多？各有几种？
+    Among two-digit integers up to {integer:limit}, which have the most unordered prime pairs summing to them, and how many?
+}
+
+prime.article {
+    {template:zh}｜{template:en}
+
+    {integer:n}是质数吗？
+    Is {integer:n} prime?
+}
+
+rank.article {
+    {template:zh}｜{template:en}
+
+    斐波那契数列里的第{integer:rank}个素数是多少？
+    What is Fibonacci prime number {integer:rank}?
+}
+
+requests.relation {
+    {name:question}｜{name:target}
+
+    divisors
+    divisors
+
+    greatest
+    largest-prime
+
+    greatest-composite
+    nearest-composite
+
+    prime
+    is-prime
+
+    factor
+    is-divisor
+
+    divisor-count
+    divisor-count
+
+    sixth
+    sixth-prime
+
+    rank
+    nth-prime
+
+    counterexamples
+    composite-at-prime
+
+    within
+    prime-terms
+
+    mse-p1
+    prime-digits
+
+    mse-p2
+    prime-squares
+
+    mse-p3
+    prime-goldbach
+
+    mse-c1
+    catalan-trees
+
+    mse-c2
+    catalan-chord
+
+    mse-c3
+    catalan-gcd
+
+    mse-l1
+    lucas-seats
+
+    mse-l2
+    lucas-shift
+
+    mse-l3
+    lucas-factor
+
+    mse-d1
+    partition-profile
+
+    mse-d2
+    partition-large
+
+    mse-d3
+    partition-primes
+
+    legacy-circle
+    catalan-chord
+}
+
+sixth.article {
+    {template:zh}｜{template:en}
+
+    斐波那契数列里的第六个素数是多少？
+    What is the sixth prime in the Fibonacci sequence?
+}
+
+within.article {
+    {template:zh}｜{template:en}
+
+    {integer:limit}以内的斐波那契素数有哪些？
+    Which Fibonacci primes are at most {integer:limit}?
+}

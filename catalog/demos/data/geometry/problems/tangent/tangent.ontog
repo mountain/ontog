@@ -1,0 +1,227 @@
+# Tangent and secant.
+
+title.relation {
+    {template:zh}｜{template:en}
+
+    切线与割线
+    Tangent
+}
+
+question.article {
+    {template:zh}｜{template:en}
+
+    从圆 O 外一点 P 作经过圆心的射线，依次交圆于 A、B 两点。PT 切圆于 T。已知 PA = {n:a} cm，PB = {n:b} cm。求 PT 的长。
+    A ray from P outside a circle passes through its centre O, meeting the circle first at A and then at B. PT is tangent at T. Given PA = {n:a} cm and PB = {n:b} cm, find PT.
+}
+
+diagram-question.relation {
+    {template:zh}｜{template:en}
+
+    如图，P、A、O、B 依次共线，O 为圆心，PT 切圆于 T。根据图中标注的长度（单位为 cm），求 PT 的长。
+    Points P, A, O and B lie on a line in that order. O is the centre and PT is tangent at T. Use the marked lengths in cm to find PT.
+}
+
+samples.example {
+    {number:a}｜{number:b}
+
+    4
+    9
+
+    9
+    16
+
+    9
+    25
+
+    16
+    25
+
+    16
+    36
+
+    25
+    36
+
+    25
+    49
+
+    36
+    49
+}
+
+target.relation {
+    {template:math}
+
+    PT = {n:x}
+}
+
+conditions.law {
+    {template:zh}｜{template:math}
+
+    {n:a} 的取值范围为 4 至 99。
+    4 ≤ {n:a} ≤ 99
+
+    {n:b} 的取值范围为 4 至 99。
+    4 ≤ {n:b} ≤ 99
+
+    {n:b} 是 {n:a} 的 136% 至 278%。
+    136 ≤ 100 × {n:b} / {n:a} ≤ 278
+
+    {n:a} 与 {n:b} 的积为 {n:m}。
+    {n:a} × {n:b} = {n:m}
+
+    {n:x} 的平方等于 {n:m}。
+    {n:x}² = {n:m}
+}
+
+points.construction {
+    {template:zh}｜{template:operation}
+
+    取点 {p:P}，坐标为 (0, 0)。
+    {p:P} = (0, 0)
+
+    从 {p:P} 沿 0° 方向取长度 {n:a}，得到 {p:A}。
+    {p:A} = move({p:P}, {n:a}, 0)
+
+    从 {p:P} 沿 0° 方向取长度 {n:b}，得到 {p:B}。
+    {p:B} = move({p:P}, {n:b}, 0)
+
+    {p:O} 是 {p:A} 与 {p:B} 的中点。
+    The midpoint of {p:A} and {p:B} is {p:O}.
+
+    取 {p:O}{p:P} 的中点 {p:M}。
+    {p:M} = mid({p:O}, {p:P})
+
+    两圆分别以 {p:O}、{p:M} 为圆心，依次过 {p:A}、{p:P}，取上方交点 {p:T}。
+    {p:T} = upperIntersection({p:O}, {p:A}, {p:M}, {p:P})
+
+    {p:O}{p:T} 垂直于 {p:T}{p:P}。
+    perp({p:O}, {p:T}, {p:P})
+
+    {p:O} 到 {p:T} 与 {p:A} 等距。
+    dist({p:O}, {p:T}) = dist({p:O}, {p:A})
+
+    {p:P}{p:T} 的长等于 {n:x}。
+    dist({p:P}, {p:T}) = {n:x}
+
+    以 {p:P}{p:B} 中点为锚点，置于 (300, 188)，将 {p:P}{p:B} 画成 490 像素长。
+    fit({p:P}, {p:B}, {p:P}, {p:B}, 300, 188, 490)
+}
+
+solution.relation {
+    {template:zh}｜{template:en}
+
+    连接 OT。半径垂直于过切点的切线，所以 OT ⟂ PT。又因为 OA = OT = OB，所以 OP − OT = PA，OP + OT = PB。
+    Join O to T. The radius at the point of tangency is perpendicular to the tangent, so OT ⟂ PT. Since OA = OT = OB, we have OP − OT = PA and OP + OT = PB.
+
+    在直角三角形 OTP 中用勾股定理，得 PT² = OP² − OT² = (OP − OT)(OP + OT)。代入上一步的两段长度，得 PT² = PA × PB。
+    In right triangle OTP, the Pythagorean theorem gives PT² = OP² − OT² = (OP − OT)(OP + OT). Substitution gives PT² = PA × PB.
+
+    长度以厘米计，PT² = {n:a} × {n:b} = {n:m}。取正平方根，得 PT = {n:x} cm。
+    Using lengths in centimetres, PT² = {n:a} × {n:b} = {n:m}. Take the positive square root to get PT = {n:x} cm.
+}
+
+layers.relation {
+    {number:order}｜{number:stage}｜{template:zh}｜{template:svg}
+
+    10
+    2
+    为 {p:O}、{p:P}、{p:T} 围成的三角形着色。
+    <path d="M{p:O} L{p:P} {p:T} Z" fill="#00786c" fill-opacity="0.105"/>
+
+    20
+    0
+    以横坐标 {cx:O}、纵坐标 {cy:O} 定圆心，取 {len:OA} 为半径。
+    <circle data-circle="main" cx="{cx:O}" cy="{cy:O}" r="{len:OA}" stroke="#1b3548" stroke-width="2.5"/>
+
+    20
+    0
+    连接 {p:P} 与 {p:B}。
+    <path d="M{p:P} L{p:B}" stroke="#1b3548" stroke-width="2.7"/>
+
+    20
+    0
+    连接 {p:P} 与 {p:T}，标出所求线段。
+    <path d="M{p:P} L{p:T}" stroke="#c24e26" stroke-width="3.2"/>
+
+    30
+    1
+    连接 {p:O} 与 {p:T} 作辅助线。
+    <path d="M{p:O} L{p:T}" stroke="#1b3548" stroke-width="2.2" stroke-dasharray="7 6"/>
+
+    30
+    1
+    在 ∠PTO 处标出直角 {right:PTO_13}。
+    <path d="{right:PTO_13}" stroke="#1b3548" stroke-width="1.8"/>
+
+    35
+    0
+    从点 P（{cx:P}，{cy:P}）向下引尺寸界线。
+    <path d="M{cx:P} {cy:P} m0 10 V386" stroke="#00786c" stroke-width="1" opacity="0.55"/>
+
+    35
+    0
+    从点 A（{cx:A}，{cy:A}）向下引尺寸界线。
+    <path d="M{cx:A} {cy:A} m0 10 V241" stroke="#00786c" stroke-width="1" opacity="0.55"/>
+
+    35
+    0
+    从点 B（{cx:B}，{cy:B}）向下引尺寸界线。
+    <path d="M{cx:B} {cy:B} m0 10 V386" stroke="#00786c" stroke-width="1" opacity="0.55"/>
+
+    35
+    0
+    在 {cx:P} 和 {cx:A} 之间画水平尺寸线，标记两端。
+    <path d="M{cx:P} 233 H{cx:A} m4 -6 l-8 12 M{cx:P} 233 m4 -6 l-8 12" stroke="#00786c" stroke-width="1.45"/>
+
+    35
+    0
+    在 {cx:P} 和 {cx:B} 之间画水平尺寸线，标记两端。
+    <path d="M{cx:P} 378 H{cx:B} m4 -6 l-8 12 M{cx:P} 378 m4 -6 l-8 12" stroke="#00786c" stroke-width="1.45"/>
+
+    40
+    0
+    在 {mx:PA} 处标注 PA 的已知值 {n:a}。
+    <text data-segment="PA" x="{mx:PA}" y="233" dx="0" dy="7.35" font-family="Arial, sans-serif" font-size="21" font-weight="600" fill="#00786c" stroke="#fffefa" stroke-width="9" stroke-linejoin="round" paint-order="stroke">{n:a}</text>
+
+    40
+    0
+    在 {mx:PB} 处标注 PB 的已知值 {n:b}。
+    <text data-segment="PB" x="{mx:PB}" y="378" dx="0" dy="7.35" font-family="Arial, sans-serif" font-size="21" font-weight="600" fill="#00786c" stroke="#fffefa" stroke-width="9" stroke-linejoin="round" paint-order="stroke">{n:b}</text>
+
+    40
+    0
+    在 {nx:PT_23}、{ny:PT_23} 处标注 PT 的所求值 {answer:x}。
+    <text data-segment="PT" x="{nx:PT_23}" y="{ny:PT_23}" dx="0" dy="8.2" font-family="Arial, sans-serif" font-size="23" font-weight="600" fill="#c24e26">{answer:x}</text>
+
+    50
+    0
+    画点 P（{cx:P}，{cy:P}）。
+    <circle data-point="P" cx="{cx:P}" cy="{cy:P}" r="4.3" fill="#1b3548"/><text x="{cx:P}" y="{cy:P}" dx="-20" dy="7.3" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">P</text>
+
+    50
+    0
+    画点 A（{cx:A}，{cy:A}）。
+    <circle data-point="A" cx="{cx:A}" cy="{cy:A}" r="4.3" fill="#1b3548"/><text x="{cx:A}" y="{cy:A}" dx="22" dy="29.3" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">A</text>
+
+    50
+    0
+    画点 O（{cx:O}，{cy:O}）。
+    <circle data-point="O" cx="{cx:O}" cy="{cy:O}" r="4.3" fill="#1b3548"/><text x="{cx:O}" y="{cy:O}" dx="0" dy="29.3" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">O</text>
+
+    50
+    0
+    画点 B（{cx:B}，{cy:B}）。
+    <circle data-point="B" cx="{cx:B}" cy="{cy:B}" r="4.3" fill="#1b3548"/><text x="{cx:B}" y="{cy:B}" dx="20" dy="7.3" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">B</text>
+
+    50
+    0
+    画点 T（{cx:T}，{cy:T}），在（{ox:OT_24}，{oy:OT_24}）附近标出点名。
+    <circle data-point="T" cx="{cx:T}" cy="{cy:T}" r="4.3" fill="#1b3548"/><text x="{ox:OT_24}" y="{oy:OT_24}" dx="0" dy="7.3" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">T</text>
+}
+
+order.relation {
+    {number:rank}
+
+    2
+}

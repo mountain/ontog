@@ -1,0 +1,51 @@
+draw.vocabulary {
+    {word:record}
+
+    sample
+}
+
+plans.schemeta {
+    {schemeta:plan}
+
+    number-plan
+
+    geo-plan
+
+    ward-plan
+}
+
+sampling.schemeta {
+    {sampler:name}｜{relation:accept}｜{relation:steps}
+
+    place
+    geo-derived
+    geo-steps
+
+    divisor
+    divisors
+    trial-steps
+}
+
+sets.schemeta {
+    {schemeta:readings}｜{schemeta:plans}｜{schemeta:sampling}
+
+    set-readings
+    plans
+    sampling
+}
+
+warm.relation {
+    {relation:source}
+
+    divisors
+
+    common-divisors
+
+    geo-derived
+
+    geo-common
+
+    ward-answers
+
+    ward-common
+}

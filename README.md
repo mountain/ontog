@@ -1,6 +1,6 @@
 # OntoG
 
-[简体中文](README.zh-CN.md) · [Six bilingual examples](docs/samples.md) · [Write a template](docs/templates.md) · [Demo](demo/README.md) · [Geometry](geometry/README.md) · [Programs](programs/README.md) · [Service API](docs/service.md) · [MSE-12 × 5](research/mse12/README.md)
+[简体中文](README.zh-CN.md) · [v0.0.2 program catalog](catalog/README.md) · [Six bilingual examples](docs/samples.md) · [Write a template](docs/templates.md) · [Demo](demo/README.md) · [Geometry](geometry/README.md) · [Programs](programs/README.md) · [Service API](docs/service.md) · [MSE-12 × 5](research/mse12/README.md)
 
 **OntoG is a template engine written in Rust.** Describe how concepts relate in ordinary text files. The engine can generate bilingual text on demand or work backwards from an exact input to recover the choices that produced it.
 

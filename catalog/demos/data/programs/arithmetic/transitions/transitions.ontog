@@ -1,0 +1,398 @@
+# Finite facts and templates for the queue compiler.
+
+align-facts.vocabulary {
+    {word:zh}｜{word:en}
+
+    取第一数末位｜;
+    第一数已取尽｜;
+
+    第一数已取尽｜|
+    数位已对齐｜
+
+    取第二数末位｜;
+    查第二数是否取尽｜;
+
+    查第二数是否取尽｜|
+    补齐右侧空位｜|
+}
+
+align-patterns.vocabulary {
+    {template:zh}｜{template:en}
+
+    取第一数末位｜{digit-to-han:本位}
+    第一数候选末位为{digit-to-han:本位}｜
+
+    查第二数是否取尽｜{digit-to-han:本位}
+    第二数候选末位为{digit-to-han:本位}｜
+
+    取被乘数末位｜{digit-to-han:本位}
+    被乘数候选末位为{digit-to-han:本位}｜
+
+    {candidate-unit:哪一项}候选末位为{han-to-digit:上一位}｜{digit-to-han:当前位}
+    {candidate-unit:哪一项}候选末位为{digit-to-han:当前位}｜{han-to-digit:上一位}
+
+    第一数候选末位为{han-digit:本位}｜;
+    在列尾添{han-digit:本位}｜;
+
+    第二数候选末位为{han-digit:本位}｜|
+    补入第二数的{han-digit:本位}｜|
+
+    被乘数候选末位为{han-digit:本位}｜|
+    在被乘数列添{han-digit:本位}｜|
+
+    在列尾添{han-to-digit:所记}｜{signed-operation:方式}
+    取第二数末位｜{han-to-digit:所记}{signed-operation:方式}
+
+    补入第二数的{han-to-digit:所记}｜{signed-operation:方式}
+    取第一数末位｜{han-to-digit:所记}{signed-operation:方式}
+
+    在被乘数列添{han-to-digit:所记}｜{product-direction:方式}
+    本列部分积置零｜{han-to-digit:所记}{product-direction:方式}
+
+    第一数已取尽｜{digit:经过}
+    在列尾添零｜{digit:经过}
+
+    在列尾添{han-digit:所记}｜|
+    在列尾添{han-digit:所记}｜|
+
+    补齐右侧空位｜{signed-operation:方式}
+    取第一数末位｜0{signed-operation:方式}
+}
+
+column-facts.vocabulary {
+    {word:zh}｜{word:en}
+
+    数位已对齐｜和
+    准备本列求和｜和
+
+    数位已对齐｜负
+    准备本列求和取负｜负
+
+    数位已对齐｜差
+    准备本列求差｜差
+
+    数位已对齐｜反
+    准备本列求逆向差｜反
+
+    本列求和｜和
+    准备按高位输出｜正
+
+    本列求和，带进位｜和
+    准备按高位输出｜1正
+
+    本列求和取负｜负
+    准备按高位输出｜负
+
+    本列求和取负，带进位｜负
+    准备按高位输出｜1负
+
+    本列求差｜差
+    准备按高位输出｜正
+
+    本列求差，带借位｜差
+    求差的绝对值｜负
+
+    本列求逆向差｜反
+    准备按高位输出｜正
+
+    本列求逆向差，带借位｜反
+    求差的绝对值｜负
+
+    求差的绝对值｜0
+    求差的绝对值｜0
+
+    求高位九补数｜负
+    准备按高位输出｜负
+}
+
+column-patterns.vocabulary {
+    {template:zh}｜{template:en}
+
+    准备{column-operation:所求}｜;
+    {column-operation:所求}｜
+
+    {column-operation:所求}｜{digit-to-han:本位}
+    {column-operation:所求}，左项为{digit-to-han:本位}｜
+
+    {carried-column:所求}｜{digit-to-han:本位}
+    {carried-column:所求}，左项为{digit-to-han:本位}｜
+
+    {accumulation-stage:所求}｜{partial-digit:本位}
+    {accumulation-stage:所求}{partial-digit:本位}
+
+    {addition-stage:所求}{add-digit:列}
+    {addition-stage:所求}{add-digit:列}
+
+    本列求差{subtract-digit:列}
+    本列求差{subtract-digit:列}
+
+    本列求逆向差{subtract-reversed-digit:列}
+    本列求逆向差{subtract-reversed-digit:列}
+
+    求差的绝对值｜{tens-complement:本位}
+    求高位九补数｜{tens-complement:本位}
+
+    求高位九补数｜{nines-complement:本位}
+    求高位九补数｜{nines-complement:本位}
+}
+
+copy-patterns.vocabulary {
+    {template:zh}｜{template:en}
+
+    {copy-digit:所求}｜{digit:经过}
+    {copy-digit:所求}｜{digit:经过}
+
+    {binary-operation:所求}时第一数为{sign:甲}｜{digit:经过}
+    {binary-operation:所求}时第一数为{sign:甲}｜{digit:经过}
+
+    {binary-operation:所求}时两数符号为{sign:甲}{sign:乙}｜{digit:经过}
+    {binary-operation:所求}时两数符号为{sign:甲}{sign:乙}｜{digit:经过}
+
+    {record-position:位置}{han-digit:所记}｜{digit:经过}
+    {record-position:位置}{han-digit:所记}｜{digit:经过}
+
+    把{han-digit:所记}放到已得数位之前｜{digit:经过}
+    把{han-digit:所记}放到已得数位之前｜{digit:经过}
+}
+
+display-facts.vocabulary {
+    {word:zh}｜{word:en}
+
+    取下一低位｜|
+    读结果符号｜
+
+    规范正数｜#
+    结果｜0
+
+    规范负数｜#
+    结果｜0
+
+    保留结果其余数位｜#
+    结果｜
+}
+
+display-patterns.vocabulary {
+    {template:zh}｜{template:en}
+
+    准备按高位输出｜{sign:符号}
+    取下一低位｜|{sign:符号}
+
+    取下一低位｜{digit-to-han:本位}
+    把{digit-to-han:本位}放到已得数位之前｜
+
+    把{han-to-digit:本位}放到已得数位之前｜|
+    已得数位保持不变｜|{han-to-digit:本位}
+
+    已得数位保持不变｜{sign:符号}
+    取下一低位｜{sign:符号}
+
+    读结果符号｜{sign:符号}
+    规范{sign:符号}数｜#
+
+    规范{sign:符号}数｜0
+    规范{sign:符号}数｜
+
+    规范正数｜{nonzero-digit:首位}
+    保留结果其余数位｜{nonzero-digit:首位}
+
+    规范负数｜{nonzero-digit:首位}
+    保留结果其余数位｜-{nonzero-digit:首位}
+}
+
+product-facts.vocabulary {
+    {word:zh}｜{word:en}
+
+    寻找被乘数的末位｜;
+    取被乘数末位｜;
+
+    取被乘数末位｜|
+    被乘数已排齐｜
+
+    本列部分积置零｜;
+    本列部分积置零｜;
+
+    本列部分积置零｜|
+    本列部分积置零｜|
+
+    取乘数最高位｜;
+    读出部分积｜
+
+    保留余下乘数｜;
+    部分积移位，低位补零｜;
+
+    判断还需累加几次｜0
+    取乘数最高位｜
+
+    寻找被乘数｜;
+    累加被乘数｜;
+
+    累加被乘数｜!
+    本轮累加结束｜!
+
+    读出部分积｜0
+    取本列乘积｜
+
+    读出部分积｜1
+    取本列乘积｜
+
+    读出部分积｜2
+    取本列乘积｜
+
+    读出部分积｜3
+    取本列乘积｜
+
+    读出部分积｜4
+    取本列乘积｜
+
+    读出部分积｜5
+    取本列乘积｜
+
+    读出部分积｜6
+    取本列乘积｜
+
+    读出部分积｜7
+    取本列乘积｜
+
+    读出部分积｜8
+    取本列乘积｜
+
+    读出部分积｜9
+    取本列乘积｜
+
+    读出部分积｜!
+    确定乘积符号｜
+
+    确定乘积符号｜乘
+    准备按高位输出｜正
+
+    确定乘积符号｜逆
+    准备按高位输出｜负
+}
+
+product-patterns.vocabulary {
+    {template:zh}｜{template:en}
+
+    本列部分积置零｜{product-direction:方向}
+    寻找被乘数的末位｜0{product-direction:方向}
+
+    被乘数已排齐｜{product-direction:方向}
+    取乘数最高位｜!{product-direction:方向}
+
+    增补乘积位｜{product-direction:方向}
+    判断还需累加几次｜!{product-direction:方向}
+
+    本轮累加结束｜{product-direction:方向}
+    判断还需累加几次｜{product-direction:方向}
+
+    取乘数最高位｜{digit:本位}
+    保留余下乘数｜{digit:本位}
+
+    部分积移位，低位补{han-digit:所记}｜{digit:经过}
+    前一列部分积为{han-digit:所记}｜{digit:经过}
+
+    前一列部分积为{han-to-digit:前位}｜{digit-to-han:本位}
+    部分积移位，低位补{digit-to-han:本位}｜{han-to-digit:前位}
+
+    部分积移位，低位补{han-to-digit:所记}｜!
+    增补乘积位｜0{han-to-digit:所记}
+
+    判断还需累加几次｜{previous-digit:计数}
+    寻找被乘数｜{previous-digit:计数}
+
+    取本列乘积｜{digit:本位}
+    读出部分积｜{digit:本位}
+}
+
+sign-facts.vocabulary {
+    {word:zh}｜{word:en}
+
+    求和时两数符号为正正｜#
+    取第一数末位｜|和
+
+    求和时两数符号为正负｜#
+    取第一数末位｜|差
+
+    求和时两数符号为负正｜#
+    取第一数末位｜|反
+
+    求和时两数符号为负负｜#
+    取第一数末位｜|负
+
+    求差时两数符号为正正｜#
+    取第一数末位｜|差
+
+    求差时两数符号为正负｜#
+    取第一数末位｜|和
+
+    求差时两数符号为负正｜#
+    取第一数末位｜|负
+
+    求差时两数符号为负负｜#
+    取第一数末位｜|反
+
+    求积时两数符号为正正｜#
+    寻找被乘数的末位｜|乘
+
+    求积时两数符号为正负｜#
+    寻找被乘数的末位｜|逆
+
+    求积时两数符号为负正｜#
+    寻找被乘数的末位｜|逆
+
+    求积时两数符号为负负｜#
+    寻找被乘数的末位｜|乘
+}
+
+sign-patterns.vocabulary {
+    {template:zh}｜{template:en}
+
+    {binary-operation:所求}｜{digit:首位}
+    {binary-operation:所求}时第一数为正｜{digit:首位}
+
+    {binary-operation:所求}｜-
+    {binary-operation:所求}时第一数为负｜
+
+    {binary-operation:所求}时第一数为{sign:甲}｜,
+    {binary-operation:所求}时第一数为{sign:甲}，辨第二数的符号｜;
+
+    {binary-operation:所求}时第一数为{sign:甲}，辨第二数的符号｜{digit:首位}
+    {binary-operation:所求}时两数符号为{sign:甲}正｜{digit:首位}
+
+    {binary-operation:所求}时第一数为{sign:甲}，辨第二数的符号｜-
+    {binary-operation:所求}时两数符号为{sign:甲}负｜
+}
+
+successor-facts.vocabulary {
+    {word:zh}｜{word:en}
+
+    求本位后继｜9
+    求本位后继｜0
+
+    求本位后继｜#
+    结果｜1
+
+    保留高位｜#
+    结果｜
+
+    求后继｜-
+    保留原数｜首-
+
+    保留原数｜#
+    补齐第二个加数｜,1
+
+    补齐第二个加数｜首
+    求和｜#
+}
+
+successor-patterns.vocabulary {
+    {template:zh}｜{template:en}
+
+    求本位后继｜{next-digit:本位}
+    保留高位｜{next-digit:本位}
+
+    保留高位｜{digit:本位}
+    保留高位｜{digit:本位}
+
+    求后继｜{digit:首位}
+    保留原数｜首{digit:首位}
+}

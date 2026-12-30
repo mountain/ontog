@@ -1,0 +1,2 @@
+# Preserve the original WD1 namespace manifest byte-for-byte on export.
+sources/research/mse12/examples/queries/data/imports.schemeta whitespace=-blank-at-eof

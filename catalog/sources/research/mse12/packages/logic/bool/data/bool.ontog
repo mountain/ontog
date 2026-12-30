@@ -1,0 +1,43 @@
+and.relation {
+    {bool:x}与{bool:y}为{bool:out}。
+
+    真与真为真。
+
+    真与假为假。
+
+    假与真为假。
+
+    假与假为假。
+}
+
+bool.relation {
+    {bool:id}｜{word:zh}｜{word:en}
+
+    false
+    假
+    false
+
+    true
+    真
+    true
+}
+
+not.relation {
+    {bool:x}的否定是{bool:out}。
+
+    真的否定是假。
+
+    假的否定是真。
+}
+
+or.relation {
+    {bool:x}或{bool:y}为{bool:out}。
+
+    真或真为真。
+
+    真或假为真。
+
+    假或真为真。
+
+    假或假为假。
+}

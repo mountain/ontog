@@ -1,0 +1,400 @@
+allocation-value.law {
+    {template:zh}｜{template:math}
+
+    {n:weight} × {n:need} = {n:ownValue}
+    {n:weight} × {n:need} = {n:ownValue}
+
+    {n:peerWeight} × {n:peerNeed} = {n:peerValue}
+    {n:peerWeight} × {n:peerNeed} = {n:peerValue}
+
+    {n:ownValue} + {n:peerValue} = {n:score}
+    {n:ownValue} + {n:peerValue} = {n:score}
+}
+
+alone-goals.stack {
+    {relation:part}
+
+    can-take
+
+    capacity
+
+    perspective
+
+    contexts
+
+    case-order
+
+    evaluation
+}
+
+alone.collect {
+    {relation:steps}
+
+    alone-goals.stack
+}
+
+applicable-goals.stack {
+    {relation:part}
+
+    contexts
+
+    case-order
+
+    evaluation
+}
+
+applicable.collect {
+    {relation:steps}
+
+    applicable-goals.stack
+}
+
+arrangements-goals.stack {
+    {relation:part}
+
+    allocation-value
+
+    priorities
+
+    feasible
+}
+
+arrangements.collect {
+    {relation:steps}
+
+    arrangements-goals.stack
+}
+
+best-score.maximum {
+    {relation:source}｜{template:item}｜{template:result}
+
+    arrangements
+    {integer:score}
+    {integer:score}
+}
+
+can-take.law {
+    {template:zh}｜{template:math}
+
+    {n:need} ≤ {n:capacity} ≤ 4
+    {n:need} ≤ {n:capacity} ≤ 4
+}
+
+capacity.relation {
+    {scope:policy}｜{rank:ownRank}｜{integer:capacity}
+
+    threshold
+    lower
+    2
+
+    threshold
+    higher
+    4
+
+    both-qualified
+    lower
+    3
+
+    both-qualified
+    higher
+    4
+
+    neither-qualified
+    lower
+    1
+
+    neither-qualified
+    higher
+    2
+}
+
+case-order.relation {
+    {word:clue}｜{scale:demand}｜{integer:need}｜{integer:peerNeed}
+
+    easier
+    complexity
+    1
+    3
+
+    harder
+    complexity
+    3
+    1
+}
+
+contexts.relation {
+    {model:frame}｜{word:profession}｜{scale:ability}｜{scale:demand}｜{scope:policy}｜{rule:priority}｜{text:source}
+
+    ordinary
+    surgeon
+    skill
+    complexity
+    both-qualified
+    skill-priority
+    hypothesis-P
+
+    rotation
+    surgeon
+    skill
+    complexity
+    both-qualified
+    neutral
+    scenario-R
+
+    teaching
+    surgeon
+    skill
+    complexity
+    both-qualified
+    learning
+    scenario-T
+
+    contrast
+    surgeon
+    skill
+    complexity
+    threshold
+    neutral
+    hypothesis-H
+
+    neither
+    surgeon
+    skill
+    complexity
+    neither-qualified
+    neutral
+    scenario-N
+}
+
+diagnose-goals.stack {
+    {relation:part}
+
+    diagnosis
+
+    winners
+
+    has-model
+}
+
+diagnose.collect {
+    {relation:steps}
+
+    diagnose-goals.stack
+}
+
+diagnosis.relation {
+    {bool:known}｜{integer:count}｜{status:reading}
+
+    false
+    0
+    no-model
+
+    true
+    0
+    infeasible
+
+    true
+    1
+    unique
+
+    true
+    2
+    ambiguous
+}
+
+evaluation.relation {
+    {word:comparison}｜{scale:ability}｜{order:direction}
+
+    better
+    skill
+    above
+
+    worse
+    skill
+    below
+
+    more famous
+    fame
+    above
+}
+
+feasible-goals.stack {
+    {relation:part}
+
+    peer-can-take
+
+    peer-capacity
+
+    can-take
+
+    capacity
+
+    perspective
+
+    contexts
+
+    case-order
+
+    evaluation
+}
+
+feasible.collect {
+    {relation:steps}
+
+    feasible-goals.stack
+}
+
+has-model.exists {
+    {relation:source}｜{template:item}｜{template:result}
+
+    applicable
+    {scale:ability}
+    {bool:known}
+}
+
+outputs.schemeta {
+    {relation:name}｜{template:inputs}｜{template:columns}
+
+    resolve
+    {person:a}｜{person:b}｜{word:comparison}｜{word:profession}｜{word:clue}｜{model:frame}
+    {person:a}｜{person:b}｜{role:referent}｜{rank:ownRank}｜{integer:capacity}｜{integer:need}｜{text:source}｜{integer:peerCapacity}｜{integer:peerNeed}｜{rule:priority}｜{integer:score}
+
+    feasible
+    {person:a}｜{person:b}｜{word:comparison}｜{word:profession}｜{word:clue}｜{model:frame}
+    {person:a}｜{person:b}｜{role:referent}｜{rank:ownRank}｜{integer:capacity}｜{integer:need}｜{text:source}｜{integer:peerCapacity}｜{integer:peerNeed}｜{rule:priority}
+
+    arrangements
+    {person:a}｜{person:b}｜{word:comparison}｜{word:profession}｜{word:clue}｜{model:frame}
+    {person:a}｜{person:b}｜{role:referent}｜{rank:ownRank}｜{integer:capacity}｜{integer:need}｜{text:source}｜{integer:peerCapacity}｜{integer:peerNeed}｜{rule:priority}｜{integer:score}
+
+    best-score
+    {person:a}｜{person:b}｜{word:comparison}｜{word:profession}｜{word:clue}｜{model:frame}
+    {integer:score}
+
+    alone
+    {person:a}｜{person:b}｜{word:comparison}｜{word:profession}｜{word:clue}｜{model:frame}
+    {person:a}｜{person:b}｜{role:referent}｜{rank:ownRank}｜{integer:capacity}｜{integer:need}｜{text:source}
+
+    applicable
+    {person:a}｜{person:b}｜{word:comparison}｜{word:profession}｜{word:clue}｜{model:frame}
+    {scale:ability}｜{scale:demand}｜{text:source}
+
+    diagnose
+    {person:a}｜{person:b}｜{word:comparison}｜{word:profession}｜{word:clue}｜{model:frame}
+    {bool:known}｜{integer:count}｜{status:reading}
+}
+
+peer-can-take.law {
+    {template:zh}｜{template:math}
+
+    {n:peerNeed} ≤ {n:peerCapacity} ≤ 4
+    {n:peerNeed} ≤ {n:peerCapacity} ≤ 4
+}
+
+peer-capacity.relation {
+    {scope:policy}｜{rank:peerRank}｜{integer:peerCapacity}
+
+    threshold
+    lower
+    2
+
+    threshold
+    higher
+    4
+
+    both-qualified
+    lower
+    3
+
+    both-qualified
+    higher
+    4
+
+    neither-qualified
+    lower
+    1
+
+    neither-qualified
+    higher
+    2
+}
+
+perspective.relation {
+    {role:referent}｜{order:direction}｜{rank:ownRank}｜{rank:peerRank}
+
+    a
+    above
+    higher
+    lower
+
+    b
+    above
+    lower
+    higher
+
+    a
+    below
+    lower
+    higher
+
+    b
+    below
+    higher
+    lower
+}
+
+priorities.relation {
+    {rule:priority}｜{rank:ownRank}｜{integer:weight}｜{integer:peerWeight}
+
+    skill-priority
+    higher
+    2
+    1
+
+    skill-priority
+    lower
+    1
+    2
+
+    neutral
+    higher
+    1
+    1
+
+    neutral
+    lower
+    1
+    1
+
+    learning
+    higher
+    1
+    2
+
+    learning
+    lower
+    2
+    1
+}
+
+resolve-goals.stack {
+    {relation:part}
+
+    arrangements
+
+    best-score
+}
+
+resolve.collect {
+    {relation:steps}
+
+    resolve-goals.stack
+}
+
+winners.count {
+    {relation:source}｜{template:item}｜{template:result}
+
+    resolve
+    {role:referent}
+    {integer:count}
+}

@@ -1,0 +1,92 @@
+independent.relation {
+    {slot:target}｜{slot:relative}
+
+    first
+    zero
+
+    second
+    zero
+}
+
+individual.relation {
+    {slot:target}｜{slot:relative}
+
+    first
+    zero
+}
+
+line.relation {
+    {edge:first}
+
+    lower
+
+    next
+}
+
+overlap.relation {
+    {state:from}｜{test:require}｜{state:yes}｜{state:no}
+
+    # A weaker, sound policy for comparison.
+    start
+    overlap
+    keep
+    cut
+}
+
+plane.relation {
+    {edge:first}｜{edge:second}
+
+    # Bind the two range variables in declaration order.
+    lower
+    lower
+
+    next
+    lower
+
+    lower
+    next
+}
+
+readings.schemeta {
+    {kind:guard}｜{relation:bindings}｜{relation:projections}｜{relation:pruning}
+
+    # A single range on the sole input.
+    law
+    line
+    individual
+    supported
+
+    # A composed guard can propagate from two independent ranges.
+    collect
+    plane
+    relative
+    supported
+}
+
+relative.relation {
+    {slot:target}｜{slot:relative}
+
+    # Absolute support for each slot, then support relative to an earlier binding.
+    first
+    zero
+
+    second
+    zero
+
+    second
+    first
+}
+
+supported.relation {
+    {state:from}｜{test:require}｜{state:yes}｜{state:no}
+
+    start
+    overlap
+    check-step
+    cut
+
+    check-step
+    congruent
+    keep
+    cut
+}

@@ -1,0 +1,191 @@
+advance-pair.law {
+    {template:zh}｜{template:math}
+
+    {n:following} 的取值范围为 1 至 {n:limit}。
+    1 ≤ {n:following} ≤ {n:limit}
+
+    {n:following} 的取值范围为 1 至 9999。
+    1 ≤ {n:following} ≤ 9999
+
+    {n:n} 与 {n:following} 的和为 {n:sum}。
+    {n:n} + {n:following} = {n:sum}
+}
+
+advance-rank.law {
+    {template:zh}｜{template:math}
+
+    {n:rank} 与 1 的和为 {n:next}。
+    {n:rank} + 1 = {n:next}
+}
+
+composite-at-prime.collect {
+    {relation:steps}
+
+    counterexamples.stack
+}
+
+counterexamples.stack {
+    {relation:part}
+
+    first-factor
+
+    prime-index
+
+    fibonacci
+}
+
+fibonacci.scan {
+    {relation:source}｜{relation:seed}｜{relation:step}｜{template:next}
+
+    positions
+    initial-pair
+    advance-pair
+    {integer:following}｜{integer:sum}
+}
+
+first-factor.once {
+    {relation:source}
+
+    small-pairs
+}
+
+has-small-factor.exists {
+    {relation:source}｜{template:item}｜{template:result}
+
+    small-pairs
+    {integer:d}
+    {bool:found}
+}
+
+index-as-number.law {
+    {template:zh}｜{template:math}
+
+    {n:i} 与 1 的积为 {n:n}。
+    {n:i} × 1 = {n:n}
+}
+
+initial-pair.relation {
+    {integer:n}｜{integer:following}
+
+    1
+    1
+}
+
+initial-rank.relation {
+    {integer:rank}
+
+    1
+}
+
+next-candidate.law {
+    {template:zh}｜{template:math}
+
+    {n:d} 与 1 的和为 {n:next}。
+    {n:d} + 1 = {n:next}
+
+    {n:next} 的平方等于 {n:square}。
+    {n:next}² = {n:square}
+
+    {n:square} 的取值范围为 1 至 {n:n}。
+    1 ≤ {n:square} ≤ {n:n}
+}
+
+nth-prime.once {
+    {relation:source}
+
+    ranked-primes
+}
+
+positions.interval {
+    {template:first}｜{template:last}｜{relation:step}｜{template:member}｜{integer:stride}
+
+    1
+    9999
+    successor
+    {integer:i}
+    1
+}
+
+prime-index.collect {
+    {relation:part}
+
+    index-as-number
+
+    prime-value
+}
+
+prime-terms.collect {
+    {relation:steps}
+
+    prime-values.stack
+}
+
+prime-value.collect {
+    {relation:part}
+
+    eligible
+
+    has-small-factor
+
+    negative
+}
+
+prime-values.stack {
+    {relation:part}
+
+    prime-value
+
+    fibonacci
+}
+
+ranked-primes.scan {
+    {relation:source}｜{relation:seed}｜{relation:step}｜{template:next}
+
+    prime-terms
+    initial-rank
+    advance-rank
+    {integer:next}
+}
+
+six.relation {
+    {integer:rank}
+
+    6
+}
+
+sixth-prime-term.stack {
+    {relation:part}
+
+    nth-prime
+
+    six
+}
+
+sixth-prime.collect {
+    {relation:steps}
+
+    sixth-prime-term.stack
+}
+
+small-candidates.scan {
+    {relation:source}｜{relation:seed}｜{relation:step}｜{template:next}
+
+    positions
+    unit
+    next-candidate
+    {integer:next}
+}
+
+small-pairs.collect {
+    {relation:part}
+
+    small-candidates
+
+    nontrivial
+}
+
+unit.relation {
+    {integer:d}
+
+    1
+}

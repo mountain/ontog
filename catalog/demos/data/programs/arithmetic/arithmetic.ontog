@@ -1,0 +1,834 @@
+# Signed decimal arithmetic. The dispatch template selects the next rule.
+
+dispatch.relation {
+    {template:before}｜{template:after}
+
+    {relation:r}｜{{r}-rule:t}
+    {relation:r}｜{{r}-rule:t}
+}
+
+relation.vocabulary {
+    {word:zh}｜{word:en}
+
+    求本位后继
+    successor-of-digit
+
+    保留高位
+    preserve-higher-digits
+
+    求后继
+    successor
+
+    保留原数
+    preserve-operand
+
+    补齐第二个加数
+    complete-addend
+
+    求和
+    sum
+
+    求和时第一数为正
+    sum-left-positive
+
+    求和时第一数为正，辨第二数的符号
+    sum-right-after-positive
+
+    求和时两数符号为正正
+    sum-positive-positive
+
+    求和时两数符号为正负
+    sum-positive-negative
+
+    求和时第一数为负
+    sum-left-negative
+
+    求和时第一数为负，辨第二数的符号
+    sum-right-after-negative
+
+    求和时两数符号为负正
+    sum-negative-positive
+
+    求和时两数符号为负负
+    sum-negative-negative
+
+    求差
+    difference
+
+    求差时第一数为正
+    difference-left-positive
+
+    求差时第一数为正，辨第二数的符号
+    difference-right-after-positive
+
+    求差时两数符号为正正
+    difference-positive-positive
+
+    求差时两数符号为正负
+    difference-positive-negative
+
+    求差时第一数为负
+    difference-left-negative
+
+    求差时第一数为负，辨第二数的符号
+    difference-right-after-negative
+
+    求差时两数符号为负正
+    difference-negative-positive
+
+    求差时两数符号为负负
+    difference-negative-negative
+
+    求积
+    product
+
+    求积时第一数为正
+    product-left-positive
+
+    求积时第一数为正，辨第二数的符号
+    product-right-after-positive
+
+    求积时两数符号为正正
+    product-positive-positive
+
+    求积时两数符号为正负
+    product-positive-negative
+
+    求积时第一数为负
+    product-left-negative
+
+    求积时第一数为负，辨第二数的符号
+    product-right-after-negative
+
+    求积时两数符号为负正
+    product-negative-positive
+
+    求积时两数符号为负负
+    product-negative-negative
+
+    取第一数末位
+    last-digit-of-left
+
+    第一数已取尽
+    left-exhausted
+
+    取第二数末位
+    last-digit-of-right
+
+    查第二数是否取尽
+    check-right
+
+    补齐右侧空位
+    pad-right
+
+    第一数候选末位为零
+    hold-left-0
+
+    第二数候选末位为零
+    hold-right-0
+
+    在列尾添零
+    place-left-0
+
+    补入第二数的零
+    place-right-0
+
+    第一数候选末位为一
+    hold-left-1
+
+    第二数候选末位为一
+    hold-right-1
+
+    在列尾添一
+    place-left-1
+
+    补入第二数的一
+    place-right-1
+
+    第一数候选末位为二
+    hold-left-2
+
+    第二数候选末位为二
+    hold-right-2
+
+    在列尾添二
+    place-left-2
+
+    补入第二数的二
+    place-right-2
+
+    第一数候选末位为三
+    hold-left-3
+
+    第二数候选末位为三
+    hold-right-3
+
+    在列尾添三
+    place-left-3
+
+    补入第二数的三
+    place-right-3
+
+    第一数候选末位为四
+    hold-left-4
+
+    第二数候选末位为四
+    hold-right-4
+
+    在列尾添四
+    place-left-4
+
+    补入第二数的四
+    place-right-4
+
+    第一数候选末位为五
+    hold-left-5
+
+    第二数候选末位为五
+    hold-right-5
+
+    在列尾添五
+    place-left-5
+
+    补入第二数的五
+    place-right-5
+
+    第一数候选末位为六
+    hold-left-6
+
+    第二数候选末位为六
+    hold-right-6
+
+    在列尾添六
+    place-left-6
+
+    补入第二数的六
+    place-right-6
+
+    第一数候选末位为七
+    hold-left-7
+
+    第二数候选末位为七
+    hold-right-7
+
+    在列尾添七
+    place-left-7
+
+    补入第二数的七
+    place-right-7
+
+    第一数候选末位为八
+    hold-left-8
+
+    第二数候选末位为八
+    hold-right-8
+
+    在列尾添八
+    place-left-8
+
+    补入第二数的八
+    place-right-8
+
+    第一数候选末位为九
+    hold-left-9
+
+    第二数候选末位为九
+    hold-right-9
+
+    在列尾添九
+    place-left-9
+
+    补入第二数的九
+    place-right-9
+
+    数位已对齐
+    columns-aligned
+
+    准备本列求和
+    prepare-sum
+
+    本列求和
+    column-sum-plain
+
+    本列求和，左项为零
+    sum-plain-with-0
+
+    本列求和，左项为一
+    sum-plain-with-1
+
+    本列求和，左项为二
+    sum-plain-with-2
+
+    本列求和，左项为三
+    sum-plain-with-3
+
+    本列求和，左项为四
+    sum-plain-with-4
+
+    本列求和，左项为五
+    sum-plain-with-5
+
+    本列求和，左项为六
+    sum-plain-with-6
+
+    本列求和，左项为七
+    sum-plain-with-7
+
+    本列求和，左项为八
+    sum-plain-with-8
+
+    本列求和，左项为九
+    sum-plain-with-9
+
+    本列求和，带进位
+    column-sum-carry
+
+    本列求和，带进位，左项为零
+    sum-carry-with-0
+
+    本列求和，带进位，左项为一
+    sum-carry-with-1
+
+    本列求和，带进位，左项为二
+    sum-carry-with-2
+
+    本列求和，带进位，左项为三
+    sum-carry-with-3
+
+    本列求和，带进位，左项为四
+    sum-carry-with-4
+
+    本列求和，带进位，左项为五
+    sum-carry-with-5
+
+    本列求和，带进位，左项为六
+    sum-carry-with-6
+
+    本列求和，带进位，左项为七
+    sum-carry-with-7
+
+    本列求和，带进位，左项为八
+    sum-carry-with-8
+
+    本列求和，带进位，左项为九
+    sum-carry-with-9
+
+    准备本列求和取负
+    prepare-negated-sum
+
+    本列求和取负
+    column-negated-sum-plain
+
+    本列求和取负，左项为零
+    negated-sum-plain-with-0
+
+    本列求和取负，左项为一
+    negated-sum-plain-with-1
+
+    本列求和取负，左项为二
+    negated-sum-plain-with-2
+
+    本列求和取负，左项为三
+    negated-sum-plain-with-3
+
+    本列求和取负，左项为四
+    negated-sum-plain-with-4
+
+    本列求和取负，左项为五
+    negated-sum-plain-with-5
+
+    本列求和取负，左项为六
+    negated-sum-plain-with-6
+
+    本列求和取负，左项为七
+    negated-sum-plain-with-7
+
+    本列求和取负，左项为八
+    negated-sum-plain-with-8
+
+    本列求和取负，左项为九
+    negated-sum-plain-with-9
+
+    本列求和取负，带进位
+    column-negated-sum-carry
+
+    本列求和取负，带进位，左项为零
+    negated-sum-carry-with-0
+
+    本列求和取负，带进位，左项为一
+    negated-sum-carry-with-1
+
+    本列求和取负，带进位，左项为二
+    negated-sum-carry-with-2
+
+    本列求和取负，带进位，左项为三
+    negated-sum-carry-with-3
+
+    本列求和取负，带进位，左项为四
+    negated-sum-carry-with-4
+
+    本列求和取负，带进位，左项为五
+    negated-sum-carry-with-5
+
+    本列求和取负，带进位，左项为六
+    negated-sum-carry-with-6
+
+    本列求和取负，带进位，左项为七
+    negated-sum-carry-with-7
+
+    本列求和取负，带进位，左项为八
+    negated-sum-carry-with-8
+
+    本列求和取负，带进位，左项为九
+    negated-sum-carry-with-9
+
+    准备本列求差
+    prepare-difference
+
+    本列求差
+    column-difference-plain
+
+    本列求差，左项为零
+    difference-plain-with-0
+
+    本列求差，左项为一
+    difference-plain-with-1
+
+    本列求差，左项为二
+    difference-plain-with-2
+
+    本列求差，左项为三
+    difference-plain-with-3
+
+    本列求差，左项为四
+    difference-plain-with-4
+
+    本列求差，左项为五
+    difference-plain-with-5
+
+    本列求差，左项为六
+    difference-plain-with-6
+
+    本列求差，左项为七
+    difference-plain-with-7
+
+    本列求差，左项为八
+    difference-plain-with-8
+
+    本列求差，左项为九
+    difference-plain-with-9
+
+    本列求差，带借位
+    column-difference-borrow
+
+    本列求差，带借位，左项为零
+    difference-borrow-with-0
+
+    本列求差，带借位，左项为一
+    difference-borrow-with-1
+
+    本列求差，带借位，左项为二
+    difference-borrow-with-2
+
+    本列求差，带借位，左项为三
+    difference-borrow-with-3
+
+    本列求差，带借位，左项为四
+    difference-borrow-with-4
+
+    本列求差，带借位，左项为五
+    difference-borrow-with-5
+
+    本列求差，带借位，左项为六
+    difference-borrow-with-6
+
+    本列求差，带借位，左项为七
+    difference-borrow-with-7
+
+    本列求差，带借位，左项为八
+    difference-borrow-with-8
+
+    本列求差，带借位，左项为九
+    difference-borrow-with-9
+
+    准备本列求逆向差
+    prepare-reverse-difference
+
+    本列求逆向差
+    column-reverse-difference-plain
+
+    本列求逆向差，左项为零
+    reverse-difference-plain-with-0
+
+    本列求逆向差，左项为一
+    reverse-difference-plain-with-1
+
+    本列求逆向差，左项为二
+    reverse-difference-plain-with-2
+
+    本列求逆向差，左项为三
+    reverse-difference-plain-with-3
+
+    本列求逆向差，左项为四
+    reverse-difference-plain-with-4
+
+    本列求逆向差，左项为五
+    reverse-difference-plain-with-5
+
+    本列求逆向差，左项为六
+    reverse-difference-plain-with-6
+
+    本列求逆向差，左项为七
+    reverse-difference-plain-with-7
+
+    本列求逆向差，左项为八
+    reverse-difference-plain-with-8
+
+    本列求逆向差，左项为九
+    reverse-difference-plain-with-9
+
+    本列求逆向差，带借位
+    column-reverse-difference-borrow
+
+    本列求逆向差，带借位，左项为零
+    reverse-difference-borrow-with-0
+
+    本列求逆向差，带借位，左项为一
+    reverse-difference-borrow-with-1
+
+    本列求逆向差，带借位，左项为二
+    reverse-difference-borrow-with-2
+
+    本列求逆向差，带借位，左项为三
+    reverse-difference-borrow-with-3
+
+    本列求逆向差，带借位，左项为四
+    reverse-difference-borrow-with-4
+
+    本列求逆向差，带借位，左项为五
+    reverse-difference-borrow-with-5
+
+    本列求逆向差，带借位，左项为六
+    reverse-difference-borrow-with-6
+
+    本列求逆向差，带借位，左项为七
+    reverse-difference-borrow-with-7
+
+    本列求逆向差，带借位，左项为八
+    reverse-difference-borrow-with-8
+
+    本列求逆向差，带借位，左项为九
+    reverse-difference-borrow-with-9
+
+    求差的绝对值
+    magnitude-of-difference
+
+    求高位九补数
+    nines-complement
+
+    寻找被乘数的末位
+    seek-multiplicand
+
+    取被乘数末位
+    take-multiplicand-digit
+
+    被乘数候选末位为零
+    hold-factor-0
+
+    在被乘数列添零
+    place-factor-0
+
+    被乘数候选末位为一
+    hold-factor-1
+
+    在被乘数列添一
+    place-factor-1
+
+    被乘数候选末位为二
+    hold-factor-2
+
+    在被乘数列添二
+    place-factor-2
+
+    被乘数候选末位为三
+    hold-factor-3
+
+    在被乘数列添三
+    place-factor-3
+
+    被乘数候选末位为四
+    hold-factor-4
+
+    在被乘数列添四
+    place-factor-4
+
+    被乘数候选末位为五
+    hold-factor-5
+
+    在被乘数列添五
+    place-factor-5
+
+    被乘数候选末位为六
+    hold-factor-6
+
+    在被乘数列添六
+    place-factor-6
+
+    被乘数候选末位为七
+    hold-factor-7
+
+    在被乘数列添七
+    place-factor-7
+
+    被乘数候选末位为八
+    hold-factor-8
+
+    在被乘数列添八
+    place-factor-8
+
+    被乘数候选末位为九
+    hold-factor-9
+
+    在被乘数列添九
+    place-factor-9
+
+    本列部分积置零
+    zero-partial-product
+
+    被乘数已排齐
+    multiplicand-ready
+
+    取乘数最高位
+    take-leading-multiplier-digit
+
+    保留余下乘数
+    keep-rest-of-multiplier
+
+    部分积移位，低位补零
+    shift-partial-0
+
+    前一列部分积为零
+    move-partial-0
+
+    部分积移位，低位补一
+    shift-partial-1
+
+    前一列部分积为一
+    move-partial-1
+
+    部分积移位，低位补二
+    shift-partial-2
+
+    前一列部分积为二
+    move-partial-2
+
+    部分积移位，低位补三
+    shift-partial-3
+
+    前一列部分积为三
+    move-partial-3
+
+    部分积移位，低位补四
+    shift-partial-4
+
+    前一列部分积为四
+    move-partial-4
+
+    部分积移位，低位补五
+    shift-partial-5
+
+    前一列部分积为五
+    move-partial-5
+
+    部分积移位，低位补六
+    shift-partial-6
+
+    前一列部分积为六
+    move-partial-6
+
+    部分积移位，低位补七
+    shift-partial-7
+
+    前一列部分积为七
+    move-partial-7
+
+    部分积移位，低位补八
+    shift-partial-8
+
+    前一列部分积为八
+    move-partial-8
+
+    部分积移位，低位补九
+    shift-partial-9
+
+    前一列部分积为九
+    move-partial-9
+
+    增补乘积位
+    extend-product
+
+    判断还需累加几次
+    remaining-additions
+
+    寻找被乘数
+    find-multiplicand
+
+    累加被乘数
+    accumulate-0
+
+    累加被乘数，左项为零
+    add-factor-0-carry-0
+
+    累加被乘数，左项为一
+    add-factor-1-carry-0
+
+    累加被乘数，左项为二
+    add-factor-2-carry-0
+
+    累加被乘数，左项为三
+    add-factor-3-carry-0
+
+    累加被乘数，左项为四
+    add-factor-4-carry-0
+
+    累加被乘数，左项为五
+    add-factor-5-carry-0
+
+    累加被乘数，左项为六
+    add-factor-6-carry-0
+
+    累加被乘数，左项为七
+    add-factor-7-carry-0
+
+    累加被乘数，左项为八
+    add-factor-8-carry-0
+
+    累加被乘数，左项为九
+    add-factor-9-carry-0
+
+    累加被乘数，带进位
+    accumulate-1
+
+    累加被乘数，带进位，左项为零
+    add-factor-0-carry-1
+
+    累加被乘数，带进位，左项为一
+    add-factor-1-carry-1
+
+    累加被乘数，带进位，左项为二
+    add-factor-2-carry-1
+
+    累加被乘数，带进位，左项为三
+    add-factor-3-carry-1
+
+    累加被乘数，带进位，左项为四
+    add-factor-4-carry-1
+
+    累加被乘数，带进位，左项为五
+    add-factor-5-carry-1
+
+    累加被乘数，带进位，左项为六
+    add-factor-6-carry-1
+
+    累加被乘数，带进位，左项为七
+    add-factor-7-carry-1
+
+    累加被乘数，带进位，左项为八
+    add-factor-8-carry-1
+
+    累加被乘数，带进位，左项为九
+    add-factor-9-carry-1
+
+    本轮累加结束
+    one-addition-complete
+
+    读出部分积
+    read-final-product
+
+    取本列乘积
+    take-product-digit
+
+    确定乘积符号
+    sign-of-product
+
+    准备按高位输出
+    prepare-display
+
+    取下一低位
+    take-next-low-digit
+
+    把零放到已得数位之前
+    prepend-0
+
+    把一放到已得数位之前
+    prepend-1
+
+    把二放到已得数位之前
+    prepend-2
+
+    把三放到已得数位之前
+    prepend-3
+
+    把四放到已得数位之前
+    prepend-4
+
+    把五放到已得数位之前
+    prepend-5
+
+    把六放到已得数位之前
+    prepend-6
+
+    把七放到已得数位之前
+    prepend-7
+
+    把八放到已得数位之前
+    prepend-8
+
+    把九放到已得数位之前
+    prepend-9
+
+    已得数位保持不变
+    copy-known-digits
+
+    读结果符号
+    read-sign
+
+    规范正数
+    normalize-positive
+
+    规范负数
+    normalize-negative
+
+    保留结果其余数位
+    copy-result
+}
+
+sources.relation {
+    {name:source}
+
+    align-facts
+
+    align-patterns
+
+    column-facts
+
+    column-patterns
+
+    copy-patterns
+
+    display-facts
+
+    display-patterns
+
+    product-facts
+
+    product-patterns
+
+    sign-facts
+
+    sign-patterns
+
+    successor-facts
+
+    successor-patterns
+}

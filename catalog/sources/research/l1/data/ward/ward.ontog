@@ -1,0 +1,206 @@
+ward-disfavoured.relation {
+    {bool:active}｜{rank:ownRank}｜{word:clue}
+
+    # When both allocations are possible, prefer the harder case for the higher rank.
+    true
+    higher
+    easier
+
+    true
+    lower
+    harder
+}
+
+ward-exports.relation {
+    {relation:source}｜{relation:target}｜{template:columns}
+
+    # Preserve the snapshot as scene and retain just the declared columns.
+    worlds
+    ward-worlds
+    {role:referent}｜{rank:ownRank}｜{word:clue}
+
+    holders
+    ward-holders
+    {role:referent}｜{string:person}
+
+    roster
+    ward-roster
+    {string:person}
+
+    preference
+    ward-preference
+    {bool:active}
+
+    names
+    ward-names
+    {role:referent}｜{string:answer}
+
+    # The W1 oracle is deliberately absent from the intensional plan.
+    answers
+    ward-truth
+    {string:answer}
+}
+
+ward-plan.schemeta {
+    {relation:result}｜{relation:reading}｜{relation:source}｜{template:argument}
+
+    # Every effective duty must agree with the holder in the proposed world.
+    ward-requirements
+    join
+    ward-worlds
+    ward-roster
+
+    ward-violations
+    without
+    ward-requirements
+    ward-holders
+
+    ward-feasible
+    without
+    ward-worlds
+    ward-violations
+
+    # A disfavoured world can win when the roster leaves no alternative.
+    ward-assessed
+    join
+    ward-feasible
+    ward-preference
+
+    ward-weak
+    join
+    ward-assessed
+    ward-disfavoured
+
+    ward-strong
+    without
+    ward-feasible
+    ward-weak
+
+    ward-contested
+    distinct
+    ward-strong
+    {scene:scene}
+
+    ward-outranked
+    join
+    ward-weak
+    ward-contested
+
+    ward-best
+    without
+    ward-feasible
+    ward-outranked
+
+    ward-named
+    join
+    ward-best
+    ward-names
+
+    ward-answers
+    distinct
+    ward-named
+    {scene:scene}｜{string:answer}
+
+    # Preserve repeated people across different snapshots.
+    ward-people
+    project
+    ward-answers
+    {string:answer}
+
+    ward-selected
+    join
+    ward-names
+    ward-selection
+
+    ward-subset
+    project
+    ward-selected
+    {scene:scene}｜{string:answer}
+
+    ward-common
+    intersect
+    ward-answers
+    ward-subset
+}
+
+ward-selection.relation {
+    {string:answer}
+
+    Xiao Li
+}
+
+ward-snapshots.relation {
+    {scene:snapshot}｜{scene:shift}｜{word:edit}｜{source:id}｜{event:event}｜{string:person}
+
+    # Read the named shift immediately after applying each edit.
+    # Both regular and temporary assignments specify the hard case.
+    day
+    day-2
+    read
+    -
+    -
+    -
+
+    day-cover
+    day-2
+    put
+    relief
+    cover
+    Xiao Li
+
+    day-restored
+    day-2
+    delete
+    relief
+    -
+    -
+
+    night
+    night-2
+    read
+    -
+    -
+    -
+
+    night-regular
+    night-2
+    put
+    duty
+    regular
+    Xiao Zhang
+
+    night-cover
+    night-2
+    put
+    relief
+    cover
+    Xiao Li
+
+    night-conflict
+    night-2
+    put
+    other
+    cover
+    Xiao Zhang
+
+    night-repaired
+    night-2
+    delete
+    other
+    -
+    -
+
+    night-restored
+    night-2
+    delete
+    relief
+    -
+    -
+
+    night-open
+    night-2
+    delete
+    duty
+    -
+    -
+}

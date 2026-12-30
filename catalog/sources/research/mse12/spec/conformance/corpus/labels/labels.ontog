@@ -1,0 +1,55 @@
+anhui-city.vocabulary {
+    {word:zh}｜{word:en}
+
+    宿州
+    Suzhou
+}
+
+anhui-suzhou-district.vocabulary {
+    {word:zh}｜{word:en}
+
+    埇桥区
+    Yongqiao
+}
+
+cities.relation {
+    {city:c}｜{name:zh}｜{name:en}
+
+    js-sz
+    苏州
+    Suzhou
+
+    ah-sz
+    宿州
+    Suzhou
+}
+
+jiangsu-city.vocabulary {
+    {word:zh}｜{word:en}
+
+    苏州
+    Suzhou
+}
+
+jiangsu-suzhou-district.vocabulary {
+    {word:zh}｜{word:en}
+
+    姑苏区
+    Gusu
+
+    吴中区
+    Wuzhong
+}
+
+weighted.vocabulary {
+    {word:zh}｜{word:en}
+
+    杭州
+    Hangzhou
+
+    杭州
+    Hangzhou
+
+    宁波
+    Ningbo
+}

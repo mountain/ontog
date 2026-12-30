@@ -1,0 +1,459 @@
+active.relation {
+    {context:context}｜{sequence:distinct}
+
+    uw
+    u w
+
+    all
+    u v w
+
+    uw-vw
+    u w
+
+    uw-vw
+    v w
+
+    uv-uw
+    u v
+
+    uv-uw
+    u w
+}
+
+applications.relation {
+    {case:name}｜{pattern:pattern}｜{map:map}｜{context:context}
+
+    nested
+    nested
+    nested
+    none
+
+    plain
+    plain
+    nested
+    none
+
+    self
+    arrow
+    self
+    none
+
+    swap
+    arrow
+    swap
+    none
+
+    empty
+    arrow
+    empty
+    none
+
+    bad-type
+    arrow
+    bad-type
+    none
+
+    unknown
+    arrow
+    unknown
+    none
+
+    incomplete
+    arrow
+    incomplete
+    none
+
+    dv-ok
+    apart
+    uv-w
+    uw-vw
+
+    dv-missing
+    apart
+    uv-w
+    uw
+
+    dv-overlap
+    apart
+    uv-v
+    all
+
+    dv-constant
+    apart
+    constant
+    none
+
+    dv-group
+    triple
+    three
+    all
+
+    dv-group-missing
+    triple
+    three
+    uv-uw
+
+    literal
+    literal
+    symbols
+    none
+}
+
+bindings.relation {
+    {map:map}｜{variable:formal}｜{sequence:image}
+
+    nested
+    P
+    imp-qr
+
+    nested
+    Q
+    imp-rp
+
+    self
+    P
+    imp-qp
+
+    self
+    Q
+    wff-r
+
+    swap
+    P
+    wff-q
+
+    swap
+    Q
+    wff-p
+
+    empty
+    P
+    nil
+
+    empty
+    Q
+    wff-r
+
+    bad-type
+    P
+    var-x
+
+    bad-type
+    Q
+    wff-r
+
+    unknown
+    P
+    unlisted
+
+    unknown
+    Q
+    wff-r
+
+    incomplete
+    P
+    imp-qr
+
+    uv-w
+    X
+    imp-uv
+
+    uv-w
+    Y
+    wff-w
+
+    uv-v
+    X
+    imp-uv
+
+    uv-v
+    Y
+    wff-v
+
+    constant
+    X
+    truth
+
+    constant
+    Y
+    truth
+
+    three
+    X
+    wff-u
+
+    three
+    Y
+    wff-v
+
+    three
+    Z
+    wff-w
+
+    symbols
+    p.1
+    wff-p
+
+    symbols
+    PP
+    wff-q
+}
+
+choice.vocabulary {
+    {template:zh}｜{template:en}
+
+    |- ( {wff:X} -> {wff:Y} )
+    |- ( {wff:X} -> {wff:Y} )
+}
+
+constants.relation {
+    {symbol:symbol}
+
+    (
+
+    )
+
+    ->
+
+    T
+
+    F
+
+    {
+
+    }
+
+    =
+}
+
+contexts.relation {
+    {context:context}
+
+    none
+
+    uw
+
+    all
+
+    uw-vw
+
+    uv-uw
+}
+
+declarations.relation {
+    {symbol:symbol}｜{type:sort}
+
+    P
+    wff
+
+    Q
+    wff
+
+    R
+    wff
+
+    X
+    wff
+
+    Y
+    wff
+
+    Z
+    wff
+
+    u
+    wff
+
+    v
+    wff
+
+    w
+    wff
+
+    x
+    setvar
+
+    p.1
+    wff
+
+    PP
+    wff
+}
+
+draws.relation {
+    {pattern:pattern}｜{context:context}｜{vocabulary:root}
+
+    nested
+    none
+    repeat
+
+    apart
+    all
+    choice
+}
+
+images.relation {
+    {sequence:name}｜{sequence:expression}
+
+    imp-qr
+    wff ( Q -> R )
+
+    imp-rp
+    wff ( R -> P )
+
+    imp-qp
+    wff ( Q -> P )
+
+    imp-uv
+    wff ( u -> v )
+
+    wff-p
+    wff P
+
+    wff-q
+    wff Q
+
+    wff-r
+    wff R
+
+    wff-u
+    wff u
+
+    wff-v
+    wff v
+
+    wff-w
+    wff w
+
+    truth
+    wff T
+
+    nil
+    wff
+
+    var-x
+    setvar x
+
+    unlisted
+    wff absent
+}
+
+patterns.relation {
+    {pattern:name}｜{reading:reading}｜{template:expression}
+
+    arrow
+    slots
+    |- ( {wff:P} -> {wff:Q} )
+
+    nested
+    slots
+    |- ( ( {wff:P} -> {wff:Q} ) -> {wff:P} )
+
+    apart
+    slots
+    |- ( {wff:X} -> {wff:Y} )
+
+    triple
+    slots
+    |- ( ( {wff:X} -> {wff:Y} ) -> {wff:Z} )
+
+    plain
+    tokens
+    |- ( ( P -> Q ) -> P )
+
+    literal
+    tokens
+    |- { p.1 PP }
+
+    unit
+    slots
+    wff T
+}
+
+plans.schemeta {
+    {schemeta:plan}
+
+    validation
+}
+
+repeat.vocabulary {
+    {template:zh}｜{template:en}
+
+    |- ( ( {wff:P} -> {wff:Q} ) -> {wff:P} )
+    |- ( ( {wff:P} -> {wff:Q} ) -> {wff:P} )
+}
+
+restrictions.relation {
+    {pattern:pattern}｜{sequence:distinct}
+
+    apart
+    X Y
+
+    triple
+    X Y Z
+}
+
+sampling.schemeta {
+    {sampler:name}｜{relation:accept}｜{relation:steps}
+}
+
+sets.schemeta {
+    {schemeta:readings}｜{schemeta:plans}｜{schemeta:sampling}
+
+    set-readings
+    plans
+    sampling
+}
+
+substitution.schemeta {
+    {relation:types}｜{relation:constants}｜{relation:variables}｜{relation:patterns}｜{relation:images}｜{relation:maps}｜{relation:cases}｜{relation:restrictions}｜{relation:contexts}｜{relation:active}｜{schemeta:checks}｜{relation:occurrences}｜{relation:draws}
+
+    types
+    constants
+    declarations
+    patterns
+    images
+    bindings
+    applications
+    restrictions
+    contexts
+    active
+    checks
+    occurring
+    draws
+}
+
+types.relation {
+    {type:sort}
+
+    wff
+
+    setvar
+
+    |-
+}
+
+wff.vocabulary {
+    {word:zh}｜{word:en}
+
+    u
+    u
+
+    v
+    v
+
+    v
+    v
+
+    w
+    w
+
+    ( u -> v )
+    ( u -> v )
+
+    T
+    T
+
+    P
+    P
+}

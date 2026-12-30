@@ -1,0 +1,26 @@
+every-third.progression {
+    {integer:lower}｜{integer:upper}｜{integer:step}
+
+    2
+    14
+    3
+}
+
+outputs.schemeta {
+    {relation:name}｜{template:inputs}｜{template:columns}
+
+    chord-choices
+    {positive:points}
+    {integer:partner}｜{integer:ways}
+
+    first-chord
+    {positive:points}
+    {integer:partner}｜{integer:ways}
+}
+
+prefer.interval {
+    {integer:lower}｜{integer:upper}
+
+    5
+    9
+}

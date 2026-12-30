@@ -1,0 +1,57 @@
+# Finite facts and templates for the queue compiler.
+
+tape-facts.vocabulary {
+    {word:zh}｜{word:en}
+
+    寻找个位｜/
+    判断是否读完｜/
+
+    判断是否读完｜#
+    取左邻数位｜#
+
+    取左邻数位｜/
+    定位进位处｜/_
+
+    定位进位处｜#
+    定位进位处｜#
+
+    定位进位处｜/
+    求本位后继｜/
+
+    求本位后继｜9
+    向高位进一｜0
+
+    求本位后继｜_
+    保留低位｜1
+
+    向高位进一｜#
+    取左邻数位｜#
+
+    保留低位｜#
+    结果｜#
+}
+
+tape-patterns.vocabulary {
+    {template:zh}｜{template:en}
+
+    {scan:所求}｜{digit:读数}
+    {scan:所求}｜{digit:读数}
+
+    判断是否读完｜{digit-to-han:本位}
+    右移前读到{digit-to-han:本位}｜
+
+    取左邻数位｜{digit-to-han:左邻}
+    左邻数位为{digit-to-han:左邻}｜
+
+    {remember:方向}{han-digit:所记}｜{digit:经过}
+    {remember:方向}{han-digit:所记}｜{digit:经过}
+
+    右移前读到{han-to-digit:本位}｜#
+    寻找个位｜#{han-to-digit:本位}
+
+    左邻数位为{han-to-digit:左邻}｜/
+    定位进位处｜/{han-to-digit:左邻}
+
+    求本位后继｜{next-digit:本位}
+    保留低位｜{next-digit:本位}
+}

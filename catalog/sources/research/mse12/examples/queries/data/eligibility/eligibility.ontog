@@ -1,0 +1,72 @@
+allow-chord-sides.law {
+    {template:zh}｜{template:math}
+
+    1 ≤ {n:left} ≤ 9
+    1 ≤ {n:left} ≤ 9
+
+    1 ≤ {n:right} ≤ 9
+    1 ≤ {n:right} ≤ 9
+}
+
+allow-chord-steps.stack {
+    {relation:part}
+
+    allow-chord-sides
+
+    catalan-split
+}
+
+allow-chord.collect {
+    {relation:steps}
+
+    allow-chord-steps.stack
+}
+
+allow-five-primes.law {
+    {template:zh}｜{template:math}
+
+    27 ≤ {n:total} ≤ 53
+    27 ≤ {n:total} ≤ 53
+}
+
+allow-four-digits.law {
+    {template:zh}｜{template:math}
+
+    1 ≤ {n:limit} ≤ 9999
+    1 ≤ {n:limit} ≤ 9999
+}
+
+allow-keys.law {
+    {template:zh}｜{template:math}
+
+    1 ≤ {n:keys} ≤ 9
+    1 ≤ {n:keys} ≤ 9
+}
+
+allow-partition.law {
+    {template:zh}｜{template:math}
+
+    3 ≤ {n:total} ≤ 32
+    3 ≤ {n:total} ≤ 32
+}
+
+allow-small-upper.law {
+    {template:zh}｜{template:math}
+
+    1 ≤ {n:limit} ≤ 99
+    1 ≤ {n:limit} ≤ 99
+}
+
+allow-three-digits.law {
+    {template:zh}｜{template:math}
+
+    100 ≤ {n:limit} ≤ 999
+    100 ≤ {n:limit} ≤ 999
+}
+
+allow-two-digits.law {
+    {template:zh}｜{template:math}
+
+    10 ≤ {n:limit} ≤ 99
+    10 ≤ {n:limit} ≤ 99
+}

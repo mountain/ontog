@@ -1,0 +1,157 @@
+another.relation {
+    从“{count:before}”再添一个，变成“{count:after}”。
+
+    从“没有”再添一个，变成“恰有一个”。
+
+    从“恰有一个”再添一个，变成“恰有两个”。
+
+    从“恰有两个”再添一个，变成“至少有三个”。
+
+    从“至少有三个”再添一个，变成“至少有三个”。
+}
+
+boundary.relation {
+    {integer:first}｜{name:step}
+
+    1
+    successor
+}
+
+category.relation {
+    {category:id}｜{word:zh}｜{word:en}
+
+    unit
+    1
+    one
+
+    prime
+    质数
+    a prime number
+
+    composite
+    合数
+    a composite number
+}
+
+classification.relation {
+    {category:kind}{count:amount}正约数。
+
+    1恰有一个正约数。
+
+    质数恰有两个正约数。
+
+    合数至少有三个正约数。
+}
+
+count.relation {
+    {count:id}｜{word:zh}｜{word:en}
+
+    none
+    没有
+    none
+
+    one
+    恰有一个
+    exactly one
+
+    two
+    恰有两个
+    exactly two
+
+    more
+    至少有三个
+    at least three
+}
+
+divides.law {
+    {template:zh}｜{template:math}
+
+    {n:d} 是 {n:n} 的正约数，商为 {n:q}。
+    {n:d} × {n:q} = {n:n}
+}
+
+eligible.law {
+    {template:zh}｜{template:math}
+
+    {n:n} 的取值范围为 2 至 {n:n}。
+    2 ≤ {n:n} ≤ {n:n}
+}
+
+evidence.relation {
+    {name:relation}｜{name:step}｜{count:start}｜{name:interpret}
+
+    divides
+    another
+    none
+    classification
+}
+
+nontrivial.law {
+    {template:zh}｜{template:math}
+
+    {n:d} 是 {n:n} 的正约数，商为 {n:q}。
+    {n:d} × {n:q} = {n:n}
+
+    {n:d} 的取值范围为 2 至 {n:q}。
+    2 ≤ {n:d} ≤ {n:q}
+}
+
+product.predicate {
+    {template:zh}｜{template:math}
+
+    {v:1} × {v:2} = {v:3}
+    {v:1} × {v:2} = {v:3}
+
+    {v:1} 与 {v:2} 的积为 {v:3}。
+    {v:1} × {v:2} = {v:3}
+
+    {v:1} 是 {v:3} 的正约数，商为 {v:2}。
+    {v:1} × {v:2} = {v:3}
+}
+
+range.predicate {
+    {template:zh}｜{template:math}
+
+    {v:1} ≤ {v:2} ≤ {v:3}
+    {v:1} ≤ {v:2} ≤ {v:3}
+
+    {v:2} 的取值范围为 {v:1} 至 {v:3}。
+    {v:1} ≤ {v:2} ≤ {v:3}
+}
+
+ratio.predicate {
+    {template:zh}｜{template:math}
+
+    {v:1} ≤ 100 × {v:2} / {v:3} ≤ {v:4}
+    {v:1} ≤ 100 × {v:2} / {v:3} ≤ {v:4}
+
+    {v:2} 是 {v:3} 的 {v:1}% 至 {v:4}%。
+    {v:1} ≤ 100 × {v:2} / {v:3} ≤ {v:4}
+}
+
+square.predicate {
+    {template:zh}｜{template:math}
+
+    {v:1}² = {v:2}
+    {v:1}² = {v:2}
+
+    {v:1} 的平方等于 {v:2}。
+    {v:1}² = {v:2}
+}
+
+successor.law {
+    {template:zh}｜{template:math}
+
+    {n:x} 与 1 的和为 {n:y}。
+    {n:x} + 1 = {n:y}
+}
+
+sum.predicate {
+    {template:zh}｜{template:math}
+
+    {v:1} + {v:2} = {v:3}
+    {v:1} + {v:2} = {v:3}
+
+    {v:1} 与 {v:2} 的和为 {v:3}。
+    {v:1} + {v:2} = {v:3}
+}

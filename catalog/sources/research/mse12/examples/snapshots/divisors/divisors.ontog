@@ -1,0 +1,201 @@
+bindings.map {
+    {task:id}｜{role:role}｜{value:value}
+
+    0
+    n
+    360
+
+    1
+    n
+    360
+
+    2
+    d
+    45
+
+    2
+    n
+    360
+
+    3
+    d
+    45
+
+    3
+    n
+    360
+}
+
+control.relation {
+    {profile:format}｜{relation:root}｜{integer:steps}｜{integer:work}｜{integer:budget}｜{bool:complete}
+
+    wd1-execution-2
+    numbers/divisors.collect
+    413
+    398
+    5000000
+    false
+}
+
+counts.relation {
+    {name:counter}｜{relation:query}｜{integer:value}
+
+    visits
+    math/positive/divides.law
+    18
+
+    visits
+    numbers/divisors.collect
+    18
+
+    visits
+    numbers/trials.interval
+    45
+
+    laws
+    math/positive/divides.law
+    45
+
+    laws
+    math/positive/successor.law
+    44
+}
+
+registers.map {
+    {task:owner}｜{role:role}｜{value:value}
+
+    1
+    last
+    360
+
+    1
+    stride
+    1
+
+    1
+    current
+    45
+}
+
+results.list {
+    {integer:d}
+
+    1
+
+    2
+
+    3
+
+    4
+
+    5
+
+    6
+
+    8
+
+    9
+
+    10
+
+    12
+
+    15
+
+    18
+
+    20
+
+    24
+
+    30
+
+    36
+
+    40
+
+    45
+}
+
+returns.map {
+    {task:child}｜{task:reader}｜{state:each}｜{state:end}
+
+    1
+    0
+    start
+    done
+
+    3
+    2
+    start
+    done
+}
+
+sources.relation {
+    {namespace:space}｜{digest:source}
+
+    domains
+    sha256:7586d5d09ce5cbd06723b5640009f735e5e8eae1104f139320d768708578b9b4
+
+    lesson
+    sha256:d2125fc463da5542af405d47380269e105cfab8b633a9476fb6923edd42e450d
+
+    logic/bool
+    sha256:092beae0690ece4b7146550d0c478da65573ce8de084d8000eba6c918d9e4fb6
+
+    logic/finite
+    sha256:eec8214f77e57faad70e93aa4af5c292e8543b876a2653b480cb8230ea1aa6c8
+
+    math/integer
+    sha256:cfcb7c7384fddbc39f2c427176e0958441d893700c3f21858b734241d6ca3ade
+
+    math/positive
+    sha256:4a4e84b42a07a6f1e28baefbb83f83d79cfa4ec322d3a0d7c0a2bf65a4bc9aee
+
+    mechanism
+    sha256:edc271da383764e350cd4ef956fa89fc853688c2d38e23c24e119edc592ce067
+
+    numbers
+    sha256:fd120d116a04d5525eb45da62f60cb57555c0734752e163dcf79e675f3baa39c
+
+    primitives
+    sha256:4d2d411cec76f46818c3eed04fed0f883478268623f356aa9f37bf8c3c5d9c4c
+
+    propagation
+    sha256:1e2ddc384b7bc00b258a7329a957ee87b821862802b1b0bd83dff41f5face5cb
+
+    structure
+    sha256:e650489a896d781b5848253b8fa8ddda88f5ceee5413b5cbca22bc7e3c3ba8b3
+}
+
+tasks.stack {
+    {task:id}｜{task:owner}｜{relation:query}｜{state:pc}｜{integer:cursor}｜{task:source}
+
+    0
+    0
+    numbers/divisors.collect
+    visit
+    0
+    call
+
+    1
+    1
+    numbers/trials.interval
+    boundary
+    0
+    call
+
+    2
+    0
+    numbers/divisors.collect
+    visit
+    1
+    1
+
+    3
+    3
+    math/positive/divides.law
+    done
+    0
+    call
+}

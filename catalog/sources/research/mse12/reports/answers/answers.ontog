@@ -1,0 +1,201 @@
+ascending-absence.relation {
+    {integer:n}
+
+    97
+}
+
+composed.relation {
+    {integer:total}
+
+    2
+}
+
+count-primes.relation {
+    {integer:amount}
+
+    25
+}
+
+count.relation {
+    {integer:total}
+
+    24
+}
+
+descending-count.relation {
+    {integer:n}
+
+    97
+}
+
+divisors.relation {
+    {integer:d}
+
+    1
+
+    2
+
+    3
+
+    4
+
+    5
+
+    6
+
+    8
+
+    9
+
+    10
+
+    12
+
+    15
+
+    18
+
+    20
+
+    24
+
+    30
+
+    36
+
+    40
+
+    45
+
+    60
+
+    72
+
+    90
+
+    120
+
+    180
+
+    360
+}
+
+draw.relation {
+    {integer:d}
+
+    90
+}
+
+false.relation {
+    {bool:present}
+
+    false
+}
+
+from-file.relation {
+    {integer:d}
+
+    1
+
+    97
+}
+
+greatest.relation {
+    {integer:n}
+
+    97
+}
+
+nearest.relation {
+    {integer:n}
+
+    97
+}
+
+none.relation {
+    {integer:n}
+}
+
+present.relation {
+    {bool:found}
+
+    true
+}
+
+primes.relation {
+    {integer:n}
+
+    2
+
+    3
+
+    5
+
+    7
+
+    11
+
+    13
+
+    17
+
+    19
+
+    23
+
+    29
+
+    31
+
+    37
+
+    41
+
+    43
+
+    47
+
+    53
+
+    59
+
+    61
+
+    67
+
+    71
+
+    73
+
+    79
+
+    83
+
+    89
+
+    97
+}
+
+recount.relation {
+    {integer:total}
+
+    2
+}
+
+three.relation {
+    {integer:n}
+
+    4
+
+    9
+
+    25
+
+    49
+}
+
+zero.relation {
+    {integer:amount}
+
+    0
+}

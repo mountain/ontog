@@ -1,0 +1,329 @@
+clip.relation {
+    {value:left}｜{operation:using}｜{value:right}｜{value:bind}
+
+    # The right operand contains every integer between its endpoints.
+
+    lower
+    maximum
+    start
+    left
+
+    upper
+    minimum
+    end
+    right
+
+    lower
+    minus
+    left
+    advance
+
+    advance
+    modulo
+    step
+    skip
+
+    left
+    plus
+    skip
+    first
+
+    right
+    minus
+    lower
+    retreat
+
+    retreat
+    modulo
+    step
+    trim
+
+    right
+    minus
+    trim
+    last
+
+    step
+    plus
+    zero
+    stride
+
+    one
+    equals
+    one
+    aligned
+}
+
+digits.interval {
+    {integer:lower}｜{integer:upper}
+
+    0
+    9
+}
+
+empty.domain {
+    {role:target}｜{role:relative}｜{integer:lower}｜{integer:upper}｜{integer:step}
+}
+
+evens.progression {
+    {integer:lower}｜{integer:upper}｜{integer:step}
+
+    0
+    8
+    2
+}
+
+extend.relation {
+    {value:left}｜{operation:using}｜{value:right}｜{value:bind}
+
+    # Vary one free coordinate by its full span.
+
+    change
+    times
+    distance
+    width
+
+    width
+    minimum
+    zero
+    leftward
+
+    width
+    maximum
+    zero
+    rightward
+
+    lower
+    plus
+    leftward
+    first
+
+    upper
+    plus
+    rightward
+    last
+
+    step
+    gcd
+    change
+    stride
+}
+
+kinds.schemeta {
+    {kind:kind}｜{role:anchor}｜{role:stride}｜{relation:project}｜{relation:intersect}｜{relation:compatible}
+
+    # The kind of the right operand chooses how to narrow the left one.
+    interval
+    zero
+    unit
+    translate
+    clip
+    nonempty
+
+    progression
+    zero
+    step
+    translate
+    meet
+    nonempty
+
+    domain
+    relative
+    step
+    translate
+    meet
+    nonempty
+}
+
+lifting.schemeta {
+    {relation:accumulate}｜{relation:exact}｜{relation:relaxed}｜{relation:reverse}
+
+    extend
+    progression
+    interval
+    reflect
+}
+
+meet.relation {
+    {value:left}｜{operation:using}｜{value:right}｜{value:bind}
+
+    # First solve for a shared residue, then restrict it to the common bounds.
+
+    step
+    gcd
+    pitch
+    common
+
+    start
+    minus
+    lower
+    gap
+
+    gap
+    modulo
+    common
+    remainder
+
+    remainder
+    equals
+    zero
+    aligned
+
+    # coefficient returns u in u * step + v * pitch = common.
+
+    step
+    coefficient
+    pitch
+    multiplier
+
+    pitch
+    divide
+    common
+    period
+
+    gap
+    divide
+    common
+    quotient
+
+    quotient
+    times
+    multiplier
+    multiple
+
+    multiple
+    modulo
+    period
+    jumps
+
+    jumps
+    times
+    step
+    advance
+
+    lower
+    plus
+    advance
+    origin
+
+    step
+    times
+    period
+    stride
+
+    lower
+    maximum
+    start
+    left
+
+    upper
+    minimum
+    end
+    right
+
+    origin
+    minus
+    left
+    distance
+
+    distance
+    modulo
+    stride
+    skip
+
+    left
+    plus
+    skip
+    first
+
+    right
+    minus
+    origin
+    retreat
+
+    retreat
+    modulo
+    stride
+    trim
+
+    right
+    minus
+    trim
+    last
+}
+
+nonempty.relation {
+    {value:left}｜{operation:using}｜{value:right}｜{value:bind}
+
+    # Both a common residue and a representative inside the bounds are necessary.
+
+    first
+    at-most
+    last
+    inside
+
+    inside
+    and
+    aligned
+    compatible
+}
+
+parts.schemeta {
+    {relation:whole}｜{relation:part}
+
+    schemeta
+    facts
+
+    relation
+    facts
+
+    domain
+    facts
+
+    interval
+    facts
+
+    progression
+    facts
+}
+
+reflect.relation {
+    {value:left}｜{operation:using}｜{value:right}｜{value:bind}
+
+    # If x - y is bounded and x has been supplied, y = x - (x - y).
+    origin
+    minus
+    upper
+    first
+
+    origin
+    minus
+    lower
+    last
+
+    step
+    plus
+    zero
+    stride
+}
+
+translate.relation {
+    {value:left}｜{operation:using}｜{value:right}｜{value:bind}
+
+    # The origin is an earlier binding, or zero.
+
+    lower
+    plus
+    origin
+    first
+
+    upper
+    plus
+    origin
+    last
+
+    step
+    plus
+    zero
+    stride
+}

@@ -1,0 +1,455 @@
+c1.relation {
+    {integer:ways}
+
+    42
+}
+
+c2.relation {
+    {integer:left}｜{integer:right}｜{integer:a}｜{integer:b}｜{integer:ways}
+
+    4
+    7
+    14
+    429
+    6006
+}
+
+c3.relation {
+    {integer:i}｜{integer:n}
+
+    1
+    1
+
+    3
+    5
+
+    7
+    429
+}
+
+catalan-numbers.relation {
+    {integer:i}｜{integer:n}
+
+    1
+    1
+
+    2
+    2
+
+    3
+    5
+
+    4
+    14
+
+    5
+    42
+
+    6
+    132
+
+    7
+    429
+
+    8
+    1430
+
+    9
+    4862
+}
+
+d1.relation {
+    {integer:all}｜{integer:atleast}｜{integer:atmost}｜{integer:padded}
+
+    22
+    17
+    10
+    10
+}
+
+d2.relation {
+    {integer:ways}
+
+    10
+}
+
+d3.relation {
+    {integer:a}｜{integer:b}｜{integer:c}｜{integer:d}｜{integer:e}
+
+    2
+    3
+    5
+    7
+    23
+
+    2
+    3
+    5
+    11
+    19
+
+    2
+    3
+    5
+    13
+    17
+
+    2
+    3
+    7
+    11
+    17
+}
+
+l1.relation {
+    {integer:i}｜{integer:n}｜{integer:left}｜{integer:right}
+
+    3
+    4
+    1
+    3
+
+    4
+    7
+    2
+    5
+
+    5
+    11
+    3
+    8
+
+    6
+    18
+    5
+    13
+
+    7
+    29
+    8
+    21
+
+    8
+    47
+    13
+    34
+
+    9
+    76
+    21
+    55
+
+    10
+    123
+    34
+    89
+
+    11
+    199
+    55
+    144
+
+    12
+    322
+    89
+    233
+
+    13
+    521
+    144
+    377
+
+    14
+    843
+    233
+    610
+
+    15
+    1364
+    377
+    987
+
+    16
+    2207
+    610
+    1597
+
+    17
+    3571
+    987
+    2584
+
+    18
+    5778
+    1597
+    4181
+
+    19
+    9349
+    2584
+    6765
+}
+
+l2.relation {
+    {integer:i}｜{integer:n}｜{integer:p}
+
+    2
+    3
+    2
+
+    3
+    4
+    3
+
+    6
+    18
+    17
+}
+
+l3.relation {
+    {integer:i}｜{integer:n}｜{integer:p}
+
+    2
+    3
+    3
+
+    4
+    7
+    7
+
+    8
+    47
+    47
+
+    10
+    123
+    3
+
+    14
+    843
+    3
+
+    16
+    2207
+    2207
+}
+
+lucas-numbers.relation {
+    {integer:i}｜{integer:n}
+
+    1
+    1
+
+    2
+    3
+
+    3
+    4
+
+    4
+    7
+
+    5
+    11
+
+    6
+    18
+
+    7
+    29
+
+    8
+    47
+
+    9
+    76
+
+    10
+    123
+
+    11
+    199
+
+    12
+    322
+
+    13
+    521
+
+    14
+    843
+
+    15
+    1364
+
+    16
+    2207
+
+    17
+    3571
+
+    18
+    5778
+
+    19
+    9349
+}
+
+p1.relation {
+    {integer:n}
+
+    773
+}
+
+p2.relation {
+    {integer:n}
+
+    53
+}
+
+p3.relation {
+    {integer:n}｜{integer:ways}
+
+    90
+    9
+}
+
+partition-numbers.relation {
+    {integer:i}｜{integer:ways}
+
+    1
+    1
+
+    2
+    2
+
+    3
+    3
+
+    4
+    5
+
+    5
+    7
+
+    6
+    11
+
+    7
+    15
+
+    8
+    22
+
+    9
+    30
+
+    10
+    42
+
+    11
+    56
+
+    12
+    77
+
+    13
+    101
+
+    14
+    135
+
+    15
+    176
+
+    16
+    231
+
+    17
+    297
+
+    18
+    385
+
+    19
+    490
+
+    20
+    627
+
+    21
+    792
+
+    22
+    1002
+
+    23
+    1255
+
+    24
+    1575
+
+    25
+    1958
+
+    26
+    2436
+
+    27
+    3010
+
+    28
+    3718
+
+    29
+    4565
+
+    30
+    5604
+
+    31
+    6842
+
+    32
+    8349
+}
+
+pri-ordinals.relation {
+    {integer:ways}｜{integer:p}｜{integer:q}
+
+    1
+    7
+    83
+
+    2
+    11
+    79
+
+    3
+    17
+    73
+
+    4
+    19
+    71
+
+    5
+    23
+    67
+
+    6
+    29
+    61
+
+    7
+    31
+    59
+
+    8
+    37
+    53
+
+    9
+    43
+    47
+}

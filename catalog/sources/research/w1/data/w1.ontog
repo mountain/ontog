@@ -1,0 +1,1079 @@
+activation.relation {
+    {bool:licensed}｜{bool:clear}｜{bool:active}
+
+    false
+    false
+    false
+
+    false
+    true
+    false
+
+    true
+    false
+    false
+
+    true
+    true
+    true
+}
+
+active.relation {
+    {bool:active}
+
+    true
+}
+
+admissible.relation {
+    {event:event}｜{template:subject}
+
+    # Accepted evidence shapes. The subject of a duty must be a participant.
+
+    rotation
+    team
+
+    hard-duty
+    {person:a}
+
+    hard-duty
+    {person:b}
+
+    meeting
+    team
+}
+
+allocation-value.law {
+    {template:zh}｜{template:math}
+
+    {n:weight} × {n:need} = {n:ownValue}
+    {n:weight} × {n:need} = {n:ownValue}
+
+    {n:peerWeight} × {n:peerNeed} = {n:peerValue}
+    {n:peerWeight} × {n:peerNeed} = {n:peerValue}
+
+    {n:ownValue} + {n:peerValue} = {n:score}
+    {n:ownValue} + {n:peerValue} = {n:score}
+}
+
+allocation.relation {
+    {word:clue}｜{role:referent}｜{word:duty}｜{role:role}
+
+    # One hard case and one easy case, one per participant. No skill direction occurs here.
+
+    easier
+    a
+    harder
+    b
+
+    easier
+    b
+    harder
+    a
+
+    harder
+    a
+    harder
+    a
+
+    harder
+    b
+    harder
+    b
+}
+
+applicable-steps.stack {
+    {relation:part}
+
+    # Stack top is the last record.
+
+    contexts
+
+    case-order
+
+    evaluation
+}
+
+applicable.collect {
+    {relation:steps}
+
+    applicable-steps.stack
+}
+
+best.maximum {
+    {relation:source}｜{template:item}｜{template:result}
+
+    evaluate
+    {integer:score}
+    {integer:score}
+}
+
+calendar.relation {
+    {scene:scene}｜{hospital:hospital}｜{date:date}｜{shift:shift}
+
+    day-1
+    central
+    2026-12-28
+    day
+
+    night-1
+    central
+    2026-12-28
+    night
+
+    day-2
+    central
+    2026-12-29
+    day
+
+    night-2
+    central
+    2026-12-29
+    night
+
+    day-3
+    central
+    2026-12-30
+    day
+
+    night-3
+    central
+    2026-12-30
+    night
+
+    other-day
+    west
+    2026-12-29
+    day
+}
+
+can-take.law {
+    {template:zh}｜{template:math}
+
+    {n:need} ≤ {n:capacity} ≤ 4
+    {n:need} ≤ {n:capacity} ≤ 4
+}
+
+capacity.relation {
+    {scope:policy}｜{rank:ownRank}｜{integer:capacity}
+
+    threshold
+    lower
+    2
+
+    threshold
+    higher
+    4
+
+    both-qualified
+    lower
+    3
+
+    both-qualified
+    higher
+    4
+
+    neither-qualified
+    lower
+    1
+
+    neither-qualified
+    higher
+    2
+}
+
+cardinality.count {
+    {relation:source}｜{template:item}｜{template:result}
+
+    identities
+    {string:answer}
+    {integer:count}
+}
+
+case-order.relation {
+    {word:clue}｜{scale:demand}｜{integer:need}｜{integer:peerNeed}
+
+    easier
+    complexity
+    1
+    3
+
+    harder
+    complexity
+    3
+    1
+}
+
+categories.relation {
+    {event:event}｜{class:category}
+
+    skill
+    skill
+
+    rotation
+    rotation
+
+    regular
+    regular
+
+    cover
+    cover
+}
+
+contexts.relation {
+    {word:profession}｜{scale:ability}｜{scale:demand}｜{scope:policy}｜{text:model}
+
+    # A controlled reading of the prompt. The two cases are allocated jointly.
+
+    surgeon
+    skill
+    complexity
+    both-qualified
+    paired-cases
+}
+
+dates.relation {
+    {scope:scope}｜{hospital:hospital}｜{date:date}
+
+    date-2
+    central
+    2026-12-29
+}
+
+defeats.relation {
+    {event:event}｜{rule:rule}
+
+    # Disable only the specified preference. No assignment follows from rotation alone.
+
+    rotation
+    match-skill
+}
+
+dependencies.schemeta {
+    {relation:result}｜{relation:reading}｜{relation:source}｜{relation:argument}
+
+    # Acyclic demand graph. Each record gives the result, reading, source and second input or descriptor.
+
+    model
+    apply
+    question
+    applicable
+
+    recognized
+    reduce
+    model
+    known
+
+    worlds
+    apply
+    question
+    feasible
+
+    policy
+    join
+    model
+    preferences
+
+    attacks
+    join
+    evidence
+    defeats
+
+    exceptions
+    join
+    attacks
+    policy
+
+    enabled
+    reduce
+    exceptions
+    unopposed
+
+    preference
+    join
+    policy
+    enabled
+
+    persons
+    unpivot
+    question
+    {scene:scene}｜{role:role}｜{string:person}
+
+    seats
+    join
+    worlds
+    allocation
+
+    holders
+    join
+    seats
+    persons
+
+    roster
+    join
+    evidence
+    duties
+
+    requirements
+    join
+    worlds
+    roster
+
+    violations
+    without
+    requirements
+    holders
+
+    survivors
+    without
+    worlds
+    violations
+
+    to-score
+    join
+    survivors
+    preference
+
+    scores
+    apply
+    to-score
+    evaluate
+
+    maximum
+    reduce
+    scores
+    best
+
+    winners
+    join
+    scores
+    maximum
+
+    names
+    unpivot
+    question
+    {scene:scene}｜{role:referent}｜{string:answer}
+
+    proofs
+    join
+    winners
+    names
+
+    answers
+    distinct
+    proofs
+    {string:answer}
+
+    number
+    reduce
+    answers
+    cardinality
+
+    outcome
+    join
+    recognized
+    number
+
+    status
+    join
+    outcome
+    diagnosis
+
+    support
+    join
+    proofs
+    to-score
+
+    confirmed
+    join
+    status
+    unique
+
+    conclusion
+    join
+    answers
+    confirmed
+
+    justification
+    join
+    support
+    confirmed
+
+    compliance
+    join
+    holders
+    roster
+
+    # A roster can justify an answer independently of the preference.
+    by-duty
+    join
+    justification
+    compliance
+
+    # A unique feasible identity needs no preference, even if P is active.
+    alternatives
+    distinct
+    worlds
+    {scene:scene}｜{role:referent}
+
+    other-options
+    without
+    alternatives
+    winners
+
+    contested
+    distinct
+    other-options
+    {scene:scene}
+
+    by-feasibility
+    without
+    justification
+    contested
+
+    unassigned
+    without
+    justification
+    roster
+
+    by-default
+    join
+    unassigned
+    contested
+
+    default-witness
+    join
+    by-default
+    active
+
+    comparison
+    join
+    worlds
+    question
+}
+
+diagnosis.relation {
+    {bool:known}｜{integer:count}｜{status:reading}
+
+    false
+    0
+    no-model
+
+    true
+    0
+    infeasible
+
+    true
+    1
+    unique
+
+    true
+    2
+    ambiguous
+}
+
+distinct.relation {
+    {role:left}｜{role:right}
+
+    a
+    b
+}
+
+duties.relation {
+    {event:event}｜{word:duty}
+
+    hard-duty
+    harder
+
+    regular
+    harder
+
+    cover
+    harder
+}
+
+evaluate-steps.stack {
+    {relation:part}
+
+    # Stack top is the last record.
+
+    allocation-value
+
+    priorities
+}
+
+evaluate.collect {
+    {relation:steps}
+
+    evaluate-steps.stack
+}
+
+evaluation.relation {
+    {word:comparison}｜{scale:ability}｜{order:direction}
+
+    better
+    skill
+    above
+
+    worse
+    skill
+    below
+
+    more famous
+    fame
+    above
+}
+
+extents.schemeta {
+    {relation:source}｜{role:key}｜{template:match}
+
+    # Each scope projects one or more named coordinates of a calendar record.
+
+    hospitals
+    scope
+    {hospital:hospital}
+
+    shifts
+    scope
+    {hospital:hospital}｜{shift:shift}
+
+    dates
+    scope
+    {hospital:hospital}｜{date:date}
+
+    calendar
+    scene
+    {hospital:hospital}｜{date:date}｜{shift:shift}
+}
+
+feasible-steps.stack {
+    {relation:part}
+
+    # Stack top is the last record.
+
+    peer-can-take
+
+    peer-capacity
+
+    can-take
+
+    capacity
+
+    perspective
+
+    contexts
+
+    case-order
+
+    evaluation
+}
+
+feasible.collect {
+    {relation:steps}
+
+    feasible-steps.stack
+}
+
+granted.exists {
+    {relation:source}｜{template:item}｜{template:result}
+
+    schedule
+    {source:id}
+    {bool:licensed}
+}
+
+hospitals.relation {
+    {scope:scope}｜{hospital:hospital}
+
+    central
+    central
+
+    west
+    west
+}
+
+identities.relation {
+    {string:answer}
+
+    # Input schema for counting projected identities.
+}
+
+inquiry.schemeta {
+    {vocabulary:question}｜{template:input}｜{map:evidence}｜{relation:domain}
+
+    prompt
+    {person:a}｜{person:b}｜{word:comparison}｜{word:profession}｜{word:clue}
+    observations
+    admissible
+}
+
+keys.schemeta {
+    {relation:name}｜{role:key}
+
+    observations.map
+    id
+
+    schedule.map
+    id
+}
+
+known.exists {
+    {relation:source}｜{template:item}｜{template:result}
+
+    applicable
+    {scale:ability}
+    {bool:known}
+}
+
+labels.relation {
+    {kind:kind}｜{string:value}｜{text:zh}｜{text:en}
+
+    rank
+    higher
+    更强
+    higher
+
+    rank
+    lower
+    较弱
+    lower
+
+    rule
+    match-skill
+    优先让能力较强者负责困难病例
+    assigning harder cases to the more skilled person
+
+    status
+    unique
+    答案唯一
+    unique
+
+    status
+    ambiguous
+    有歧义
+    ambiguous
+
+    status
+    infeasible
+    没有相容的分配
+    infeasible
+
+    status
+    no-model
+    缺少适用模型
+    no applicable model
+
+    term
+    paired-cases
+    两人各领一例且能力足以胜任
+    the paired capacity constraints
+}
+
+licenses.relation {
+    {event:event}｜{rule:rule}
+
+    skill
+    match-skill
+}
+
+observations.map {
+    {source:id}｜{scene:scene}｜{event:event}｜{string:person}
+}
+
+outputs.schemeta {
+    {relation:name}｜{template:inputs}｜{template:columns}
+
+    applicable
+    {scene:scene}｜{word:comparison}｜{word:profession}｜{word:clue}
+    {scale:ability}｜{scale:demand}｜{text:model}
+
+    feasible
+    {scene:scene}｜{word:comparison}｜{word:profession}｜{word:clue}
+    {scene:scene}｜{text:model}｜{word:clue}｜{role:referent}｜{rank:ownRank}｜{rank:peerRank}｜{integer:capacity}｜{integer:peerCapacity}｜{integer:need}｜{integer:peerNeed}
+
+    evaluate
+    {rule:rule}｜{bool:active}｜{rank:ownRank}｜{integer:need}｜{integer:peerNeed}｜{role:referent}
+    {rule:rule}｜{bool:active}｜{rank:ownRank}｜{integer:need}｜{integer:peerNeed}｜{role:referent}｜{integer:weight}｜{integer:peerWeight}｜{integer:score}
+
+    known
+    {scale:ability}
+    {bool:known}
+
+    unopposed
+    {source:id}
+    {bool:active}
+
+    best
+    {integer:score}
+    {integer:score}
+
+    cardinality
+    {string:answer}
+    {integer:count}
+
+    granted
+    {source:id}
+    {bool:licensed}
+
+    undefeated
+    {source:id}
+    {bool:clear}
+}
+
+overrides.relation {
+    {event:event}｜{class:category}
+
+    # A cover displaces regular duty. Two covers can still contradict each other.
+
+    cover
+    regular
+}
+
+peer-can-take.law {
+    {template:zh}｜{template:math}
+
+    {n:peerNeed} ≤ {n:peerCapacity} ≤ 4
+    {n:peerNeed} ≤ {n:peerCapacity} ≤ 4
+}
+
+peer-capacity.relation {
+    {scope:policy}｜{rank:peerRank}｜{integer:peerCapacity}
+
+    threshold
+    lower
+    2
+
+    threshold
+    higher
+    4
+
+    both-qualified
+    lower
+    3
+
+    both-qualified
+    higher
+    4
+
+    neither-qualified
+    lower
+    1
+
+    neither-qualified
+    higher
+    2
+}
+
+perspective.relation {
+    {role:referent}｜{order:direction}｜{rank:ownRank}｜{rank:peerRank}
+
+    a
+    above
+    higher
+    lower
+
+    b
+    above
+    lower
+    higher
+
+    a
+    below
+    lower
+    higher
+
+    b
+    below
+    higher
+    lower
+}
+
+preferences.relation {
+    {text:model}｜{rule:rule}｜{text:source}
+
+    # A defeasible assumption in the story, with no empirical probability.
+
+    paired-cases
+    match-skill
+    hypothesis-P
+}
+
+priorities.relation {
+    {rule:rule}｜{bool:active}｜{rank:ownRank}｜{integer:weight}｜{integer:peerWeight}
+
+    # Neutral weights preserve ties when the preference is defeated.
+
+    match-skill
+    true
+    higher
+    2
+    1
+
+    match-skill
+    true
+    lower
+    1
+    2
+
+    match-skill
+    false
+    higher
+    1
+    1
+
+    match-skill
+    false
+    lower
+    1
+    1
+}
+
+reasons.relation {
+    {relation:premise}｜{template:claim}｜{template:basis}｜{template:zh}｜{template:en}
+
+    # Render only the records that actually survive the joins.
+    comparison
+    world-{role:referent}
+    {text:model}
+    若填入{role:referent}，此人能力{rank:ownRank}，可以处理难度为 {integer:need} 的病例，另一人可以处理难度为 {integer:peerNeed} 的病例。
+    If the blank is {role:referent}, that person ranks {rank:ownRank} and can take load {integer:need}. The other can take load {integer:peerNeed}.
+
+    exceptions
+    suspend-{rule:rule}
+    {source:id}
+    记录 {source:id} 表明按轮班分配，暂停“{rule:rule}”的偏好。
+    Record {source:id} establishes rotation and suspends the preference for {rule:rule}.
+
+    violations
+    exclude-{role:referent}
+    {source:id}
+    排班 {source:id} 指定{string:person}负责困难病例，排除填入{role:referent}的方案。
+    Roster {source:id} places {string:person} on hard cases, ruling out {role:referent} in the blank.
+
+    scores
+    score-{role:referent}
+    {rule:rule} active={bool:active}
+    填入{role:referent}的方案得分为 {integer:weight} × {integer:need} + {integer:peerWeight} × {integer:peerNeed} = {integer:score}。
+    Filling in {role:referent} scores {integer:weight} × {integer:need} + {integer:peerWeight} × {integer:peerNeed} = {integer:score}.
+
+    by-feasibility
+    answer-{role:referent}
+    {text:model}
+    在{term:model}的约束下，仅填入{string:answer}时两人都能处理各自的病例。这个判断不依赖分配偏好。
+    Under {term:model}, only filling in {string:answer} allows both people to handle their cases. This holds independently of the preference.
+
+    default-witness
+    answer-{role:referent}
+    {text:source}
+    没有指定排班，也没有适用的例外。按“{rule:rule}”的偏好，填入{string:answer}的方案得分最高。
+    No roster or exception applies. Under the preference for {rule:rule}, filling in {string:answer} gives the unique top score.
+
+    by-duty
+    answer-{role:referent}
+    {source:id}
+    排班 {source:id} 指定{string:person}负责困难病例。两人各领一例，唯一相容的答案为{string:answer}。
+    Roster {source:id} places {string:person} on hard cases. With one case per person, the only compatible answer is {string:answer}.
+
+    status
+    {status:reading}
+    {integer:count}
+    最优分配中有 {integer:count} 个不同的候选人，{status:reading}。
+    There are {integer:count} distinct candidates among the best assignments. The result is {status:reading}.
+}
+
+schedule.map {
+    {source:id}｜{scope:scope}｜{event:event}｜{string:person}
+
+    day-policy
+    days
+    skill
+    team
+
+    night-policy
+    nights
+    rotation
+    team
+}
+
+scope-plan.schemeta {
+    {relation:result}｜{relation:reading}｜{relation:source}｜{relation:argument}
+
+    # Extend the W1 dependency graph in the shared board. Replace enabled and supply evidence.
+
+    classified
+    join
+    claims
+    categories
+
+    challengers
+    join
+    claims
+    overrides
+
+    blocked
+    distinct
+    challengers
+    {class:category}
+
+    displaced
+    join
+    classified
+    blocked
+
+    effective
+    without
+    classified
+    blocked
+
+    evidence
+    distinct
+    effective
+    {source:id}｜{scene:scene}｜{event:event}｜{string:person}
+
+    grants
+    join
+    effective
+    licenses
+
+    applicable-grants
+    join
+    grants
+    policy
+
+    authority
+    reduce
+    applicable-grants
+    granted
+
+    permission
+    reduce
+    exceptions
+    undefeated
+
+    conditions
+    join
+    authority
+    permission
+
+    enabled
+    join
+    conditions
+    activation
+
+    supported-rule
+    join
+    applicable-grants
+    default-witness
+
+    no-rule
+    join
+    conditions
+    unlicensed
+}
+
+scope-reasons.relation {
+    {relation:premise}｜{template:claim}｜{template:basis}｜{template:zh}｜{template:en}
+
+    claims
+    applies-{event:event}
+    {source:id}
+    记录 {source:id} 的适用范围 {scope:scope} 包含 {scene:scene}。
+    Record {source:id} applies to {scene:scene} through {scope:scope}.
+
+    displaced
+    displace-{event:event}
+    {source:id}
+    同一班次有替班记录，原排班 {source:id} 暂停生效。
+    A cover applies to this shift and displaces roster {source:id}.
+
+    supported-rule
+    authorize-{rule:rule}
+    {source:id}
+    依据 {source:id}，本班次采用“{rule:rule}”的偏好。
+    Record {source:id} authorizes the preference for {rule:rule} on this shift.
+
+    challengers
+    blocks-{class:category}
+    {source:id}
+    替班记录 {source:id} 在本班次优先于常规排班。
+    Cover {source:id} takes precedence over regular duty on this shift.
+
+    no-rule
+    no-authority
+    local-register
+    本班次没有登记适用的能力分配规则，也没有轮班规则。两人的偏好权重相同。
+    No skill or rotation policy is registered for this shift. Both participants have equal weights.
+}
+
+scope.schemeta {
+    {relation:scenes}｜{schemeta:selectors}｜{map:records}｜{schemeta:plan}｜{relation:domain}｜{relation:explanations}
+
+    calendar
+    extents
+    schedule
+    scope-plan
+    subjects
+    scope-reasons
+}
+
+shifts.relation {
+    {scope:scope}｜{hospital:hospital}｜{shift:shift}
+
+    days
+    central
+    day
+
+    nights
+    central
+    night
+}
+
+subjects.relation {
+    {event:event}｜{template:subject}
+
+    skill
+    team
+
+    rotation
+    team
+
+    regular
+    {person:a}
+
+    regular
+    {person:b}
+
+    cover
+    {person:a}
+
+    cover
+    {person:b}
+}
+
+undefeated.null {
+    {relation:source}｜{template:item}｜{template:result}
+
+    schedule
+    {source:id}
+    {bool:clear}
+}
+
+unique.relation {
+    {status:reading}
+
+    unique
+}
+
+unlicensed.relation {
+    {bool:licensed}｜{bool:clear}
+
+    false
+    true
+}
+
+unopposed.null {
+    {relation:source}｜{template:item}｜{template:result}
+
+    observations
+    {source:id}
+    {bool:active}
+}

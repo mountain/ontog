@@ -1,0 +1,40 @@
+bindings.relation {
+    {integer:left}｜{integer:right}｜{integer:points}｜{integer:partner}
+
+    1
+    1
+    6
+    4
+
+    2
+    1
+    8
+    6
+
+    1
+    2
+    8
+    4
+}
+
+windows.relation {
+    {role:target}｜{role:relative}｜{integer:lower}｜{integer:upper}｜{integer:step}
+
+    points
+    zero
+    6
+    38
+    2
+
+    partner
+    zero
+    4
+    20
+    2
+
+    partner
+    points
+    -18
+    -2
+    2
+}

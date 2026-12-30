@@ -1,0 +1,282 @@
+pri-add-squares.law {
+    {template:zh}｜{template:math}
+
+    2 ≤ {n:p} ≤ {n:q}
+    2 ≤ {n:p} ≤ {n:q}
+
+    {n:p}² = {n:a}
+    {n:p}² = {n:a}
+
+    {n:q}² = {n:b}
+    {n:q}² = {n:b}
+
+    {n:a} + {n:b} = {n:n}
+    {n:a} + {n:b} = {n:n}
+
+    1 ≤ {n:n} ≤ {n:limit}
+    1 ≤ {n:n} ≤ {n:limit}
+
+    1 ≤ {n:n} ≤ 99
+    1 ≤ {n:n} ≤ 99
+}
+
+pri-addends.interval {
+    {template:first}｜{template:last}｜{relation:step}｜{template:member}｜{integer:stride}
+
+    2
+    {integer:n}
+    successor
+    {integer:p}
+    1
+}
+
+pri-complement.law {
+    {template:zh}｜{template:math}
+
+    {n:p} + {n:q} = {n:n}
+    {n:p} + {n:q} = {n:n}
+
+    2 ≤ {n:p} ≤ {n:q}
+    2 ≤ {n:p} ≤ {n:q}
+}
+
+pri-digit-as-p.law {
+    {template:zh}｜{template:math}
+
+    {n:n} × 1 = {n:p}
+    {n:n} × 1 = {n:p}
+}
+
+pri-digit-as-q.law {
+    {template:zh}｜{template:math}
+
+    {n:n} × 1 = {n:q}
+    {n:n} × 1 = {n:q}
+}
+
+pri-digit-p.collect {
+    {relation:part}
+
+    pri-digits-down
+
+    prime-by-absence
+
+    pri-digit-as-p
+}
+
+pri-digit-q.collect {
+    {relation:part}
+
+    pri-digits-down
+
+    prime-by-absence
+
+    pri-digit-as-q
+}
+
+pri-digits-down.interval {
+    {template:first}｜{template:last}｜{relation:step}｜{template:member}｜{integer:stride}
+
+    9
+    2
+    backward
+    {integer:n}
+    -1
+}
+
+pri-highest.maximum {
+    {relation:source}｜{template:item}｜{template:result}
+
+    pri-scores
+    {integer:ways}
+    {integer:ways}
+}
+
+pri-more.law {
+    {template:zh}｜{template:math}
+
+    {n:ways} + 1 = {n:next}
+    {n:ways} + 1 = {n:next}
+}
+
+pri-number-p.law {
+    {template:zh}｜{template:math}
+
+    {n:p} × 1 = {n:n}
+    {n:p} × 1 = {n:n}
+}
+
+pri-number-q.law {
+    {template:zh}｜{template:math}
+
+    {n:q} × 1 = {n:n}
+    {n:q} × 1 = {n:n}
+}
+
+pri-one.relation {
+    {integer:ways}
+
+    1
+}
+
+pri-ordinals.scan {
+    {relation:source}｜{relation:seed}｜{relation:step}｜{template:next}
+
+    pri-pairs
+    pri-one
+    pri-more
+    {integer:next}
+}
+
+pri-pairs-steps.stack {
+    {relation:part}
+
+    pri-prime-q
+
+    pri-prime-p
+
+    pri-complement
+
+    pri-addends
+}
+
+pri-pairs.collect {
+    {relation:steps}
+
+    pri-pairs-steps.stack
+}
+
+pri-prefix.collect {
+    {relation:part}
+
+    pri-digit-p
+
+    pri-digit-q
+
+    pri-two-places
+}
+
+pri-prime-p.collect {
+    {relation:part}
+
+    pri-number-p
+
+    has-small-factor
+
+    negative
+}
+
+pri-prime-q.collect {
+    {relation:part}
+
+    pri-number-q
+
+    has-small-factor
+
+    negative
+}
+
+pri-prime-square-sums-steps.stack {
+    {relation:part}
+
+    prime-value
+
+    pri-add-squares
+
+    pri-digit-q
+
+    pri-digit-p
+}
+
+pri-prime-square-sums.collect {
+    {relation:steps}
+
+    pri-prime-square-sums-steps.stack
+}
+
+pri-scores.collect {
+    {relation:part}
+
+    pri-sums
+
+    pri-ordinals
+}
+
+pri-sums.interval {
+    {template:first}｜{template:last}｜{relation:step}｜{template:member}｜{integer:stride}
+
+    10
+    {integer:limit}
+    successor
+    {integer:n}
+    1
+}
+
+pri-three-digit-primes-steps.stack {
+    {relation:part}
+
+    prime-value
+
+    pri-three-places
+
+    pri-digit-p
+
+    pri-prefix
+}
+
+pri-three-digit-primes.collect {
+    {relation:steps}
+
+    pri-three-digit-primes-steps.stack
+}
+
+pri-three-places.law {
+    {template:zh}｜{template:math}
+
+    {n:prefix} × 10 = {n:shifted}
+    {n:prefix} × 10 = {n:shifted}
+
+    {n:shifted} + {n:p} = {n:n}
+    {n:shifted} + {n:p} = {n:n}
+
+    100 ≤ {n:n} ≤ {n:limit}
+    100 ≤ {n:n} ≤ {n:limit}
+}
+
+pri-two-places.law {
+    {template:zh}｜{template:math}
+
+    {n:p} × 10 = {n:tens}
+    {n:p} × 10 = {n:tens}
+
+    {n:tens} + {n:q} = {n:prefix}
+    {n:tens} + {n:q} = {n:prefix}
+}
+
+prime-digits.once {
+    {relation:source}
+
+    pri-three-digit-primes
+}
+
+prime-goldbach-steps.stack {
+    {relation:part}
+
+    pri-scores
+
+    pri-highest
+}
+
+prime-goldbach.collect {
+    {relation:steps}
+
+    prime-goldbach-steps.stack
+}
+
+prime-squares.maximum {
+    {relation:source}｜{template:item}｜{template:result}
+
+    pri-prime-square-sums
+    {integer:n}
+    {integer:n}
+}

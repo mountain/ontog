@@ -1,0 +1,228 @@
+# Rectangle and its diagonal.
+
+title.relation {
+    {template:zh}｜{template:en}
+
+    长方形的对角线
+    Rectangle diagonal
+}
+
+question.article {
+    {template:zh}｜{template:en}
+
+    在长方形 ABCD 中，AB = {n:a} cm，BC = {n:b} cm。求对角线 AC 的长。
+    In rectangle ABCD, AB = {n:a} cm and BC = {n:b} cm. Find the length of diagonal AC.
+}
+
+diagram-question.relation {
+    {template:zh}｜{template:en}
+
+    如图，ABCD 是长方形。根据图中标注的长度（单位为 cm），求对角线 AC 的长。
+    ABCD is a rectangle. Use the lengths marked in the diagram, in cm, to find the length of diagonal AC.
+}
+
+samples.example {
+    {number:a}｜{number:b}
+
+    4
+    3
+
+    12
+    5
+
+    15
+    8
+
+    24
+    18
+
+    45
+    28
+
+    56
+    33
+
+    77
+    36
+
+    80
+    39
+}
+
+target.relation {
+    {template:math}
+
+    AC = {n:x}
+}
+
+conditions.law {
+    {template:zh}｜{template:math}
+
+    {n:a} 的取值范围为 1 至 99。
+    1 ≤ {n:a} ≤ 99
+
+    {n:b} 的取值范围为 1 至 99。
+    1 ≤ {n:b} ≤ 99
+
+    {n:b} 是 {n:a} 的 40% 至 80%。
+    40 ≤ 100 × {n:b} / {n:a} ≤ 80
+
+    {n:a} 的平方等于 {n:u}。
+    {n:a}² = {n:u}
+
+    {n:b} 的平方等于 {n:v}。
+    {n:b}² = {n:v}
+
+    {n:u} 与 {n:v} 的和为 {n:m}。
+    {n:u} + {n:v} = {n:m}
+
+    {n:x} 的平方等于 {n:m}。
+    {n:x}² = {n:m}
+
+    {n:x} 的取值范围为 1 至 99。
+    1 ≤ {n:x} ≤ 99
+}
+
+points.construction {
+    {template:zh}｜{template:operation}
+
+    取点 {p:A}，坐标为 (0, 0)。
+    {p:A} = (0, 0)
+
+    从 {p:A} 沿 0° 方向取长度 {n:a}，得到 {p:B}。
+    {p:B} = move({p:A}, {n:a}, 0)
+
+    从 {p:B} 沿 90° 方向取长度 {n:b}，得到 {p:C}。
+    {p:C} = move({p:B}, {n:b}, 90)
+
+    从 {p:A} 沿 90° 方向取长度 {n:b}，得到 {p:D}。
+    {p:D} = move({p:A}, {n:b}, 90)
+
+    {p:A}{p:B} 的长等于 {n:a}。
+    dist({p:A}, {p:B}) = {n:a}
+
+    {p:B}{p:C} 的长等于 {n:b}。
+    dist({p:B}, {p:C}) = {n:b}
+
+    {p:C}{p:D} 的长等于 {n:a}。
+    dist({p:C}, {p:D}) = {n:a}
+
+    {p:A}{p:D} 的长等于 {n:b}。
+    dist({p:A}, {p:D}) = {n:b}
+
+    {p:A}{p:B} 垂直于 {p:B}{p:C}。
+    perp({p:A}, {p:B}, {p:C})
+
+    {p:A}{p:C} 的长等于 {n:x}。
+    dist({p:A}, {p:C}) = {n:x}
+
+    以 {p:A}{p:C} 中点为锚点，置于 (300, 210)，将 {p:A}{p:B} 画成 390 像素长。
+    fit({p:A}, {p:C}, {p:A}, {p:B}, 300, 210, 390)
+}
+
+solution.relation {
+    {template:zh}｜{template:en}
+
+    长方形的相邻两边互相垂直，所以 ∠ABC = 90°，AC 是直角三角形 ABC 的斜边。
+    Adjacent sides of a rectangle are perpendicular. Thus ∠ABC = 90° and AC is the hypotenuse of right triangle ABC.
+
+    由勾股定理，AC² = AB² + BC²。长度以厘米计，AC² = {n:a}² + {n:b}² = {n:u} + {n:v} = {n:m}。
+    By the Pythagorean theorem, AC² = AB² + BC². Using lengths in centimetres, AC² = {n:a}² + {n:b}² = {n:u} + {n:v} = {n:m}.
+
+    对角线长为正数，所以取正平方根，得 AC = {n:x} cm。
+    The diagonal has positive length, so taking the positive square root gives AC = {n:x} cm.
+}
+
+layers.relation {
+    {number:order}｜{number:stage}｜{template:zh}｜{template:svg}
+
+    05
+    2
+    给直角三角形 {p:A}、{p:B}、{p:C} 着色。
+    <path d="M{p:A} L{p:B} {p:C} Z" fill="#00786c" fill-opacity="0.105"/>
+
+    10
+    0
+    连接 {p:A} 与 {p:B}。
+    <path d="M{p:A} L{p:B}" stroke="#1b3548" stroke-width="2.7"/>
+
+    10
+    0
+    连接 {p:B} 与 {p:C}。
+    <path d="M{p:B} L{p:C}" stroke="#1b3548" stroke-width="2.7"/>
+
+    10
+    0
+    连接 {p:C} 与 {p:D}。
+    <path d="M{p:C} L{p:D}" stroke="#1b3548" stroke-width="2.7"/>
+
+    10
+    0
+    连接 {p:D} 与 {p:A}。
+    <path d="M{p:D} L{p:A}" stroke="#1b3548" stroke-width="2.7"/>
+
+    10
+    0
+    画出对角线 {p:A} 到 {p:C}。
+    <path d="M{p:A} L{p:C}" stroke="#c24e26" stroke-width="3.2"/>
+
+    20
+    1
+    在 B 处标出直角 {right:ABC_15}。
+    <path d="{right:ABC_15}" stroke="#1b3548" stroke-width="1.8"/>
+
+    30
+    0
+    在 AB 中点（{mx:AB}，{my:AB}）上方标注 {n:a}。
+    <text data-segment="AB" x="{mx:AB}" y="{my:AB}" dy="-14" font-family="Arial, sans-serif" font-size="21" font-weight="600" fill="#00786c">{n:a}</text>
+
+    30
+    0
+    在 BC 中点（{mx:BC}，{my:BC}）右侧标注 {n:b}。
+    <text data-segment="BC" x="{mx:BC}" y="{my:BC}" dx="27" dy="7" font-family="Arial, sans-serif" font-size="21" font-weight="600" fill="#00786c">{n:b}</text>
+
+    30
+    0
+    在 AC 中点（{mx:AC}，{my:AC}）下方标注 {answer:x}。
+    <text data-segment="AC" x="{mx:AC}" y="{my:AC}" dx="-8" dy="33" font-family="Arial, sans-serif" font-size="23" font-weight="600" fill="#c24e26">{answer:x}</text>
+
+    40
+    0
+    标出 A（{cx:A}，{cy:A}）。
+    <circle data-point="A" cx="{cx:A}" cy="{cy:A}" r="4.3" fill="#1b3548"/>
+
+    40
+    0
+    把 A 的名字写在点（{cx:A}，{cy:A}）的左侧。
+    <text x="{cx:A}" y="{cy:A}" dx="-20" dy="7" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">A</text>
+
+    40
+    0
+    标出 B（{cx:B}，{cy:B}）。
+    <circle data-point="B" cx="{cx:B}" cy="{cy:B}" r="4.3" fill="#1b3548"/>
+
+    40
+    0
+    把 B 的名字写在点（{cx:B}，{cy:B}）的右侧。
+    <text x="{cx:B}" y="{cy:B}" dx="20" dy="7" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">B</text>
+
+    40
+    0
+    标出 C（{cx:C}，{cy:C}）。
+    <circle data-point="C" cx="{cx:C}" cy="{cy:C}" r="4.3" fill="#1b3548"/>
+
+    40
+    0
+    把 C 的名字写在点（{cx:C}，{cy:C}）的右侧。
+    <text x="{cx:C}" y="{cy:C}" dx="20" dy="7" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">C</text>
+
+    40
+    0
+    标出 D（{cx:D}，{cy:D}）。
+    <circle data-point="D" cx="{cx:D}" cy="{cy:D}" r="4.3" fill="#1b3548"/>
+
+    40
+    0
+    把 D 的名字写在点（{cx:D}，{cy:D}）的左侧。
+    <text x="{cx:D}" y="{cy:D}" dx="-20" dy="7" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">D</text>
+}

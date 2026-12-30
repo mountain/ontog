@@ -1,0 +1,546 @@
+part-at.collect {
+    {relation:part}
+
+    part-select
+
+    partition-numbers
+}
+
+part-base.relation {
+    {integer:h1}｜{integer:h2}｜{integer:h3}｜{integer:h4}｜{integer:h5}｜{integer:h6}｜{integer:h7}｜{integer:h8}｜{integer:h9}｜{integer:h10}｜{integer:h11}｜{integer:h12}｜{integer:h13}｜{integer:h14}｜{integer:h15}｜{integer:h16}｜{integer:h17}｜{integer:h18}｜{integer:h19}｜{integer:h20}｜{integer:h21}｜{integer:h22}｜{integer:h23}｜{integer:h24}｜{integer:h25}｜{integer:h26}
+
+    2
+    2
+    1
+    1
+    1
+    1
+    1
+    1
+    1
+    1
+    1
+    1
+    1
+    1
+    1
+    1
+    1
+    1
+    1
+    1
+    1
+    1
+    1
+    1
+    1
+    1
+}
+
+part-blank.relation {
+    {integer:z}
+
+    1
+}
+
+part-bounds.law {
+    {template:zh}｜{template:math}
+
+    {n:total} + 1 = {n:end}
+    {n:total} + 1 = {n:end}
+
+    {n:total} + 3 = {n:shifted}
+    {n:total} + 3 = {n:shifted}
+}
+
+part-decreasing.law {
+    {template:zh}｜{template:math}
+
+    {n:z} + {n:y} = {n:tail}
+    {n:z} + {n:y} = {n:tail}
+
+    {n:x} + {n:tail} = {n:shifted}
+    {n:x} + {n:tail} = {n:shifted}
+
+    {n:y} ≤ {n:x} ≤ {n:shifted}
+    {n:y} ≤ {n:x} ≤ {n:shifted}
+}
+
+part-first.interval {
+    {template:first}｜{template:last}｜{relation:step}｜{template:member}｜{integer:stride}
+
+    2
+    {integer:total}
+    successor
+    {integer:a}
+    1
+}
+
+part-fourth.interval {
+    {template:first}｜{template:last}｜{relation:step}｜{template:member}｜{integer:stride}
+
+    {integer:mind}
+    {integer:pair}
+    successor
+    {integer:d}
+    1
+}
+
+part-indices.interval {
+    {template:first}｜{template:last}｜{relation:step}｜{template:member}｜{integer:stride}
+
+    1
+    {integer:total}
+    successor
+    {integer:i}
+    1
+}
+
+part-last.law {
+    {template:zh}｜{template:math}
+
+    {n:d} + {n:e} = {n:pair}
+    {n:d} + {n:e} = {n:pair}
+
+    {n:d} + 1 = {n:mine}
+    {n:d} + 1 = {n:mine}
+
+    {n:mine} ≤ {n:e} ≤ {n:total}
+    {n:mine} ≤ {n:e} ≤ {n:total}
+}
+
+part-memory.scan {
+    {relation:source}｜{relation:seed}｜{relation:step}｜{template:next}
+
+    part-indices
+    part-base
+    part-pentagonal
+    {integer:next}｜{integer:h1}｜{integer:h2}｜{integer:h3}｜{integer:h4}｜{integer:h5}｜{integer:h6}｜{integer:h7}｜{integer:h8}｜{integer:h9}｜{integer:h10}｜{integer:h11}｜{integer:h12}｜{integer:h13}｜{integer:h14}｜{integer:h15}｜{integer:h16}｜{integer:h17}｜{integer:h18}｜{integer:h19}｜{integer:h20}｜{integer:h21}｜{integer:h22}｜{integer:h23}｜{integer:h24}｜{integer:h25}
+}
+
+part-no-small.law {
+    {template:zh}｜{template:math}
+
+    {n:h1} + {n:h4} = {n:included}
+    {n:h1} + {n:h4} = {n:included}
+
+    {n:h2} + {n:h3} = {n:excluded}
+    {n:h2} + {n:h3} = {n:excluded}
+
+    {n:ways} + {n:excluded} = {n:included}
+    {n:ways} + {n:excluded} = {n:included}
+}
+
+part-pass-a.law {
+    {template:zh}｜{template:math}
+
+    2 ≤ {n:a} ≤ {n:a}
+    2 ≤ {n:a} ≤ {n:a}
+
+    {n:a} × 1 = {n:n}
+    {n:a} × 1 = {n:n}
+}
+
+part-pass-b.law {
+    {template:zh}｜{template:math}
+
+    2 ≤ {n:b} ≤ {n:b}
+    2 ≤ {n:b} ≤ {n:b}
+
+    {n:b} × 1 = {n:n}
+    {n:b} × 1 = {n:n}
+}
+
+part-pass-c.law {
+    {template:zh}｜{template:math}
+
+    2 ≤ {n:c} ≤ {n:c}
+    2 ≤ {n:c} ≤ {n:c}
+
+    {n:c} × 1 = {n:n}
+    {n:c} × 1 = {n:n}
+}
+
+part-pass-d.law {
+    {template:zh}｜{template:math}
+
+    2 ≤ {n:d} ≤ {n:d}
+    2 ≤ {n:d} ≤ {n:d}
+
+    {n:d} × 1 = {n:n}
+    {n:d} × 1 = {n:n}
+}
+
+part-pass-e.law {
+    {template:zh}｜{template:math}
+
+    2 ≤ {n:e} ≤ {n:e}
+    2 ≤ {n:e} ≤ {n:e}
+
+    {n:e} × 1 = {n:n}
+    {n:e} × 1 = {n:n}
+}
+
+part-pentagonal.law {
+    {template:zh}｜{template:math}
+
+    1 ≤ {n:i} ≤ 32
+    1 ≤ {n:i} ≤ 32
+
+    {n:h1} + {n:h2} = {n:near}
+    {n:h1} + {n:h2} = {n:near}
+
+    {n:h12} + {n:h15} = {n:far}
+    {n:h12} + {n:h15} = {n:far}
+
+    {n:near} + {n:far} = {n:plus}
+    {n:near} + {n:far} = {n:plus}
+
+    {n:plus} + 1 = {n:adjusted}
+    {n:plus} + 1 = {n:adjusted}
+
+    {n:h5} + {n:h7} = {n:a}
+    {n:h5} + {n:h7} = {n:a}
+
+    {n:h22} + {n:h26} = {n:b}
+    {n:h22} + {n:h26} = {n:b}
+
+    {n:a} + {n:b} = {n:minus}
+    {n:a} + {n:b} = {n:minus}
+
+    {n:next} + {n:minus} = {n:adjusted}
+    {n:next} + {n:minus} = {n:adjusted}
+
+    {n:h3} ≤ {n:h2} ≤ {n:h1}
+    {n:h3} ≤ {n:h2} ≤ {n:h1}
+
+    {n:h5} ≤ {n:h4} ≤ {n:h1}
+    {n:h5} ≤ {n:h4} ≤ {n:h1}
+
+    {n:h7} ≤ {n:h6} ≤ {n:h1}
+    {n:h7} ≤ {n:h6} ≤ {n:h1}
+
+    {n:h9} ≤ {n:h8} ≤ {n:h1}
+    {n:h9} ≤ {n:h8} ≤ {n:h1}
+
+    {n:h11} ≤ {n:h10} ≤ {n:h1}
+    {n:h11} ≤ {n:h10} ≤ {n:h1}
+
+    {n:h13} ≤ {n:h12} ≤ {n:h1}
+    {n:h13} ≤ {n:h12} ≤ {n:h1}
+
+    {n:h15} ≤ {n:h14} ≤ {n:h1}
+    {n:h15} ≤ {n:h14} ≤ {n:h1}
+
+    {n:h17} ≤ {n:h16} ≤ {n:h1}
+    {n:h17} ≤ {n:h16} ≤ {n:h1}
+
+    {n:h19} ≤ {n:h18} ≤ {n:h1}
+    {n:h19} ≤ {n:h18} ≤ {n:h1}
+
+    {n:h21} ≤ {n:h20} ≤ {n:h1}
+    {n:h21} ≤ {n:h20} ≤ {n:h1}
+
+    {n:h23} ≤ {n:h22} ≤ {n:h1}
+    {n:h23} ≤ {n:h22} ≤ {n:h1}
+
+    {n:h25} ≤ {n:h24} ≤ {n:h1}
+    {n:h25} ≤ {n:h24} ≤ {n:h1}
+}
+
+part-prime-a.collect {
+    {relation:part}
+
+    part-pass-a
+
+    has-factor
+
+    negative
+}
+
+part-prime-b.collect {
+    {relation:part}
+
+    part-pass-b
+
+    has-factor
+
+    negative
+}
+
+part-prime-c.collect {
+    {relation:part}
+
+    part-pass-c
+
+    has-factor
+
+    negative
+}
+
+part-prime-d.collect {
+    {relation:part}
+
+    part-pass-d
+
+    has-factor
+
+    negative
+}
+
+part-prime-e.collect {
+    {relation:part}
+
+    part-pass-e
+
+    has-factor
+
+    negative
+}
+
+part-room-c.law {
+    {template:zh}｜{template:math}
+
+    {n:b} + 1 = {n:minc}
+    {n:b} + 1 = {n:minc}
+
+    {n:b} + {n:tail} = {n:balance}
+    {n:b} + {n:tail} = {n:balance}
+
+    3 × {n:minc} = {n:least}
+    3 × {n:minc} = {n:least}
+
+    {n:least} ≤ {n:tail} ≤ {n:total}
+    {n:least} ≤ {n:tail} ≤ {n:total}
+}
+
+part-room-d.law {
+    {template:zh}｜{template:math}
+
+    {n:c} + 1 = {n:mind}
+    {n:c} + 1 = {n:mind}
+
+    {n:c} + {n:pair} = {n:tail}
+    {n:c} + {n:pair} = {n:tail}
+
+    2 × {n:mind} = {n:floor}
+    2 × {n:mind} = {n:floor}
+
+    {n:floor} ≤ {n:pair} ≤ {n:total}
+    {n:floor} ≤ {n:pair} ≤ {n:total}
+}
+
+part-room.law {
+    {template:zh}｜{template:math}
+
+    5 × {n:a} = {n:lower}
+    5 × {n:a} = {n:lower}
+
+    {n:lower} + 10 = {n:required}
+    {n:lower} + 10 = {n:required}
+
+    {n:required} ≤ {n:total} ≤ {n:total}
+    {n:required} ≤ {n:total} ≤ {n:total}
+
+    {n:a} + 1 = {n:minb}
+    {n:a} + 1 = {n:minb}
+
+    {n:a} + {n:balance} = {n:total}
+    {n:a} + {n:balance} = {n:total}
+}
+
+part-second.interval {
+    {template:first}｜{template:last}｜{relation:step}｜{template:member}｜{integer:stride}
+
+    {integer:minb}
+    {integer:total}
+    successor
+    {integer:b}
+    1
+}
+
+part-select.law {
+    {template:zh}｜{template:math}
+
+    {n:total} × 1 = {n:i}
+    {n:total} × 1 = {n:i}
+
+    1 ≤ {n:total} ≤ 32
+    1 ≤ {n:total} ≤ 32
+}
+
+part-summary.law {
+    {template:zh}｜{template:math}
+
+    {n:ways} × 1 = {n:all}
+    {n:ways} × 1 = {n:all}
+
+    {n:atleast} + {n:short} = {n:all}
+    {n:atleast} + {n:short} = {n:all}
+
+    {n:atmost} × 1 = {n:padded}
+    {n:atmost} × 1 = {n:padded}
+}
+
+part-third.interval {
+    {template:first}｜{template:last}｜{relation:step}｜{template:member}｜{integer:stride}
+
+    {integer:minc}
+    {integer:tail}
+    successor
+    {integer:c}
+    1
+}
+
+part-triples-goals.stack {
+    {relation:part}
+
+    part-decreasing
+
+    part-y
+
+    part-z
+
+    part-bounds
+}
+
+part-triples.collect {
+    {relation:steps}
+
+    part-triples-goals.stack
+}
+
+part-two.collect {
+    {relation:part}
+
+    part-blank
+
+    part-triples
+}
+
+part-unshift.law {
+    {template:zh}｜{template:math}
+
+    {n:ways} + 1 = {n:h1}
+    {n:ways} + 1 = {n:h1}
+}
+
+part-uptothree.count {
+    {relation:source}｜{template:item}｜{template:result}
+
+    part-triples
+    {integer:x}
+    {integer:atmost}
+}
+
+part-uptotwo.count {
+    {relation:source}｜{template:item}｜{template:result}
+
+    part-two
+    {integer:x}
+    {integer:short}
+}
+
+part-with-history.collect {
+    {relation:part}
+
+    part-memory
+}
+
+part-y.interval {
+    {template:first}｜{template:last}｜{relation:step}｜{template:member}｜{integer:stride}
+
+    {integer:z}
+    {integer:end}
+    successor
+    {integer:y}
+    1
+}
+
+part-z.interval {
+    {template:first}｜{template:last}｜{relation:step}｜{template:member}｜{integer:stride}
+
+    1
+    {integer:end}
+    successor
+    {integer:z}
+    1
+}
+
+partition-large-goals.stack {
+    {relation:part}
+
+    part-no-small
+
+    part-with-history
+
+    part-select
+}
+
+partition-large.collect {
+    {relation:steps}
+
+    partition-large-goals.stack
+}
+
+partition-numbers.collect {
+    {relation:part}
+
+    part-memory
+
+    part-unshift
+}
+
+partition-primes-goals.stack {
+    {relation:part}
+
+    part-prime-e
+
+    part-prime-d
+
+    part-last
+
+    part-fourth
+
+    part-prime-c
+
+    part-room-d
+
+    part-third
+
+    part-prime-b
+
+    part-room-c
+
+    part-second
+
+    part-prime-a
+
+    part-room
+
+    part-first
+}
+
+partition-primes.collect {
+    {relation:steps}
+
+    partition-primes-goals.stack
+}
+
+partition-profile-goals.stack {
+    {relation:part}
+
+    part-summary
+
+    part-uptothree
+
+    part-uptotwo
+
+    part-at
+}
+
+partition-profile.collect {
+    {relation:steps}
+
+    partition-profile-goals.stack
+}

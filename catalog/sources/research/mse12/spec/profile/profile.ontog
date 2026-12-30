@@ -1,0 +1,141 @@
+choices.schemeta {
+    {relation:choice}｜{template:identity}
+
+    # A repeated value at two positions gives two chances.
+    alternatives
+    {occurrence:index}
+
+    # Equal identifiers name one candidate within the current group.
+    by-province
+    {province:p}
+
+    by-city
+    {city:c}
+
+    by-district
+    {district:d}
+
+    by-edition
+    {edition:edition}
+
+    by-problem
+    {exercise:problem}
+}
+
+links.schemeta {
+    {relation:sequence}｜{template:link}
+
+    # Combine fragments before expanding the shared slots.
+    sequence
+    {text:before}｜{text:next}
+
+    inline
+    {text:before} · {text:next}
+}
+
+parts.schemeta {
+    {relation:whole}｜{relation:part}
+
+    # Each block is one edge. Parts of the same whole are read in order.
+    vocabulary
+    alternatives
+
+    article
+    sequence
+
+    law
+    conditions
+
+    itinerary
+    by-region
+
+    # Select on the surviving rows. The header can list the columns in any order.
+    by-region
+    by-province
+
+    by-region
+    by-city
+
+    by-region
+    by-district
+
+    # Reuse the above readings as parts of larger ones.
+    issue
+    by-edition
+
+    issue
+    article
+
+    worksheet
+    by-problem
+
+    worksheet
+    law
+
+    # Ordinary relations remain available for lookup, including these declarations.
+    schemeta
+    facts
+
+    relation
+    facts
+
+    city
+    facts
+
+    brief
+    facts
+
+    construction
+    facts
+
+    example
+    facts
+
+    predicate
+    facts
+}
+
+predicates.schemeta {
+    {relation:conditions}｜{relation:predicate}
+
+    # The names refer to existing OntoG dictionaries.
+    conditions
+    product
+
+    conditions
+    square
+
+    conditions
+    sum
+
+    conditions
+    ratio
+
+    conditions
+    range
+
+    # A smaller vocabulary for the two-product example.
+    products
+    product
+}
+
+schemeta.schemeta {
+    {file:source}｜{text:pattern}
+
+    # This row describes the catalog itself.
+    # Other rows come directly from each file's first logical line.
+    schemeta.schemeta
+    {file:source}｜{text:pattern}
+}
+
+slots.schemeta {
+    {kind:k}｜{role:r}
+
+    # The first slot in the header has kind "kind" and role "k".
+    kind
+    k
+
+    # The second has kind "role" and role "r".
+    role
+    r
+}

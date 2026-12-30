@@ -1,0 +1,53 @@
+chord.domain {
+    {role:target}｜{role:relative}｜{integer:lower}｜{integer:upper}｜{integer:step}
+
+    points
+    zero
+    6
+    38
+    2
+
+    partner
+    zero
+    4
+    20
+    2
+
+    partner
+    points
+    -18
+    -2
+    2
+}
+
+middle.progression {
+    {integer:lower}｜{integer:upper}｜{integer:step}
+
+    6
+    8
+    2
+}
+
+partner.progression {
+    {integer:lower}｜{integer:upper}｜{integer:step}
+
+    4
+    18
+    2
+}
+
+points.progression {
+    {integer:lower}｜{integer:upper}｜{integer:step}
+
+    14
+    30
+    2
+}
+
+selected.progression {
+    {integer:lower}｜{integer:upper}｜{integer:step}
+
+    8
+    8
+    6
+}

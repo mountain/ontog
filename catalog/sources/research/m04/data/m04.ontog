@@ -1,0 +1,149 @@
+choice.vocabulary {
+    {word:zh}｜{word:en}
+
+    ADBC
+    ADBC
+
+    AZBDCDC
+    AZBDCDC
+
+    ABACAC
+    ABACAC
+
+    AZBDCDC
+    AZBDCDC
+}
+
+plans.schemeta {
+    {schemeta:plan}
+
+    validation
+
+    application-plan
+
+    visibility-plan
+
+    sharing-plan
+}
+
+proof-lines.relation {
+    {name:theorem}｜{name:label}
+
+    # The implicit A is old. C refers to lemma's first save.
+    lemma
+    (
+
+    lemma
+    merge
+
+    lemma
+    )
+
+    lemma
+    AZCB
+
+    # A now denotes fresh. D refers to test's own save, even across a lemma call.
+    test
+    (
+
+    test
+    lemma
+
+    test
+    merge
+
+    test
+    )
+
+    test
+    AZBDCDC
+}
+
+proposal.vocabulary {
+    {template:zh}｜{template:en}
+
+    ( lemma merge ) {choice:body}
+    ( lemma merge ) {choice:body}
+}
+
+sharing.schemeta {
+    {relation:save}｜{relation:read}｜{relation:explain}
+
+    record
+    restore
+    history
+}
+
+source.relation {
+    {marker:kind}｜{name:label}｜{sequence:body}
+
+    $c
+    -
+    |- T
+
+    $a
+    fact
+    |- T
+
+    ${
+    -
+    -
+
+    $e
+    left
+    |- T
+
+    $e
+    right
+    |- T
+
+    $a
+    merge
+    |- T
+
+    $}
+    -
+    -
+
+    ${
+    -
+    -
+
+    $e
+    old
+    |- T
+
+    $p
+    lemma
+    |- T
+
+    $}
+    -
+    -
+
+    ${
+    -
+    -
+
+    $e
+    fresh
+    |- T
+
+    $p
+    test
+    |- T
+
+    $}
+    -
+    -
+}
+
+visibility.schemeta {
+    {relation:statements}｜{relation:proofs}｜{relation:resolve}｜{relation:support}｜{vocabulary:proposal}
+
+    source
+    proof-lines
+    visible
+    support
+    proposal
+}

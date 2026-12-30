@@ -1,0 +1,69 @@
+divisor-count.article {
+    {template:zh}｜{template:en}
+
+    {integer:n}有多少个正约数？
+    How many positive divisors does {integer:n} have?
+}
+
+divisors.vocabulary {
+    {template:zh}｜{template:en}
+
+    {integer:n}的所有约数
+    All divisors of {integer:n}
+
+    求{integer:n}的所有正约数
+    Find all positive divisors of {integer:n}
+}
+
+factor.article {
+    {template:zh}｜{template:en}
+
+    {integer:d}是{integer:n}的约数吗？
+    Is {integer:d} a divisor of {integer:n}?
+}
+
+greatest-composite.article {
+    {template:zh}｜{template:en}
+
+    {integer:limit}以内最大的合数
+    Largest composite at most {integer:limit}
+}
+
+greatest.vocabulary {
+    {template:zh}｜{template:en}
+
+    {integer:limit}以内最大的质数
+    Largest prime at most {integer:limit}
+
+    求{integer:limit}以内最大的质数
+    Find the largest prime at most {integer:limit}
+}
+
+prime.article {
+    {template:zh}｜{template:en}
+
+    {integer:n}是质数吗？
+    Is {integer:n} prime?
+}
+
+requests.relation {
+    {name:question}｜{name:target}
+
+    divisors
+    divisors
+
+    greatest
+    largest-prime
+
+    greatest-composite
+    nearest-composite
+
+    prime
+    is-prime
+
+    factor
+    is-divisor
+
+    divisor-count
+    divisor-count
+}

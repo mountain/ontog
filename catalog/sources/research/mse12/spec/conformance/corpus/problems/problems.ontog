@@ -1,0 +1,22 @@
+chords.construction {
+    {template:svg}
+
+    <path stroke="#1b3548" d="M{p:A} L{p:C}"/>
+}
+
+chords.law {
+    {template:zh}｜{template:math}
+
+    {n:a} 与 {n:b} 的积为 {n:m}。
+    {n:a} × {n:b} = {n:m}
+
+    {n:c} 与 {n:x} 的积为 {n:m}。
+    {n:c} × {n:x} = {n:m}
+}
+
+predicates.schemeta {
+    {relation:conditions}｜{relation:predicate}
+
+    conditions
+    times
+}

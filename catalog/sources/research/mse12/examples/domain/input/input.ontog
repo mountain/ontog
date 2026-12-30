@@ -1,0 +1,16 @@
+parts.schemeta {
+    {relation:whole}｜{relation:part}
+
+    schemeta
+    facts
+
+    progression
+    facts
+}
+
+readings.schemeta {
+    {kind:kind}｜{relation:reading}
+
+    progression
+    in-order
+}

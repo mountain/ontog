@@ -1,0 +1,301 @@
+# Biographies share one person, school, major and location across paragraphs.
+
+resume.article {
+    {template:zh}｜{template:en}
+
+    【模拟简历】{person:who} · {place:base} · {{degree}-role:job}
+    [Sample CV] {person:who} · {place:base} · {{degree}-role:job}
+
+    教育　{school:school}，{{school}-major:degree}专业。
+    Education · {{school}-major:degree}, {school:school}.
+
+    早期经历　{cohort:grad} 年毕业后加入{lab:first}，工作至 {{grad}-transition:move} 年。{fieldwork:task}
+    Early work · Joined {lab:first} after graduating in {cohort:grad} and stayed until {{grad}-transition:move}. {fieldwork:task}
+
+    现职　{{grad}-transition:move} 年起，在{team:current}担任{{degree}-role:job}。
+    Current role · {{degree}-role:job}, {team:current}, since {{grad}-transition:move}.
+
+    代表项目　{{degree}-project:work}
+    Selected project · {{degree}-project:work}
+
+    专业技能　{{degree}-skill:tools}。
+    Skills · {{degree}-skill:tools}.
+}
+
+resume-short.article {
+    {template:zh}｜{template:en}
+
+    【模拟简历】{person:who} · {place:base} · {{degree}-role:job}
+    [Sample CV] {person:who} · {place:base} · {{degree}-role:job}
+
+    教育　{school:school}，{{school}-major:degree}专业。
+    Education · {{school}-major:degree}, {school:school}.
+}
+
+person.vocabulary {
+    {template:zh}｜{template:en}
+
+    {surname:family}{given:first}
+    {given:first} {surname:family}
+}
+
+2018-transition.vocabulary {
+    {word:zh}｜{word:en}
+
+    2020
+    2020
+
+    2021
+    2021
+}
+
+2020-transition.vocabulary {
+    {word:zh}｜{word:en}
+
+    2022
+    2022
+
+    2023
+    2023
+}
+
+cohort.vocabulary {
+    {word:zh}｜{word:en}
+
+    2018
+    2018
+
+    2020
+    2020
+}
+
+fieldwork.vocabulary {
+    {template:zh}｜{template:en}
+
+    走访{site:site}，核对入口位置，整理访谈记录。
+    Visited {site:site}, verified entrance locations and organized interview notes.
+
+    记录居民前往{site:site}的步行路线，把绕行的原因标在底图上。
+    Traced walking routes to {site:site} and annotated detours on a base map.
+}
+
+given.vocabulary {
+    {word:zh}｜{word:en}
+
+    书禾
+    Shuhe
+
+    砚秋
+    Yanqiu
+
+    弦月
+    Xianyue
+
+    雨川
+    Yuchuan
+
+    映白
+    Yingbai
+}
+
+lab.vocabulary {
+    {word:zh}｜{word:en}
+
+    城市步行研究室
+    the Urban Walking Lab
+
+    社区空间研究室
+    the Community Space Lab
+}
+
+qinglu-college-interaction-design-project.vocabulary {
+    {word:zh}｜{word:en}
+
+    观察读者如何续借图书，把到期日放到确认按钮旁，第二轮测试中读者能当场核对新日期。
+    Observed library renewals and moved the due date next to the confirmation button. In the second test, readers could verify the new date on the spot.
+
+    为展览预约设计候补流程，邀请参观者试用原型，补上了取消候补后的状态提示。
+    Designed an exhibition waitlist, tested a prototype with visitors and added a status message after withdrawal.
+}
+
+qinglu-college-interaction-design-role.vocabulary {
+    {word:zh}｜{word:en}
+
+    交互设计师
+    Interaction Designer
+
+    用户体验设计师
+    UX Designer
+}
+
+qinglu-college-interaction-design-skill.vocabulary {
+    {word:zh}｜{word:en}
+
+    用户访谈、交互原型与可用性测试
+    User interviews, prototyping and usability testing
+
+    任务分析、界面设计与无障碍评估
+    Task analysis, interface design and accessibility reviews
+}
+
+qinglu-college-major.vocabulary {
+    {word:zh}｜{word:en}
+
+    视觉传达设计
+    Visual Communication
+
+    交互设计
+    Interaction Design
+}
+
+qinglu-college-visual-communication-project.vocabulary {
+    {word:zh}｜{word:en}
+
+    为夜间开放的阅览室重绘楼层指引，在低照度下测试字号和对比度，交付了标牌样张。
+    Redrew floor signs for reading rooms open at night, tested type sizes and contrast in dim light and delivered sign proofs.
+
+    将社区活动日历改为双栏折页，用图标区分预约和现场报名，完成黑白与彩色两套样张。
+    Redesigned a local events calendar as a two-column leaflet, added icons for advance and walk-in registration and produced monochrome and color proofs.
+}
+
+qinglu-college-visual-communication-role.vocabulary {
+    {word:zh}｜{word:en}
+
+    视觉设计师
+    Visual Designer
+
+    信息设计师
+    Information Designer
+}
+
+qinglu-college-visual-communication-skill.vocabulary {
+    {word:zh}｜{word:en}
+
+    版式设计、图标绘制与印刷打样
+    Page layout, icon design and print proofing
+
+    字体排印、信息分级与色彩校样
+    Typography, visual hierarchy and color proofing
+}
+
+school.vocabulary {
+    {word:zh}｜{word:en}
+
+    拾光学院
+    Shiguang College
+
+    青麓学院
+    Qinglu College
+}
+
+shiguang-college-cartography-project.vocabulary {
+    {word:zh}｜{word:en}
+
+    核对老街巷的旧称与现名，把两版街区图叠在一起，为读者编制街巷沿革索引。
+    Matched historic street names to current ones, overlaid two editions of a neighborhood map and compiled a street index for readers.
+
+    沿河岸逐段核实步道入口，标出没有坡道的台阶，修订了轮椅通行地图。
+    Surveyed riverside trail entrances, marked steps without ramps and revised the wheelchair access map.
+}
+
+shiguang-college-cartography-role.vocabulary {
+    {word:zh}｜{word:en}
+
+    地图编辑
+    Map Editor
+
+    制图师
+    Cartographer
+}
+
+shiguang-college-cartography-skill.vocabulary {
+    {word:zh}｜{word:en}
+
+    地理配准、图层校验与地图整饰
+    Georeferencing, layer validation and cartographic layout
+
+    实地测绘、地名校对与专题制图
+    Field mapping, place name verification and thematic mapping
+}
+
+shiguang-college-data-science-project.vocabulary {
+    {word:zh}｜{word:en}
+
+    按站点和时段核对客流记录，找出重复上传的批次，重算了工作日的早高峰曲线。
+    Audited passenger counts by stop and time, identified duplicate uploads and recalculated the weekday morning peak.
+
+    把借阅记录按开放日重新分组，剔除闭馆日对日均借阅量的影响，为排班提供依据。
+    Regrouped loan records by opening day so staffing estimates used daily averages that excluded closures.
+}
+
+shiguang-college-data-science-role.vocabulary {
+    {word:zh}｜{word:en}
+
+    数据分析师
+    Data Analyst
+
+    数据工程师
+    Data Engineer
+}
+
+shiguang-college-data-science-skill.vocabulary {
+    {word:zh}｜{word:en}
+
+    数据清洗、抽样复核与时序分析
+    Data cleaning, sample audits and time series analysis
+
+    数据库查询、异常检测与统计制图
+    Database queries, anomaly detection and statistical graphics
+}
+
+shiguang-college-major.vocabulary {
+    {word:zh}｜{word:en}
+
+    地图学
+    Cartography
+
+    数据科学
+    Data Science
+}
+
+site.vocabulary {
+    {word:zh}｜{word:en}
+
+    菜市场
+    street markets
+
+    公交站
+    bus stops
+
+    社区图书馆
+    local libraries
+}
+
+surname.vocabulary {
+    {word:zh}｜{word:en}
+
+    林
+    Lin
+
+    陶
+    Tao
+
+    陈
+    Chen
+
+    谢
+    Xie
+
+    沈
+    Shen
+}
+
+team.vocabulary {
+    {word:zh}｜{word:en}
+
+    街区档案馆数字部
+    Digital Collections, Neighborhood Archive
+
+    沿河工作室
+    Riverside Studio
+}

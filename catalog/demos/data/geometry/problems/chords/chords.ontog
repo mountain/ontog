@@ -1,0 +1,273 @@
+# Intersecting chords, including a second drawing at a different angle.
+
+title.relation {
+    {template:zh}｜{template:en}
+
+    相交弦
+    Chords
+}
+
+question.article {
+    {template:zh}｜{template:en}
+
+    圆内两条弦 AB、CD 相交于点 P。已知 PA = {n:a} cm，PB = {n:b} cm，PC = {n:c} cm。求 PD 的长。
+    Chords AB and CD intersect at P inside a circle. Given PA = {n:a} cm, PB = {n:b} cm and PC = {n:c} cm, find PD.
+}
+
+diagram-question.relation {
+    {template:zh}｜{template:en}
+
+    如图，圆内两条弦 AB、CD 相交于点 P。根据图中标注的长度（单位为 cm），求 PD 的长。
+    Chords AB and CD meet at P inside the circle. Use the lengths marked in the diagram, in cm, to find PD.
+}
+
+samples.example {
+    {number:a}｜{number:b}｜{number:c}
+
+    4
+    9
+    3
+
+    9
+    16
+    6
+
+    9
+    25
+    15
+
+    16
+    25
+    10
+
+    16
+    36
+    18
+
+    25
+    36
+    20
+
+    25
+    49
+    35
+
+    36
+    49
+    28
+}
+
+target.relation {
+    {template:math}
+
+    PD = {n:x}
+}
+
+conditions.law {
+    {template:zh}｜{template:math}
+
+    {n:a} 的取值范围为 4 至 99。
+    4 ≤ {n:a} ≤ 99
+
+    {n:b} 的取值范围为 4 至 99。
+    4 ≤ {n:b} ≤ 99
+
+    {n:b} 是 {n:a} 的 136% 至 278%。
+    136 ≤ 100 × {n:b} / {n:a} ≤ 278
+
+    {n:a} 与 {n:b} 的积为 {n:m}。
+    {n:a} × {n:b} = {n:m}
+
+    {n:c} 的取值范围为 1 至 99。
+    1 ≤ {n:c} ≤ 99
+
+    {n:c} 是 {n:a} 的 60% 至 180%。
+    60 ≤ 100 × {n:c} / {n:a} ≤ 180
+
+    {n:c} 与 {n:x} 的积为 {n:m}。
+    {n:c} × {n:x} = {n:m}
+
+    {n:x} 的取值范围为 1 至 99。
+    1 ≤ {n:x} ≤ 99
+}
+
+angle.relation {
+    {number:angle}
+
+    65
+}
+
+alternate.example {
+    {number:a}｜{number:b}｜{number:c}｜{number:angle}
+
+    4
+    9
+    3
+    104
+}
+
+orientation.law {
+    {template:zh}｜{template:math}
+
+    {n:angle} 与 180 的和为 {n:other}。
+    {n:angle} + 180 = {n:other}
+}
+
+points.construction {
+    {template:zh}｜{template:operation}
+
+    取点 {p:P}，坐标为 (0, 0)。
+    {p:P} = (0, 0)
+
+    从 {p:P} 沿 180° 方向取长度 {n:a}，得到 {p:A}。
+    {p:A} = move({p:P}, {n:a}, 180)
+
+    从 {p:P} 沿 0° 方向取长度 {n:b}，得到 {p:B}。
+    {p:B} = move({p:P}, {n:b}, 0)
+
+    从 {p:P} 沿 {n:other}° 方向取长度 {n:c}，得到 {p:C}。
+    {p:C} = move({p:P}, {n:c}, {n:other})
+
+    从 {p:P} 沿 {n:angle}° 方向取长度 {n:x}，得到 {p:D}。
+    {p:D} = move({p:P}, {n:x}, {n:angle})
+
+    作 △{p:A}{p:B}{p:C} 的外心 {p:O}。
+    {p:O} = circumcenter({p:A}, {p:B}, {p:C})
+
+    {p:O} 到 {p:D} 与 {p:A} 等距。
+    dist({p:O}, {p:D}) = dist({p:O}, {p:A})
+
+    {p:P}{p:D} 的长等于 {n:x}。
+    dist({p:P}, {p:D}) = {n:x}
+
+    以 {p:O}{p:O} 中点为锚点，置于 (300, 210)，将 {p:O}{p:A} 画成 161 像素长。
+    fit({p:O}, {p:O}, {p:O}, {p:A}, 300, 210, 161)
+}
+
+solution.relation {
+    {template:zh}｜{template:en}
+
+    连接 AC、BD。对顶角 ∠APC = ∠DPB。∠PAC 和 ∠PDB 是同一段弧 BC 所对的圆周角，所以也相等。
+    Draw AC and BD. Vertical angles give ∠APC = ∠DPB. Also, ∠PAC and ∠PDB are equal inscribed angles because they subtend the same arc BC.
+
+    由两角分别相等，得 △APC ∼ △DPB。对应边成比例，PA / PD = PC / PB，因此 PA × PB = PC × PD。
+    By AA similarity, △APC ∼ △DPB. Corresponding sides give PA / PD = PC / PB, so PA × PB = PC × PD.
+
+    长度以厘米计，PD = ({n:a} × {n:b}) ÷ {n:c}。算得 PD = {n:x} cm。
+    Using lengths in centimetres, PD = ({n:a} × {n:b}) ÷ {n:c}. Thus PD = {n:x} cm.
+}
+
+layers.relation {
+    {number:order}｜{number:stage}｜{template:zh}｜{template:svg}
+
+    10
+    2
+    为 {p:A}、{p:P}、{p:C} 围成的三角形着色。
+    <path d="M{p:A} L{p:P} {p:C} Z" fill="#00786c" fill-opacity="0.105"/>
+
+    10
+    2
+    为 {p:D}、{p:P}、{p:B} 围成的三角形着色。
+    <path d="M{p:D} L{p:P} {p:B} Z" fill="#466ea2" fill-opacity="0.105"/>
+
+    20
+    0
+    以横坐标 {cx:O}、纵坐标 {cy:O} 定圆心，取 {len:OA} 为半径。
+    <circle data-circle="main" cx="{cx:O}" cy="{cy:O}" r="{len:OA}" stroke="#1b3548" stroke-width="2.5"/>
+
+    20
+    0
+    连接 {p:A} 与 {p:B}。
+    <path d="M{p:A} L{p:B}" stroke="#1b3548" stroke-width="2.7"/>
+
+    20
+    0
+    连接 {p:C} 与 {p:P}。
+    <path d="M{p:C} L{p:P}" stroke="#1b3548" stroke-width="2.7"/>
+
+    20
+    0
+    连接 {p:P} 与 {p:D}，标出所求线段。
+    <path d="M{p:P} L{p:D}" stroke="#c24e26" stroke-width="3.2"/>
+
+    30
+    1
+    连接 {p:A} 与 {p:C} 作辅助线。
+    <path d="M{p:A} L{p:C}" stroke="#1b3548" stroke-width="2.2" stroke-dasharray="7 6"/>
+
+    30
+    1
+    连接 {p:B} 与 {p:D} 作辅助线。
+    <path d="M{p:B} L{p:D}" stroke="#1b3548" stroke-width="2.2" stroke-dasharray="7 6"/>
+
+    30
+    1
+    在 ∠APC 上画单弧 {arc:APC_21}。
+    <path d="{arc:APC_21}" stroke="#00786c" stroke-width="1.9"/>
+
+    30
+    1
+    在 ∠DPB 上画单弧 {arc:DPB_21}。
+    <path d="{arc:DPB_21}" stroke="#00786c" stroke-width="1.9"/>
+
+    30
+    1
+    在 ∠CAP 上画双弧 {arc:CAP_25} {arc:CAP_20}。
+    <path d="{arc:CAP_25} {arc:CAP_20}" stroke="#466ea2" stroke-width="1.9"/>
+
+    30
+    1
+    在 ∠PDB 上画双弧 {arc:PDB_25} {arc:PDB_20}。
+    <path d="{arc:PDB_25} {arc:PDB_20}" stroke="#466ea2" stroke-width="1.9"/>
+
+    40
+    0
+    在 {mx:PA}、{my:PA} 处标注 PA 的已知值 {n:a}。
+    <text data-segment="PA" x="{mx:PA}" y="{my:PA}" dx="-4" dy="28.35" font-family="Arial, sans-serif" font-size="21" font-weight="600" fill="#00786c">{n:a}</text>
+
+    40
+    0
+    在 {mx:PB}、{my:PB} 处标注 PB 的已知值 {n:b}。
+    <text data-segment="PB" x="{mx:PB}" y="{my:PB}" dx="0" dy="-13.65" font-family="Arial, sans-serif" font-size="21" font-weight="600" fill="#00786c">{n:b}</text>
+
+    40
+    0
+    在 {nx:CP_22}、{ny:CP_22} 处标注 PC 的已知值 {n:c}。
+    <text data-segment="PC" x="{nx:CP_22}" y="{ny:CP_22}" dx="0" dy="7.35" font-family="Arial, sans-serif" font-size="21" font-weight="600" fill="#00786c">{n:c}</text>
+
+    40
+    0
+    在 {nx:DP_22}、{ny:DP_22} 处标注 PD 的所求值 {answer:x}。
+    <text data-segment="PD" x="{nx:DP_22}" y="{ny:DP_22}" dx="0" dy="8.2" font-family="Arial, sans-serif" font-size="23" font-weight="600" fill="#c24e26">{answer:x}</text>
+
+    50
+    0
+    画点 A（{cx:A}，{cy:A}），在（{ox:OA_24}，{oy:OA_24}）附近标出点名。
+    <circle data-point="A" cx="{cx:A}" cy="{cy:A}" r="4.3" fill="#1b3548"/><text x="{ox:OA_24}" y="{oy:OA_24}" dx="0" dy="7.3" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">A</text>
+
+    50
+    0
+    画点 B（{cx:B}，{cy:B}），在（{ox:OB_24}，{oy:OB_24}）附近标出点名。
+    <circle data-point="B" cx="{cx:B}" cy="{cy:B}" r="4.3" fill="#1b3548"/><text x="{ox:OB_24}" y="{oy:OB_24}" dx="0" dy="7.3" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">B</text>
+
+    50
+    0
+    画点 C（{cx:C}，{cy:C}），在（{ox:OC_24}，{oy:OC_24}）附近标出点名。
+    <circle data-point="C" cx="{cx:C}" cy="{cy:C}" r="4.3" fill="#1b3548"/><text x="{ox:OC_24}" y="{oy:OC_24}" dx="0" dy="7.3" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">C</text>
+
+    50
+    0
+    画点 D（{cx:D}，{cy:D}），在（{ox:OD_24}，{oy:OD_24}）附近标出点名。
+    <circle data-point="D" cx="{cx:D}" cy="{cy:D}" r="4.3" fill="#1b3548"/><text x="{ox:OD_24}" y="{oy:OD_24}" dx="0" dy="7.3" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">D</text>
+
+    50
+    0
+    画点 P（{cx:P}，{cy:P}），在（{ox:CP_15}，{cy:P}）附近标出点名。
+    <circle data-point="P" cx="{cx:P}" cy="{cy:P}" r="4.3" fill="#1b3548"/><text x="{ox:CP_15}" y="{cy:P}" dx="-15" dy="25.3" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">P</text>
+}
+
+order.relation {
+    {number:rank}
+
+    3
+}

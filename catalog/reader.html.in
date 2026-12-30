@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>OntoG · 0.0.2 / Programs</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#193532;background:#f6f5ef;font:15px/1.64 system-ui,sans-serif;--muted:#546963;--teal:#006d61}
+main,header{max-width:1450px;margin:auto;padding:0 4vw}header{display:flex;align-items:center;gap:15px;padding-block:22px}
+strong{font:700 32px Georgia,serif;letter-spacing:-1.5px}header b{color:var(--teal);font-size:13px;letter-spacing:1px}#lang{margin-left:auto}
+button,input{font:inherit;color:inherit;background:none;border:1px solid #b9c9c3;padding:6px 12px;border-radius:6px}
+button{cursor:pointer;text-align:left}button:hover{background:#e0ebe4}button.on{background:#005d51;color:white;border-color:#005d51}
+main{display:grid;grid-template-columns:290px minmax(0,1fr);gap:36px}aside{position:sticky;top:16px;height:calc(100vh - 116px);display:flex;flex-direction:column;gap:12px;padding-bottom:10px}
+nav{display:flex;gap:6px;flex-wrap:wrap}#items{overflow:auto;border-top:1px solid #c9d4cb;padding:8px 6px 0 0}
+#items button{display:block;width:100%;border:none;padding:7px 12px;overflow-wrap:anywhere}small{display:block;color:var(--muted);font-size:12px}
+.on small{color:#d9ece9}article{min-width:0}h1{font:600 clamp(25px,3vw,36px)/1.35 Georgia,serif;margin:6px 0 12px}
+#path{font:13px/1.6 monospace;overflow-wrap:anywhere;color:var(--teal)}#tabs{margin:22px 0 12px}#cmd,pre{font:14px/1.75 ui-monospace,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+#cmd{padding:9px 15px;background:#e4ece5;border-left:3px solid #668d7d}pre{padding:18px 23px;margin:0;background:#fffefa;border:1px solid #dae1d8;border-radius:8px}
+#source{white-space:pre;overflow:auto;max-height:70vh}#panel{margin-bottom:24px}#result{text-wrap:wrap}#more{margin:10px 0}
+img{width:min(100%,530px);display:block;background:white;border-radius:8px;margin:16px auto}p{margin:12px 0}#note{font-size:13px;color:var(--muted)}.rows{width:100%;border-collapse:collapse}
+th,td{text-align:right;border-bottom:1px solid #cfdad2;padding:8px 10px;font-variant-numeric:tabular-nums}th:first-child,td:first-child{text-align:left}
+[hidden]{display:none!important}@media(max-width:760px){main{display:block}header{gap:8px;padding-block:15px}header b{font-size:11px}aside{position:static;height:auto;gap:8px}#items{display:flex;max-height:132px}#items button{min-width:155px;width:155px}button{font-size:14px}#source{font-size:12px;padding:12px}strong{font-size:27px}th,td{padding:6px 3px}}
+</style>
+<header><strong>OntoG</strong><b id="title"></b><button id="lang">English</button></header>
+<main><aside><nav id="modes"></nav><input type="search" id="search" aria-label="Search"><small id="count"></small><div id="items"></div></aside>
+<article><div id="path"></div><h1 id="name"></h1><div id="cmd"></div><nav id="tabs"></nav><div id="panel"></div><p id="note"></p></article></main>
+<script>
+const data=/*CATALOG_DATA*/;
+const $=id=>document.getElementById(id),make=(tag,text)=>{const e=document.createElement(tag);e.textContent=text;return e};
+const btn=(label,click,on)=>{const b=make('button',label);b.onclick=click;if(on)b.className='on';return b};
+let cn=true,mode='examples',tab='source',current=data.examples[0];
+const t=(zh,en)=>cn?zh:en;
+const mods=Object.keys(data.modules).map(source=>({source,id:source.split('/').pop()}));
+function choose(e){current=e;tab='source';menu();show();if(innerWidth<761)$('path').scrollIntoView({block:'start'})}
+function menu(){
+ $('title').textContent=t('程序目录 · v0.0.2 研究版','PROGRAMS · v0.0.2 STUDY');
+ $('lang').textContent=t('English','中文');document.documentElement.lang=t('zh-CN','en');
+ $('modes').replaceChildren(...[['examples',t('示例','Examples')],['modules',t('模块','Modules')],['mm','set.mm']].map(([key,title])=>btn(title,()=>{
+   mode=key;$('search').value='';if(key==='mm'){current=data.examples.find(e=>e.id==='m07');tab='perf';menu();show()}else choose(key==='examples'?data.examples[0]:mods[0])
+ },key===mode)));
+ $('search').placeholder=t('搜索名称或路径','Find a name or path');const q=$('search').value.trim().toLowerCase();
+ const rows=(mode==='modules'?mods:data.examples).filter(e=>(mode!=='mm'||/^m0/.test(e.host))&&[e.en,e.zh,e.host,e.id,e.source].join(' ').toLowerCase().includes(q));
+ $('count').textContent=rows.length+t(' 项 · 离线浏览',' items · offline');
+ $('items').replaceChildren(...rows.map(e=>{const b=btn(e.zh?t(e.zh,e.en):e.id,()=>choose(e),current===e);b.append(make('small',e.zh?e.id+'  /  '+e.host:e.source.split('/').slice(-4,-1).join('/')));return b}));
+}
+function show(){
+ const e=current,box=$('panel');box.replaceChildren();$('path').textContent=e.source;
+ $('name').textContent=e.zh?t(e.zh,e.en):e.id;$('cmd').hidden=!e.host;
+ $('cmd').textContent=(e.stdin?'stdin  '+e.stdin+'\n':'')+'python3 -B catalog/og.py run '+e.id;
+ const tabs=[['source',t('源码','Source')]];if(e.host)tabs.push(['output',t('实测输出','Sample')],['record',t('调用记录','Invocation')]);
+ if(e.id==='m07')tabs.push(['perf',t('全库计时','Full benchmark')]);
+ $('tabs').replaceChildren(...tabs.map(([key,title])=>btn(title,()=>{tab=key;show()},key===tab)));
+ $('note').textContent=t('这里展示已运行的结果。复算请在离线包根目录运行 sh verify.sh。模块包含程序、库、对照和测试数据。','Recorded results. Run sh verify.sh in the offline kit to reproduce. Modules include libraries, controls and test data.');
+ if(tab==='perf'){
+  const pairs=data.timings.pairs, wall=r=>(r.wall_ns/1e9).toFixed(3);
+  box.append(make('p',t('48,699 条定理，9,954,986 步。两版共用同一个部署目录。保留策略可复用时，整库耗时中位数由 12.290 秒降至 10.140 秒。','48,699 theorems and 9,954,986 steps. Both builds used the same deployment. Sharing retention decisions reduced median wall time from 12.290 s to 10.140 s.')));
+  const table=make('table','');table.className='rows';
+  const row=(arr,tag)=>{const tr=make('tr','');arr.forEach(n=>tr.append(make(tag,n)));table.append(tr)};
+  row([t('顺序','Order'),'A / s','B / s',t('耗时减少','Saved')],'th');
+  pairs.forEach((p,i)=>row([p.order[0]==='before'?'AB':'BA',wall(p.before),wall(p.after),((1-data.timings.wall_ratios[i])*100).toFixed(1)+'%'],'td'));
+  box.append(table,make('p',t('A 为原验证器，B 复用保留策略。六组交替运行的降幅中位数为 18.46%，峰值内存均约 146 MiB。这里只计完整验算，源码展开和编译另计。','A used the original verifier. B shared retention decisions. Median paired reduction was 18.46%. Both peaked near 146 MiB. Timings exclude expansion and compilation.')));
+  box.append(make('small','research/m07/reports/catalog-pairs.json'));return;
+ }
+ if(tab==='output'){
+   if(e.excerpt)box.append(make('p',t('输出节选','Selected output')));
+   if(e.questions)box.append(make('p',e.questions[cn?0:1]));
+   if(e.svg){const im=make('img','');im.alt=e.en;im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(e.svg);box.append(im)}
+   if(e.output){const r=make('pre',e.output);r.id='result';box.append(r)}return;
+ }
+ let raw=tab==='record'?[e.id,e.source,e.host,e.arguments,e.en,e.zh].join('\n'):data.modules[e.source];
+ const start=raw.length>30000?raw.lastIndexOf('\n',30000):raw.length;
+ const pre=make('pre',raw.slice(0,start));pre.id='source';box.append(pre);
+ if(start<raw.length){const more=btn(t('展开余下源码','Show remaining source'),()=>{pre.textContent=raw;more.remove()});more.id='more';box.append(more)}
+}
+$('search').oninput=menu;$('lang').onclick=()=>{cn=!cn;menu();show()};menu();show();
+</script></html>

@@ -1,0 +1,16 @@
+{name:local}｜{name:source}
+
+next-digit
+digits/next-digit.vocabulary
+
+digit
+digits/digit.vocabulary
+
+digit-to-han
+digits/digit-to-han.vocabulary
+
+han-digit
+digits/han-digit.vocabulary
+
+han-to-digit
+digits/han-to-digit.vocabulary

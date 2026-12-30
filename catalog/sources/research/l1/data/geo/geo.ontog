@@ -1,0 +1,184 @@
+geo-cities.relation {
+    {province:p}｜{city:c}｜{word:cityZh}｜{word:cityEn}
+
+    zhejiang
+    zhejiang-hangzhou
+    杭州
+    Hangzhou
+
+    zhejiang
+    zhejiang-ningbo
+    宁波
+    Ningbo
+
+    zhejiang
+    zhejiang-shaoxing
+    绍兴
+    Shaoxing
+
+    jiangsu
+    jiangsu-nanjing
+    南京
+    Nanjing
+
+    jiangsu
+    jiangsu-suzhou
+    苏州
+    Suzhou
+
+    jiangsu
+    jiangsu-wuxi
+    无锡
+    Wuxi
+
+    anhui
+    anhui-hefei
+    合肥
+    Hefei
+
+    anhui
+    anhui-suzhou
+    宿州
+    Suzhou
+
+    anhui
+    anhui-wuhu
+    芜湖
+    Wuhu
+}
+
+geo-ids.relation {
+    {province:p}
+
+    zhejiang
+
+    jiangsu
+
+    anhui
+}
+
+geo-pairs.relation {
+    {province:p}｜{city:c}
+
+    zhejiang
+    zhejiang-hangzhou
+
+    zhejiang
+    zhejiang-ningbo
+
+    zhejiang
+    zhejiang-shaoxing
+
+    jiangsu
+    jiangsu-nanjing
+
+    jiangsu
+    jiangsu-suzhou
+
+    jiangsu
+    jiangsu-wuxi
+
+    anhui
+    anhui-hefei
+
+    anhui
+    anhui-suzhou
+
+    anhui
+    anhui-wuhu
+}
+
+geo-plan.schemeta {
+    {relation:result}｜{relation:reading}｜{relation:source}｜{template:argument}
+
+    geo-full
+    join
+    geo-provinces
+    geo-cities
+
+    geo-derived
+    project
+    geo-full
+    {province:p}｜{city:c}
+
+    geo-common
+    intersect
+    geo-derived
+    geo-selection
+
+    geo-projected
+    project
+    geo-derived
+    {province:p}
+
+    geo-spellings
+    project
+    geo-full
+    {word:cityEn}
+
+    geo-distinct
+    distinct
+    geo-full
+    {word:cityEn}
+
+    geo-same-name
+    join
+    geo-full
+    geo-suzhou
+
+    geo-homonyms
+    project
+    geo-same-name
+    {province:p}｜{city:c}
+}
+
+geo-provinces.relation {
+    {province:p}｜{word:provinceZh}｜{word:provinceEn}
+
+    zhejiang
+    浙江
+    Zhejiang
+
+    jiangsu
+    江苏
+    Jiangsu
+
+    anhui
+    安徽
+    Anhui
+}
+
+geo-root.relation {
+    {word:template}
+
+    place
+}
+
+geo-selection.relation {
+    {province:p}｜{city:c}
+
+    zhejiang
+    zhejiang-hangzhou
+
+    jiangsu
+    jiangsu-suzhou
+
+    anhui
+    anhui-suzhou
+}
+
+geo-steps.relation {
+    {relation:source}
+
+    geo-root
+
+    geo-ids
+
+    geo-cities
+}
+
+geo-suzhou.relation {
+    {word:cityEn}
+
+    Suzhou
+}

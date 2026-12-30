@@ -1,0 +1,112 @@
+bounds.relation {
+    {integer:lower}｜{integer:upper}｜{integer:n}
+
+    1
+    360
+    360
+}
+
+listed.relation {
+    {integer:d}
+
+    1
+
+    2
+
+    3
+
+    4
+
+    5
+
+    6
+
+    8
+
+    9
+
+    10
+
+    12
+
+    15
+
+    18
+
+    20
+
+    24
+
+    30
+
+    36
+
+    40
+
+    45
+
+    60
+
+    72
+
+    90
+
+    120
+
+    180
+
+    360
+}
+
+number-plan.schemeta {
+    {relation:result}｜{relation:reading}｜{relation:source}｜{template:argument}
+
+    trials
+    range
+    bounds
+    {integer:d}
+
+    factors
+    where
+    trials
+    divides
+
+    divisors
+    project
+    factors
+    {integer:d}
+
+    other-trials
+    range
+    other-bounds
+    {integer:d}
+
+    other-factors
+    where
+    other-trials
+    divides
+
+    other-divisors
+    project
+    other-factors
+    {integer:d}
+
+    common-divisors
+    intersect
+    divisors
+    other-divisors
+}
+
+other-bounds.relation {
+    {integer:lower}｜{integer:upper}｜{integer:n}
+
+    1
+    84
+    84
+}
+
+trial-steps.relation {
+    {relation:source}
+
+    trials
+}

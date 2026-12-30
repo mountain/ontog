@@ -1,0 +1,76 @@
+candidate.relation {
+    {name:label}｜{marker:kind}｜{integer:block}
+}
+
+dependency-edges.relation {
+    {integer:consumer}｜{role:role}｜{name:formal}｜{integer:node}
+}
+
+extent.relation {
+    {integer:block}｜{lifetime:extent}
+}
+
+policy.relation {
+    {marker:kind}｜{lifetime:extent}｜{operation:operation}
+
+    $f
+    block
+    push
+
+    $e
+    block
+    push
+
+    $a
+    database
+    apply
+
+    $p
+    database
+    verify
+}
+
+preceding.relation {
+    {name:label}
+}
+
+proof-nodes.relation {
+    {integer:node}｜{name:theorem}｜{integer:step}｜{name:label}｜{sequence:expression}
+}
+
+reference-log.relation {
+    {name:theorem}｜{integer:use}｜{integer:caller}｜{integer:step}｜{name:label}｜{marker:kind}｜{position:declaration}｜{scope:owner}｜{reading:resolution}
+}
+
+visibility-plan.schemeta {
+    {relation:result}｜{relation:reading}｜{relation:source}｜{template:argument}
+
+    # A proof cannot use itself or a later declaration.
+    prior-source
+    join
+    candidate
+    preceding
+
+    # A marker determines both the extent required and the stack operation.
+    interpretation
+    join
+    prior-source
+    policy
+
+    visible
+    join
+    interpretation
+    extent
+
+    # Retain the declaration behind each successful occurrence.
+    origins
+    join
+    proof-nodes
+    reference-log
+
+    # A consuming step has argument edges and, for a theorem, a proof edge.
+    support
+    join
+    dependency-edges
+    origins
+}

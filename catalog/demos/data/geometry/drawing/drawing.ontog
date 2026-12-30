@@ -1,0 +1,124 @@
+# Drawing operations and the SVG document shared by all four families.
+
+paper.relation {
+    {template:zh}｜{template:svg}
+
+    在画布上绘制{title}。{layers}
+    <svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420" role="img"><title>{title}</title><g stroke-linecap="round" stroke-linejoin="round" fill="none" text-anchor="middle">{layers}</g></svg>
+}
+
+center.predicate {
+    {template:zh}｜{template:operation}
+
+    {v:1} = circumcenter({v:2}, {v:3}, {v:4})
+    {v:1} = circumcenter({v:2}, {v:3}, {v:4})
+
+    作 △{v:2}{v:3}{v:4} 的外心 {v:1}。
+    {v:1} = circumcenter({v:2}, {v:3}, {v:4})
+}
+
+cross.predicate {
+    {template:zh}｜{template:operation}
+
+    {v:1} = upperIntersection({v:2}, {v:3}, {v:4}, {v:5})
+    {v:1} = upperIntersection({v:2}, {v:3}, {v:4}, {v:5})
+
+    两圆分别以 {v:2}、{v:4} 为圆心，依次过 {v:3}、{v:5}，取上方交点 {v:1}。
+    {v:1} = upperIntersection({v:2}, {v:3}, {v:4}, {v:5})
+}
+
+dist.predicate {
+    {template:zh}｜{template:operation}
+
+    dist({v:1}, {v:2}) = {v:3}
+    dist({v:1}, {v:2}) = {v:3}
+
+    {v:1}{v:2} 的长等于 {v:3}。
+    dist({v:1}, {v:2}) = {v:3}
+}
+
+equidistant.predicate {
+    {template:zh}｜{template:operation}
+
+    dist({v:1}, {v:2}) = dist({v:1}, {v:3})
+    dist({v:1}, {v:2}) = dist({v:1}, {v:3})
+
+    {v:1} 到 {v:2} 与 {v:3} 等距。
+    dist({v:1}, {v:2}) = dist({v:1}, {v:3})
+}
+
+fit.predicate {
+    {template:zh}｜{template:operation}
+
+    fit({v:1}, {v:2}, {v:3}, {v:4}, {v:5}, {v:6}, {v:7})
+    fit({v:1}, {v:2}, {v:3}, {v:4}, {v:5}, {v:6}, {v:7})
+
+    以 {v:1}{v:2} 中点为锚点，置于 ({v:5}, {v:6})，将 {v:3}{v:4} 画成 {v:7} 像素长。
+    fit({v:1}, {v:2}, {v:3}, {v:4}, {v:5}, {v:6}, {v:7})
+}
+
+fitbox.predicate {
+    {template:zh}｜{template:operation}
+
+    fitBox({v:1}, {v:2}, {v:3}, {v:4}, {v:5}, {v:6}, {v:7})
+    fitBox({v:1}, {v:2}, {v:3}, {v:4}, {v:5}, {v:6}, {v:7})
+
+    横向居中 {v:1}{v:2}，纵向居中 {v:3}{v:4}，画面中心取 ({v:5}, {v:6})，基线长 {v:7} 像素。
+    fitBox({v:1}, {v:2}, {v:3}, {v:4}, {v:5}, {v:6}, {v:7})
+}
+
+mid.predicate {
+    {template:zh}｜{template:operation}
+
+    {v:1} = mid({v:2}, {v:3})
+    {v:1} = mid({v:2}, {v:3})
+
+    {v:1} 是 {v:2} 与 {v:3} 的中点。
+    The midpoint of {v:2} and {v:3} is {v:1}.
+
+    取 {v:2}{v:3} 的中点 {v:1}。
+    {v:1} = mid({v:2}, {v:3})
+}
+
+move.predicate {
+    {template:zh}｜{template:operation}
+
+    {v:1} = move({v:2}, {v:3}, {v:4})
+    {v:1} = move({v:2}, {v:3}, {v:4})
+
+    从 {v:2} 沿 {v:4}° 方向取长度 {v:3}，得到 {v:1}。
+    {v:1} = move({v:2}, {v:3}, {v:4})
+}
+
+parallel.predicate {
+    {template:zh}｜{template:operation}
+
+    parallel({v:1}, {v:2}, {v:3}, {v:4})
+    parallel({v:1}, {v:2}, {v:3}, {v:4})
+
+    {v:1}{v:2} 与 {v:3}{v:4} 平行。
+    parallel({v:1}, {v:2}, {v:3}, {v:4})
+}
+
+perp.predicate {
+    {template:zh}｜{template:operation}
+
+    perp({v:1}, {v:2}, {v:3})
+    perp({v:1}, {v:2}, {v:3})
+
+    ∠{v:1}{v:2}{v:3} 是直角。
+    Angle {v:1}{v:2}{v:3} is a right angle.
+
+    {v:1}{v:2} 垂直于 {v:2}{v:3}。
+    perp({v:1}, {v:2}, {v:3})
+}
+
+xy.predicate {
+    {template:zh}｜{template:operation}
+
+    {v:1} = ({v:2}, {v:3})
+    {v:1} = ({v:2}, {v:3})
+
+    取点 {v:1}，坐标为 ({v:2}, {v:3})。
+    {v:1} = ({v:2}, {v:3})
+}

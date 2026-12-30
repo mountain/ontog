@@ -1,0 +1,99 @@
+choice.vocabulary {
+    {word:zh}｜{word:en}
+
+    old
+    old
+
+    fresh
+    fresh
+
+    fact
+    fact
+
+    fresh
+    fresh
+}
+
+plans.schemeta {
+    {schemeta:plan}
+
+    validation
+
+    application-plan
+
+    visibility-plan
+}
+
+proof-lines.relation {
+    {name:theorem}｜{name:label}
+
+    lemma
+    old
+
+    test
+    fresh
+
+    test
+    lemma
+}
+
+proposal.vocabulary {
+    {template:zh}｜{template:en}
+
+    {choice:input} lemma
+    {choice:input} lemma
+}
+
+source.relation {
+    {marker:kind}｜{name:label}｜{sequence:body}
+
+    $c
+    -
+    |- T
+
+    $a
+    fact
+    |- T
+
+    ${
+    -
+    -
+
+    $e
+    old
+    |- T
+
+    $p
+    lemma
+    |- T
+
+    $}
+    -
+    -
+
+    ${
+    -
+    -
+
+    $e
+    fresh
+    |- T
+
+    $p
+    test
+    |- T
+
+    $}
+    -
+    -
+}
+
+visibility.schemeta {
+    {relation:statements}｜{relation:proofs}｜{relation:resolve}｜{relation:support}｜{vocabulary:proposal}
+
+    source
+    proof-lines
+    visible
+    support
+    proposal
+}

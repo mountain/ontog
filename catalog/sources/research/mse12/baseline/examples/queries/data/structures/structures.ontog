@@ -1,0 +1,121 @@
+cities-named.collect {
+    {relation:part}
+
+    cities.map
+}
+
+cities.map {
+    {province:province}｜{text:english}｜{text:zh}
+
+    jiangsu
+    Suzhou
+    苏州
+
+    anhui
+    Suzhou
+    宿州
+
+    jiangsu
+    Nanjing
+    南京
+}
+
+city-name.collect {
+    {relation:part}
+
+    cities.map
+}
+
+city.collect {
+    {relation:part}
+
+    cities.map
+}
+
+items.head {
+    {relation:source}｜{template:item}｜{template:result}
+
+    items.list
+    {integer:n}
+    {integer:value}
+}
+
+items.last {
+    {relation:source}｜{template:item}｜{template:result}
+
+    items.list
+    {integer:n}
+    {integer:value}
+}
+
+items.length {
+    {relation:source}｜{template:item}｜{template:result}
+
+    items.list
+    {integer:n}
+    {integer:count}
+}
+
+items.list {
+    {integer:batch}｜{integer:n}
+
+    1
+    12
+
+    1
+    7
+
+    1
+    12
+
+    1
+    9
+}
+
+items.minimum {
+    {relation:source}｜{template:item}｜{template:result}
+
+    items.list
+    {integer:n}
+    {integer:value}
+}
+
+items.null {
+    {relation:source}｜{template:item}｜{template:result}
+
+    items.list
+    {integer:n}
+    {bool:empty}
+}
+
+items.set {
+    {integer:batch}｜{integer:n}
+
+    1
+    12
+
+    1
+    7
+
+    1
+    12
+
+    1
+    9
+}
+
+items.stack {
+    {integer:batch}｜{integer:n}
+
+    1
+    12
+
+    1
+    7
+
+    1
+    12
+
+    1
+    9
+}

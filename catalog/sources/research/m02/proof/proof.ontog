@@ -1,0 +1,164 @@
+empty.stack {
+    {sequence:expression}
+}
+
+input-bad-type.stack {
+    {sequence:expression}
+
+    setvar x
+
+    wff w
+
+    |- u
+
+    |- ( u -> w )
+}
+
+input-dv-constant.stack {
+    {sequence:expression}
+
+    wff T
+
+    wff T
+
+    |- T
+
+    |- ( T -> T )
+}
+
+input-dv-ok.stack {
+    {sequence:expression}
+
+    wff ( u -> v )
+
+    wff w
+
+    |- ( u -> v )
+
+    |- ( ( u -> v ) -> w )
+}
+
+input-dv-overlap.stack {
+    {sequence:expression}
+
+    wff ( u -> v )
+
+    wff v
+
+    |- ( u -> v )
+
+    |- ( ( u -> v ) -> v )
+}
+
+input-empty.stack {
+    {sequence:expression}
+
+    wff
+
+    wff w
+
+    |-
+
+    |- ( -> w )
+}
+
+input-mixed.stack {
+    {sequence:expression}
+
+    wff u
+
+    |- u
+
+    wff w
+
+    |- ( u -> w )
+}
+
+input-mp-first.stack {
+    {sequence:expression}
+
+    wff u
+
+    wff w
+
+    |- v
+
+    |- ( u -> w )
+}
+
+input-mp-swap.stack {
+    {sequence:expression}
+
+    wff u
+
+    wff w
+
+    |- ( u -> w )
+
+    |- u
+}
+
+input-mp-wrong.stack {
+    {sequence:expression}
+
+    wff u
+
+    wff w
+
+    |- u
+
+    |- ( v -> w )
+}
+
+input-mp.stack {
+    {sequence:expression}
+
+    wff u
+
+    wff w
+
+    |- u
+
+    |- ( u -> w )
+}
+
+input-self.stack {
+    {sequence:expression}
+
+    wff ( Q -> P )
+
+    wff R
+
+    |- ( Q -> P )
+
+    |- ( ( Q -> P ) -> R )
+}
+
+input-short.stack {
+    {sequence:expression}
+
+    wff w
+
+    |- u
+
+    |- ( u -> w )
+}
+
+input-wi.stack {
+    {sequence:expression}
+
+    wff u
+
+    wff v
+}
+
+keys.schemeta {
+    {relation:name}｜{role:key}
+
+    substitution.map
+    formal
+}
+
+substitution.map {
+    {variable:formal}｜{sequence:image}
+}

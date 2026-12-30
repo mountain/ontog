@@ -1,0 +1,167 @@
+exercise-c1-goals.stack {
+    {relation:part}
+
+    catalan-trees
+
+    allow-keys
+}
+
+exercise-c1.collect {
+    {relation:steps}
+
+    exercise-c1-goals.stack
+}
+
+exercise-c2-goals.stack {
+    {relation:part}
+
+    catalan-chord
+
+    allow-chord
+}
+
+exercise-c2.collect {
+    {relation:steps}
+
+    exercise-c2-goals.stack
+}
+
+exercise-c3-goals.stack {
+    {relation:part}
+
+    catalan-gcd
+
+    allow-four-digits
+}
+
+exercise-c3.collect {
+    {relation:steps}
+
+    exercise-c3-goals.stack
+}
+
+exercise-d1-goals.stack {
+    {relation:part}
+
+    partition-profile
+
+    allow-partition
+}
+
+exercise-d1.collect {
+    {relation:steps}
+
+    exercise-d1-goals.stack
+}
+
+exercise-d2-goals.stack {
+    {relation:part}
+
+    partition-large
+
+    allow-partition
+}
+
+exercise-d2.collect {
+    {relation:steps}
+
+    exercise-d2-goals.stack
+}
+
+exercise-d3-goals.stack {
+    {relation:part}
+
+    partition-primes
+
+    allow-five-primes
+}
+
+exercise-d3.collect {
+    {relation:steps}
+
+    exercise-d3-goals.stack
+}
+
+exercise-l1-goals.stack {
+    {relation:part}
+
+    lucas-seats
+
+    allow-four-digits
+}
+
+exercise-l1.collect {
+    {relation:steps}
+
+    exercise-l1-goals.stack
+}
+
+exercise-l2-goals.stack {
+    {relation:part}
+
+    lucas-shift
+
+    allow-four-digits
+}
+
+exercise-l2.collect {
+    {relation:steps}
+
+    exercise-l2-goals.stack
+}
+
+exercise-l3-goals.stack {
+    {relation:part}
+
+    lucas-factor
+
+    allow-four-digits
+}
+
+exercise-l3.collect {
+    {relation:steps}
+
+    exercise-l3-goals.stack
+}
+
+exercise-p1-goals.stack {
+    {relation:part}
+
+    prime-digits
+
+    allow-three-digits
+}
+
+exercise-p1.collect {
+    {relation:steps}
+
+    exercise-p1-goals.stack
+}
+
+exercise-p2-goals.stack {
+    {relation:part}
+
+    prime-squares
+
+    allow-small-upper
+}
+
+exercise-p2.collect {
+    {relation:steps}
+
+    exercise-p2-goals.stack
+}
+
+exercise-p3-goals.stack {
+    {relation:part}
+
+    prime-goldbach
+
+    allow-two-digits
+}
+
+exercise-p3.collect {
+    {relation:steps}
+
+    exercise-p3-goals.stack
+}

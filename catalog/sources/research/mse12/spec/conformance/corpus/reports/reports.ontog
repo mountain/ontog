@@ -1,0 +1,48 @@
+double.article {
+    {template:zh}｜{template:en}
+
+    {province:p}与{region:p}
+    {region:p} and {province:p}
+}
+
+hash.relation {
+    {text:s}
+
+    # comment
+    \# Heading
+
+    #1b3548
+
+    /199#
+}
+
+jiangsu-city.vocabulary {
+    {word:zh}｜{word:en}
+
+    错城
+    Wrong
+}
+
+known.relation {
+    {town:c}有天气记录。
+
+    宿州有天气记录。
+}
+
+place.article {
+    {template:zh}｜{template:en}
+
+    {province:p}{{p}-city:c}{{c}-district:d}
+    {{c}-district:d}, {{p}-city:c}, {province:p}
+}
+
+today.article {
+    {template:zh}｜{template:en}
+
+    # The first paragraph refers forward to p.
+    {{p}-city:c}今日天气
+    Today's weather in {{p}-city:c}
+
+    {province:p}省{{p}-city:c}有雨。
+    Rain in {{p}-city:c}, {province:p}.
+}

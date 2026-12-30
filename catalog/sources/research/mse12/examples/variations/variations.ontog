@@ -1,0 +1,29 @@
+running.relation {
+    {state:from}｜{relation:action}｜{state:yes}｜{state:no}
+
+    # Each input publishes its current state. An empty input emits no rows.
+    start
+    read
+    observe
+    done
+
+    observe
+    bound
+    update
+    initialize
+
+    initialize
+    first
+    publish
+    fail
+
+    update
+    later
+    publish
+    publish
+
+    publish
+    emit
+    done
+    done
+}

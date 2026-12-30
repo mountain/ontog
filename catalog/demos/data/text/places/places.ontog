@@ -1,0 +1,60 @@
+# English mentions the city first. Both languages share the selected province.
+
+place.vocabulary {
+    {template:zh}｜{template:en}
+
+    {province:p}{{p}-city:c}
+    {{p}-city:c}, {province:p}
+}
+
+province.vocabulary {
+    {word:zh}｜{word:en}
+
+    浙江
+    Zhejiang
+
+    江苏
+    Jiangsu
+
+    安徽
+    Anhui
+}
+
+anhui-city.vocabulary {
+    {word:zh}｜{word:en}
+
+    合肥
+    Hefei
+
+    宿州
+    Suzhou
+
+    芜湖
+    Wuhu
+}
+
+jiangsu-city.vocabulary {
+    {word:zh}｜{word:en}
+
+    南京
+    Nanjing
+
+    苏州
+    Suzhou
+
+    无锡
+    Wuxi
+}
+
+zhejiang-city.vocabulary {
+    {word:zh}｜{word:en}
+
+    杭州
+    Hangzhou
+
+    宁波
+    Ningbo
+
+    绍兴
+    Shaoxing
+}

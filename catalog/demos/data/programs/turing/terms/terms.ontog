@@ -1,0 +1,27 @@
+# Local vocabulary for the transition templates.
+
+remember.vocabulary {
+    {word:zh}｜{word:en}
+
+    右移前读到
+    右移前读到
+
+    左邻数位为
+    左邻数位为
+}
+
+scan.vocabulary {
+    {word:zh}｜{word:en}
+
+    寻找个位
+    寻找个位
+
+    定位进位处
+    定位进位处
+
+    向高位进一
+    向高位进一
+
+    保留低位
+    保留低位
+}

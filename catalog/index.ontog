@@ -1,0 +1,509 @@
+# One record per example invocation. Source paths are relative to the repository.
+# The host is a local adapter name. The last two fields are display titles.
+examples.relation {
+    {name:id}｜{file:source}｜{name:host}｜{text:arguments}｜{text:en}｜{text:zh}
+
+    resume
+    catalog/demos/data/text/resumes/resumes.ontog
+    text
+    run cv resume 42
+    Full résumé
+    长简历
+
+    resume-short
+    catalog/demos/data/text/resumes/resumes.ontog
+    text
+    run cv resume-short 42
+    Short résumé
+    短简历
+
+    place
+    catalog/demos/data/text/places/places.ontog
+    text
+    run geo/cn place 42
+    Place names and homonyms
+    同名城市
+
+    weather
+    catalog/demos/data/text/weather/weather.ontog
+    text
+    run weather weather 42
+    Weather bulletin
+    天气简报
+
+    weather-short
+    catalog/demos/data/text/weather/weather.ontog
+    text
+    run weather weather-short 42
+    Brief forecast
+    短预报
+
+    weather-national
+    catalog/demos/data/text/national/national.ontog
+    text
+    run outlook weather-national 42
+    National bulletin
+    全国天气简报
+
+    summer-outlook
+    catalog/demos/data/text/national/national.ontog
+    text
+    run outlook summer-outlook 42
+    Summer outlook
+    夏季展望
+
+    winter-outlook
+    catalog/demos/data/text/national/national.ontog
+    text
+    run outlook winter-outlook 42
+    Winter outlook
+    冬季展望
+
+    address
+    catalog/demos/data/examples/address/address.ontog
+    address
+    run address address 42
+    Province, city and district
+    省市区级联
+
+    located
+    catalog/demos/data/examples/address/address.ontog
+    address
+    run address located 42
+    Parent after child
+    先写城市后写省份
+
+    district-only
+    catalog/demos/data/examples/address/address.ontog
+    address
+    run address district-only 42
+    Implicit parents
+    只输出区县
+
+    altitude
+    catalog/demos/data/geometry/problems/altitude/altitude.ontog
+    geometry
+    run geometry/altitude conditions 42 a=4 b=9
+    Altitude to the hypotenuse
+    斜边上的高
+
+    tangent
+    catalog/demos/data/geometry/problems/tangent/tangent.ontog
+    geometry
+    run geometry/tangent conditions 42 a=4 b=9
+    Tangent and secant
+    切割线定理
+
+    chords
+    catalog/demos/data/geometry/problems/chords/chords.ontog
+    geometry
+    run geometry/chords conditions 42 a=4 b=9 c=3
+    Intersecting chords
+    相交弦
+
+    rectangle
+    catalog/demos/data/geometry/problems/rectangle/rectangle.ontog
+    geometry
+    run geometry/rectangle conditions 42 a=4 b=3
+    Rectangle diagonal
+    矩形对角线
+
+    digit
+    catalog/demos/data/examples/next/next.ontog
+    queue
+    run pairs/next 求本位后继 991#
+    Digit successor
+    本位后继
+
+    next
+    catalog/demos/data/programs/arithmetic/transitions/transitions.ontog
+    queue
+    run arithmetic 求后继 -1000#
+    Signed successor
+    有符号后继
+
+    add
+    catalog/demos/data/programs/arithmetic/transitions/transitions.ontog
+    queue
+    run arithmetic 求和 123,456#
+    Addition
+    加法
+
+    subtract
+    catalog/demos/data/programs/arithmetic/transitions/transitions.ontog
+    queue
+    run arithmetic 求差 123,456#
+    Subtraction
+    减法
+
+    multiply
+    catalog/demos/data/programs/arithmetic/transitions/transitions.ontog
+    queue
+    run arithmetic 求积 123,456#
+    Multiplication
+    乘法
+
+    turing
+    catalog/demos/data/programs/turing/transitions/transitions.ontog
+    queue
+    run turing 寻找个位 /999#
+    Tape machine
+    图灵机
+
+    issue
+    catalog/history/schemeta-r3/r3.ontog
+    r3
+    run r3 east 42
+    One edition, ordered paragraphs
+    按版次选取并顺序展开
+
+    worksheet
+    catalog/history/schemeta-r3/r3.ontog
+    r3
+    run r3 practice 42 a=4 b=9 c=3
+    Choose a problem and solve it
+    选取题型后求解
+
+    number-world
+    catalog/history/number-world/examples/questions/data/questions.ontog
+    number
+    ask zh 360的所有约数
+    Three-digit number world
+    三位数世界
+
+    divisors
+    catalog/sources/research/mse12/examples/queries/data/queries.ontog
+    finite
+    ask zh 360的所有约数
+    All divisors of 360
+    360 的全部约数
+
+    greatest
+    catalog/sources/research/mse12/examples/queries/data/queries.ontog
+    finite
+    ask en "Find the largest prime at most 100"
+    Greatest prime up to 100
+    100 以内最大质数
+
+    sample
+    catalog/sources/research/mse12/examples/queries/data/queries.ontog
+    finite
+    sample divisors 42 n=360
+    Sample a divisor
+    随机抽取约数
+
+    compose
+    catalog/sources/research/mse12/examples/queries/data/queries.ontog
+    finite
+    run count-after-maximum limit=100
+    Feed one result into another query
+    最大值接计数
+
+    sixth-prime
+    catalog/sources/research/mse12/examples/queries/data/fibonacci/fibonacci.ontog
+    finite
+    run sixth-prime limit=9999
+    Sixth Fibonacci prime
+    第六个斐波那契素数
+
+    composite-at-prime
+    catalog/sources/research/mse12/examples/queries/data/fibonacci/fibonacci.ontog
+    finite
+    run composite-at-prime limit=9999
+    Composite Fibonacci terms at prime indices
+    素数下标的斐波那契合数
+
+    stack
+    catalog/sources/research/mse12/examples/queries/data/structures/structures.ontog
+    finite
+    run items.stack batch=1
+    Stack order and repeated values
+    栈顺序与重复值
+
+    P1
+    catalog/sources/research/mse12/examples/queries/data/mse-P/primes.ontog
+    mse5
+    generate P1 42
+    Primes · P1
+    素数 · P1
+
+    P2
+    catalog/sources/research/mse12/examples/queries/data/mse-P/primes.ontog
+    mse5
+    generate P2 42
+    Primes · P2
+    素数 · P2
+
+    P3
+    catalog/sources/research/mse12/examples/queries/data/mse-P/primes.ontog
+    mse5
+    generate P3 42
+    Primes · P3
+    素数 · P3
+
+    C1
+    catalog/sources/research/mse12/examples/queries/data/mse-C/catalan.ontog
+    mse5
+    generate C1 42
+    Catalan numbers · C1
+    卡特兰数 · C1
+
+    C2
+    catalog/sources/research/mse12/examples/queries/data/mse-C/catalan.ontog
+    mse5
+    generate C2 42
+    Catalan numbers · C2
+    卡特兰数 · C2
+
+    C3
+    catalog/sources/research/mse12/examples/queries/data/mse-C/catalan.ontog
+    mse5
+    generate C3 42
+    Catalan numbers · C3
+    卡特兰数 · C3
+
+    L1
+    catalog/sources/research/mse12/examples/queries/data/mse-L/lucas.ontog
+    mse5
+    generate L1 42
+    Lucas numbers · L1
+    卢卡斯数 · L1
+
+    L2
+    catalog/sources/research/mse12/examples/queries/data/mse-L/lucas.ontog
+    mse5
+    generate L2 42
+    Lucas numbers · L2
+    卢卡斯数 · L2
+
+    L3
+    catalog/sources/research/mse12/examples/queries/data/mse-L/lucas.ontog
+    mse5
+    generate L3 42
+    Lucas numbers · L3
+    卢卡斯数 · L3
+
+    D1
+    catalog/sources/research/mse12/examples/queries/data/mse-D/partitions.ontog
+    mse5
+    generate D1 42
+    Integer partitions · D1
+    分拆数 · D1
+
+    D2
+    catalog/sources/research/mse12/examples/queries/data/mse-D/partitions.ontog
+    mse5
+    generate D2 42
+    Integer partitions · D2
+    分拆数 · D2
+
+    D3
+    catalog/sources/research/mse12/examples/queries/data/mse-D/partitions.ontog
+    mse5
+    generate D3 42
+    Integer partitions · D3
+    分拆数 · D3
+
+    domain
+    catalog/sources/research/mse12/packages/domains/data/domains.ontog
+    mse5
+    domain C2
+    C2 partial bindings
+    C2 部分绑定
+
+    wino
+    catalog/history/wino/reasons/reasons.ontog
+    wino
+    ask en "Sarah was a much better surgeon than Maria so _ always got the easier cases."
+    The original surgeon sentence
+    外科医生原题
+
+    ward
+    catalog/sources/research/w1/data/w1.ontog
+    ward
+    ward zh "小张是比小李更好的外科医生，所以 _ 总是得到更容易处理的医疗案例。" examples/revisions.relation explain
+    Withdraw and restore a default
+    默认结论撤回与恢复
+
+    shifts
+    catalog/sources/research/w1/examples/examples.ontog
+    shifts
+    zh "小张是比小李更好的外科医生，所以 _ 总是得到更容易处理的医疗案例。" examples/scope-edits.relation day-1 night-1 day-2 night-2 day-3 night-3 other-day
+    Seven scoped scenes
+    七个作用域的局部更新
+
+    common
+    catalog/sources/research/l1/data/number/number.ontog
+    l1
+    members common-divisors
+    Intersection of divisor sets
+    约数集合求交
+
+    suzhou
+    catalog/sources/research/l1/data/geo/geo.ontog
+    l1
+    members geo-homonyms
+    Projection across two provinces
+    苏州与宿州投影
+
+    night
+    catalog/sources/research/l1/data/ward/ward.ontog
+    l1
+    member ward-answers scene night-cover answer "Xiao Zhang"
+    Query a W1 snapshot
+    查询 W1 替班快照
+
+    m01
+    catalog/sources/research/m01/packages/substitution/data/substitution.ontog
+    m01
+    check nested
+    Simultaneous substitution
+    同时代换
+
+    m02
+    catalog/sources/research/m02/packages/assertion/data/assertion.ontog
+    m02
+    check mixed
+    Assertion application
+    断言应用
+
+    m03
+    catalog/sources/research/m03/packages/source/data/source.ontog
+    m03
+    explain test
+    Label scope and origin
+    标签作用域与来源
+
+    m04
+    catalog/sources/research/m04/packages/sharing/data/sharing.ontog
+    m04
+    explain test
+    Compressed proof reuse
+    压缩子证明复用
+
+    m05
+    catalog/sources/research/m05/packages/expression/data/expression.ontog
+    m05
+    graph examples/double.mm again
+    Shared expressions
+    共享表达式
+
+    m06
+    catalog/sources/research/m06/packages/interval/data/interval.ontog
+    m06
+    why examples/regroup.mm tiny 6
+    Interval equality witness
+    区间相等见证
+
+    m07
+    catalog/sources/research/m07/packages/lifecycle/data/lifecycle.ontog
+    m07
+    ../m06/examples/regroup.mm
+    Streaming verification
+    流式验证与证明生命周期
+
+    dv
+    catalog/sources/research/m01/data/m01.ontog
+    m01
+    check dv-missing
+    Missing disjointness
+    缺少相异条件
+
+    premise
+    catalog/sources/research/m02/data/m02.ontog
+    m02
+    verify mp-wrong "|- w"
+    Wrong essential premise
+    错误的必要前提
+
+    scope
+    catalog/sources/research/m03/data/m03.ontog
+    m03
+    script test old lemma
+    Expired hypothesis
+    过期假设
+
+    station
+    research/ontog-kind/examples/station.ontog
+    kind
+    page station.relation headline,zh,en minimum=17 maximum=31
+    Daily temperature range
+    气温日较差
+
+    squared
+    research/ontog-kind/examples/squared.ontog
+    kind
+    page squared.relation question,area leg=5
+    Composition through a port
+    端口连接与面积
+
+    echo
+    research/ontog-kind/examples/echo.ontog
+    kind
+    flow examples echo.ontog
+    Binary echo
+    二进制回显
+
+    relay
+    research/ontog-kind/examples/relay.ontog
+    kind
+    flow examples relay.ontog
+    Two identity calls
+    两次恒等调用
+
+    zero
+    research/ontog-kind/examples/zero.ontog
+    kind
+    flow examples zero.ontog
+    NUL-delimited input
+    零字节分隔
+
+    first
+    research/ontog-kind/examples/first.ontog
+    kind
+    flow examples first.ontog
+    Read just the first line
+    只读第一行
+
+    lines
+    research/ontog-kind/examples/lines.ontog
+    kind
+    flow examples lines.ontog
+    One area per line
+    逐行求面积
+
+    diagram
+    research/ontog-kind/examples/diagram.ontog
+    kind
+    flow examples diagram.ontog
+    SVG output
+    只求 SVG
+
+    broadcast
+    research/ontog-kind/examples/broadcast.ontog
+    kind
+    flow examples broadcast.ontog
+    Two weather outputs
+    双语天气播报
+
+    multimodal
+    research/ontog-kind/examples/multimodal.ontog
+    kind
+    flow examples multimodal.ontog
+    Four texts and one figure
+    四段文字与一张图
+
+    complete
+    research/ontog-kind/examples/complete.ontog
+    kind
+    check examples complete.ontog
+    Require EOF on success
+    要求读完输入
+
+    double
+    research/ontog-kind/examples/double.ontog
+    kind
+    check examples double.ontog
+    Reject output-only cycle
+    拒绝双输出死循环
+}

@@ -1,0 +1,44 @@
+east.issue {
+    {edition:edition}｜{template:zh}｜{template:en}
+
+    morning
+    {city:c}早间天气
+    Morning weather in {city:c}
+
+    # Editions can be interleaved. Each keeps its own paragraph order.
+    evening
+    {city:c}晚间天气
+    Evening weather in {city:c}
+
+    morning
+    {city:c}今天最高气温{high:hi}℃。
+    A high of {high:hi}°C today in {city:c}.
+
+    evening
+    {city:c}今夜最低气温{low:lo}℃。
+    A low of {low:lo}°C tonight in {city:c}.
+
+    morning
+    午后请留意气温变化。
+    Watch for temperature changes this afternoon.
+}
+
+practice.worksheet {
+    {exercise:problem}｜{template:zh}｜{template:math}
+
+    chords
+    {n:a} 与 {n:b} 的积为 {n:m}。
+    {n:a} × {n:b} = {n:m}
+
+    altitude
+    {n:a} 与 {n:b} 的积为 {n:m}。
+    {n:a} × {n:b} = {n:m}
+
+    chords
+    {n:c} 与 {n:x} 的积为 {n:m}。
+    {n:c} × {n:x} = {n:m}
+
+    altitude
+    {n:x} 的平方等于 {n:m}。
+    {n:x}² = {n:m}
+}

@@ -1,0 +1,110 @@
+digit.vocabulary {
+    {word:zh}｜{word:en}
+
+    0
+    0
+
+    1
+    1
+
+    2
+    2
+
+    3
+    3
+
+    4
+    4
+
+    5
+    5
+
+    6
+    6
+
+    7
+    7
+
+    8
+    8
+
+    9
+    9
+}
+
+integer.vocabulary {
+    {template:zh}｜{template:en}
+
+    {zero}
+    {zero}
+
+    {magnitude}
+    {magnitude}
+
+    -{magnitude}
+    -{magnitude}
+}
+
+leading.vocabulary {
+    {word:zh}｜{word:en}
+
+    1
+    1
+
+    2
+    2
+
+    3
+    3
+
+    4
+    4
+
+    5
+    5
+
+    6
+    6
+
+    7
+    7
+
+    8
+    8
+
+    9
+    9
+}
+
+magnitude.vocabulary {
+    {template:zh}｜{template:en}
+
+    {leading}
+    {leading}
+
+    {leading}{digit}
+    {leading}{digit}
+
+    {leading}{digit}{digit}
+    {leading}{digit}{digit}
+}
+
+opposite.vocabulary {
+    {template:zh}｜{template:en}
+
+    {zero}
+    {zero}
+
+    {magnitude}
+    -{magnitude}
+
+    -{magnitude}
+    {magnitude}
+}
+
+zero.vocabulary {
+    {word:zh}｜{word:en}
+
+    0
+    0
+}

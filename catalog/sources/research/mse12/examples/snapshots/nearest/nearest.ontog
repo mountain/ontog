@@ -1,0 +1,288 @@
+bindings.map {
+    {task:id}｜{role:role}｜{value:value}
+
+    0
+    limit
+    100
+
+    1
+    limit
+    100
+
+    2
+    limit
+    100
+
+    3
+    limit
+    100
+
+    3
+    n
+    97
+
+    4
+    n
+    97
+
+    5
+    n
+    97
+
+    6
+    n
+    97
+
+    7
+    n
+    97
+
+    8
+    n
+    97
+
+    9
+    n
+    97
+}
+
+control.relation {
+    {profile:format}｜{relation:root}｜{integer:steps}｜{integer:work}｜{integer:budget}｜{bool:complete}
+
+    wd1-execution-2
+    numbers/nearest-prime.first
+    277
+    281
+    5000000
+    false
+}
+
+counts.relation {
+    {name:counter}｜{relation:query}｜{integer:value}
+
+    visits
+    math/positive/eligible.law
+    4
+
+    visits
+    math/positive/nontrivial.law
+    3
+
+    visits
+    numbers/descending.interval
+    4
+
+    visits
+    numbers/has-factor.exists
+    3
+
+    visits
+    numbers/inner-pairs.collect
+    3
+
+    visits
+    numbers/trials.interval
+    22
+
+    laws
+    logic/finite/backward.law
+    3
+
+    laws
+    math/positive/eligible.law
+    4
+
+    laws
+    math/positive/nontrivial.law
+    22
+
+    laws
+    math/positive/successor.law
+    18
+
+    stops
+    numbers/has-factor.exists
+    3
+}
+
+registers.map {
+    {task:owner}｜{role:role}｜{value:value}
+
+    2
+    last
+    1
+
+    2
+    stride
+    -1
+
+    2
+    current
+    97
+
+    9
+    last
+    97
+
+    9
+    stride
+    1
+
+    9
+    current
+    15
+}
+
+results.list {
+    {integer:n}
+}
+
+returns.map {
+    {task:child}｜{task:reader}｜{state:each}｜{state:end}
+
+    1
+    0
+    observe
+    finish
+
+    2
+    1
+    start
+    done
+
+    4
+    3
+    start
+    done
+
+    5
+    4
+    start
+    done
+
+    7
+    6
+    start
+    done
+
+    8
+    7
+    observe
+    finish
+
+    9
+    8
+    start
+    done
+}
+
+sources.relation {
+    {namespace:space}｜{digest:source}
+
+    domains
+    sha256:7586d5d09ce5cbd06723b5640009f735e5e8eae1104f139320d768708578b9b4
+
+    lesson
+    sha256:d2125fc463da5542af405d47380269e105cfab8b633a9476fb6923edd42e450d
+
+    logic/bool
+    sha256:092beae0690ece4b7146550d0c478da65573ce8de084d8000eba6c918d9e4fb6
+
+    logic/finite
+    sha256:eec8214f77e57faad70e93aa4af5c292e8543b876a2653b480cb8230ea1aa6c8
+
+    math/integer
+    sha256:cfcb7c7384fddbc39f2c427176e0958441d893700c3f21858b734241d6ca3ade
+
+    math/positive
+    sha256:4a4e84b42a07a6f1e28baefbb83f83d79cfa4ec322d3a0d7c0a2bf65a4bc9aee
+
+    mechanism
+    sha256:edc271da383764e350cd4ef956fa89fc853688c2d38e23c24e119edc592ce067
+
+    numbers
+    sha256:fd120d116a04d5525eb45da62f60cb57555c0734752e163dcf79e675f3baa39c
+
+    primitives
+    sha256:4d2d411cec76f46818c3eed04fed0f883478268623f356aa9f37bf8c3c5d9c4c
+
+    propagation
+    sha256:1e2ddc384b7bc00b258a7329a957ee87b821862802b1b0bd83dff41f5face5cb
+
+    structure
+    sha256:e650489a896d781b5848253b8fa8ddda88f5ceee5413b5cbca22bc7e3c3ba8b3
+}
+
+tasks.stack {
+    {task:id}｜{task:owner}｜{relation:query}｜{state:pc}｜{integer:cursor}｜{task:source}
+
+    0
+    0
+    numbers/nearest-prime.first
+    start
+    0
+    call
+
+    1
+    1
+    numbers/primes-down.collect
+    visit
+    0
+    call
+
+    2
+    2
+    numbers/descending.interval
+    boundary
+    0
+    call
+
+    3
+    1
+    numbers/primes-down.collect
+    visit
+    1
+    2
+
+    4
+    4
+    numbers/prime-by-absence.collect
+    visit
+    0
+    call
+
+    5
+    5
+    math/positive/eligible.law
+    done
+    0
+    call
+
+    6
+    4
+    numbers/prime-by-absence.collect
+    visit
+    1
+    5
+
+    7
+    7
+    numbers/has-factor.exists
+    start
+    0
+    call
+
+    8
+    8
+    numbers/inner-pairs.collect
+    visit
+    0
+    call
+
+    9
+    9
+    numbers/trials.interval
+    boundary
+    0
+    call
+}

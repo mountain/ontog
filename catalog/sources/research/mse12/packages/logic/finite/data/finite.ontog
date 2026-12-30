@@ -1,0 +1,307 @@
+absent.relation {
+    {template:next}
+}
+
+backward.law {
+    {template:zh}｜{template:math}
+
+    {n:y} 与 1 的和为 {n:x}。
+    {n:y} + 1 = {n:x}
+}
+
+copy.relation {
+    {template:next}
+
+    {value:item}
+}
+
+folds.schemeta {
+    {kind:kind}｜{relation:empty}｜{relation:first}｜{relation:later}｜{bool:stop}
+
+    # Apply one rule on the first occurrence. A failed guard preserves the state.
+    count
+    zero
+    one
+    increment
+    false
+
+    exists
+    no
+    yes
+    yes
+    true
+
+    maximum
+    absent
+    identity
+    larger
+    false
+
+    first
+    absent
+    copy
+    copy
+    true
+
+    length
+    zero
+    one
+    increment
+    false
+
+    null
+    yes
+    no
+    no
+    true
+
+    head
+    absent
+    copy
+    copy
+    true
+
+    last
+    absent
+    copy
+    copy
+    false
+
+    minimum
+    absent
+    identity
+    smaller
+    false
+}
+
+identity.law {
+    {template:zh}｜{template:math}
+
+    {n:item} 与 1 的积为 {n:next}。
+    {n:item} × 1 = {n:next}
+}
+
+increment.law {
+    {template:zh}｜{template:math}
+
+    {n:state} 与 1 的和为 {n:next}。
+    {n:state} + 1 = {n:next}
+}
+
+larger.law {
+    {template:zh}｜{template:math}
+
+    {n:item} 的取值范围为 {n:state} 至 {n:item}。
+    {n:state} ≤ {n:item} ≤ {n:item}
+
+    {n:item} 与 1 的积为 {n:next}。
+    {n:item} × 1 = {n:next}
+}
+
+no.relation {
+    {template:next}
+
+    false
+}
+
+occurrence.vocabulary {
+    {word:record}
+
+    sample
+}
+
+one.relation {
+    {template:next}
+
+    1
+}
+
+parts.schemeta {
+    {relation:whole}｜{relation:part}
+
+    # Each block is one edge. Parts of the same whole are read in order.
+    vocabulary
+    alternatives
+
+    article
+    sequence
+
+    law
+    conditions
+
+    itinerary
+    by-region
+
+    # Select on the surviving rows. The header can list the columns in any order.
+    by-region
+    by-province
+
+    by-region
+    by-city
+
+    by-region
+    by-district
+
+    # Reuse the above readings as parts of larger ones.
+    issue
+    by-edition
+
+    issue
+    article
+
+    worksheet
+    by-problem
+
+    worksheet
+    law
+
+    # Ordinary relations remain available for lookup, including these declarations.
+    schemeta
+    facts
+
+    relation
+    facts
+
+    city
+    facts
+
+    brief
+    facts
+
+    construction
+    facts
+
+    example
+    facts
+
+    predicate
+    facts
+
+    interval
+    facts
+
+    collect
+    facts
+
+    count
+    facts
+
+    exists
+    facts
+
+    maximum
+    facts
+
+    first
+    facts
+
+    length
+    facts
+
+    null
+    facts
+
+    head
+    facts
+
+    last
+    facts
+
+    minimum
+    facts
+
+    list
+    facts
+
+    stack
+    facts
+
+    set
+    facts
+
+    map
+    facts
+
+    scan
+    facts
+
+    once
+    facts
+}
+
+readings.schemeta {
+    {kind:kind}｜{relation:reading}
+
+    interval
+    walk
+
+    collect
+    compose
+
+    count
+    fold
+
+    exists
+    fold
+
+    maximum
+    fold
+
+    first
+    fold
+
+    length
+    fold
+
+    null
+    fold
+
+    head
+    fold
+
+    last
+    fold
+
+    minimum
+    fold
+
+    list
+    in-order
+
+    stack
+    from-top
+
+    set
+    distinct
+
+    map
+    by-key
+
+    scan
+    accumulate
+
+    once
+    take-one
+}
+
+smaller.law {
+    {template:zh}｜{template:math}
+
+    {n:item} 的取值范围为 {n:item} 至 {n:state}。
+    {n:item} ≤ {n:item} ≤ {n:state}
+
+    {n:item} 与 1 的积为 {n:next}。
+    {n:item} × 1 = {n:next}
+}
+
+yes.relation {
+    {template:next}
+
+    true
+}
+
+zero.relation {
+    {template:next}
+
+    0
+}

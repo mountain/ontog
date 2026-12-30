@@ -1,0 +1,517 @@
+checks.collect {
+    {relation:part}
+
+    numbers
+
+    trials
+
+    is-divisor
+}
+
+composite.collect {
+    {relation:part}
+
+    has-factor
+
+    positive
+}
+
+composites-down.collect {
+    {relation:part}
+
+    descending
+
+    composite
+}
+
+count-after-maximum.collect {
+    {relation:part}
+
+    largest-prime
+
+    divisor-count
+}
+
+descending.interval {
+    {template:first}｜{template:last}｜{relation:step}｜{template:member}｜{integer:stride}
+
+    {integer:limit}
+    1
+    backward
+    {integer:n}
+    -1
+}
+
+divisor-count.count {
+    {relation:source}｜{template:item}｜{template:result}
+
+    divisors
+    {integer:d}
+    {integer:total}
+}
+
+divisors-of-largest.collect {
+    {relation:part}
+
+    largest-prime
+
+    divisors
+}
+
+divisors.collect {
+    {relation:part}
+
+    trials
+
+    divides
+}
+
+exactly-three.relation {
+    {integer:total}
+
+    3
+}
+
+exactly-two.relation {
+    {integer:total}
+
+    2
+}
+
+flags.collect {
+    {relation:part}
+
+    numbers
+
+    is-prime
+}
+
+has-divisor.exists {
+    {relation:source}｜{template:item}｜{template:result}
+
+    divisors
+    {integer:d}
+    {bool:found}
+}
+
+has-factor.exists {
+    {relation:source}｜{template:item}｜{template:result}
+
+    inner-pairs
+    {integer:d}
+    {bool:found}
+}
+
+has-prime.exists {
+    {relation:source}｜{template:item}｜{template:result}
+
+    primes
+    {integer:n}
+    {bool:present}
+}
+
+has-statement.exists {
+    {relation:source}｜{template:item}｜{template:result}
+
+    flags
+    {bool:prime}
+    {bool:present}
+}
+
+inner-pairs.collect {
+    {relation:part}
+
+    trials
+
+    nontrivial
+}
+
+is-divisor.exists {
+    {relation:source}｜{template:item}｜{template:result}
+
+    divides
+    {integer:q}
+    {bool:divides}
+}
+
+is-prime.exists {
+    {relation:source}｜{template:item}｜{template:result}
+
+    prime
+    {integer:n}
+    {bool:prime}
+}
+
+keys.schemeta {
+    {relation:name}｜{role:key}
+
+    cities.map
+    province
+
+    cities.map
+    english
+}
+
+largest-by-absence.maximum {
+    {relation:source}｜{template:item}｜{template:result}
+
+    primes-by-absence
+    {integer:n}
+    {integer:n}
+}
+
+largest-divisor.maximum {
+    {relation:source}｜{template:item}｜{template:result}
+
+    divisors
+    {integer:d}
+    {integer:value}
+}
+
+largest-of-three.maximum {
+    {relation:source}｜{template:item}｜{template:result}
+
+    with-three-divisors
+    {integer:n}
+    {integer:n}
+}
+
+largest-prime.maximum {
+    {relation:source}｜{template:item}｜{template:result}
+
+    primes
+    {integer:n}
+    {integer:n}
+}
+
+nearest-by-count.first {
+    {relation:source}｜{template:item}｜{template:result}
+
+    primes-down-by-count
+    {integer:n}
+    {integer:n}
+}
+
+nearest-composite.first {
+    {relation:source}｜{template:item}｜{template:result}
+
+    composites-down
+    {integer:n}
+    {integer:n}
+}
+
+nearest-prime.first {
+    {relation:source}｜{template:item}｜{template:result}
+
+    primes-down
+    {integer:n}
+    {integer:n}
+}
+
+negative.relation {
+    {bool:found}
+
+    false
+}
+
+numbers.interval {
+    {template:first}｜{template:last}｜{relation:step}｜{template:member}｜{integer:stride}
+
+    1
+    {integer:limit}
+    successor
+    {integer:n}
+    1
+}
+
+outputs.schemeta {
+    {relation:name}｜{template:inputs}｜{template:columns}
+
+    trials
+    {positive:n}
+    {integer:d}
+
+    numbers
+    {integer:limit}
+    {integer:n}
+
+    descending
+    {integer:limit}
+    {integer:n}
+
+    divisors
+    {positive:n}
+    {integer:d}
+
+    pairs
+    {positive:n}
+    {integer:n}｜{integer:d}｜{integer:q}
+
+    divisor-count
+    {positive:n}
+    {integer:total}
+
+    has-divisor
+    {positive:n}
+    {bool:found}
+
+    largest-divisor
+    {positive:n}
+    {integer:value}
+
+    prime
+    {positive:n}
+    {integer:n}
+
+    primes
+    {integer:limit}
+    {integer:n}
+
+    largest-prime
+    {integer:limit}
+    {integer:n}
+
+    prime-count
+    {integer:limit}
+    {integer:amount}
+
+    inner-pairs
+    {positive:n}
+    {integer:d}｜{integer:q}
+
+    has-factor
+    {positive:n}
+    {bool:found}
+
+    prime-by-absence
+    {positive:n}
+    {integer:n}
+
+    composite
+    {positive:n}
+    {integer:n}
+
+    primes-down
+    {integer:limit}
+    {integer:n}
+
+    composites-down
+    {integer:limit}
+    {integer:n}
+
+    nearest-prime
+    {integer:limit}
+    {integer:n}
+
+    nearest-composite
+    {integer:limit}
+    {integer:n}
+
+    has-prime
+    {integer:limit}
+    {bool:present}
+
+    divisors-of-largest
+    {integer:limit}
+    {integer:d}
+
+    count-after-maximum
+    {integer:limit}
+    {integer:total}
+
+    witnesses
+    {integer:limit}
+    {integer:n}｜{integer:d}｜{integer:q}
+
+    is-divisor
+    {positive:n}｜{positive:d}
+    {bool:divides}
+
+    is-prime
+    {positive:n}
+    {bool:prime}
+
+    flags
+    {integer:limit}
+    {integer:n}｜{bool:prime}
+
+    checks
+    {integer:limit}
+    {integer:n}｜{integer:d}｜{bool:divides}
+
+    with-three-divisors
+    {integer:limit}
+    {integer:n}
+
+    largest-of-three
+    {integer:limit}
+    {integer:n}
+
+    has-statement
+    {integer:limit}
+    {bool:present}
+
+    primes-by-absence
+    {integer:limit}
+    {integer:n}
+
+    largest-by-absence
+    {integer:limit}
+    {integer:n}
+
+    primes-down-by-count
+    {integer:limit}
+    {integer:n}
+
+    nearest-by-count
+    {integer:limit}
+    {integer:n}
+
+    items.list
+    {integer:batch}
+    {integer:n}
+
+    items.set
+    {integer:batch}
+    {integer:n}
+
+    items.stack
+    {integer:batch}
+    {integer:n}
+
+    city
+    {province:province}｜{text:english}
+    {text:zh}
+
+    cities-named
+    {text:english}
+    {province:province}｜{text:zh}
+
+    city-name
+    {text:zh}
+    {province:province}｜{text:english}
+
+    items.length
+    {integer:batch}
+    {integer:count}
+
+    items.null
+    {integer:batch}
+    {bool:empty}
+
+    items.head
+    {integer:batch}
+    {integer:value}
+
+    items.last
+    {integer:batch}
+    {integer:value}
+
+    items.minimum
+    {integer:batch}
+    {integer:value}
+
+    operation
+    {operation:name}
+    {selector:select}｜{effect:hit}｜{effect:miss}
+}
+
+pairs.collect {
+    {relation:part}
+
+    trials
+
+    divides
+}
+
+positive.relation {
+    {bool:found}
+
+    true
+}
+
+prime-by-absence.collect {
+    {relation:part}
+
+    eligible
+
+    has-factor
+
+    negative
+}
+
+prime-count.count {
+    {relation:source}｜{template:item}｜{template:result}
+
+    primes
+    {integer:n}
+    {integer:amount}
+}
+
+prime.collect {
+    {relation:part}
+
+    divisor-count
+
+    exactly-two
+}
+
+primes-by-absence.collect {
+    {relation:part}
+
+    numbers
+
+    prime-by-absence
+}
+
+primes-down-by-count.collect {
+    {relation:part}
+
+    descending
+
+    prime
+}
+
+primes-down.collect {
+    {relation:part}
+
+    descending
+
+    prime-by-absence
+}
+
+primes.collect {
+    {relation:part}
+
+    numbers
+
+    prime
+}
+
+trials.interval {
+    {template:first}｜{template:last}｜{relation:step}｜{template:member}｜{integer:stride}
+
+    1
+    {integer:n}
+    successor
+    {integer:d}
+    1
+}
+
+with-three-divisors.collect {
+    {relation:part}
+
+    numbers
+
+    divisor-count
+
+    exactly-three
+}
+
+witnesses.collect {
+    {relation:part}
+
+    numbers
+
+    pairs
+}

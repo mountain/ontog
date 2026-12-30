@@ -1,0 +1,246 @@
+# Altitude to the hypotenuse.
+
+title.relation {
+    {template:zh}｜{template:en}
+
+    斜边上的高
+    Altitude
+}
+
+question.article {
+    {template:zh}｜{template:en}
+
+    在直角三角形 ABC 中，∠ACB = 90°。从 C 向斜边 AB 作高 CD，垂足为 D。已知 AD = {n:a} cm，DB = {n:b} cm。求 CD 的长。
+    In right triangle ABC, ∠ACB = 90°. The altitude from C meets the hypotenuse AB at D. Given AD = {n:a} cm and DB = {n:b} cm, find CD.
+}
+
+diagram-question.relation {
+    {template:zh}｜{template:en}
+
+    如图，CD 是直角三角形 ABC 斜边上的高。根据图中标注的长度（单位为 cm），求 CD 的长。
+    CD is the altitude to the hypotenuse of right triangle ABC. Use the lengths marked in the diagram, in cm, to find CD.
+}
+
+samples.example {
+    {number:a}｜{number:b}
+
+    4
+    9
+
+    9
+    16
+
+    9
+    25
+
+    16
+    25
+
+    16
+    36
+
+    25
+    36
+
+    25
+    49
+
+    36
+    49
+}
+
+target.relation {
+    {template:math}
+
+    CD = {n:x}
+}
+
+conditions.law {
+    {template:zh}｜{template:math}
+
+    {n:a} 的取值范围为 4 至 99。
+    4 ≤ {n:a} ≤ 99
+
+    {n:b} 的取值范围为 4 至 99。
+    4 ≤ {n:b} ≤ 99
+
+    {n:b} 是 {n:a} 的 136% 至 278%。
+    136 ≤ 100 × {n:b} / {n:a} ≤ 278
+
+    {n:a} 与 {n:b} 的积为 {n:m}。
+    {n:a} × {n:b} = {n:m}
+
+    {n:x} 的平方等于 {n:m}。
+    {n:x}² = {n:m}
+}
+
+points.construction {
+    {template:zh}｜{template:operation}
+
+    取点 {p:A}，坐标为 (0, 0)。
+    {p:A} = (0, 0)
+
+    从 {p:A} 沿 0° 方向取长度 {n:a}，得到 {p:D}。
+    {p:D} = move({p:A}, {n:a}, 0)
+
+    从 {p:D} 沿 0° 方向取长度 {n:b}，得到 {p:B}。
+    {p:B} = move({p:D}, {n:b}, 0)
+
+    从 {p:D} 沿 270° 方向取长度 {n:x}，得到 {p:C}。
+    {p:C} = move({p:D}, {n:x}, 270)
+
+    ∠{p:A}{p:C}{p:B} 是直角。
+    Angle {p:A}{p:C}{p:B} is a right angle.
+
+    {p:C}{p:D} 垂直于 {p:D}{p:B}。
+    perp({p:C}, {p:D}, {p:B})
+
+    {p:C}{p:D} 的长等于 {n:x}。
+    dist({p:C}, {p:D}) = {n:x}
+
+    横向居中 {p:A}{p:B}，纵向居中 {p:C}{p:D}，画面中心取 (300, 186)，基线长 492 像素。
+    fitBox({p:A}, {p:B}, {p:C}, {p:D}, 300, 186, 492)
+}
+
+solution.relation {
+    {template:zh}｜{template:en}
+
+    ∠ADC 和 ∠CDB 都是直角。∠ACD 和 ∠CBD 都与 ∠CAD 互余，所以 ∠ACD = ∠CBD。
+    Angles ADC and CDB are right angles. Both ∠ACD and ∠CBD are complementary to ∠CAD, so ∠ACD = ∠CBD.
+
+    由两角分别相等，得 △ADC ∼ △CDB。对应边成比例，AD / CD = CD / DB，因此 CD² = AD × DB。
+    By AA similarity, △ADC ∼ △CDB. Corresponding sides give AD / CD = CD / DB, so CD² = AD × DB.
+
+    长度以厘米计，CD² = {n:a} × {n:b} = {n:m}。线段长度为正，取正平方根，得 CD = {n:x} cm。
+    Using lengths in centimetres, CD² = {n:a} × {n:b} = {n:m}. Take the positive square root to obtain CD = {n:x} cm.
+}
+
+layers.relation {
+    {number:order}｜{number:stage}｜{template:zh}｜{template:svg}
+
+    10
+    2
+    为 {p:A}、{p:D}、{p:C} 围成的三角形着色。
+    <path d="M{p:A} L{p:D} {p:C} Z" fill="#00786c" fill-opacity="0.105"/>
+
+    10
+    2
+    为 {p:C}、{p:D}、{p:B} 围成的三角形着色。
+    <path d="M{p:C} L{p:D} {p:B} Z" fill="#466ea2" fill-opacity="0.105"/>
+
+    20
+    0
+    连接 {p:A} 与 {p:B}。
+    <path d="M{p:A} L{p:B}" stroke="#1b3548" stroke-width="2.7"/>
+
+    20
+    0
+    连接 {p:A} 与 {p:C}。
+    <path d="M{p:A} L{p:C}" stroke="#1b3548" stroke-width="2.7"/>
+
+    20
+    0
+    连接 {p:B} 与 {p:C}。
+    <path d="M{p:B} L{p:C}" stroke="#1b3548" stroke-width="2.7"/>
+
+    20
+    0
+    连接 {p:C} 与 {p:D}，标出所求线段。
+    <path d="M{p:C} L{p:D}" stroke="#c24e26" stroke-width="3.2"/>
+
+    20
+    0
+    在 ∠CDB 处标出直角 {right:CDB_15}。
+    <path d="{right:CDB_15}" stroke="#1b3548" stroke-width="1.8"/>
+
+    20
+    0
+    在 ∠ACB 处标出直角 {right:ACB_14}。
+    <path d="{right:ACB_14}" stroke="#1b3548" stroke-width="1.8"/>
+
+    30
+    1
+    在 ∠CAD 上画单弧 {arc:CAD_34}。
+    <path d="{arc:CAD_34}" stroke="#00786c" stroke-width="1.9"/>
+
+    30
+    1
+    在 ∠BCD 上画单弧 {arc:BCD_37}。
+    <path d="{arc:BCD_37}" stroke="#00786c" stroke-width="1.9"/>
+
+    30
+    1
+    在 ∠ACD 上画双弧 {arc:ACD_37} {arc:ACD_32}。
+    <path d="{arc:ACD_37} {arc:ACD_32}" stroke="#466ea2" stroke-width="1.9"/>
+
+    30
+    1
+    在 ∠CBD 上画双弧 {arc:CBD_40} {arc:CBD_35}。
+    <path d="{arc:CBD_40} {arc:CBD_35}" stroke="#466ea2" stroke-width="1.9"/>
+
+    35
+    0
+    从点 A（{cx:A}，{cy:A}）向下引尺寸界线。
+    <path d="M{cx:A} {cy:A} m0 11 V374" stroke="#00786c" stroke-width="1" opacity="0.55"/>
+
+    35
+    0
+    从点 B（{cx:B}，{cy:B}）向下引尺寸界线。
+    <path d="M{cx:B} {cy:B} m0 11 V374" stroke="#00786c" stroke-width="1" opacity="0.55"/>
+
+    35
+    0
+    从点 D（{cx:D}，{cy:D}）向下引尺寸界线。
+    <path d="M{cx:D} {cy:D} m0 38 V374" stroke="#00786c" stroke-width="1" opacity="0.55"/>
+
+    35
+    0
+    在 {cx:A} 和 {cx:D} 之间画水平尺寸线，标记两端。
+    <path d="M{cx:A} 366 H{cx:D} m4 -6 l-8 12 M{cx:A} 366 m4 -6 l-8 12" stroke="#00786c" stroke-width="1.45"/>
+
+    35
+    0
+    在 {cx:D} 和 {cx:B} 之间画水平尺寸线，标记两端。
+    <path d="M{cx:D} 366 H{cx:B} m4 -6 l-8 12 M{cx:D} 366 m4 -6 l-8 12" stroke="#00786c" stroke-width="1.45"/>
+
+    40
+    0
+    在 {mx:AD} 处标注 AD 的已知值 {n:a}。
+    <text data-segment="AD" x="{mx:AD}" y="366" dx="0" dy="7.35" font-family="Arial, sans-serif" font-size="21" font-weight="600" fill="#00786c" stroke="#fffefa" stroke-width="9" stroke-linejoin="round" paint-order="stroke">{n:a}</text>
+
+    40
+    0
+    在 {mx:DB} 处标注 DB 的已知值 {n:b}。
+    <text data-segment="DB" x="{mx:DB}" y="366" dx="0" dy="7.35" font-family="Arial, sans-serif" font-size="21" font-weight="600" fill="#00786c" stroke="#fffefa" stroke-width="9" stroke-linejoin="round" paint-order="stroke">{n:b}</text>
+
+    40
+    0
+    在 {mx:CD}、{my:CD} 处标注 CD 的所求值 {answer:x}。
+    <text data-segment="CD" x="{mx:CD}" y="{my:CD}" dx="23" dy="8.2" font-family="Arial, sans-serif" font-size="23" font-weight="600" fill="#c24e26">{answer:x}</text>
+
+    50
+    0
+    画点 A（{cx:A}，{cy:A}）。
+    <circle data-point="A" cx="{cx:A}" cy="{cy:A}" r="4.3" fill="#1b3548"/><text x="{cx:A}" y="{cy:A}" dx="-20" dy="11.3" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">A</text>
+
+    50
+    0
+    画点 B（{cx:B}，{cy:B}）。
+    <circle data-point="B" cx="{cx:B}" cy="{cy:B}" r="4.3" fill="#1b3548"/><text x="{cx:B}" y="{cy:B}" dx="20" dy="11.3" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">B</text>
+
+    50
+    0
+    画点 C（{cx:C}，{cy:C}）。
+    <circle data-point="C" cx="{cx:C}" cy="{cy:C}" r="4.3" fill="#1b3548"/><text x="{cx:C}" y="{cy:C}" dx="0" dy="-15.7" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">C</text>
+
+    50
+    0
+    画点 D（{cx:D}，{cy:D}）。
+    <circle data-point="D" cx="{cx:D}" cy="{cy:D}" r="4.3" fill="#1b3548"/><text x="{cx:D}" y="{cy:D}" dx="0" dy="30.3" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">D</text>
+}
+
+order.relation {
+    {number:rank}
+
+    1
+}

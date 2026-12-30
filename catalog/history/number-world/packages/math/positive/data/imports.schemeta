@@ -1,0 +1,13 @@
+{name:local}｜{name:source}
+
+bool
+logic/bool/bool.relation
+
+not
+logic/bool/not.relation
+
+and
+logic/bool/and.relation
+
+or
+logic/bool/or.relation

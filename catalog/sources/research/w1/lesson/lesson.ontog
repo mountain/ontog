@@ -1,0 +1,58 @@
+difficulty.vocabulary {
+    {template:zh}｜{template:en}
+
+    更容易
+    easier
+
+    更困难
+    harder
+}
+
+job.vocabulary {
+    {template:zh}｜{template:en}
+
+    外科医生
+    surgeon
+}
+
+person.vocabulary {
+    {template:zh}｜{template:en}
+
+    小张
+    Xiao Zhang
+
+    小李
+    Xiao Li
+
+    莎拉
+    Sarah
+
+    玛丽亚
+    Maria
+
+    小陈
+    Xiao Chen
+}
+
+prompt.vocabulary {
+    {template:zh}｜{template:en}
+
+    {person:a}是比{person:b}{rating:comparison}的{job:profession}，所以 _ 总是得到{difficulty:clue}处理的医疗案例。
+    {person:a} is a much {rating:comparison} {job:profession} than {person:b}, so _ always gets the {difficulty:clue} cases.
+
+    {person:a}曾是比{person:b}{rating:comparison}的{job:profession}，所以 _ 总是分到{difficulty:clue}处理的病例。
+    {person:a} was a much {rating:comparison} {job:profession} than {person:b} so _ always got the {difficulty:clue} cases.
+}
+
+rating.vocabulary {
+    {template:zh}｜{template:en}
+
+    更好
+    better
+
+    更差
+    worse
+
+    更有名
+    more famous
+}

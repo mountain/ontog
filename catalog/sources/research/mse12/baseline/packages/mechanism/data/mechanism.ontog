@@ -1,0 +1,86 @@
+compose.relation {
+    {state:from}｜{relation:action}｜{state:yes}｜{state:no}
+
+    start
+    remaining
+    visit
+    publish
+
+    visit
+    read
+    start
+    done
+
+    publish
+    emit
+    done
+    done
+}
+
+fold.relation {
+    {state:from}｜{relation:action}｜{state:yes}｜{state:no}
+
+    start
+    read
+    observe
+    finish
+
+    observe
+    bound
+    update
+    initialize
+
+    initialize
+    first
+    enough
+    fail
+
+    update
+    later
+    enough
+    enough
+
+    enough
+    stop
+    cut
+    done
+
+    finish
+    bound
+    publish
+    vacant
+
+    vacant
+    empty
+    publish
+    done
+
+    publish
+    emit
+    done
+    done
+}
+
+walk.relation {
+    {state:from}｜{relation:action}｜{state:yes}｜{state:no}
+
+    start
+    bounds
+    publish
+    done
+
+    publish
+    emit
+    boundary
+    done
+
+    boundary
+    last
+    done
+    advance
+
+    advance
+    step
+    publish
+    fail
+}

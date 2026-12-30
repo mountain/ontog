@@ -1,0 +1,108 @@
+[
+  {
+    "query": [
+      "east.issue",
+      "42"
+    ],
+    "choice": [
+      2,
+      0
+    ],
+    "output": [
+      "edition = morning｜morning｜morning",
+      "zh = {city:c}早间天气｜{city:c}今天最高气温{high:hi}℃。｜午后请留意气温变化。",
+      "en = Morning weather in {city:c}｜A high of {high:hi}°C today in {city:c}.｜Watch for temperature changes this afternoon."
+    ]
+  },
+  {
+    "query": [
+      "east.issue",
+      "0"
+    ],
+    "choice": [
+      2,
+      1
+    ],
+    "output": [
+      "edition = evening｜evening",
+      "zh = {city:c}晚间天气｜{city:c}今夜最低气温{low:lo}℃。",
+      "en = Evening weather in {city:c}｜A low of {low:lo}°C tonight in {city:c}."
+    ]
+  },
+  {
+    "query": [
+      "practice.worksheet",
+      "42",
+      "a=4",
+      "b=9",
+      "c=3"
+    ],
+    "choice": [
+      2,
+      0
+    ],
+    "output": [
+      "a = 4",
+      "b = 9",
+      "c = 3",
+      "m = 36",
+      "x = 12"
+    ]
+  },
+  {
+    "query": [
+      "practice.worksheet",
+      "0",
+      "a=4",
+      "b=9",
+      "c=3"
+    ],
+    "choice": [
+      2,
+      1
+    ],
+    "output": [
+      "a = 4",
+      "b = 9",
+      "c = 3",
+      "m = 36",
+      "x = 6"
+    ]
+  },
+  {
+    "query": [
+      "practice.worksheet",
+      "42",
+      "a=4",
+      "b=9",
+      "c=5"
+    ],
+    "choice": [
+      2,
+      0
+    ],
+    "output": [
+      "Conflict"
+    ]
+  },
+  {
+    "query": [
+      "practice.worksheet",
+      "0",
+      "a=4",
+      "b=9",
+      "c=5"
+    ],
+    "choice": [
+      2,
+      1
+    ],
+    "output": [
+      "a = 4",
+      "b = 9",
+      "c = 5",
+      "m = 36",
+      "x = 6"
+    ]
+  }
+]

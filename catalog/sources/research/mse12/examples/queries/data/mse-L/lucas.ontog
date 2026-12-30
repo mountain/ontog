@@ -1,0 +1,207 @@
+lucas-candidate-as-number.law {
+    {template:zh}｜{template:math}
+
+    {n:p} × 1 = {n:n}
+    {n:p} × 1 = {n:n}
+}
+
+lucas-candidates.interval {
+    {template:first}｜{template:last}｜{relation:step}｜{template:member}｜{integer:stride}
+
+    1
+    {integer:n}
+    successor
+    {integer:p}
+    1
+}
+
+lucas-eligible-index.collect {
+    {relation:part}
+
+    lucas-even-index
+
+    lucas-multiple-of-three
+
+    negative
+}
+
+lucas-even-index.law {
+    {template:zh}｜{template:math}
+
+    2 × {n:half} = {n:i}
+    2 × {n:half} = {n:i}
+}
+
+lucas-factor-goals.stack {
+    {relation:part}
+
+    lucas-witness
+
+    lucas-eligible-index
+
+    lucas-numbers
+}
+
+lucas-factor-test.law {
+    {template:zh}｜{template:math}
+
+    {n:p} × {n:quotient} = {n:n}
+    {n:p} × {n:quotient} = {n:n}
+
+    {n:p} + 1 = {n:succ}
+    {n:p} + 1 = {n:succ}
+
+    4 × {n:k} = {n:succ}
+    4 × {n:k} = {n:succ}
+}
+
+lucas-factor.collect {
+    {relation:steps}
+
+    lucas-factor-goals.stack
+}
+
+lucas-fib-pairs.scan {
+    {relation:source}｜{relation:seed}｜{relation:step}｜{template:next}
+
+    positions
+    lucas-fib-seed
+    lucas-fib-step
+    {integer:right}｜{integer:next}
+}
+
+lucas-fib-seed.relation {
+    {integer:f}｜{integer:right}
+
+    1
+    1
+}
+
+lucas-fib-step.law {
+    {template:zh}｜{template:math}
+
+    1 ≤ {n:right} ≤ {n:limit}
+    1 ≤ {n:right} ≤ {n:limit}
+
+    {n:f} + {n:right} = {n:next}
+    {n:f} + {n:right} = {n:next}
+}
+
+lucas-multiple-of-three.exists {
+    {relation:source}｜{template:item}｜{template:result}
+
+    lucas-third
+    {integer:third}
+    {bool:found}
+}
+
+lucas-neighbors.once {
+    {relation:source}
+
+    lucas-fib-pairs
+}
+
+lucas-numbers.scan {
+    {relation:source}｜{relation:seed}｜{relation:step}｜{template:next}
+
+    positions
+    lucas-seed
+    advance-pair
+    {integer:following}｜{integer:sum}
+}
+
+lucas-predecessor.law {
+    {template:zh}｜{template:math}
+
+    {n:p} + 1 = {n:n}
+    {n:p} + 1 = {n:n}
+}
+
+lucas-prime.collect {
+    {relation:part}
+
+    lucas-candidate-as-number
+
+    prime-value
+}
+
+lucas-seating-split.law {
+    {template:zh}｜{template:math}
+
+    3 ≤ {n:i} ≤ {n:i}
+    3 ≤ {n:i} ≤ {n:i}
+
+    {n:left} + {n:f} = {n:right}
+    {n:left} + {n:f} = {n:right}
+
+    {n:left} + {n:right} = {n:n}
+    {n:left} + {n:right} = {n:n}
+}
+
+lucas-seats-goals.stack {
+    {relation:part}
+
+    lucas-seating-split
+
+    lucas-neighbors
+
+    lucas-numbers
+}
+
+lucas-seats.collect {
+    {relation:steps}
+
+    lucas-seats-goals.stack
+}
+
+lucas-seed.relation {
+    {integer:n}｜{integer:following}
+
+    1
+    3
+}
+
+lucas-shift-goals.stack {
+    {relation:part}
+
+    lucas-prime
+
+    lucas-predecessor
+
+    lucas-numbers
+}
+
+lucas-shift.collect {
+    {relation:steps}
+
+    lucas-shift-goals.stack
+}
+
+lucas-third.law {
+    {template:zh}｜{template:math}
+
+    3 × {n:third} = {n:i}
+    3 × {n:third} = {n:i}
+}
+
+lucas-witness.once {
+    {relation:source}
+
+    lucas-witnesses
+}
+
+lucas-witnesses-goals.stack {
+    {relation:part}
+
+    lucas-prime
+
+    lucas-factor-test
+
+    lucas-candidates
+}
+
+lucas-witnesses.collect {
+    {relation:steps}
+
+    lucas-witnesses-goals.stack
+}

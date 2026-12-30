@@ -1,0 +1,454 @@
+bindings.map {
+    {task:id}｜{role:role}｜{value:value}
+
+    0
+    limit
+    9999
+
+    1
+    limit
+    9999
+
+    2
+    limit
+    9999
+
+    2
+    rank
+    6
+
+    3
+    limit
+    9999
+
+    3
+    rank
+    6
+
+    4
+    limit
+    9999
+
+    5
+    limit
+    9999
+
+    6
+    limit
+    9999
+
+    7
+    limit
+    9999
+
+    8
+    i
+    7
+
+    8
+    limit
+    9999
+
+    9
+    i
+    7
+
+    9
+    limit
+    9999
+
+    9
+    n
+    13
+
+    10
+    n
+    13
+
+    11
+    n
+    13
+
+    12
+    n
+    13
+
+    13
+    n
+    13
+
+    14
+    n
+    13
+
+    15
+    n
+    13
+
+    16
+    n
+    13
+}
+
+control.relation {
+    {profile:format}｜{relation:root}｜{integer:steps}｜{integer:work}｜{integer:budget}｜{bool:complete}
+
+    wd1-execution-2
+    numbers/sixth-prime.collect
+    290
+    287
+    5000000
+    false
+}
+
+counts.relation {
+    {name:counter}｜{relation:query}｜{integer:value}
+
+    visits
+    math/positive/eligible.law
+    5
+
+    visits
+    math/positive/nontrivial.law
+    1
+
+    visits
+    numbers/fibonacci.scan
+    7
+
+    visits
+    numbers/has-small-factor.exists
+    4
+
+    visits
+    numbers/negative.relation
+    3
+
+    visits
+    numbers/positions.interval
+    16
+
+    visits
+    numbers/prime-terms.collect
+    3
+
+    visits
+    numbers/prime-value.collect
+    3
+
+    visits
+    numbers/ranked-primes.scan
+    3
+
+    visits
+    numbers/six.relation
+    1
+
+    visits
+    numbers/small-candidates.scan
+    6
+
+    visits
+    numbers/small-pairs.collect
+    1
+
+    laws
+    math/positive/eligible.law
+    7
+
+    laws
+    math/positive/nontrivial.law
+    6
+
+    laws
+    math/positive/successor.law
+    11
+
+    laws
+    numbers/advance-pair.law
+    6
+
+    laws
+    numbers/advance-rank.law
+    2
+
+    laws
+    numbers/next-candidate.law
+    5
+
+    stops
+    numbers/has-small-factor.exists
+    1
+
+    stops
+    numbers/small-candidates.scan
+    3
+}
+
+registers.map {
+    {task:owner}｜{role:role}｜{value:value}
+
+    7
+    last
+    9999
+
+    7
+    stride
+    1
+
+    7
+    current
+    7
+
+    6
+    following
+    21
+
+    6
+    n
+    13
+
+    4
+    rank
+    3
+
+    16
+    last
+    9999
+
+    16
+    stride
+    1
+
+    16
+    current
+    1
+}
+
+results.list {
+    {integer:i}｜{integer:n}
+}
+
+returns.map {
+    {task:child}｜{task:reader}｜{state:each}｜{state:end}
+
+    1
+    0
+    start
+    done
+
+    3
+    2
+    start
+    done
+
+    4
+    3
+    publish
+    done
+
+    5
+    4
+    update
+    done
+
+    6
+    5
+    start
+    done
+
+    7
+    6
+    update
+    done
+
+    10
+    9
+    start
+    done
+
+    11
+    10
+    start
+    done
+
+    13
+    12
+    start
+    done
+
+    14
+    13
+    observe
+    finish
+
+    15
+    14
+    start
+    done
+
+    16
+    15
+    update
+    done
+}
+
+sources.relation {
+    {namespace:space}｜{digest:source}
+
+    domains
+    sha256:7586d5d09ce5cbd06723b5640009f735e5e8eae1104f139320d768708578b9b4
+
+    lesson
+    sha256:d2125fc463da5542af405d47380269e105cfab8b633a9476fb6923edd42e450d
+
+    logic/bool
+    sha256:092beae0690ece4b7146550d0c478da65573ce8de084d8000eba6c918d9e4fb6
+
+    logic/finite
+    sha256:eec8214f77e57faad70e93aa4af5c292e8543b876a2653b480cb8230ea1aa6c8
+
+    math/integer
+    sha256:cfcb7c7384fddbc39f2c427176e0958441d893700c3f21858b734241d6ca3ade
+
+    math/positive
+    sha256:4a4e84b42a07a6f1e28baefbb83f83d79cfa4ec322d3a0d7c0a2bf65a4bc9aee
+
+    mechanism
+    sha256:edc271da383764e350cd4ef956fa89fc853688c2d38e23c24e119edc592ce067
+
+    numbers
+    sha256:fd120d116a04d5525eb45da62f60cb57555c0734752e163dcf79e675f3baa39c
+
+    primitives
+    sha256:4d2d411cec76f46818c3eed04fed0f883478268623f356aa9f37bf8c3c5d9c4c
+
+    propagation
+    sha256:1e2ddc384b7bc00b258a7329a957ee87b821862802b1b0bd83dff41f5face5cb
+
+    structure
+    sha256:e650489a896d781b5848253b8fa8ddda88f5ceee5413b5cbca22bc7e3c3ba8b3
+}
+
+tasks.stack {
+    {task:id}｜{task:owner}｜{relation:query}｜{state:pc}｜{integer:cursor}｜{task:source}
+
+    0
+    0
+    numbers/sixth-prime.collect
+    visit
+    0
+    call
+
+    1
+    1
+    numbers/six.relation
+    scan
+    1
+    call
+
+    2
+    0
+    numbers/sixth-prime.collect
+    visit
+    1
+    1
+
+    3
+    3
+    numbers/nth-prime.once
+    start
+    0
+    call
+
+    4
+    4
+    numbers/ranked-primes.scan
+    start
+    0
+    call
+
+    5
+    5
+    numbers/prime-terms.collect
+    visit
+    0
+    call
+
+    6
+    6
+    numbers/fibonacci.scan
+    start
+    0
+    call
+
+    7
+    7
+    numbers/positions.interval
+    boundary
+    0
+    call
+
+    8
+    6
+    numbers/fibonacci.scan
+    done
+    1
+    7
+
+    9
+    5
+    numbers/prime-terms.collect
+    visit
+    1
+    6
+
+    10
+    10
+    numbers/prime-value.collect
+    visit
+    0
+    call
+
+    11
+    11
+    math/positive/eligible.law
+    done
+    0
+    call
+
+    12
+    10
+    numbers/prime-value.collect
+    visit
+    1
+    11
+
+    13
+    13
+    numbers/has-small-factor.exists
+    start
+    0
+    call
+
+    14
+    14
+    numbers/small-pairs.collect
+    visit
+    0
+    call
+
+    15
+    15
+    numbers/small-candidates.scan
+    start
+    0
+    call
+
+    16
+    16
+    numbers/positions.interval
+    publish
+    0
+    call
+}

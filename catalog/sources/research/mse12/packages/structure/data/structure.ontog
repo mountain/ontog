@@ -1,0 +1,150 @@
+list.relation {
+    {operation:load}｜{operation:scan}｜{operation:find}｜{operation:write}｜{operation:remove}
+
+    append
+    first
+    first
+    append
+    take
+}
+
+map.relation {
+    {operation:load}｜{operation:scan}｜{operation:find}｜{operation:write}｜{operation:remove}
+
+    insert
+    first
+    lookup
+    put
+    delete
+}
+
+operations.relation {
+    {operation:name}｜{selector:select}｜{effect:hit}｜{effect:miss}
+
+    # A sequence is read in encounter order. Keep every occurrence.
+    first
+    first
+    yield
+    none
+
+    append
+    last
+    append
+    append
+
+    take
+    first
+    remove
+    none
+
+    # Whole-row identity.
+    member
+    row
+    yield
+    none
+
+    add
+    row
+    keep
+    append
+
+    discard
+    row
+    remove
+    none
+
+    # Named key identity. Loading a fact and revising a value are distinct.
+    lookup
+    key
+    yield
+    none
+
+    insert
+    key
+    reject
+    append
+
+    put
+    key
+    replace
+    append
+
+    delete
+    key
+    remove
+    none
+
+    # A stack grows at the end of the stored sequence.
+    top
+    last
+    yield
+    none
+
+    push
+    last
+    append
+    append
+
+    pop
+    last
+    remove
+    none
+}
+
+parts.schemeta {
+    {relation:whole}｜{relation:part}
+
+    schemeta
+    facts
+
+    relation
+    facts
+
+    list
+    facts
+
+    stack
+    facts
+
+    set
+    facts
+
+    map
+    facts
+}
+
+readings.schemeta {
+    {kind:kind}｜{relation:reading}
+
+    list
+    list
+
+    stack
+    stack
+
+    set
+    set
+
+    map
+    map
+}
+
+set.relation {
+    {operation:load}｜{operation:scan}｜{operation:find}｜{operation:write}｜{operation:remove}
+
+    add
+    first
+    member
+    add
+    discard
+}
+
+stack.relation {
+    {operation:load}｜{operation:scan}｜{operation:find}｜{operation:write}｜{operation:remove}
+
+    push
+    top
+    top
+    push
+    pop
+}

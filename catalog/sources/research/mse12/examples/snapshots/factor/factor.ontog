@@ -1,0 +1,518 @@
+bindings.map {
+    {task:id}｜{role:role}｜{value:value}
+
+    0
+    limit
+    9999
+
+    1
+    limit
+    9999
+
+    2
+    limit
+    9999
+
+    3
+    i
+    17
+
+    3
+    limit
+    9999
+
+    4
+    i
+    17
+
+    4
+    limit
+    9999
+
+    4
+    n
+    1597
+
+    5
+    i
+    17
+
+    6
+    i
+    17
+
+    7
+    i
+    17
+
+    7
+    n
+    17
+
+    8
+    n
+    17
+
+    9
+    n
+    17
+
+    10
+    n
+    17
+
+    11
+    n
+    17
+
+    12
+    found
+    false
+
+    12
+    n
+    17
+
+    13
+    found
+    false
+
+    13
+    n
+    17
+
+    14
+    found
+    false
+
+    14
+    n
+    17
+
+    15
+    i
+    17
+
+    15
+    n
+    17
+
+    16
+    i
+    17
+
+    16
+    limit
+    9999
+
+    16
+    n
+    1597
+
+    17
+    n
+    1597
+
+    18
+    n
+    1597
+
+    19
+    n
+    1597
+
+    20
+    n
+    1597
+}
+
+control.relation {
+    {profile:format}｜{relation:root}｜{integer:steps}｜{integer:work}｜{integer:budget}｜{bool:complete}
+
+    wd1-execution-2
+    numbers/composite-at-prime.collect
+    1950
+    1909
+    5000000
+    false
+}
+
+counts.relation {
+    {name:counter}｜{relation:query}｜{integer:value}
+
+    visits
+    math/positive/eligible.law
+    16
+
+    visits
+    math/positive/nontrivial.law
+    9
+
+    visits
+    numbers/fibonacci.scan
+    17
+
+    visits
+    numbers/has-small-factor.exists
+    16
+
+    visits
+    numbers/index-as-number.law
+    17
+
+    visits
+    numbers/negative.relation
+    7
+
+    visits
+    numbers/positions.interval
+    133
+
+    visits
+    numbers/prime-index.collect
+    7
+
+    visits
+    numbers/prime-value.collect
+    7
+
+    visits
+    numbers/small-candidates.scan
+    103
+
+    visits
+    numbers/small-pairs.collect
+    9
+
+    laws
+    math/positive/eligible.law
+    17
+
+    laws
+    math/positive/nontrivial.law
+    103
+
+    laws
+    math/positive/successor.law
+    109
+
+    laws
+    numbers/advance-pair.law
+    16
+
+    laws
+    numbers/index-as-number.law
+    17
+
+    laws
+    numbers/next-candidate.law
+    93
+
+    stops
+    numbers/has-small-factor.exists
+    9
+
+    stops
+    numbers/small-candidates.scan
+    13
+}
+
+registers.map {
+    {task:owner}｜{role:role}｜{value:value}
+
+    2
+    last
+    9999
+
+    2
+    stride
+    1
+
+    2
+    current
+    17
+
+    1
+    following
+    2584
+
+    1
+    n
+    1597
+
+    11
+    current
+    false
+
+    20
+    last
+    9999
+
+    20
+    stride
+    1
+
+    20
+    current
+    36
+
+    19
+    d
+    36
+}
+
+results.list {
+    {integer:i}｜{integer:n}｜{integer:d}｜{integer:q}
+}
+
+returns.map {
+    {task:child}｜{task:reader}｜{state:each}｜{state:end}
+
+    1
+    0
+    start
+    done
+
+    2
+    1
+    update
+    done
+
+    5
+    4
+    start
+    done
+
+    6
+    5
+    start
+    done
+
+    8
+    7
+    start
+    done
+
+    9
+    8
+    start
+    done
+
+    11
+    10
+    start
+    done
+
+    13
+    12
+    start
+    done
+
+    17
+    16
+    start
+    done
+
+    18
+    17
+    publish
+    done
+
+    19
+    18
+    start
+    done
+
+    20
+    19
+    update
+    done
+}
+
+sources.relation {
+    {namespace:space}｜{digest:source}
+
+    domains
+    sha256:7586d5d09ce5cbd06723b5640009f735e5e8eae1104f139320d768708578b9b4
+
+    lesson
+    sha256:d2125fc463da5542af405d47380269e105cfab8b633a9476fb6923edd42e450d
+
+    logic/bool
+    sha256:092beae0690ece4b7146550d0c478da65573ce8de084d8000eba6c918d9e4fb6
+
+    logic/finite
+    sha256:eec8214f77e57faad70e93aa4af5c292e8543b876a2653b480cb8230ea1aa6c8
+
+    math/integer
+    sha256:cfcb7c7384fddbc39f2c427176e0958441d893700c3f21858b734241d6ca3ade
+
+    math/positive
+    sha256:4a4e84b42a07a6f1e28baefbb83f83d79cfa4ec322d3a0d7c0a2bf65a4bc9aee
+
+    mechanism
+    sha256:edc271da383764e350cd4ef956fa89fc853688c2d38e23c24e119edc592ce067
+
+    numbers
+    sha256:fd120d116a04d5525eb45da62f60cb57555c0734752e163dcf79e675f3baa39c
+
+    primitives
+    sha256:4d2d411cec76f46818c3eed04fed0f883478268623f356aa9f37bf8c3c5d9c4c
+
+    propagation
+    sha256:1e2ddc384b7bc00b258a7329a957ee87b821862802b1b0bd83dff41f5face5cb
+
+    structure
+    sha256:e650489a896d781b5848253b8fa8ddda88f5ceee5413b5cbca22bc7e3c3ba8b3
+}
+
+tasks.stack {
+    {task:id}｜{task:owner}｜{relation:query}｜{state:pc}｜{integer:cursor}｜{task:source}
+
+    0
+    0
+    numbers/composite-at-prime.collect
+    visit
+    0
+    call
+
+    1
+    1
+    numbers/fibonacci.scan
+    start
+    0
+    call
+
+    2
+    2
+    numbers/positions.interval
+    boundary
+    0
+    call
+
+    3
+    1
+    numbers/fibonacci.scan
+    done
+    1
+    2
+
+    4
+    0
+    numbers/composite-at-prime.collect
+    visit
+    1
+    1
+
+    5
+    5
+    numbers/prime-index.collect
+    visit
+    0
+    call
+
+    6
+    6
+    numbers/index-as-number.law
+    done
+    0
+    call
+
+    7
+    5
+    numbers/prime-index.collect
+    visit
+    1
+    6
+
+    8
+    8
+    numbers/prime-value.collect
+    visit
+    0
+    call
+
+    9
+    9
+    math/positive/eligible.law
+    done
+    0
+    call
+
+    10
+    8
+    numbers/prime-value.collect
+    visit
+    1
+    9
+
+    11
+    11
+    numbers/has-small-factor.exists
+    done
+    0
+    call
+
+    12
+    8
+    numbers/prime-value.collect
+    visit
+    2
+    11
+
+    13
+    13
+    numbers/negative.relation
+    scan
+    1
+    call
+
+    14
+    8
+    numbers/prime-value.collect
+    done
+    3
+    13
+
+    15
+    5
+    numbers/prime-index.collect
+    done
+    2
+    8
+
+    16
+    0
+    numbers/composite-at-prime.collect
+    visit
+    2
+    5
+
+    17
+    17
+    numbers/first-factor.once
+    start
+    0
+    call
+
+    18
+    18
+    numbers/small-pairs.collect
+    visit
+    0
+    call
+
+    19
+    19
+    numbers/small-candidates.scan
+    start
+    0
+    call
+
+    20
+    20
+    numbers/positions.interval
+    advance
+    0
+    call
+}

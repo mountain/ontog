@@ -1,0 +1,62 @@
+candidate-count.law {
+    {template:zh}｜{template:math}
+
+    {n:upper} + {n:step} = {n:stop}
+    {n:upper} + {n:step} = {n:stop}
+
+    {n:lower} + {n:width} = {n:stop}
+    {n:lower} + {n:width} = {n:stop}
+
+    {n:size} × {n:step} = {n:width}
+    {n:size} × {n:step} = {n:width}
+}
+
+candidate-indices.interval {
+    {template:first}｜{template:last}｜{relation:step}｜{template:member}｜{integer:stride}
+
+    1
+    {integer:size}
+    successor
+    {integer:index}
+    1
+}
+
+chord-choices.collect {
+    {relation:steps}
+
+    chord-steps.stack
+}
+
+chord-steps.stack {
+    {relation:part}
+
+    # Read the selected progression first. Apply the original exact question last.
+    exercise-c2
+
+    partner-at
+
+    candidate-indices
+
+    candidate-count
+
+    selected
+}
+
+first-chord.once {
+    {relation:source}
+
+    chord-choices
+}
+
+partner-at.law {
+    {template:zh}｜{template:math}
+
+    {n:index} × {n:step} = {n:distance}
+    {n:index} × {n:step} = {n:distance}
+
+    {n:lower} + {n:distance} = {n:beyond}
+    {n:lower} + {n:distance} = {n:beyond}
+
+    {n:partner} + {n:step} = {n:beyond}
+    {n:partner} + {n:step} = {n:beyond}
+}

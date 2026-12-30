@@ -1,6 +1,6 @@
 # OntoG
 
-[English](README.md) · [六篇双语样稿](docs/samples.zh-CN.md) · [从零写模板](docs/templates.zh-CN.md) · [示例](demo/README.zh-CN.md) · [几何题库](geometry/README.zh-CN.md) · [用关系写程序](programs/README.zh-CN.md) · [服务接口](docs/service.zh-CN.md) · [MSE-12 × 5 数学实验](research/mse12/README.zh-CN.md)
+[English](README.md) · [v0.0.2 程序目录](catalog/README.zh-CN.md) · [六篇双语样稿](docs/samples.zh-CN.md) · [从零写模板](docs/templates.zh-CN.md) · [示例](demo/README.zh-CN.md) · [几何题库](geometry/README.zh-CN.md) · [用关系写程序](programs/README.zh-CN.md) · [服务接口](docs/service.zh-CN.md) · [MSE-12 × 5 数学实验](research/mse12/README.zh-CN.md)
 
 **OntoG 是一个用 Rust 编写的模板引擎。** 用词表和模板写清事物之间的关系，就能按需生成双语文本，也能从完整文本反查每一处取值。
 

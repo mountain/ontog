@@ -1,0 +1,99 @@
+none.relation {
+    {operation:edit}｜{source:id}｜{scene:scene}｜{event:event}｜{string:person}
+}
+
+revisions.relation {
+    {operation:edit}｜{source:id}｜{scene:scene}｜{event:event}｜{string:person}
+
+    put
+    r1
+    ward
+    rotation
+    team
+
+    put
+    d1
+    ward
+    hard-duty
+    Xiao Li
+
+    delete
+    d1
+    -
+    -
+    -
+
+    delete
+    r1
+    -
+    -
+    -
+}
+
+scope-edits.relation {
+    {operation:edit}｜{source:id}｜{scope:scope}｜{event:event}｜{string:person}
+
+    # A local override of a default.
+    put
+    temp-day
+    day-2
+    cover
+    Xiao Li
+
+    delete
+    temp-day
+    -
+    -
+    -
+
+    # A night roster, followed by a temporary cover of that same shift.
+    put
+    normal
+    night-2
+    regular
+    Xiao Zhang
+
+    put
+    temp-night
+    night-2
+    cover
+    Xiao Li
+
+    delete
+    temp-night
+    -
+    -
+    -
+
+    delete
+    normal
+    -
+    -
+    -
+
+    # Two scopes intersect. The second rotation changes a reason at night.
+    put
+    training
+    date-2
+    rotation
+    team
+
+    delete
+    training
+    -
+    -
+    -
+
+    # Withdraw and restore the authorization itself.
+    delete
+    day-policy
+    -
+    -
+    -
+
+    put
+    day-policy
+    days
+    skill
+    team
+}
