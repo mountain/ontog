@@ -22,7 +22,7 @@ const USAGE: &str = "OntoG
   ontog-service serve DIR [127.0.0.1:0] [var|resp|net]
   ontog-service serve-snapshot FILE.ogi [127.0.0.1:0] [var|resp|net]
 
-Try: ontog-service explain stdlib weather 42
+Try: ontog-service explain demo weather 42
 Index policy: ONTOG_INDEX=auto|mapped|eager";
 
 fn new_rng() -> PyRandom {

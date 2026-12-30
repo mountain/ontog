@@ -7,13 +7,13 @@ use std::{
     process::Command,
 };
 
-fn library() -> PathBuf {
-    Path::new(env!("CARGO_MANIFEST_DIR")).join("stdlib")
+fn demo() -> PathBuf {
+    Path::new(env!("CARGO_MANIFEST_DIR")).join("demo")
 }
 
 #[test]
 fn national_story_keeps_the_same_observations_across_sections() {
-    let e = Engine::from_dir(library()).unwrap();
+    let e = Engine::from_dir(demo()).unwrap();
     let id = e.id("weather-national").unwrap();
     let mut seen = [0, 0];
     for seed in 0..48 {
@@ -57,7 +57,7 @@ fn national_story_keeps_the_same_observations_across_sections() {
 
 #[test]
 fn article_scopes_are_single_draws_and_source_paths_are_physical() {
-    let e = Engine::from_dir(library()).unwrap();
+    let e = Engine::from_dir(demo()).unwrap();
     let id = e.id("resume").unwrap();
     let mut rng = PyRandom::new(42);
     let mut other = rng.clone();
@@ -78,7 +78,7 @@ fn article_scopes_are_single_draws_and_source_paths_are_physical() {
     for op in ["explain", "render"] {
         let output = Command::new(env!("CARGO_BIN_EXE_ontog-service"))
             .arg(op)
-            .arg(library())
+            .arg(demo())
             .args(["resume", "42"])
             .output()
             .unwrap();

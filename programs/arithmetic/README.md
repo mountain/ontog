@@ -1,6 +1,8 @@
 # 从一个数码到整数运算
 
-依照[运行说明](../#运行)编译后，在仓库根目录试几组输入。
+[English](README.en.md) · [项目首页](../../README.md) · [用关系写程序](../README.md)
+
+依照[运行说明](../README.md#运行)编译后，在仓库根目录试几组输入。
 
 ~~~sh
 target/release/ontog-service run target/arithmetic 求后继 '-1000#'

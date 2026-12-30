@@ -1,12 +1,14 @@
 # 读一读 OntoG 的输出
 
-这里的履历和天气数据均为虚构。每段中英文共用同一次选择。将命令中的 `render` 换成 `explain`，便能逐项找到来源。
+[English](samples.en.md) · [项目首页](../README.md)
 
-本页由 [tools/examples.py](../tools/examples.py) 生成。相关资料见[标准库](../stdlib/)和[天气简报](weather.md)。
+这里的履历和天气数据均为虚构。每篇中英文共用同一次选择。将命令中的 `render` 换成 `explain`，便能逐项找到来源。
+
+本页由 [tools/examples.py](../tools/examples.py) 生成。相关资料见[示例](../demo/README.md)和[天气简报](weather.md)。
 
 ## 简历
 
-`target/release/ontog-service render stdlib resume 42`
+`target/release/ontog-service render demo resume 42`
 
 【模拟简历】陈砚秋 · 浙江绍兴 · 制图师
 
@@ -34,7 +36,7 @@ Skills · Georeferencing, layer validation and cartographic layout.
 
 ## 城市天气 · 大风降温
 
-`target/release/ontog-service render stdlib weather 42`
+`target/release/ontog-service render demo weather 42`
 
 【模拟】绍兴今天北风增强　夜间气温将降至5℃以下
 
@@ -66,7 +68,7 @@ The wind will make it feel much colder than yesterday. Pack a windproof jacket a
 
 ## 城市天气 · 午后阵雨
 
-`target/release/ontog-service render stdlib weather 19`
+`target/release/ontog-service render demo weather 19`
 
 【模拟】合肥今天午后阵雨增多　晚高峰出行要带伞
 
@@ -98,7 +100,7 @@ Take an umbrella this evening and tomorrow. Bring laundry indoors and consider t
 
 ## 城市天气 · 雨后转晴
 
-`target/release/ontog-service render stdlib weather 3`
+`target/release/ontog-service render demo weather 3`
 
 【模拟】芜湖今天雨后转晴　午后适宜晾晒
 
@@ -130,7 +132,7 @@ Mind the wet pavement in the morning. The afternoon will be warm but the evening
 
 ## 全国要闻 · 冬季
 
-`target/release/ontog-service render stdlib weather-national 42`
+`target/release/ontog-service render demo weather-national 42`
 
 【模拟天气要闻】辽宁东部和吉林东南部今夜降雪增强　黄淮东部和江淮北部明起降温
 
@@ -166,7 +168,7 @@ Snow and ice may slow tomorrow morning’s commute. Cyclists should also watch f
 
 ## 全国要闻 · 夏季
 
-`target/release/ontog-service render stdlib weather-national 5`
+`target/release/ontog-service render demo weather-national 5`
 
 【模拟天气要闻】湖北东部至安徽南部今明两天雨势较强　江西南部和广东北部高温还将持续
 

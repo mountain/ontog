@@ -1,18 +1,22 @@
 # 从一个地名到一篇双语简报
 
-这些词表和模板可以直接改。每条记录占两行，中文在前，英文在后，记录之间留一空行。一个普通 `.txt` 文件只写词项，或者只写带槽的模板，每条记录都是一个候选。子目录方便归类，普通文件名在整个库中唯一。运行时加载整个 `stdlib` 目录，这样简历和天气都能引用同一份地名。
+[English](README.en.md) · [项目首页](../README.md) · [模板入门](../docs/templates.md) · [六篇样稿](../docs/samples.md)
+
+`demo/` 是随引擎附带的一组示例，便于逐行阅读、修改和试验。正式标准库由独立仓库 `ontog-stdlib` 维护。运行这些示例只需要当前仓库。
+
+每条记录占两行，中文在前，英文在后，记录之间留一空行。一个普通 `.txt` 文件只写词项，或者只写带槽的模板，每条记录都是一个候选。子目录方便归类，词表和模板的名称在整个加载目录中唯一。运行时加载整个 `demo` 目录，这样简历和天气都能引用同一份地名。
 
 **这里的履历和气象内容全部为模拟。** 姓名、学校与工作经历是写作示例。天气稿里的日期、气温、风力和趋势来自示例词表，未接入实况或预报数据。
 
 在项目根目录执行以下命令。
 
 ~~~sh
-cargo build --release
-target/release/ontog-service render stdlib resume 42
-target/release/ontog-service render stdlib resume-short 42
-target/release/ontog-service explain stdlib weather 42
-target/release/ontog-service render stdlib weather-short 42
-target/release/ontog-service render stdlib weather-national 42
+cargo build --release --locked --workspace
+target/release/ontog-service render demo resume 42
+target/release/ontog-service render demo resume-short 42
+target/release/ontog-service explain demo weather 42
+target/release/ontog-service render demo weather-short 42
+target/release/ontog-service render demo weather-national 42
 ~~~
 
 `.article` 文件每对中英文是一段，按原顺序组合成一篇，共用同一组绑定。加载时以全角 `｜` 分段，`render` 把这些分隔符显示为空行。`explain` 还会列出每个槽选中的文件和行号。要拿原文做反查，请使用 `draw` 返回的整段字串，保留竖线和原有空格。
@@ -26,11 +30,11 @@ target/release/ontog-service render stdlib weather-national 42
 {{p}-city:c}, {province:p}
 ~~~
 
-在 [province.txt](place/province.txt) 中选到“安徽”和 Anhui，就从 [anhui-city.txt](place/anhui-city.txt) 选择一个城市。两行交换了词序，但只选一次。`p` 和 `c` 分别记住省和城市。
+在 [province.txt](place/province.txt) 中选到“安徽”和 Anhui，就从 [anhui-city.txt](place/anhui-city.txt) 选择一个城市。两行虽然词序不同，省和市各选一次。`p` 和 `c` 分别记住省和城市。
 
 ~~~sh
-target/release/ontog-service related stdlib city en Suzhou province
-target/release/ontog-service reverse stdlib place en 'Suzhou, Anhui'
+target/release/ontog-service related demo city en Suzhou province
+target/release/ontog-service reverse demo place en 'Suzhou, Anhui'
 ~~~
 
 前一条得到江苏和安徽。后一条问的是完整地名，得到“安徽宿州”。把 Anhui 换成 Jiangsu，便得到“江苏苏州”。
@@ -43,7 +47,7 @@ target/release/ontog-service reverse stdlib place en 'Suzhou, Anhui'
 >
 > 教育　拾光学院，地图学专业。
 
-读者先看见“制图师”，引擎先为 `{school:school}` 选定“拾光学院”。由此找到 [专业词表](resume/shiguang-college-major.txt)，选到地图学后再进入三个不同的子表。
+确定“制图师”这个职业之前，引擎先为 `{school:school}` 选定“拾光学院”。由此找到 [专业词表](resume/shiguang-college-major.txt)，选到地图学后再进入三个不同的子表。
 
 | 槽 | 选中的表 | 在文中的用途 |
 |---|---|---|
@@ -71,7 +75,7 @@ target/release/ontog-service reverse stdlib place en 'Suzhou, Anhui'
 
 ## 自己扩写一段
 
-例如在 [resume](resume/) 下新建 `profile.article`，写入以下两段，就能复用整个短版和一段现场工作经历。
+例如在 [demo/resume](resume/) 下新建 `profile.article`，写入以下两段，就能复用整个短版和一段现场工作经历。
 
 ~~~text
 {resume-short:profile}
@@ -81,6 +85,6 @@ target/release/ontog-service reverse stdlib place en 'Suzhou, Anhui'
 Fieldwork · {fieldwork:visit}
 ~~~
 
-再执行 `target/release/ontog-service render stdlib profile 42`。新增的现场工作不依赖上文的专业，可以独立选择。若要引用简历里的同一专业，就要像长版那样，在声明 `degree` 的同一篇模板中引用它。子模板内的槽有自己的作用域。
+再执行 `target/release/ontog-service render demo profile 42`。这里复用的是短版模板，外层模板会改变抽样顺序，所以种子 42 生成的人物也可能随之改变。新增的现场工作不依赖上文的专业，可以独立选择。若要引用简历里的同一专业，就要像长版那样，在声明 `degree` 的同一篇模板中引用它。子模板内的槽有自己的作用域。
 
-用同一个种子分别生成本版简历或城市天气的长短稿，短稿对应长稿的前两段。两版刻意保持开头的抽样顺序。调整词表行序、添加候选或改变槽的先后次序都可能改变结果。运行 `cargo test --test stdlib` 检查双语往返、地名消歧、长短版对照、年份和气温趋势。测试也会有意改错其中一次职业或气温，确认反查拒绝矛盾文本。
+用同一个种子分别生成简历或城市天气的长短稿，短稿对应长稿的前两段。两版刻意保持开头的抽样顺序。调整词表行序、添加候选或改变槽的先后次序都可能改变结果。运行 `cargo test --release --locked --test demo` 检查双语往返、地名消歧、长短版对照、年份和气温趋势。测试也会有意改错其中一次职业或气温，确认反查拒绝矛盾文本。

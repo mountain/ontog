@@ -1,19 +1,21 @@
 # OntoG
 
-**用能直接读懂的词表和模板，写出事物之间的关系。**
+[English](README.en.md) · [六篇双语样稿](docs/samples.md) · [从零写模板](docs/templates.md) · [示例](demo/README.md) · [几何题库](geometry/) · [用关系写程序](programs/) · [服务接口](docs/service.md)
 
-[English](README.en.md) · [六篇双语样稿](docs/samples.md) · [从零写模板](docs/templates.md) · [标准库](stdlib/) · [几何题库](geometry/) · [用关系写程序](programs/) · [服务接口](docs/service.md)
+**OntoG 是一个用 Rust 编写的模板引擎。** 用词表和模板写清事物之间的关系，就能按需生成双语文本，也能从完整文本反查每一处取值。
 
-苏州和宿州都写作 Suzhou。如果一份简历只留下了英文地名 `Suzhou, Anhui`，怎样知道应该写哪个“苏”或“宿”？
+本仓库维护引擎、工具和教学示例。正式标准库由 `ontog-stdlib` 仓库独立维护。[`demo/`](demo/README.md) 只收录足以讲清用法的词表，运行示例无需安装标准库。
 
-[地名模板](stdlib/place/place.txt)只有两行。
+苏州和宿州都写作 Suzhou。如果一份简历只留下英文地名 `Suzhou, Anhui`，怎样确定它指的是哪一座城？
+
+[地名模板](demo/place/place.txt)只有两行。
 
 ~~~text
 {province:p}{{p}-city:c}
 {{p}-city:c}, {province:p}
 ~~~
 
-选择“安徽”会得到英文值 Anhui，接着打开 [anhui-city.txt](stdlib/place/anhui-city.txt)。选择“江苏”则打开 [jiangsu-city.txt](stdlib/place/jiangsu-city.txt)。沿着同一组关系往回找，`Suzhou, Anhui` 只能解出“安徽宿州”。
+选择“安徽”会得到英文值 Anhui，接着打开 [anhui-city.txt](demo/place/anhui-city.txt)。选择“江苏”则打开 [jiangsu-city.txt](demo/place/jiangsu-city.txt)。沿着同一组关系往回找，`Suzhou, Anhui` 只能解出“安徽宿州”。
 
 这就是 OntoG 的本体化思路。**概念有自己的词表，关系决定能选什么，模板接近读者最后看到的文字。** 同一个人、一处地名或一个温度在文中出现多次，也只选一次。遇到不合常理的输出，可以沿着实际用到的词项逐一查回去。
 
@@ -25,7 +27,7 @@
 git clone https://github.com/mountain/ontog.git
 cd ontog
 cargo build --release --locked --workspace
-target/release/ontog-service render stdlib weather-short 42
+target/release/ontog-service render demo weather-short 42
 ~~~
 
 > **【模拟】绍兴今天北风增强　夜间气温将降至5℃以下**
@@ -35,27 +37,29 @@ target/release/ontog-service render stdlib weather-short 42
 程序同时输出英文。`42` 是随机种子，省略后重新抽样。换成 `weather` 可读同一篇稿件的全文。把 `render` 换成 `explain`，就能看到每个选择对应的源文件、行号和双语词项。
 
 ~~~sh
-target/release/ontog-service explain stdlib weather 42
-target/release/ontog-service reverse stdlib place en 'Suzhou, Anhui'
-target/release/ontog-service related stdlib city en Suzhou province
+target/release/ontog-service explain demo weather 42
+target/release/ontog-service reverse demo place en 'Suzhou, Anhui'
+target/release/ontog-service related demo city en Suzhou province
 ~~~
 
-## 一份小标准库
+## 简历与天气示例
+
+早期示例命令中的目录参数 `stdlib` 已改为 `demo`。如果沿用旧脚本，只需替换示例目录，模板写法不变。
 
 | 想读的内容 | 模板入口 | 可以看见的关系 |
 |---|---|---|
-| [简历摘要](stdlib/resume/resume-short.article)和[完整简历](stdlib/resume/resume.article) | `resume-short`、`resume` | 学校决定专业范围，专业约束职位、项目和技能，转职年贯穿两份工作 |
-| [城市短讯](stdlib/weather/weather-short.article)和[七段城市稿](stdlib/weather/weather.article) | `weather-short`、`weather` | 一次天气过程决定标题、观测对比、风力、气温、后续趋势和生活提示 |
-| [全国天气要闻](stdlib/national/weather-national.txt) | `weather-national` | 冬季分述降雪与降温，夏季分述强降雨与高温。影响区域和关键数值在各节复用 |
+| [简历摘要](demo/resume/resume-short.article)和[完整简历](demo/resume/resume.article) | `resume-short`、`resume` | 学校决定专业范围，专业约束职位、项目和技能，转职年贯穿两份工作 |
+| [城市短讯](demo/weather/weather-short.article)和[七段城市稿](demo/weather/weather.article) | `weather-short`、`weather` | 一次天气过程决定标题、观测对比、风力、气温、后续趋势和生活提示 |
+| [全国天气要闻](demo/national/weather-national.txt) | `weather-national` | 冬季分述降雪与降温，夏季分述强降雨与高温。影响区域和关键数值在各节复用 |
 
 天气示例参考[中国天气网资讯](https://news.weather.com.cn/)的报道结构。[写作说明](docs/weather.md)对照了城市稿和全国稿。**天气、履历与机构均为示例设定，天气稿不提供实时预报。**
 
 ~~~sh
-target/release/ontog-service render stdlib resume 42
-target/release/ontog-service render stdlib weather-national 5
+target/release/ontog-service render demo resume 42
+target/release/ontog-service render demo weather-national 5
 ~~~
 
-普通 `.txt` 每对是一个候选，`.article` 每对是一段。写长文时各段共用同一组槽。可以先读[制图师简历](docs/samples.md)，再打开[地图学的项目词表](stdlib/resume/shiguang-college-cartography-project.txt)，加一对中英文项目经历。再次运行时，新项目就进入了候选范围。
+普通 `.txt` 每对是一个候选，`.article` 每对是一段。写长文时各段共用同一组槽。可以先读[制图师简历](docs/samples.md)，再打开[地图学的项目词表](demo/resume/shiguang-college-cartography-project.txt)，加一对中英文项目经历。再次运行时，新项目就进入了候选范围。
 
 ## 同一组关系也能出几何题
 
@@ -71,7 +75,7 @@ target/release/ontog-service render stdlib weather-national 5
 target/release/ontog-geo --out target/lesson bank
 ~~~
 
-打开 `target/lesson/index.html`，即可离线使用四种题型、32 道示例，切换中英文、读图、逐步查看辅助线和解答。发给学生时只取 `student/`。完整题册包含答案。[怎样增加题型](geometry/#增加题型)
+打开 `target/lesson/index.html`，即可离线使用四种题型、32 道示例，切换中英文、读图、逐步查看辅助线和解答。发给学生时只取 `student/`。完整题册包含答案。[怎样增加题型](geometry/README.md#增加题型)
 
 ## 关系也能决定下一步
 
@@ -91,7 +95,7 @@ target/release/ontog-service run target/turing 寻找个位 '/199#'
 ## 用作服务或 Rust 库
 
 ~~~sh
-target/release/ontog-service serve stdlib 127.0.0.1:8731 var
+target/release/ontog-service serve demo 127.0.0.1:8731 var
 ~~~
 
 只读服务启动时加载目录，一次请求收发一组 UTF-8 字串。支持 VarInt + Bytes、Netstring 和 RESP2 子集。默认供可信本地客户端使用。详见[协议和预算](docs/service.md)、[Rust 调用](docs/templates.md#从-rust-调用)。
@@ -106,8 +110,9 @@ target/release/ontog-service serve stdlib 127.0.0.1:8731 var
 cargo test --workspace --release --locked
 python3 tools/check_server.py
 python3 tools/examples.py --check
+python3 tools/check_docs.py
 ~~~
 
-Python 脚本只用标准库。运行时只需 Rust 构建出的程序和相应词表。欢迎从一个词项、一种句式或一条反例开始，详见[贡献指南](CONTRIBUTING.md)。
+检查脚本只用 Python 自带的模块。运行时只需 Rust 构建出的程序和相应词表。欢迎从一个词项、一种句式或一条反例开始，详见[贡献指南](CONTRIBUTING.md)。
 
 [MIT License](LICENSE) · 保留原 OntoG 项目的版权声明。

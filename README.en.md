@@ -1,38 +1,88 @@
 # OntoG
 
-[中文](README.md) · [Generated examples](docs/samples.md) · [Standard library](stdlib/) · [Geometry](geometry/) · [Programs](programs/)
+[简体中文](README.md) · [Six bilingual examples](docs/samples.en.md) · [Write a template](docs/templates.en.md) · [Demo](demo/README.en.md) · [Geometry](geometry/README.en.md) · [Programs](programs/README.en.md) · [Service API](docs/service.en.md)
 
-OntoG is a Rust template engine for readable relationships. It generates paired text and recovers the choices that could have produced an exact input.
+**OntoG is a template engine written in Rust.** Describe how concepts relate in ordinary text files. The engine can generate bilingual text on demand or work backwards from an exact input to recover the choices that produced it.
 
-Two Chinese cities share the English name Suzhou. Given **Suzhou, Anhui**, which city did the writer mean? The [place template](stdlib/place/place.txt) is two lines long.
+This repository contains the engine, tools and teaching examples. The **standard library** has its own repository, `ontog-stdlib`. The small tables in [`demo/`](demo/README.en.md) illustrate how the engine works. You can run every example here without installing the standard library.
+
+Two Chinese cities share the English name Suzhou. If a résumé says only `Suzhou, Anhui`, how do we tell whether the author meant 苏州 or 宿州?
+
+The [place template](demo/place/place.txt) takes just two lines.
 
 ~~~text
 {province:p}{{p}-city:c}
 {{p}-city:c}, {province:p}
 ~~~
 
-The province selects a city table. Anhui leads to [宿州](stdlib/place/anhui-city.txt) and Jiangsu to [苏州](stdlib/place/jiangsu-city.txt). The two lines share one binding despite their different word order. A repeated named slot reuses its value across a document.
+Choosing 安徽 gives the English value Anhui, which selects [anhui-city.txt](demo/place/anhui-city.txt). Choosing 江苏 selects [jiangsu-city.txt](demo/place/jiangsu-city.txt). Follow the same relations in reverse and `Suzhou, Anhui` has just one Chinese rendering, 安徽宿州.
 
-## Run the examples
+This is how OntoG represents an ontology. **Each concept has a table. Relations constrain the choices. Templates read like the text they produce.** A named slot can refer to the same person, place or temperature throughout a document. If an output looks wrong, trace it back to the entries that supplied it.
 
-From the repository root, with a recent stable Rust toolchain (tested with Rust 1.89 on Linux), run the following commands.
+## Generate a weather brief
+
+You need Rust and Cargo. We tested with Rust 1.89 on Linux. The first build downloads dependencies. Run the remaining commands from the repository root.
 
 ~~~sh
-cargo build --workspace --release --locked
-target/release/ontog-service reverse stdlib place en 'Suzhou, Anhui'
-target/release/ontog-service render stdlib resume 42
-target/release/ontog-service explain stdlib weather 42
-target/release/ontog-service render stdlib weather-national 5
+git clone https://github.com/mountain/ontog.git
+cd ontog
+cargo build --release --locked --workspace
+target/release/ontog-service render demo weather-short 42
 ~~~
 
-`render` prints both languages. `explain` adds the source file, line and bilingual record for each choice. `draw` returns the exact strings for use with `reverse`. Each pair in a `.txt` file is an alternative. Each pair in a `.article` file is a paragraph, compiled into a single template. The same seed reproduces the same choices for the same ordered library.
+> **[Simulated] Cold front in Shaoxing today · Temperatures to fall below 5°C overnight**
+>
+> Shaoxing, Zhejiang · March 2 · A cold front will bring stronger northerly winds and little daytime warming. The daytime high will be 10°C and the overnight low 3°C.
 
-Try [a résumé](stdlib/resume/resume.article) or [a weather story](stdlib/weather/weather.article). People and forecasts are fictional. The [weather examples](docs/weather.md) follow the editorial structure of China Weather news. They do not retrieve live forecasts.
+The command prints Chinese first, then English. `42` is the random seed. Omit it for a fresh draw. Use `weather` for the full story. Replace `render` with `explain` to see the source file, line number and bilingual entry behind each choice.
 
-## Geometry and computation
+~~~sh
+target/release/ontog-service explain demo weather 42
+target/release/ontog-service reverse demo place en 'Suzhou, Anhui'
+target/release/ontog-service related demo city en Suzhou province
+~~~
+
+## Résumé and weather demos
+
+If you have an older example script, change its directory argument from `stdlib` to `demo`. The template syntax is unchanged.
+
+| What to read | Entry point | What ties it together |
+|---|---|---|
+| [Short résumé](demo/resume/resume-short.article) and [full résumé](demo/resume/resume.article) | `resume-short`, `resume` | The school determines the available majors. A major constrains roles, projects and skills. One year connects the two jobs. |
+| [City brief](demo/weather/weather-short.article) and [seven-paragraph story](demo/weather/weather.article) | `weather-short`, `weather` | The weather pattern informs the headline, observations, wind, temperatures, outlook and advice. |
+| [National outlook](demo/national/weather-national.txt) | `weather-national` | Winter stories cover snow and cooling. Summer stories cover heavy rain and heat. Each section reuses the relevant regions and figures. |
+
+The [weather guide](docs/weather.en.md) compares city and national stories modelled on the reporting structure of [China Weather](https://news.weather.com.cn/). **The weather data, résumés and institutions are fictional. These examples do not provide live forecasts.**
+
+~~~sh
+target/release/ontog-service render demo resume 42
+target/release/ontog-service render demo weather-national 5
+~~~
+
+In a `.txt` file, each pair of lines is an alternative. In an `.article` file, each pair is a paragraph. Paragraphs share named slots. Read the [cartographer’s résumé](docs/samples.en.md), then add a bilingual pair to the [list of cartography projects](demo/resume/shiguang-college-cartography-project.txt). The new project is now eligible for sampling.
+
+## Build geometry exercises
+
+Chords AB and CD intersect at P inside a circle. Given PA = 4 cm, PB = 9 cm and PC = 3 cm, find PD.
+
+| Student diagram | Step 1, join AC and BD | Solution |
+|---|---|---|
+| ![Three known lengths and the unknown PD](docs/images/chords-student.svg) | ![Auxiliary segments and corresponding angles](docs/images/chords-step1.svg) | ![Similar triangles and the length of PD](docs/images/chords-answer.svg) |
+
+The [question](geometry/templates/chords/q.txt), [constraints](geometry/templates/chords/law.txt), [construction](geometry/templates/chords/figure/30-1.txt) and [solution](geometry/templates/chords/steps.txt) all use paired lines. A pair can hold Chinese and English, or a drawing instruction and its SVG.
 
 ~~~sh
 target/release/ontog-geo --out target/lesson bank
+~~~
+
+Open `target/lesson/index.html` offline. Switch languages and reveal construction lines and explanations step by step across 32 exercises in four families. Share only `student/` with students. The full gallery contains answers. [Add an exercise family](geometry/README.en.md#add-an-exercise-family)
+
+## Let a relation choose the next step
+
+[Four tables](examples/next/) suffice to increment a decimal number. At 9, 求本位后继 (increment this digit) writes 0 and carries into the next digit. At 1, it writes 2 and switches to 保留高位 (copy higher digits). The same `{{r}-rule:t}` pattern selects the next table.
+
+~~~sh
+target/release/ontog-service trace examples/next 求本位后继 '991#'
 target/release/compile_rules programs/arithmetic target/arithmetic
 target/release/compile_rules programs/turing target/turing
 target/release/ontog-service run target/arithmetic 求和 '123,456#'
@@ -40,16 +90,29 @@ target/release/ontog-service run target/arithmetic 求积 '123,456#'
 target/release/ontog-service run target/turing 寻找个位 '/199#'
 ~~~
 
-Open `target/lesson/index.html` for 32 bilingual exercises with progressive SVG diagrams. The student folder omits the answers. The full gallery includes them. The geometry adapter implements the mathematical primitives. A new problem expressible with those primitives can be added using templates alone.
+The sum is 579, the product is 56088 and the decimal successor Turing machine halts with `/200#` on its tape. Give each compiler invocation a new output directory. Both arithmetic and tape operations use the same character queue. The [program tables](programs/README.en.md) specify each transition.
 
-Use fresh output directories for both calls to `compile_rules`. Both programs use the same character queue. The examples produce 579, 56088 and the final tape `/200#`. Use `trace` in place of `run` to see each step.
+## Use the service or the Rust library
 
-## Verification
+~~~sh
+target/release/ontog-service serve demo 127.0.0.1:8731 var
+~~~
+
+The read-only service loads a directory at startup and exchanges lists of UTF-8 strings over VarInt + Bytes, Netstring or a subset of RESP2. It is intended for trusted local clients. See [protocols and limits](docs/service.en.md) and [using OntoG from Rust](docs/templates.en.md#using-ontog-from-rust).
+
+- [core](core/src/) compiles tables and handles bindings, on-demand generation, exact reverse lookup, indexes and queue execution.
+- [src](src/) provides the CLI, TCP service, snapshot tools and rule compiler.
+- [geometry](geometry/README.en.md) interprets geometric relations and drawing layers on the same engine. Rust supplies general mathematical operations.
+
+## Verify and contribute
 
 ~~~sh
 cargo test --workspace --release --locked
 python3 tools/check_server.py
 python3 tools/examples.py --check
+python3 tools/check_docs.py
 ~~~
 
-The optional Python checks use only the standard library. The [local read-only service](docs/service.md) supports three string-only wire formats. It is intended for trusted clients. See the [MIT license](LICENSE).
+The checks use only modules shipped with Python. Running an example takes the compiled binary and its tables. A new entry, a sentence pattern or a counterexample is a good first contribution. See [Contributing](CONTRIBUTING.en.md).
+
+[MIT License](LICENSE) · Includes the original OntoG copyright notice.

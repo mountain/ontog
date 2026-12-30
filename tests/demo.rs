@@ -2,8 +2,8 @@
 use ontog::{Engine, Pair, PyRandom};
 use std::collections::BTreeSet;
 
-fn library() -> Engine {
-    Engine::from_dir(concat!(env!("CARGO_MANIFEST_DIR"), "/stdlib")).unwrap()
+fn demo() -> Engine {
+    Engine::from_dir(concat!(env!("CARGO_MANIFEST_DIR"), "/demo")).unwrap()
 }
 
 fn round_trip(e: &Engine, table: &str, seed: u64) -> Pair {
@@ -24,7 +24,7 @@ fn round_trip(e: &Engine, table: &str, seed: u64) -> Pair {
 
 #[test]
 fn short_editions_are_the_opening_of_the_same_story() {
-    let e = library();
+    let e = demo();
     for (long, short, paragraphs) in [
         ("resume", "resume-short", 6),
         ("weather", "weather-short", 7),
@@ -46,7 +46,7 @@ fn short_editions_are_the_opening_of_the_same_story() {
 
 #[test]
 fn province_disambiguates_suzhou_in_both_directions() {
-    let e = library();
+    let e = demo();
     let id = e.id("place").unwrap();
     for (zh, en) in [
         ("江苏苏州", "Suzhou, Jiangsu"),
@@ -64,7 +64,7 @@ fn province_disambiguates_suzhou_in_both_directions() {
 
 #[test]
 fn education_projects_and_career_dates_cohere() {
-    let e = library();
+    let e = demo();
     let id = e.id("resume").unwrap();
     let mut degrees = BTreeSet::new();
     for seed in 0..64 {
@@ -135,7 +135,7 @@ fn temperatures(sentence: &str) -> Vec<f64> {
 
 #[test]
 fn weather_title_lead_measurements_and_outlook_agree() {
-    let e = library();
+    let e = demo();
     let id = e.id("weather").unwrap();
     let mut processes = BTreeSet::new();
     for seed in 0..96 {
