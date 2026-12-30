@@ -1,0 +1,5 @@
+走访{site:site}，核对入口位置，整理访谈记录。
+Visited {site:site}, verified entrance locations and organized interview notes.
+
+记录居民前往{site:site}的步行路线，把绕行的原因标在底图上。
+Traced walking routes to {site:site} and annotated detours on a base map.

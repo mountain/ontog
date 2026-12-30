@@ -1,0 +1,23 @@
+标出 A（{cx:A}，{cy:A}）。
+<circle data-point="A" cx="{cx:A}" cy="{cy:A}" r="4.3" fill="#1b3548"/>
+
+把 A 的名字写在点（{cx:A}，{cy:A}）的左侧。
+<text x="{cx:A}" y="{cy:A}" dx="-20" dy="7" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">A</text>
+
+标出 B（{cx:B}，{cy:B}）。
+<circle data-point="B" cx="{cx:B}" cy="{cy:B}" r="4.3" fill="#1b3548"/>
+
+把 B 的名字写在点（{cx:B}，{cy:B}）的右侧。
+<text x="{cx:B}" y="{cy:B}" dx="20" dy="7" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">B</text>
+
+标出 C（{cx:C}，{cy:C}）。
+<circle data-point="C" cx="{cx:C}" cy="{cy:C}" r="4.3" fill="#1b3548"/>
+
+把 C 的名字写在点（{cx:C}，{cy:C}）的右侧。
+<text x="{cx:C}" y="{cy:C}" dx="20" dy="7" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">C</text>
+
+标出 D（{cx:D}，{cy:D}）。
+<circle data-point="D" cx="{cx:D}" cy="{cy:D}" r="4.3" fill="#1b3548"/>
+
+把 D 的名字写在点（{cx:D}，{cy:D}）的左侧。
+<text x="{cx:D}" y="{cy:D}" dx="-20" dy="7" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">D</text>

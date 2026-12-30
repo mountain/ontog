@@ -1,0 +1,2 @@
+{relation:r}｜{{r}-rule:t}
+{relation:r}｜{{r}-rule:t}

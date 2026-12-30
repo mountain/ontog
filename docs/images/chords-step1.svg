@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420" role="img"><title>Chords</title><rect width="600" height="420" fill="white"/><g stroke-linecap="round" stroke-linejoin="round" fill="none" text-anchor="middle"><circle data-circle="main" cx="300.000000" cy="210.000000" r="161.000000" stroke="#1b3548" stroke-width="2.5"/>
+<path d="M161.003920 128.752910 L438.996080 128.752910" stroke="#1b3548" stroke-width="2.7"/>
+<path d="M219.428147 70.611419 L246.539969 128.752910" stroke="#1b3548" stroke-width="2.7"/>
+<path d="M246.539969 128.752910 L354.987259 361.318873" stroke="#c24e26" stroke-width="3.2"/>
+<path d="M161.003920 128.752910 L219.428147 70.611419" stroke="#1b3548" stroke-width="2.2" stroke-dasharray="7 6"/>
+<path d="M438.996080 128.752910 L354.987259 361.318873" stroke="#1b3548" stroke-width="2.2" stroke-dasharray="7 6"/>
+<path d="M225.539969 128.752910 A21 21 0 0 1 237.664986 109.720446" stroke="#00786c" stroke-width="1.9"/>
+<path d="M255.414953 147.785374 A21 21 0 0 0 267.539969 128.752910" stroke="#00786c" stroke-width="1.9"/>
+<path d="M178.724415 111.118170 A25 25 0 0 1 186.003920 128.752910 M175.180316 114.645118 A20 20 0 0 1 181.003920 128.752910" stroke="#466ea2" stroke-width="1.9"/>
+<path d="M344.421802 338.661178 A25 25 0 0 1 363.480755 337.805887 M346.534893 343.192717 A20 20 0 0 1 361.782056 342.508484" stroke="#466ea2" stroke-width="1.9"/>
+<text data-segment="PA" x="203.771944" y="128.752910" dx="-4" dy="28.35" font-family="Arial, sans-serif" font-size="21" font-weight="600" fill="#00786c">4</text>
+<text data-segment="PB" x="342.768025" y="128.752910" dx="0" dy="-13.65" font-family="Arial, sans-serif" font-size="21" font-weight="600" fill="#00786c">9</text>
+<text data-segment="PC" x="252.922829" y="90.384563" dx="0" dy="7.35" font-family="Arial, sans-serif" font-size="21" font-weight="600" fill="#00786c">3</text>
+<text data-segment="PD" x="280.824843" y="254.333493" dx="0" dy="8.2" font-family="Arial, sans-serif" font-size="23" font-weight="600" fill="#c24e26">?</text>
+<circle data-point="A" cx="161.003920" cy="128.752910" r="4.3" fill="#1b3548"/><text x="140.284007" y="116.641543" dx="0" dy="7.3" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">A</text>
+<circle data-point="B" cx="438.996080" cy="128.752910" r="4.3" fill="#1b3548"/><text x="459.715993" y="116.641543" dx="0" dy="7.3" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">B</text>
+<circle data-point="C" cx="219.428147" cy="70.611419" r="4.3" fill="#1b3548"/><text x="207.417436" y="49.832997" dx="0" dy="7.3" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">C</text>
+<circle data-point="D" cx="354.987259" cy="361.318873" r="4.3" fill="#1b3548"/><text x="363.184117" y="383.875724" dx="0" dy="7.3" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">D</text>
+<circle data-point="P" cx="246.539969" cy="128.752910" r="4.3" fill="#1b3548"/><text x="252.879243" y="128.752910" dx="-15" dy="25.3" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">P</text>
+</g></svg>

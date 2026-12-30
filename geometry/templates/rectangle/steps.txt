@@ -1,0 +1,8 @@
+长方形的相邻两边互相垂直，所以 ∠ABC = 90°，AC 是直角三角形 ABC 的斜边。
+Adjacent sides of a rectangle are perpendicular. Thus ∠ABC = 90° and AC is the hypotenuse of right triangle ABC.
+
+由勾股定理，AC² = AB² + BC²。长度以厘米计，AC² = {n:a}² + {n:b}² = {n:u} + {n:v} = {n:m}。
+By the Pythagorean theorem, AC² = AB² + BC². Using lengths in centimetres, AC² = {n:a}² + {n:b}² = {n:u} + {n:v} = {n:m}.
+
+对角线长为正数，所以取正平方根，得 AC = {n:x} cm。
+The diagonal has positive length, so taking the positive square root gives AC = {n:x} cm.

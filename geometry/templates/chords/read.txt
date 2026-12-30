@@ -1,0 +1,2 @@
+如图，圆内两条弦 AB、CD 相交于点 P。根据图中标注的长度（单位为 cm），求 PD 的长。
+Chords AB and CD meet at P inside the circle. Use the lengths marked in the diagram, in cm, to find PD.

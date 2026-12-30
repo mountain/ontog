@@ -1,0 +1,2 @@
+在直角三角形 ABC 中，∠ACB = 90°。从 C 向斜边 AB 作高 CD，垂足为 D。已知 AD = {n:a} cm，DB = {n:b} cm。求 CD 的长。
+In right triangle ABC, ∠ACB = 90°. The altitude from C meets the hypotenuse AB at D. Given AD = {n:a} cm and DB = {n:b} cm, find CD.

@@ -1,0 +1,5 @@
+【模拟简历】{person:who} · {place:base} · {{degree}-role:job}
+[Sample CV] {person:who} · {place:base} · {{degree}-role:job}
+
+教育　{school:school}，{{school}-major:degree}专业。
+Education · {{school}-major:degree}, {school:school}.

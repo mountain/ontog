@@ -1,0 +1,5 @@
+观察读者如何续借图书，把到期日放到确认按钮旁，第二轮测试中读者能当场核对新日期。
+Observed library renewals and moved the due date next to the confirmation button. In the second test, readers could verify the new date on the spot.
+
+为展览预约设计候补流程，邀请参观者试用原型，补上了取消候补后的状态提示。
+Designed an exhibition waitlist, tested a prototype with visitors and added a status message after withdrawal.

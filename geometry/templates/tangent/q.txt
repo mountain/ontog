@@ -1,0 +1,2 @@
+从圆 O 外一点 P 作经过圆心的射线，依次交圆于 A、B 两点。PT 切圆于 T。已知 PA = {n:a} cm，PB = {n:b} cm。求 PT 的长。
+A ray from P outside a circle passes through its centre O, meeting the circle first at A and then at B. PT is tangent at T. Given PA = {n:a} cm and PB = {n:b} cm, find PT.

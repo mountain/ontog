@@ -1,0 +1,8 @@
+∠ADC 和 ∠CDB 都是直角。∠ACD 和 ∠CBD 都与 ∠CAD 互余，所以 ∠ACD = ∠CBD。
+Angles ADC and CDB are right angles. Both ∠ACD and ∠CBD are complementary to ∠CAD, so ∠ACD = ∠CBD.
+
+由两角分别相等，得 △ADC ∼ △CDB。对应边成比例，AD / CD = CD / DB，因此 CD² = AD × DB。
+By AA similarity, △ADC ∼ △CDB. Corresponding sides give AD / CD = CD / DB, so CD² = AD × DB.
+
+长度以厘米计，CD² = {n:a} × {n:b} = {n:m}。线段长度为正，取正平方根，得 CD = {n:x} cm。
+Using lengths in centimetres, CD² = {n:a} × {n:b} = {n:m}. Take the positive square root to obtain CD = {n:x} cm.

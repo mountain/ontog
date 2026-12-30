@@ -1,0 +1,20 @@
+【模拟】{{p}-city:c}今天{sky:process}　{{process}-impact:hook}
+[Simulated] {sky:process} in {{p}-city:c} today · {{process}-impact:hook}
+
+今天（{{process}-date:d}），{province:p}省{{p}-city:c}{{process}-lead:lead}，预计最高气温{{process}-high:hi}℃，夜间最低气温{{process}-low:lo}℃。
+{{p}-city:c}, {province:p} · {{process}-date:d} · {{process}-lead:lead}. The daytime high will be {{process}-high:hi}°C and the overnight low {{process}-low:lo}°C.
+
+昨天，{{p}-city:c}{{process}-observed:past}。{{process}-contrast:change}
+{{process}-observed:past}. {{process}-contrast:change}
+
+具体来看，今天白天，{{p}-city:c}{{process}-day:day}，最高气温{{process}-high:hi}℃。夜间{{process}-night:night}，最低气温{{process}-low:lo}℃。
+Today in {{p}-city:c} · {{process}-day:day}. The high will be {{process}-high:hi}°C. {{process}-night:night}. The low will be {{process}-low:lo}°C.
+
+明天，{{process}-tomorrow:next}。
+Tomorrow · {{process}-tomorrow:next}.
+
+后天，{{process}-later:later}。
+The day after tomorrow · {{process}-later:later}.
+
+{{process}-advice:tip}
+{{process}-advice:tip}

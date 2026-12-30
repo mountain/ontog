@@ -1,0 +1,5 @@
+数据清洗、抽样复核与时序分析
+Data cleaning, sample audits and time series analysis
+
+数据库查询、异常检测与统计制图
+Database queries, anomaly detection and statistical graphics

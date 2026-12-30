@@ -1,0 +1,2 @@
+在 B 处标出直角 {right:ABC_15}。
+<path d="{right:ABC_15}" stroke="#1b3548" stroke-width="1.8"/>

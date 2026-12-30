@@ -1,0 +1,2 @@
+为 {p:O}、{p:P}、{p:T} 围成的三角形着色。
+<path d="M{p:O} L{p:P} {p:T} Z" fill="#00786c" fill-opacity="0.105"/>

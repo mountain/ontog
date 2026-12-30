@@ -1,0 +1,5 @@
+{winter-outlook:story}
+{winter-outlook:story}
+
+{summer-outlook:story}
+{summer-outlook:story}

@@ -1,0 +1,14 @@
+从点 P（{cx:P}，{cy:P}）向下引尺寸界线。
+<path d="M{cx:P} {cy:P} m0 10 V386" stroke="#00786c" stroke-width="1" opacity="0.55"/>
+
+从点 A（{cx:A}，{cy:A}）向下引尺寸界线。
+<path d="M{cx:A} {cy:A} m0 10 V241" stroke="#00786c" stroke-width="1" opacity="0.55"/>
+
+从点 B（{cx:B}，{cy:B}）向下引尺寸界线。
+<path d="M{cx:B} {cy:B} m0 10 V386" stroke="#00786c" stroke-width="1" opacity="0.55"/>
+
+在 {cx:P} 和 {cx:A} 之间画水平尺寸线，标记两端。
+<path d="M{cx:P} 233 H{cx:A} m4 -6 l-8 12 M{cx:P} 233 m4 -6 l-8 12" stroke="#00786c" stroke-width="1.45"/>
+
+在 {cx:P} 和 {cx:B} 之间画水平尺寸线，标记两端。
+<path d="M{cx:P} 378 H{cx:B} m4 -6 l-8 12 M{cx:P} 378 m4 -6 l-8 12" stroke="#00786c" stroke-width="1.45"/>

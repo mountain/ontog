@@ -1,0 +1,29 @@
+取点 {p:P}，坐标为 (0, 0)。
+{p:P} = (0, 0)
+
+从 {p:P} 沿 180° 方向取长度 {n:a}，得到 {p:A}。
+{p:A} = move({p:P}, {n:a}, 180)
+
+从 {p:P} 沿 0° 方向取长度 {n:b}，得到 {p:B}。
+{p:B} = move({p:P}, {n:b}, 0)
+
+{n:angle} 与 180 的和为 {n:other}。
+{n:angle} + 180 = {n:other}
+
+从 {p:P} 沿 {n:other}° 方向取长度 {n:c}，得到 {p:C}。
+{p:C} = move({p:P}, {n:c}, {n:other})
+
+从 {p:P} 沿 {n:angle}° 方向取长度 {n:x}，得到 {p:D}。
+{p:D} = move({p:P}, {n:x}, {n:angle})
+
+作 △{p:A}{p:B}{p:C} 的外心 {p:O}。
+{p:O} = circumcenter({p:A}, {p:B}, {p:C})
+
+{p:O} 到 {p:D} 与 {p:A} 等距。
+dist({p:O}, {p:D}) = dist({p:O}, {p:A})
+
+{p:P}{p:D} 的长等于 {n:x}。
+dist({p:P}, {p:D}) = {n:x}
+
+以 {p:O}{p:O} 中点为锚点，置于 (300, 210)，将 {p:O}{p:A} 画成 161 像素长。
+fit({p:O}, {p:O}, {p:O}, {p:A}, 300, 210, 161)

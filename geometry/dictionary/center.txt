@@ -1,0 +1,5 @@
+{v:1} = circumcenter({v:2}, {v:3}, {v:4})
+{v:1} = circumcenter({v:2}, {v:3}, {v:4})
+
+作 △{v:2}{v:3}{v:4} 的外心 {v:1}。
+{v:1} = circumcenter({v:2}, {v:3}, {v:4})

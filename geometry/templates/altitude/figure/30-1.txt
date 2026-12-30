@@ -1,0 +1,11 @@
+在 ∠CAD 上画单弧 {arc:CAD_34}。
+<path d="{arc:CAD_34}" stroke="#00786c" stroke-width="1.9"/>
+
+在 ∠BCD 上画单弧 {arc:BCD_37}。
+<path d="{arc:BCD_37}" stroke="#00786c" stroke-width="1.9"/>
+
+在 ∠ACD 上画双弧 {arc:ACD_37} {arc:ACD_32}。
+<path d="{arc:ACD_37} {arc:ACD_32}" stroke="#466ea2" stroke-width="1.9"/>
+
+在 ∠CBD 上画双弧 {arc:CBD_40} {arc:CBD_35}。
+<path d="{arc:CBD_40} {arc:CBD_35}" stroke="#466ea2" stroke-width="1.9"/>

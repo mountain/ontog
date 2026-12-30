@@ -1,0 +1,2 @@
+给直角三角形 {p:A}、{p:B}、{p:C} 着色。
+<path d="M{p:A} L{p:B} {p:C} Z" fill="#00786c" fill-opacity="0.105"/>

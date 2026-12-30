@@ -1,0 +1,5 @@
+为 {p:A}、{p:P}、{p:C} 围成的三角形着色。
+<path d="M{p:A} L{p:P} {p:C} Z" fill="#00786c" fill-opacity="0.105"/>
+
+为 {p:D}、{p:P}、{p:B} 围成的三角形着色。
+<path d="M{p:D} L{p:P} {p:B} Z" fill="#466ea2" fill-opacity="0.105"/>

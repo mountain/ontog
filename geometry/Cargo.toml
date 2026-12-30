@@ -1,0 +1,11 @@
+[package]
+name = "ontog-geo"
+version = "0.13.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/mountain/ontog"
+description = "Bilingual geometry problems and progressive SVG diagrams from OntoG templates"
+
+[dependencies]
+ontog = { path = "../core" }
+serde_json = "=1.0.138"

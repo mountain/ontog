@@ -1,0 +1,2 @@
+圆内两条弦 AB、CD 相交于点 P。已知 PA = {n:a} cm，PB = {n:b} cm，PC = {n:c} cm。求 PD 的长。
+Chords AB and CD intersect at P inside a circle. Given PA = {n:a} cm, PB = {n:b} cm and PC = {n:c} cm, find PD.

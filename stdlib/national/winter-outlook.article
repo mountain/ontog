@@ -1,0 +1,23 @@
+【模拟天气要闻】{snow-belt:north}今夜降雪增强　{cold-belt:south}明起降温
+[Simulated national outlook] Snow intensifies tonight in {snow-belt:north} as a cold front heads for {cold-belt:south}
+
+今天（{winter-date:date}），一股冷空气正向东南方向推进。今夜到明天上午，{snow-belt:north}将迎来这轮降雪最集中的时段。明天，降温范围将扩大到{cold-belt:south}，部分地区最高气温将下降{cooling:drop}℃。
+Today ({winter-date:date}), cold air is moving southeast. Snow in {snow-belt:north} will peak between tonight and tomorrow morning. In parts of {cold-belt:south}, daytime highs will drop by {cooling:drop}°C tomorrow.
+
+降雪重心东移　明天午后雪势减弱
+Snow shifts east and eases tomorrow afternoon
+
+{winter-observed:past}今天白天，降雪区逐渐向东扩展。今夜，{snow-belt:north}部分地区有中到大雪，局地新增积雪可达{snow-depth:depth}厘米。
+{winter-observed:past} Snow will spread east today. Parts of {snow-belt:north} will see moderate to heavy snow tonight, with local accumulations of up to {snow-depth:depth} cm.
+
+明天上午，{snow-belt:north}仍有降雪，午后自西向东逐渐停歇。后天，东北大部转为晴到多云，仅东部山区还有零星小雪。
+Snow will continue in {snow-belt:north} tomorrow morning and taper off from west to east in the afternoon. The following day, most of northeast China will see sunshine and scattered clouds, with a few flurries in the eastern mountains.
+
+冷空气继续南下　早晚出行留意气温变化
+A colder start to the day as the front moves south
+
+今天，华北北部多地偏北风增大，阵风可达{gust-force:wind}级。明天，{cold-belt:south}部分地区最高气温将比今天低{cooling:drop}℃。这一带的气温将在后天早晨降至本轮过程的最低点。
+Northerly winds will pick up across northern parts of North China today, with gusts reaching force {gust-force:wind}. In parts of {cold-belt:south}, highs tomorrow will be {cooling:drop}°C lower than today. The coldest readings there are expected the following morning.
+
+{winter-impact:tip}
+{winter-impact:tip}

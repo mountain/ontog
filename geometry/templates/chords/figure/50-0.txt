@@ -1,0 +1,14 @@
+画点 A（{cx:A}，{cy:A}），在（{ox:OA_24}，{oy:OA_24}）附近标出点名。
+<circle data-point="A" cx="{cx:A}" cy="{cy:A}" r="4.3" fill="#1b3548"/><text x="{ox:OA_24}" y="{oy:OA_24}" dx="0" dy="7.3" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">A</text>
+
+画点 B（{cx:B}，{cy:B}），在（{ox:OB_24}，{oy:OB_24}）附近标出点名。
+<circle data-point="B" cx="{cx:B}" cy="{cy:B}" r="4.3" fill="#1b3548"/><text x="{ox:OB_24}" y="{oy:OB_24}" dx="0" dy="7.3" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">B</text>
+
+画点 C（{cx:C}，{cy:C}），在（{ox:OC_24}，{oy:OC_24}）附近标出点名。
+<circle data-point="C" cx="{cx:C}" cy="{cy:C}" r="4.3" fill="#1b3548"/><text x="{ox:OC_24}" y="{oy:OC_24}" dx="0" dy="7.3" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">C</text>
+
+画点 D（{cx:D}，{cy:D}），在（{ox:OD_24}，{oy:OD_24}）附近标出点名。
+<circle data-point="D" cx="{cx:D}" cy="{cy:D}" r="4.3" fill="#1b3548"/><text x="{ox:OD_24}" y="{oy:OD_24}" dx="0" dy="7.3" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">D</text>
+
+画点 P（{cx:P}，{cy:P}），在（{ox:CP_15}，{cy:P}）附近标出点名。
+<circle data-point="P" cx="{cx:P}" cy="{cy:P}" r="4.3" fill="#1b3548"/><text x="{ox:CP_15}" y="{cy:P}" dx="-15" dy="25.3" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">P</text>

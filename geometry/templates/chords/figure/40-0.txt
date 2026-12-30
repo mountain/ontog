@@ -1,0 +1,11 @@
+在 {mx:PA}、{my:PA} 处标注 PA 的已知值 {n:a}。
+<text data-segment="PA" x="{mx:PA}" y="{my:PA}" dx="-4" dy="28.35" font-family="Arial, sans-serif" font-size="21" font-weight="600" fill="#00786c">{n:a}</text>
+
+在 {mx:PB}、{my:PB} 处标注 PB 的已知值 {n:b}。
+<text data-segment="PB" x="{mx:PB}" y="{my:PB}" dx="0" dy="-13.65" font-family="Arial, sans-serif" font-size="21" font-weight="600" fill="#00786c">{n:b}</text>
+
+在 {nx:CP_22}、{ny:CP_22} 处标注 PC 的已知值 {n:c}。
+<text data-segment="PC" x="{nx:CP_22}" y="{ny:CP_22}" dx="0" dy="7.35" font-family="Arial, sans-serif" font-size="21" font-weight="600" fill="#00786c">{n:c}</text>
+
+在 {nx:DP_22}、{ny:DP_22} 处标注 PD 的所求值 {answer:x}。
+<text data-segment="PD" x="{nx:DP_22}" y="{ny:DP_22}" dx="0" dy="8.2" font-family="Arial, sans-serif" font-size="23" font-weight="600" fill="#c24e26">{answer:x}</text>

@@ -1,0 +1,2 @@
+{{c}-district:d}位于{province:p}{{p}-city:c}。
+{{c}-district:d} is in {{p}-city:c}, {province:p}.

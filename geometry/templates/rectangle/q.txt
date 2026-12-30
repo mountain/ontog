@@ -1,0 +1,2 @@
+在长方形 ABCD 中，AB = {n:a} cm，BC = {n:b} cm。求对角线 AC 的长。
+In rectangle ABCD, AB = {n:a} cm and BC = {n:b} cm. Find the length of diagonal AC.

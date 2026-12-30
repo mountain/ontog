@@ -1,0 +1,8 @@
+连接 AC、BD。对顶角 ∠APC = ∠DPB。∠PAC 和 ∠PDB 是同一段弧 BC 所对的圆周角，所以也相等。
+Draw AC and BD. Vertical angles give ∠APC = ∠DPB. Also, ∠PAC and ∠PDB are equal inscribed angles because they subtend the same arc BC.
+
+由两角分别相等，得 △APC ∼ △DPB。对应边成比例，PA / PD = PC / PB，因此 PA × PB = PC × PD。
+By AA similarity, △APC ∼ △DPB. Corresponding sides give PA / PD = PC / PB, so PA × PB = PC × PD.
+
+长度以厘米计，PD = ({n:a} × {n:b}) ÷ {n:c}。算得 PD = {n:x} cm。
+Using lengths in centimetres, PD = ({n:a} × {n:b}) ÷ {n:c}. Thus PD = {n:x} cm.

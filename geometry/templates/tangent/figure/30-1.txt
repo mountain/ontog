@@ -1,0 +1,5 @@
+连接 {p:O} 与 {p:T} 作辅助线。
+<path d="M{p:O} L{p:T}" stroke="#1b3548" stroke-width="2.2" stroke-dasharray="7 6"/>
+
+在 ∠PTO 处标出直角 {right:PTO_13}。
+<path d="{right:PTO_13}" stroke="#1b3548" stroke-width="1.8"/>

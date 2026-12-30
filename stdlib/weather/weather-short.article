@@ -1,0 +1,5 @@
+【模拟】{{p}-city:c}今天{sky:process}　{{process}-impact:hook}
+[Simulated] {sky:process} in {{p}-city:c} today · {{process}-impact:hook}
+
+今天（{{process}-date:d}），{province:p}省{{p}-city:c}{{process}-lead:lead}，预计最高气温{{process}-high:hi}℃，夜间最低气温{{process}-low:lo}℃。
+{{p}-city:c}, {province:p} · {{process}-date:d} · {{process}-lead:lead}. The daytime high will be {{process}-high:hi}°C and the overnight low {{process}-low:lo}°C.

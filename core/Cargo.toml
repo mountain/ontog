@@ -1,0 +1,18 @@
+[package]
+name = "ontog"
+version = "0.13.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/mountain/ontog"
+description = "On-demand bilingual template expansion and exact inverse search"
+
+[dependencies]
+memmap2 = "=0.9.5"
+memchr = "=2.7.4"
+crc32fast = "=1.4.2"
+sha2 = "=0.10.8"
+serde_json = "=1.0.138"
+num-bigint = "=0.4.6"
+num-integer = "=0.1.46"
+num-rational = "=0.4.2"
+num-traits = "=0.2.19"

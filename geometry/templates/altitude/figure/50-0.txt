@@ -1,0 +1,11 @@
+画点 A（{cx:A}，{cy:A}）。
+<circle data-point="A" cx="{cx:A}" cy="{cy:A}" r="4.3" fill="#1b3548"/><text x="{cx:A}" y="{cy:A}" dx="-20" dy="11.3" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">A</text>
+
+画点 B（{cx:B}，{cy:B}）。
+<circle data-point="B" cx="{cx:B}" cy="{cy:B}" r="4.3" fill="#1b3548"/><text x="{cx:B}" y="{cy:B}" dx="20" dy="11.3" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">B</text>
+
+画点 C（{cx:C}，{cy:C}）。
+<circle data-point="C" cx="{cx:C}" cy="{cy:C}" r="4.3" fill="#1b3548"/><text x="{cx:C}" y="{cy:C}" dx="0" dy="-15.7" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">C</text>
+
+画点 D（{cx:D}，{cy:D}）。
+<circle data-point="D" cx="{cx:D}" cy="{cy:D}" r="4.3" fill="#1b3548"/><text x="{cx:D}" y="{cy:D}" dx="0" dy="30.3" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="23" fill="#1b3548">D</text>

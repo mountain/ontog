@@ -1,0 +1,11 @@
+以横坐标 {cx:O}、纵坐标 {cy:O} 定圆心，取 {len:OA} 为半径。
+<circle data-circle="main" cx="{cx:O}" cy="{cy:O}" r="{len:OA}" stroke="#1b3548" stroke-width="2.5"/>
+
+连接 {p:A} 与 {p:B}。
+<path d="M{p:A} L{p:B}" stroke="#1b3548" stroke-width="2.7"/>
+
+连接 {p:C} 与 {p:P}。
+<path d="M{p:C} L{p:P}" stroke="#1b3548" stroke-width="2.7"/>
+
+连接 {p:P} 与 {p:D}，标出所求线段。
+<path d="M{p:P} L{p:D}" stroke="#c24e26" stroke-width="3.2"/>

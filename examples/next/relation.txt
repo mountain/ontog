@@ -1,0 +1,5 @@
+求本位后继
+successor-of-digit
+
+保留高位
+preserve-higher-digits

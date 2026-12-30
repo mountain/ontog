@@ -1,0 +1,8 @@
+在 AB 中点（{mx:AB}，{my:AB}）上方标注 {n:a}。
+<text data-segment="AB" x="{mx:AB}" y="{my:AB}" dy="-14" font-family="Arial, sans-serif" font-size="21" font-weight="600" fill="#00786c">{n:a}</text>
+
+在 BC 中点（{mx:BC}，{my:BC}）右侧标注 {n:b}。
+<text data-segment="BC" x="{mx:BC}" y="{my:BC}" dx="27" dy="7" font-family="Arial, sans-serif" font-size="21" font-weight="600" fill="#00786c">{n:b}</text>
+
+在 AC 中点（{mx:AC}，{my:AC}）下方标注 {answer:x}。
+<text data-segment="AC" x="{mx:AC}" y="{my:AC}" dx="-8" dy="33" font-family="Arial, sans-serif" font-size="23" font-weight="600" fill="#c24e26">{answer:x}</text>

@@ -1,0 +1,5 @@
+地理配准、图层校验与地图整饰
+Georeferencing, layer validation and cartographic layout
+
+实地测绘、地名校对与专题制图
+Field mapping, place name verification and thematic mapping

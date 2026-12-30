@@ -1,0 +1,2 @@
+如图，ABCD 是长方形。根据图中标注的长度（单位为 cm），求对角线 AC 的长。
+ABCD is a rectangle. Use the lengths marked in the diagram, in cm, to find the length of diagonal AC.

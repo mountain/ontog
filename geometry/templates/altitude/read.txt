@@ -1,0 +1,2 @@
+如图，CD 是直角三角形 ABC 斜边上的高。根据图中标注的长度（单位为 cm），求 CD 的长。
+CD is the altitude to the hypotenuse of right triangle ABC. Use the lengths marked in the diagram, in cm, to find CD.

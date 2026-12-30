@@ -1,0 +1,8 @@
+连接 OT。半径垂直于过切点的切线，所以 OT ⟂ PT。又因为 OA = OT = OB，所以 OP − OT = PA，OP + OT = PB。
+Join O to T. The radius at the point of tangency is perpendicular to the tangent, so OT ⟂ PT. Since OA = OT = OB, we have OP − OT = PA and OP + OT = PB.
+
+在直角三角形 OTP 中用勾股定理，得 PT² = OP² − OT² = (OP − OT)(OP + OT)。代入上一步的两段长度，得 PT² = PA × PB。
+In right triangle OTP, the Pythagorean theorem gives PT² = OP² − OT² = (OP − OT)(OP + OT). Substitution gives PT² = PA × PB.
+
+长度以厘米计，PT² = {n:a} × {n:b} = {n:m}。取正平方根，得 PT = {n:x} cm。
+Using lengths in centimetres, PT² = {n:a} × {n:b} = {n:m}. Take the positive square root to get PT = {n:x} cm.

@@ -1,0 +1,29 @@
+取点 {p:P}，坐标为 (0, 0)。
+{p:P} = (0, 0)
+
+从 {p:P} 沿 0° 方向取长度 {n:a}，得到 {p:A}。
+{p:A} = move({p:P}, {n:a}, 0)
+
+从 {p:P} 沿 0° 方向取长度 {n:b}，得到 {p:B}。
+{p:B} = move({p:P}, {n:b}, 0)
+
+{p:O} 是 {p:A} 与 {p:B} 的中点。
+The midpoint of {p:A} and {p:B} is {p:O}.
+
+取 {p:O}{p:P} 的中点 {p:M}。
+{p:M} = mid({p:O}, {p:P})
+
+两圆分别以 {p:O}、{p:M} 为圆心，依次过 {p:A}、{p:P}，取上方交点 {p:T}。
+{p:T} = upperIntersection({p:O}, {p:A}, {p:M}, {p:P})
+
+{p:O}{p:T} 垂直于 {p:T}{p:P}。
+perp({p:O}, {p:T}, {p:P})
+
+{p:O} 到 {p:T} 与 {p:A} 等距。
+dist({p:O}, {p:T}) = dist({p:O}, {p:A})
+
+{p:P}{p:T} 的长等于 {n:x}。
+dist({p:P}, {p:T}) = {n:x}
+
+以 {p:P}{p:B} 中点为锚点，置于 (300, 188)，将 {p:P}{p:B} 画成 490 像素长。
+fit({p:P}, {p:B}, {p:P}, {p:B}, 300, 188, 490)

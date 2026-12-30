@@ -1,0 +1,17 @@
+连接 {p:A} 与 {p:C} 作辅助线。
+<path d="M{p:A} L{p:C}" stroke="#1b3548" stroke-width="2.2" stroke-dasharray="7 6"/>
+
+连接 {p:B} 与 {p:D} 作辅助线。
+<path d="M{p:B} L{p:D}" stroke="#1b3548" stroke-width="2.2" stroke-dasharray="7 6"/>
+
+在 ∠APC 上画单弧 {arc:APC_21}。
+<path d="{arc:APC_21}" stroke="#00786c" stroke-width="1.9"/>
+
+在 ∠DPB 上画单弧 {arc:DPB_21}。
+<path d="{arc:DPB_21}" stroke="#00786c" stroke-width="1.9"/>
+
+在 ∠CAP 上画双弧 {arc:CAP_25} {arc:CAP_20}。
+<path d="{arc:CAP_25} {arc:CAP_20}" stroke="#466ea2" stroke-width="1.9"/>
+
+在 ∠PDB 上画双弧 {arc:PDB_25} {arc:PDB_20}。
+<path d="{arc:PDB_25} {arc:PDB_20}" stroke="#466ea2" stroke-width="1.9"/>

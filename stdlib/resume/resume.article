@@ -1,0 +1,17 @@
+【模拟简历】{person:who} · {place:base} · {{degree}-role:job}
+[Sample CV] {person:who} · {place:base} · {{degree}-role:job}
+
+教育　{school:school}，{{school}-major:degree}专业。
+Education · {{school}-major:degree}, {school:school}.
+
+早期经历　{cohort:grad} 年毕业后加入{lab:first}，工作至 {{grad}-transition:move} 年。{fieldwork:task}
+Early work · Joined {lab:first} after graduating in {cohort:grad} and stayed until {{grad}-transition:move}. {fieldwork:task}
+
+现职　{{grad}-transition:move} 年起，在{team:current}担任{{degree}-role:job}。
+Current role · {{degree}-role:job}, {team:current}, since {{grad}-transition:move}.
+
+代表项目　{{degree}-project:work}
+Selected project · {{degree}-project:work}
+
+专业技能　{{degree}-skill:tools}。
+Skills · {{degree}-skill:tools}.

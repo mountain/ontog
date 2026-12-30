@@ -1,0 +1,14 @@
+连接 {p:A} 与 {p:B}。
+<path d="M{p:A} L{p:B}" stroke="#1b3548" stroke-width="2.7"/>
+
+连接 {p:B} 与 {p:C}。
+<path d="M{p:B} L{p:C}" stroke="#1b3548" stroke-width="2.7"/>
+
+连接 {p:C} 与 {p:D}。
+<path d="M{p:C} L{p:D}" stroke="#1b3548" stroke-width="2.7"/>
+
+连接 {p:D} 与 {p:A}。
+<path d="M{p:D} L{p:A}" stroke="#1b3548" stroke-width="2.7"/>
+
+画出对角线 {p:A} 到 {p:C}。
+<path d="M{p:A} L{p:C}" stroke="#c24e26" stroke-width="3.2"/>

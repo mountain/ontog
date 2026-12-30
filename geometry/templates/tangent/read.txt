@@ -1,0 +1,2 @@
+如图，P、A、O、B 依次共线，O 为圆心，PT 切圆于 T。根据图中标注的长度（单位为 cm），求 PT 的长。
+Points P, A, O and B lie on a line in that order. O is the centre and PT is tangent at T. Use the marked lengths in cm to find PT.

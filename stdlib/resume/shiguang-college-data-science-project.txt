@@ -1,0 +1,5 @@
+按站点和时段核对客流记录，找出重复上传的批次，重算了工作日的早高峰曲线。
+Audited passenger counts by stop and time, identified duplicate uploads and recalculated the weekday morning peak.
+
+把借阅记录按开放日重新分组，剔除闭馆日对日均借阅量的影响，为排班提供依据。
+Regrouped loan records by opening day so staffing estimates used daily averages that excluded closures.

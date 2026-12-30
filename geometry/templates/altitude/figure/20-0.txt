@@ -1,0 +1,17 @@
+连接 {p:A} 与 {p:B}。
+<path d="M{p:A} L{p:B}" stroke="#1b3548" stroke-width="2.7"/>
+
+连接 {p:A} 与 {p:C}。
+<path d="M{p:A} L{p:C}" stroke="#1b3548" stroke-width="2.7"/>
+
+连接 {p:B} 与 {p:C}。
+<path d="M{p:B} L{p:C}" stroke="#1b3548" stroke-width="2.7"/>
+
+连接 {p:C} 与 {p:D}，标出所求线段。
+<path d="M{p:C} L{p:D}" stroke="#c24e26" stroke-width="3.2"/>
+
+在 ∠CDB 处标出直角 {right:CDB_15}。
+<path d="{right:CDB_15}" stroke="#1b3548" stroke-width="1.8"/>
+
+在 ∠ACB 处标出直角 {right:ACB_14}。
+<path d="{right:ACB_14}" stroke="#1b3548" stroke-width="1.8"/>

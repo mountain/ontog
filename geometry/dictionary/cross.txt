@@ -1,0 +1,5 @@
+{v:1} = upperIntersection({v:2}, {v:3}, {v:4}, {v:5})
+{v:1} = upperIntersection({v:2}, {v:3}, {v:4}, {v:5})
+
+两圆分别以 {v:2}、{v:4} 为圆心，依次过 {v:3}、{v:5}，取上方交点 {v:1}。
+{v:1} = upperIntersection({v:2}, {v:3}, {v:4}, {v:5})
