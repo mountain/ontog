@@ -1,0 +1,47 @@
+{prelude.ontog}
+
+outputs.relation {
+
+    {name:output}｜{relation:source}｜{role:column}｜{form:form}
+
+    zh
+    bulletin.article
+    brief-zh
+    text
+
+    en
+    bulletin.article
+    brief-en
+    text
+
+    headline
+    title.relation
+    heading
+    text
+}
+
+change.law {
+
+    {template:zh}｜{template:math}
+
+    {n:low} 与 {n:span} 的和为 {n:high}。
+    {n:low} + {n:span} = {n:high}
+}
+
+title.relation {
+
+    {template:heading}
+
+    {name:place}今日{word:weather}，最高气温{n:high}℃
+}
+
+bulletin.article {
+
+    {template:brief-zh}｜{template:brief-en}
+
+    {name:place}今日{word:weather}，最低气温{n:low}℃，最高气温{n:high}℃。
+    {word:description} in {name:english} today, with a low of {n:low}°C and a high of {n:high}°C.
+
+    昼夜温差{n:span}℃，早晚出行可备一件薄外套。
+    Temperatures will vary by {n:span}°C. A light jacket may come in handy early and late in the day.
+}

@@ -1,0 +1,29 @@
+# The host supplies an ordered set of cells to read from a single record.
+bulletin.relation {
+
+    {text:headline}｜{text:zh}｜{text:en}
+
+    {(weather.ontog):w}
+    {(weather.ontog):w}
+    {(weather.ontog):w}
+}
+
+exercise.relation {
+
+    {text:zh}｜{text:en}｜{text:solution-zh}｜{text:solution-en}｜{bytes:svg}
+
+    {(geometry.ontog):q}
+    {(geometry.ontog):q}
+    {(geometry.ontog):q}
+    {(geometry.ontog):q}
+    [(geometry.ontog):q]
+}
+
+station.relation {
+
+    {text:headline}｜{text:zh}｜{text:en}
+
+    {(station.ontog):s}
+    {(station.ontog):s}
+    {(station.ontog):s}
+}

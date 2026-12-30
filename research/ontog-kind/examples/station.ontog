@@ -1,0 +1,33 @@
+{bulletin.ontog}
+
+# The station supplies both temperatures. No temperature pair is stored here.
+entry.relation {
+
+    {relation:root}｜{relation:rules}
+
+    station.relation
+    change.law
+}
+
+inputs.relation {
+
+    {name:input}｜{template:binding}｜{reading:reading}
+
+    minimum
+    {n:low}
+    bind
+
+    maximum
+    {n:high}
+    bind
+}
+
+station.relation {
+
+    {name:place}｜{name:english}｜{word:weather}｜{word:description}
+
+    杭州
+    Hangzhou
+    晴
+    Clear skies
+}

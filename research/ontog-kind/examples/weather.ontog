@@ -1,0 +1,65 @@
+{bulletin.ontog}
+
+entry.relation {
+
+    {relation:root}｜{relation:rules}
+
+    observations.forecast
+    change.law
+}
+
+inputs.relation {
+
+    {name:input}｜{template:binding}｜{reading:reading}
+
+    city
+    {city:c}
+    match
+
+    outlook
+    {sky:sky}
+    match
+}
+
+# Synthetic observations. Choose a city first, then an occurrence.
+# Hangzhou has three positions including an intentional duplicate.
+observations.forecast {
+
+    {city:c}｜{name:place}｜{name:english}｜{sky:sky}｜{word:weather}｜{word:description}｜{n:low}｜{n:high}
+
+    hangzhou
+    杭州
+    Hangzhou
+    showers
+    阵雨
+    Showers
+    14
+    23
+
+    hangzhou
+    杭州
+    Hangzhou
+    showers
+    阵雨
+    Showers
+    14
+    23
+
+    hangzhou
+    杭州
+    Hangzhou
+    clear
+    晴
+    Clear skies
+    12
+    26
+
+    nanjing
+    南京
+    Nanjing
+    cloudy
+    多云
+    Cloudy skies
+    11
+    21
+}

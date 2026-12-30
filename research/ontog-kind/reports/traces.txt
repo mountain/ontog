@@ -1,0 +1,31 @@
+bulletin headline city=hangzhou
+target/sample/headline.txt text/plain 38 bytes
+Trace { calls: 1, draws: [(0, 1), (0, 3)], solved: [], rendered: ["headline"], hits: 0 }
+
+bulletin headline,zh,en city=hangzhou
+target/sample/headline.txt text/plain 38 bytes
+target/sample/zh.txt text/plain 118 bytes
+target/sample/en.txt text/plain 160 bytes
+Trace { calls: 1, draws: [(0, 1), (0, 3)], solved: ["change.law"], rendered: ["headline", "zh", "en"], hits: 0 }
+
+station zh,en minimum=17 maximum=31
+target/sample/zh.txt text/plain 116 bytes
+target/sample/en.txt text/plain 165 bytes
+Trace { calls: 1, draws: [], solved: ["change.law"], rendered: ["zh", "en"], hits: 0 }
+
+exercise zh leg=5
+target/sample/zh.txt text/plain 84 bytes
+Trace { calls: 1, draws: [(0, 1)], solved: [], rendered: ["zh"], hits: 0 }
+
+exercise zh,svg leg=5
+target/sample/zh.txt text/plain 84 bytes
+target/sample/svg.svg image/svg+xml 1239 bytes
+Trace { calls: 1, draws: [(0, 1)], solved: [], rendered: ["zh", "svg"], hits: 0 }
+
+exercise zh,en,solution-zh,solution-en,svg leg=5
+target/sample/zh.txt text/plain 84 bytes
+target/sample/en.txt text/plain 100 bytes
+target/sample/solution-zh.txt text/plain 112 bytes
+target/sample/solution-en.txt text/plain 121 bytes
+target/sample/svg.svg image/svg+xml 1239 bytes
+Trace { calls: 1, draws: [(0, 1)], solved: ["pythagoras.law"], rendered: ["zh", "en", "solution-zh", "solution-en", "svg"], hits: 0 }

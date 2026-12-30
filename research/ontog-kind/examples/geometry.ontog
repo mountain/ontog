@@ -1,0 +1,174 @@
+{prelude.ontog}
+
+entry.relation {
+
+    {relation:root}｜{relation:rules}
+
+    triangles.vocabulary
+    pythagoras.law
+
+}
+
+inputs.relation {
+
+    {name:input}｜{template:binding}｜{reading:reading}
+
+    leg
+    {n:a}
+    match
+
+}
+
+outputs.relation {
+
+    {name:output}｜{relation:source}｜{role:column}｜{form:form}
+
+    zh
+    question.article
+    question-zh
+    text
+
+    en
+    question.article
+    question-en
+    text
+
+    solution-zh
+    explanation.article
+    answer-zh
+    text
+
+    solution-en
+    explanation.article
+    answer-en
+    text
+
+    svg
+    figure.article
+    svg
+    vector
+
+}
+
+triangles.vocabulary {
+
+    {n:a}｜{n:b}｜{coord:base}｜{coord:middle}｜{coord:height}
+
+    # AC = a, BC = b. The drawing fixes A at (110, 60) and BC at 420 px.
+    # Base y = 60 + 420a/b. The other two values place the labels and margin.
+    3
+    4
+    375
+    217.5
+    445
+
+    6
+    8
+    375
+    217.5
+    445
+
+    5
+    12
+    235
+    147.5
+    305
+
+    8
+    15
+    284
+    172
+    354
+
+}
+
+pythagoras.law {
+
+    {template:zh}｜{template:math}
+
+    {n:a} 的平方为 {n:aa}。
+    {n:a}² = {n:aa}
+
+    {n:b} 的平方为 {n:bb}。
+    {n:b}² = {n:bb}
+
+    {n:aa} 与 {n:bb} 的和为 {n:cc}。
+    {n:aa} + {n:bb} = {n:cc}
+
+    {n:c} 的平方为 {n:cc}。
+    {n:c}² = {n:cc}
+
+}
+
+question.article {
+
+    {template:question-zh}｜{template:question-en}
+
+    在直角三角形 ABC 中，∠C = 90°，AC = {n:a}，BC = {n:b}。求斜边 AB 的长。
+    Triangle ABC has a right angle at C. Given AC = {n:a} and BC = {n:b}, find the length of the hypotenuse AB.
+
+}
+
+explanation.article {
+
+    {template:answer-zh}｜{template:answer-en}
+
+    由勾股定理，AB² = AC² + BC² = {n:a}² + {n:b}² = {n:aa} + {n:bb} = {n:cc}。
+    By the Pythagorean theorem, AB² = AC² + BC² = {n:a}² + {n:b}² = {n:aa} + {n:bb} = {n:cc}.
+
+    边长为正，所以 AB = √{n:cc} = {n:c}。
+    Lengths are positive, so AB = √{n:cc} = {n:c}.
+
+}
+
+figure.article {
+
+    {template:svg}
+
+    <svg xmlns="http://www.w3.org/2000/svg" width="640" height="{coord:height}" viewBox="0 0 640 {coord:height}" role="img" aria-labelledby="title">
+
+      <title id="title">△ABC · ∠C = 90° · AC = {n:a} · BC = {n:b} · AB = ?</title>
+
+      <rect width="100%" height="100%" rx="18" fill="#f7faf9"/>
+
+      <path d="M110 60 V{coord:base} H530 Z" fill="#dff2ed"/>
+
+      <path d="M110 60 V{coord:base} H530" stroke="#087768" stroke-width="4" stroke-linejoin="round" fill="none"/>
+
+      <path d="M110 60 L530 {coord:base}" stroke="#173954" stroke-width="4"/>
+
+      <path transform="translate(110 {coord:base})" d="M0 -22 H22 V0" fill="none" stroke="#087768" stroke-width="2.5"/>
+
+      <g fill="#173954">
+
+        <circle cx="110" cy="60" r="5"/>
+
+        <circle cx="110" cy="{coord:base}" r="5"/>
+
+        <circle cx="530" cy="{coord:base}" r="5"/>
+
+        <g font-family="Georgia,serif" font-size="27" font-style="italic" text-anchor="middle">
+
+          <text x="88" y="55">A</text>
+
+          <text x="554" y="{coord:base}" dy="10">B</text>
+
+          <text x="88" y="{coord:base}" dy="22">C</text>
+
+        </g>
+
+      </g>
+
+      <g font-family="system-ui,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#086759">
+
+        <text x="76" y="{coord:middle}" dy="8">{n:a}</text>
+
+        <text x="320" y="{coord:base}" dy="38">{n:b}</text>
+
+        <text x="335" y="{coord:middle}" dy="-18" font-size="30" fill="#a74817">?</text>
+
+      </g>
+
+    </svg>
+
+}
