@@ -1,0 +1,30 @@
+{name:theorem}｜{name:label}
+
+# The implicit A is old. C refers to lemma's first save.
+lemma
+(
+
+lemma
+merge
+
+lemma
+)
+
+lemma
+AZCB
+
+# A now denotes fresh. D refers to test's own save, even across a lemma call.
+test
+(
+
+test
+lemma
+
+test
+merge
+
+test
+)
+
+test
+AZBDCDC

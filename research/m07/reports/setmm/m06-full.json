@@ -1,0 +1,6 @@
+{
+  "cpu": 4,
+  "wall_ns": 275584426197,
+  "peak_rss_kib": 3154184,
+  "error": "interval event budget exceeded"
+}

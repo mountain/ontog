@@ -1,0 +1,114 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OntoG M0.7 · axregszf</title>
+<style>
+*{box-sizing:border-box}body{--ink:#152c39;--teal:#006959;--muted:#516874;--rule:#d2dcd8;margin:0;color:var(--ink);background:#f3f5f0;font:15px/1.55 system-ui,sans-serif}main{max-width:1150px;margin:auto;padding:26px 4%}
+header,nav,.line{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}header{border-bottom:1px solid #9cb0b1;padding-bottom:12px}b{font-weight:650}header b,.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal)}h1{margin:14px 0 0;font:600 40px/1.25 Georgia,serif;letter-spacing:-.03em}p{margin:8px 0 14px}h2{font-size:19px;margin:0}small,.small,footer{font-size:13px;color:var(--muted)}
+button,select{border:1px solid #bdceca;border-radius:6px;background:#fff;font:inherit;color:var(--teal);cursor:pointer;padding:6px 10px;max-width:100%}button:hover,select:hover{border-color:var(--teal);background:#edf7f1}button:focus-visible,select:focus-visible{outline:3px solid #efb258}button.active{background:var(--teal);color:white;border-color:var(--teal)}button:disabled{opacity:.45;cursor:default}
+code,.mono,select{font:14px/1.6 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}code{display:block;background:#edf2ef;padding:11px;border-radius:5px;white-space:pre-wrap}#goal{background:var(--ink);color:#fff;font-size:17px;padding:12px 17px}#name{font-size:18px}nav{margin:16px 0}article{display:grid;grid-template-columns:1.08fr 1fr;gap:16px}section{border:1px solid var(--rule);border-radius:10px;padding:19px;background:white;min-width:0}section .eyebrow{margin:16px 0 5px}section .line+code{margin-top:9px}.row{border-top:1px solid var(--rule);display:grid;grid-template-columns:66px 1fr;gap:12px;padding:9px 0;align-items:start}.row div{min-width:0}.row button{padding:5px 3px;font:14px/1.35 monospace}.row .mono{display:block;font-size:13px}.row b{font-size:14px}.row:last-child{padding-bottom:0}.rows{margin:7px 0}.dim{color:var(--muted)}.green{color:var(--teal)}.warm{color:#924306}#pieces span{display:inline-block;margin:3px 3px 0 0;padding:2px 6px;border-radius:3px;background:#d9f1e9;color:#15574b}#pieces span.tail{background:#fbe6cf;color:#7a3e0f}.soft{margin-top:12px;background:#f8f9f6;padding:12px;border:1px solid #e2e9e2;border-radius:7px}.tools{display:flex;gap:6px;flex-wrap:wrap}#select{width:100%;margin:8px 0}footer{margin:14px 0 4px}a{color:var(--teal)}
+@media(max-width:780px){article{grid-template-columns:1fr}main{padding:14px}section{padding:14px}#goal{font-size:14px}h1{font-size:33px}nav{justify-content:flex-start}}
+</style>
+<main><header><b>OntoG &nbsp; / &nbsp; M0.7 &nbsp; · &nbsp; SET.MM</b><button id="lang"></button></header>
+<div class="line"><h1>axregszf</h1><small id="meta"></small></div>
+<p id="lead"></p><code id="goal"></code><nav><div id="nav" class="tools"></div><div id="actions" class="tools"></div></nav>
+<article><section id="left"></section><section id="right"></section></article>
+<footer id="footer"></footer></main>
+<script>
+const t=%%RELATIONS%%;
+const id=k=>document.getElementById(k);
+let en=false,step=64,request=8,path=[],historyStack=[];
+const l=(a,b)=>en?b:a;
+function el(parent,tag,text,cls){
+ const e=document.createElement(tag); if(cls)e.className=cls;if(text!==undefined)e.textContent=text;parent.append(e);return e;
+}
+function btn(p,s,fn,active=false){const e=el(p,'button',s,active?'active':'');e.onclick=fn;return e}
+const label=(p,s)=>el(p,'div',s,'eyebrow');
+const values=[];
+for(const [i,n,k,a,x,y] of t.sequences)values[i]=k=='atom'?[a]:k=='pair'?[...values[x],...values[y]]:[];
+const formula=(ty,n)=>ty+' '+values[n].join(' ');
+const decl=Object.fromEntries(t.declarations.map(row=>[row[0],row[3]]));
+function go(n){
+ if(step!=n)historyStack.push([step,request,path]);step=Number(n);path=[];
+ const check=t.demands.find(r=>r[3]==step)||t.demands.find(r=>r[2]==step);request=check?Number(check[0]):8;render();
+}
+function drawLeft(){
+ const a=id('left');a.replaceChildren();const z=t.steps[step-1];
+ const line=el(a,'div',undefined,'line');
+ el(line,'h2',l('第 '+step+' 步','Step '+step));
+ el(line,'b',z[2]+'  '+z[3],'mono green');
+ el(a,'code',formula(z[4],z[5]));
+ el(a,'small',l('压缩码位置 ','Code position ')+z[1]+l(' · 正文节点 ',' · Body ')+z[5]);
+ if(z[2]=='read'){
+  const [,slot,source]=t.reads.find(r=>r[0]==step);
+  const box=el(a,'div',undefined,'soft');el(box,'p',l('读取保存槽 ','Recall from slot ')+slot);
+  btn(box,l('跳到保存来源 #','Show producer #')+source,()=>go(source));
+ }else{
+  label(a,l('原声明','Declaration'));el(a,'code',decl[z[3]]);
+ }
+ const args=t.arguments.filter(r=>r[0]==step);
+ if(args.length)label(a,l('参数与前提 · 点击步号追溯','Arguments and premises · follow a step'));
+ for(const [,slot,h,p] of args){
+  const row=el(a,'div',undefined,'row');btn(row,'↖ '+p,()=>go(p));
+  const d=el(row,'div');el(d,'b',h+'   ','green');el(d,'small',decl[h]);
+  const r=t.steps[p-1];el(d,'span',formula(r[4],r[5]),'mono');
+ }
+ const uses=t.reads.filter(r=>r[2]==step);
+ if(uses.length){
+  label(a,l('引用本步的读取位置','Recalls of this result'));
+  const buttons=el(a,'div',undefined,'tools');
+  for(const r of uses)btn(buttons,'#'+r[0],()=>go(r[0]));
+ }
+ if(!args.length && !uses.length && z[2]!='read')el(a,'p',l('此步直接取用声明。','This step uses a declaration directly.'),'small');
+}
+function drawRight(){
+ const b=id('right');b.replaceChildren();
+ el(b,'h2',l('区间相等的证据','Interval equality evidence'));
+ const sel=el(b,'select');sel.id='select';sel.setAttribute('aria-label',l('核对项','Check'));
+ for(const [q,name,consumer] of t.demands){
+  const title=consumer=='claim'?l('最终结论','Final claim'):l('步骤 ','Step ')+consumer;
+  const op=el(sel,'option',q+' · '+title+' · '+name);op.value=q;op.selected=q==request;
+ }
+ sel.onchange=()=>{request=Number(sel.value);path=[];drawRight()};
+ const [q,name,consumer,producer,ty,left,right,root]=t.demands[request-1];
+ const target=path.length?path.at(-1):root;
+ const [a,i,c,j,n,p,method,cut,u,v,origin]=t['interval-equalities'][target-1];
+ const info=el(b,'div',undefined,'line');
+ btn(info,l('收到自第 ','From step ')+producer+l(' 步',''),()=>go(producer));
+ el(info,'small',l('预期节点 ','Expected ')+left+l(' · 实际节点 ',' · Received ')+right);
+ label(b,l('证据 #','Proof #')+p+l(' · 首次产生于比较 ',' · Created at event ')+origin);
+ el(b,'div',a+' ['+i+', '+(+i + +n)+')  =  '+c+' ['+j+', '+(+j + +n)+')','mono');
+ const pieces=el(b,'div');pieces.id='pieces';
+ values[a].slice(+i,+i + +n).forEach((token,k)=>el(pieces,'span',token,k>=Number(cut)?'mono tail':'mono'));
+ const split=method=='split';
+ el(b,'p',split?l('两侧各有 '+n+' 个词元。沿第 '+cut+' 个词元之后切开，分别核对前缀与后缀。','Both spans have '+n+' tokens. Compare both sides before and after token '+cut+'.'):l('同一不可变节点上的相同区间，证据到此结束。','Identical spans of one immutable node. No further proof is needed.'),'small');
+ const bar=el(b,'div',undefined,'tools');
+ if(path.length)btn(bar,l('↩ 上一级','↩ Parent'),()=>{path.pop();drawRight()});
+ if(split){
+  btn(bar,l('前缀 #','Prefix #')+u,()=>{path.push(u);drawRight()});
+  btn(bar,l('后缀 #','Suffix #')+v,()=>{path.push(v);drawRight()});
+ }
+ const foot=el(b,'div',undefined,'soft');
+ el(foot,'b',l('这份证据在哪里被用到','Where this proof is used'));
+ for(const e of t['interval-uses'].filter(r=>r[7]==p)){
+  el(foot,'div','#'+e[0]+' · '+(e[6]=='reuse'?l('复用','reuse'):l('建立','origin'))+l(' · 核对 ',' · check ')+e[8]+l(' · 偏移 ',' · offset ')+e[10],'small');
+ }
+ el(b,'p',l('区间从 0 开始，右端不计入。公式类型码已单独核对。','Intervals start at zero and exclude the right endpoint. The typecode is checked separately.'),'small');
+}
+function render(){
+ document.documentElement.lang=en?'en':'zh-Hans';id('lang').textContent=en?'简体中文':'English';
+ id('meta').textContent=l('第 34,046 条定理 · 64 步 · 119 份区间证据','Theorem 34,046 · 64 steps · 119 interval proofs');
+ id('lead').textContent=l('最后一步应用 sylbi。沿参数回到产生它的步骤，或沿等式查看每一段如何得到证明。','The final step applies sylbi. Follow an argument back to its producer or inspect a proof of equality one interval at a time.');
+ id('goal').textContent=decl.axregszf;
+ const nav=id('nav');nav.replaceChildren();
+ for(const [n,z,e] of [[64,'最终结论','Conclusion'],[20,'前提一','Premise 1'],[63,'前提二','Premise 2'],[5,'一次保存，两次读取','One save, two reads']])btn(nav,l(z,e),()=>go(n),step==n);
+ const actions=id('actions');actions.replaceChildren();
+ btn(actions,l('返回','Back'),()=>{[step,request,path]=historyStack.pop();render()}).disabled=!historyStack.length;
+ const pick=el(actions,'select');pick.setAttribute('aria-label',l('选择步骤','Select step'));
+ for (const row of t.steps){const op=el(pick,'option','#'+row[0]+' '+(row[2]=='read'?'read':row[3]));op.value=row[0];op.selected=row[0]==step}
+ pick.onchange=()=>go(pick.value);
+ drawLeft();drawRight();
+ const f=id('footer');f.replaceChildren();el(f,'span',l('离线查看导出的 13 张关系表。原证明位于字节区间 [34,050,362, 34,050,570)。','Offline view of 13 exported relations. Original proof bytes [34,050,362, 34,050,570).')+' ');
+ const link=el(f,'a','set.mm · 6241819');link.href='https://github.com/metamath/set.mm/blob/6241819f34d2089c104734185c45139c45956fa9/set.mm';
+}
+id('lang').onclick=()=>{en=!en;render()};render();
+</script></html>

@@ -1,0 +1,18 @@
+{
+  "unfinished": {
+    "label_sha256": "8e5dc9f891be21e4b2954f19bfe67f2f9de19e3ff9f56bec3ecdf589cb0cc881",
+    "labels_entered": 48699,
+    "last": "young2d",
+    "last_message": "MMError: invalid compressed proof character or placement: ?",
+    "returncode": 1,
+    "sha256": "f6da1beb327c846408c35697d8d8584c93b6d80ba12a44d5d517e043f7621243"
+  },
+  "wrong-claim": {
+    "label_sha256": "8e5dc9f891be21e4b2954f19bfe67f2f9de19e3ff9f56bec3ecdf589cb0cc881",
+    "labels_entered": 48699,
+    "last": "young2d",
+    "last_message": "MMError: assertion proved doesn't match",
+    "returncode": 1,
+    "sha256": "fe4f2695c4c41074ad554be56c766e4fc2fc6e46d0b5d0b59cc226e491ad7f8f"
+  }
+}

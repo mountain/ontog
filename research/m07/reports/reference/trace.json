@@ -1,0 +1,11 @@
+{
+  "direct_edges": 1541519,
+  "label_sha256": "8e5dc9f891be21e4b2954f19bfe67f2f9de19e3ff9f56bec3ecdf589cb0cc881",
+  "mmverify_sha256": "65c0e68edf5d5c46043599c0794be44a48f7143dff9da82f05e4cabe6ede93e5",
+  "reads": 3727313,
+  "saves": 1064498,
+  "set_mm_sha256": "64629d385b79eec75efba7e7b7461e2c35b9dfdbd545cc3d0d85affc78961bbc",
+  "sha256": "384686a2d5c16ce6dccb3508fb18bc7fcda19fd95f7db7881053e24408a0cbd2",
+  "steps": 9954986,
+  "theorems": 48699
+}

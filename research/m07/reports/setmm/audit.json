@@ -1,0 +1,29 @@
+{
+  "audit_ns": 9522038261,
+  "axioms": 3094,
+  "checks": 1953230,
+  "cpu": 2,
+  "dependencies": 1541519,
+  "events": 28283452,
+  "most_events": [
+    "fourierdlem103",
+    26684
+  ],
+  "most_nodes": [
+    "fourierdlem103",
+    13122
+  ],
+  "nodes": 18462720,
+  "peak_rss_kib": 167392,
+  "proofs": 16232284,
+  "reads": 3727313,
+  "retained_edges": 1541519,
+  "retained_graphs": 0,
+  "saves": 1064498,
+  "setup_ns": 85480512,
+  "sha256": "384686a2d5c16ce6dccb3508fb18bc7fcda19fd95f7db7881053e24408a0cbd2",
+  "steps": 9954986,
+  "theorems": 48699,
+  "verify_ns": 11063507893,
+  "wall_ns": 20727831787
+}

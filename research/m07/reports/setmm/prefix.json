@@ -1,0 +1,248 @@
+{
+  "prefix": "adfb4cbcde983cfbfa80786b83b5265a561307e987220d5796e03022eb764f23",
+  "next": "c40c68922b4d8206b2d457a3b5aacc7c0a14916346d3d9c274ac3255648bde78",
+  "rows": [
+    {
+      "arm": "m06",
+      "trial": 0,
+      "cpu": 4,
+      "wall_ns": 4841678561,
+      "peak_rss_kib": 169400,
+      "checks": 7099,
+      "events": 65517,
+      "steps": 33215,
+      "theorems": 1732
+    },
+    {
+      "arm": "release",
+      "trial": 0,
+      "cpu": 4,
+      "wall_ns": 290875488,
+      "peak_rss_kib": 11712,
+      "axioms": 35,
+      "checks": 7099,
+      "dependencies": 6816,
+      "events": 104989,
+      "most_events": [
+        "tarski-bernays-ax2",
+        1665
+      ],
+      "most_nodes": [
+        "tarski-bernays-ax2",
+        857
+      ],
+      "nodes": 99780,
+      "proofs": 69116,
+      "reads": 3856,
+      "retained_edges": 6816,
+      "retained_graphs": 0,
+      "saves": 1748,
+      "setup_ns": 35039658,
+      "steps": 33215,
+      "theorems": 1732,
+      "verify_ns": 238639627
+    },
+    {
+      "arm": "keep",
+      "trial": 0,
+      "cpu": 4,
+      "wall_ns": 383658188,
+      "peak_rss_kib": 39332,
+      "axioms": 35,
+      "checks": 7099,
+      "dependencies": 6816,
+      "events": 104989,
+      "most_events": [
+        "tarski-bernays-ax2",
+        1665
+      ],
+      "most_nodes": [
+        "tarski-bernays-ax2",
+        857
+      ],
+      "nodes": 99780,
+      "proofs": 69116,
+      "reads": 3856,
+      "retained_edges": 6816,
+      "retained_graphs": 1732,
+      "saves": 1748,
+      "setup_ns": 26904685,
+      "steps": 33215,
+      "theorems": 1732,
+      "verify_ns": 330614984
+    },
+    {
+      "arm": "release",
+      "trial": 1,
+      "cpu": 4,
+      "wall_ns": 289014551,
+      "peak_rss_kib": 11712,
+      "axioms": 35,
+      "checks": 7099,
+      "dependencies": 6816,
+      "events": 104989,
+      "most_events": [
+        "tarski-bernays-ax2",
+        1665
+      ],
+      "most_nodes": [
+        "tarski-bernays-ax2",
+        857
+      ],
+      "nodes": 99780,
+      "proofs": 69116,
+      "reads": 3856,
+      "retained_edges": 6816,
+      "retained_graphs": 0,
+      "saves": 1748,
+      "setup_ns": 29129646,
+      "steps": 33215,
+      "theorems": 1732,
+      "verify_ns": 242301137
+    },
+    {
+      "arm": "keep",
+      "trial": 1,
+      "cpu": 4,
+      "wall_ns": 339054019,
+      "peak_rss_kib": 39260,
+      "axioms": 35,
+      "checks": 7099,
+      "dependencies": 6816,
+      "events": 104989,
+      "most_events": [
+        "tarski-bernays-ax2",
+        1665
+      ],
+      "most_nodes": [
+        "tarski-bernays-ax2",
+        857
+      ],
+      "nodes": 99780,
+      "proofs": 69116,
+      "reads": 3856,
+      "retained_edges": 6816,
+      "retained_graphs": 1732,
+      "saves": 1748,
+      "setup_ns": 26155622,
+      "steps": 33215,
+      "theorems": 1732,
+      "verify_ns": 287221572
+    },
+    {
+      "arm": "m06",
+      "trial": 1,
+      "cpu": 4,
+      "wall_ns": 5054584387,
+      "peak_rss_kib": 169400,
+      "checks": 7099,
+      "events": 65517,
+      "steps": 33215,
+      "theorems": 1732
+    },
+    {
+      "arm": "keep",
+      "trial": 2,
+      "cpu": 4,
+      "wall_ns": 337790448,
+      "peak_rss_kib": 39256,
+      "axioms": 35,
+      "checks": 7099,
+      "dependencies": 6816,
+      "events": 104989,
+      "most_events": [
+        "tarski-bernays-ax2",
+        1665
+      ],
+      "most_nodes": [
+        "tarski-bernays-ax2",
+        857
+      ],
+      "nodes": 99780,
+      "proofs": 69116,
+      "reads": 3856,
+      "retained_edges": 6816,
+      "retained_graphs": 1732,
+      "saves": 1748,
+      "setup_ns": 27081942,
+      "steps": 33215,
+      "theorems": 1732,
+      "verify_ns": 283338722
+    },
+    {
+      "arm": "m06",
+      "trial": 2,
+      "cpu": 4,
+      "wall_ns": 4433905482,
+      "peak_rss_kib": 169392,
+      "checks": 7099,
+      "events": 65517,
+      "steps": 33215,
+      "theorems": 1732
+    },
+    {
+      "arm": "release",
+      "trial": 2,
+      "cpu": 4,
+      "wall_ns": 280773100,
+      "peak_rss_kib": 11712,
+      "axioms": 35,
+      "checks": 7099,
+      "dependencies": 6816,
+      "events": 104989,
+      "most_events": [
+        "tarski-bernays-ax2",
+        1665
+      ],
+      "most_nodes": [
+        "tarski-bernays-ax2",
+        857
+      ],
+      "nodes": 99780,
+      "proofs": 69116,
+      "reads": 3856,
+      "retained_edges": 6816,
+      "retained_graphs": 0,
+      "saves": 1748,
+      "setup_ns": 29644482,
+      "steps": 33215,
+      "theorems": 1732,
+      "verify_ns": 236770054
+    },
+    {
+      "arm": "m06-next",
+      "cpu": 4,
+      "wall_ns": 4975129599,
+      "peak_rss_kib": 169484,
+      "error": "interval event budget exceeded"
+    },
+    {
+      "arm": "m07-next",
+      "cpu": 4,
+      "wall_ns": 287265121,
+      "peak_rss_kib": 11712,
+      "axioms": 35,
+      "checks": 7106,
+      "dependencies": 6822,
+      "events": 105214,
+      "most_events": [
+        "tarski-bernays-ax2",
+        1665
+      ],
+      "most_nodes": [
+        "tarski-bernays-ax2",
+        857
+      ],
+      "nodes": 99927,
+      "proofs": 69249,
+      "reads": 3866,
+      "retained_edges": 6822,
+      "retained_graphs": 0,
+      "saves": 1753,
+      "setup_ns": 29604790,
+      "steps": 33281,
+      "theorems": 1733,
+      "verify_ns": 244735201
+    }
+  ]
+}

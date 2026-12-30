@@ -1,0 +1,61 @@
+{marker:kind}｜{name:label}｜{sequence:body}
+
+$c
+-
+|- T
+
+$a
+fact
+|- T
+
+${
+-
+-
+
+$e
+left
+|- T
+
+$e
+right
+|- T
+
+$a
+merge
+|- T
+
+$}
+-
+-
+
+${
+-
+-
+
+$e
+old
+|- T
+
+$p
+lemma
+|- T
+
+$}
+-
+-
+
+${
+-
+-
+
+$e
+fresh
+|- T
+
+$p
+test
+|- T
+
+$}
+-
+-

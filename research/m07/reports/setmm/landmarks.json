@@ -1,0 +1,99 @@
+{
+  "axioms": 3094,
+  "checks": 1953230,
+  "cpu": 2,
+  "dependencies": 1541519,
+  "events": 28283452,
+  "most_events": [
+    "fourierdlem103",
+    26684
+  ],
+  "most_nodes": [
+    "fourierdlem103",
+    13122
+  ],
+  "nodes": 18462720,
+  "peak_rss_kib": 210964,
+  "proofs": 16232284,
+  "reads": 3727313,
+  "retained_edges": 1541519,
+  "retained_graphs": 7,
+  "samples": [
+    {
+      "bytes": 1947,
+      "deps_ns": 62943,
+      "deps_replayed": false,
+      "explain_ns": 180669,
+      "label": "idi",
+      "ordinal": 1,
+      "replayed": false,
+      "sha256": "5950a7536ace71c82be37c03b18b81d37b4820432fff5850ce4cd7fbce3dc9ed"
+    },
+    {
+      "bytes": 32955,
+      "deps_ns": 20227,
+      "deps_replayed": false,
+      "explain_ns": 1372732,
+      "label": "merco1lem13",
+      "ordinal": 1733,
+      "replayed": false,
+      "sha256": "cd1f987ebed3dddf996afff093bd26871c200225075c7daec659516a11358daf"
+    },
+    {
+      "bytes": 32200,
+      "deps_ns": 129959,
+      "deps_replayed": false,
+      "explain_ns": 1402827,
+      "label": "axregszf",
+      "ordinal": 34046,
+      "replayed": false,
+      "sha256": "b9642ebc64836354b5bf958839cad1c27d5adfef294395fabcfad2357e0da7a6"
+    },
+    {
+      "bytes": 4461090,
+      "deps_ns": 791950,
+      "deps_replayed": false,
+      "explain_ns": 63090698,
+      "label": "fourierdlem103",
+      "ordinal": 44826,
+      "replayed": false,
+      "sha256": "4d8fe317bea8d373fde06f2231bafcd91e263128ce48080428bbacc935be29bb"
+    },
+    {
+      "bytes": 3576202,
+      "deps_ns": 2230694,
+      "deps_replayed": false,
+      "explain_ns": 17966464,
+      "label": "fouriersw",
+      "ordinal": 44848,
+      "replayed": false,
+      "sha256": "8fb5ffb989a1349e41aaccb16baeeba8c437fada57154ab253e64921839ff653"
+    },
+    {
+      "bytes": 4164748,
+      "deps_ns": 1352539,
+      "deps_replayed": false,
+      "explain_ns": 20228334,
+      "label": "bdayfinbndlem1",
+      "ordinal": 27507,
+      "replayed": false,
+      "sha256": "feb9865d08ac189e8b1762b7efd8998d32c31192cc3dce0ef93f43045ab8b2b2"
+    },
+    {
+      "bytes": 83661,
+      "deps_ns": 1235632,
+      "deps_replayed": false,
+      "explain_ns": 1597098,
+      "label": "young2d",
+      "ordinal": 48699,
+      "replayed": false,
+      "sha256": "d41b83adabd1dd1b0c44f7530be7210edd85f698ed9f820e247562fb485eee17"
+    }
+  ],
+  "saves": 1064498,
+  "setup_ns": 48612203,
+  "steps": 9954986,
+  "theorems": 48699,
+  "verify_ns": 11001629727,
+  "wall_ns": 11316117386
+}

@@ -1,0 +1,17 @@
+{
+  "cpu": 0,
+  "first": "idi",
+  "label_sha256": "8e5dc9f891be21e4b2954f19bfe67f2f9de19e3ff9f56bec3ecdf589cb0cc881",
+  "labels_entered": 48699,
+  "last": "young2d",
+  "last_message": "verifying young2d",
+  "mmverify_sha256": "65c0e68edf5d5c46043599c0794be44a48f7143dff9da82f05e4cabe6ede93e5",
+  "peak_rss_kib": 241924,
+  "platform": "x86_64",
+  "proof_scaffold_commit": "ae2bae2f984caf35765040ba9801d632e18b5109",
+  "python": "3.12.16",
+  "returncode": 0,
+  "set_mm_base_commit": "6241819f34d2089c104734185c45139c45956fa9",
+  "sha256": "64629d385b79eec75efba7e7b7461e2c35b9dfdbd545cc3d0d85affc78961bbc",
+  "wall_ns": 34817252890
+}
