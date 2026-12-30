@@ -1,28 +1,28 @@
-# 参与 OntoG 开发
+# Contributing to OntoG
 
-[English](CONTRIBUTING.en.md) · [项目首页](README.md) · [模板入门](docs/templates.md)
+[简体中文](CONTRIBUTING.zh-CN.md) · [Project home](README.md) · [Template guide](docs/templates.md)
 
-这里维护引擎、工具、文档和可以逐行读懂的示例。正式标准库由独立仓库 `ontog-stdlib` 维护。给引擎增加示例时，选择能讲清一种关系的最小数据集，并说明它省略了哪些现实条件。
+This repository contains the engine, tools, documentation and small, readable examples. The standard library has a separate repository, `ontog-stdlib`. When adding an example here, use the smallest set of entries that illustrates the relation. Explain which real-world constraints you left out.
 
-## 给示例添一条知识
+## Add a fact to a demo
 
-先写一条希望能生成的句子，再写一条看似合理、应当被反查拒绝的句子。比如“江苏苏州”与“安徽苏州”。这两条正反例往往比先讨论语法更容易说清一个关系。
+Start with a sentence you want the engine to generate and a plausible one that reverse lookup should reject. For example, 江苏苏州 is a valid place name in the demo, while 安徽苏州 is not. These two cases often explain a relation more clearly than a discussion of syntax.
 
-1. 看看 [演示词表](demo/README.md) 有没有相同的概念。可以复用已有绑定时，让各段引用它。
-2. 词项、模板、程序规则分开维护。文件用 UTF-8，双行记录以空行分隔。在子目录增加新词表时，检查加载目录中是否已有同名文件。
-3. 给出两种语言和一个可复现的种子。若改动了抽样顺序，检查短稿和长稿是否仍共享所需的事实。
-4. 在 [tests](tests/) 中保留正反例。几何问题还应验证长度约束、画布坐标、学生图与解答图的区别。词表程序应验证停机、超预算和恢复。
-5. 提交原创或可按本项目 MIT 许可发布的材料。个人资料用虚构数据，模拟预报明确标识。外部报道可以链接作参考。
+1. Look for the concept in the [demo tables](demo/README.md). Reuse existing bindings across paragraphs where appropriate.
+2. Keep entries, templates and program rules separate. Use UTF-8 and separate pairs of lines with a blank line. When adding a table in a subdirectory, check for duplicate names throughout the directory being loaded.
+3. Supply both languages and a reproducible seed. If you change the sampling order, check that the short and long forms still share the intended facts.
+4. Keep positive and negative cases in [tests](tests/). For geometry, verify length constraints, canvas coordinates and the differences between student and solution diagrams. For programs, test halting, budget exhaustion and resumption.
+5. Supply original work or material you can distribute under the project's MIT license. Use fictional personal details and label simulated weather reports. Link to external reporting when citing a model.
 
-## 同步两种语言
+## Keep both languages in sync
 
-中文文档使用 `名称.md`，英文文档使用 `名称.en.md`。每页标题下方链接到另一种语言。同一组操作在两版中应使用等价的命令、相同的种子和一致的预期结果。相关页面也尽量链接到读者当前选择的语言。
+English is the primary language of the project. Write the English guide in `name.md` and its Simplified Chinese translation in `name.zh-CN.md`. Update both in the same change. Link to the other language beneath each title. Use equivalent commands, the same seeds and consistent expected results in both versions. When linking to other pages, keep readers in their chosen language where possible.
 
-两版样稿由 [tools/examples.py](tools/examples.py) 从同一组输出生成。要调整稿件，请编辑模板、词表或生成脚本。
+[tools/examples.py](tools/examples.py) generates both sample pages from the same output. To change a story, edit its template, source entries or the generator.
 
-## 验证改动
+## Verify your changes
 
-在项目根目录运行以下命令。
+Run these commands from the repository root.
 
 ~~~sh
 cargo fmt --all -- --check
@@ -33,4 +33,4 @@ python3 tools/examples.py --check
 python3 tools/check_docs.py
 ~~~
 
-若输出的变化正是预期的，运行 `python3 tools/examples.py` 更新样稿和图示，再审读差异。不要提交 target、快照、密钥、真实简历、构建依赖或批量展开的程序子表。拉取请求中请说明新增的关系、仍未覆盖的条件和复验方法。
+If the output changes intentionally, regenerate the sample pages and diagrams with `python3 tools/examples.py` and review the diff. Keep `target/`, snapshots, secrets, real résumés, build dependencies and expanded program tables out of commits. Describe the new relation, any uncovered cases and how to reproduce your checks in the pull request.

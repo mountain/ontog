@@ -1,19 +1,19 @@
-# 一份可以手工改写的词表
+# Writing your first vocabulary and template
 
-[English](templates.en.md) · [项目首页](../README.md) · [示例导读](../demo/README.md) · [服务接口](service.md)
+[简体中文](templates.zh-CN.md) · [Project home](../README.md) · [Demo guide](../demo/README.md) · [Service reference](service.md)
 
-OntoG 里最小的知识单位是一对可以互相对应的字串。城市的中文与英文、一个数码和它的后继、作图指令和 SVG 图元，都可以写成这样的对子。每个文件还给这一类对子起了名字。
+The smallest unit of knowledge in OntoG is a pair of strings. A pair might give the Chinese and English names of a city, a digit and its successor, or a drawing instruction and an SVG element. The file gives a name to the kind of pair it contains.
 
-## 从零写一个例子
+## Start with four files
 
-在仓库根目录构建程序，再为这次练习建一个空目录，和随仓库提供的 `demo/` 分开。
+From the repository root, build the program and create an empty directory for this exercise. Keep it separate from the bundled `demo/`.
 
 ~~~sh
 cargo build --release --locked --bin ontog-service
 mkdir -p target/first-tables
 ~~~
 
-把以下四份文件保存到 `target/first-tables/`。普通词表中每对两行，记录之间空一行，使用 UTF-8。文件名去掉扩展名就是词表名。
+Save these four files under `target/first-tables/`. Use UTF-8 and write each pair on two lines, with one blank line between records. The filename without its extension is the table name.
 
 `province.txt`
 
@@ -49,7 +49,7 @@ Nanjing
 {{p}-city:c} is in {province:p}.
 ~~~
 
-下面的命令可生成一句话、把英文完整还原为中文，或者查出浙江有哪些城市。
+Generate a sentence and inspect its sources, recover the Chinese sentence from the English one, or look up cities in Zhejiang.
 
 ~~~sh
 target/release/ontog-service explain target/first-tables where 42
@@ -57,21 +57,21 @@ target/release/ontog-service reverse target/first-tables where en 'Shaoxing is i
 target/release/ontog-service related target/first-tables province zh 浙江 city
 ~~~
 
-试着在对应城市表加入一对词项，再运行。模板和代码都不必动。词表与带槽模板要分开存放。`.txt` 与 `.ontog` 都可用，子目录下同名文件会被视作重名。只有根目录下 `@/` 内的目录名参与表名拼接，`@/zhejiang/city.txt` 等价于 `zhejiang-city.txt`。
+Add a city to its province's table and run the commands again. The template and code can stay as they are. Keep vocabulary pairs and templates with slots in separate files. Both `.txt` and `.ontog` work. Names must be unique across subdirectories. Only paths under the top-level `@/` contribute to a table name, so `@/zhejiang/city.txt` is equivalent to `zhejiang-city.txt`.
 
-## 读懂槽位
+## Reading slots
 
-| 写法 | 含义 |
+| Syntax | Meaning |
 |---|---|
-| `{city}` | 一个独立的选择。同类匿名槽按两行中各自出现的次序配对 |
-| `{province:p}` | 从 province 选一对，命名为 p。同一规则中重复引用同类型、同名槽时复用这对值 |
-| `{{p}-city:c}` | 用 p 的英文键选一张城市表，从中选一对，记为 c |
-| `{{c}-district:d}` | 继续用 c 和它的祖先路径选择区表 |
-| `{{{province:p}-city:c}-district:d}` | 只输出区，省和城市仍然参与约束、概率和反查 |
+| `{city}` | Make an independent choice. Anonymous slots of the same type pair up in order of occurrence on each line. |
+| `{province:p}` | Choose a pair from `province` and name it `p`. Repeating the same named slot of the same type in this rule reuses that pair. |
+| `{{p}-city:c}` | Select a city table using the English key of `p`, then choose a pair and name it `c`. |
+| `{{c}-district:d}` | Continue to a district table using `c` and the path of its ancestors. |
+| `{{{province:p}-city:c}-district:d}` | Show only the district. The hidden province and city still contribute to constraints, probabilities and reverse lookup. |
 
-两个语言可以换序，但必须用到同一组槽位。子模板拥有自己的绑定范围。把一个子模板的内部变量写进外部模板并不能跨层引用。普通模板引用最多四条边。单个表达式最多嵌套三层花括号，连续的级联不受三层限制。普通引用和选表依赖都不能构成环。需要重复计算时使用[显式的队列和步数预算](../programs/README.md)。
+The two lines may put the slots in different orders. They must use the same set of slots. Each subtemplate has its own scope. A parent cannot refer to a binding inside its child. Ordinary template references may span at most four edges. One expression can nest up to three brace levels. A cascade of separate selections can go further. Template references and table selection dependencies must be acyclic. For repeated computation, use [an explicit queue and a step budget](../programs/README.md).
 
-英文键保留 ASCII 字母和数字，字母转小写，连续分隔符归为一个短横线。选表的父项与子表都是普通词项。下级名称带上完整的英文祖先路径，所以江苏苏州与安徽宿州即使英文均为 Suzhou，也会进入不同的表。见[地址例子](../examples/address/)。
+An English key keeps ASCII letters and digits, lowercases the letters and folds runs of separators into a single hyphen between words. Both the parent and child tables used for dynamic selection contain plain vocabulary entries. The full English path distinguishes 苏州 in Jiangsu from 宿州 in Anhui. Although both cities are called Suzhou in English, each has its own district table. Try the [address example](../examples/address/).
 
 ~~~sh
 target/release/ontog-service explain examples/address district-only 42
@@ -79,19 +79,19 @@ target/release/ontog-service related examples/address city en Suzhou district
 target/release/ontog-service reverse examples/address address zh 江苏苏州姑苏区
 ~~~
 
-## 长文本
+## Long documents
 
-`.article` 中每对是一个段落。加载时，把所有上行和所有下行分别用全角竖线 `｜` 连接，得到一对普通模板。各段共享同一组槽，标题也可以先用正文稍后才出现的绑定。源段落中不要另写全角竖线。每种完整文章可以有自己的文件，另用普通模板表选择篇章，如[全国天气](../demo/national/weather-national.txt)。
+In an `.article` file, each pair is a paragraph. At load time, OntoG joins the first lines with the fullwidth vertical bar `｜` and does the same with the second lines. The result is one ordinary template pair. All paragraphs share bindings, so the headline may use a value whose source slot appears later in the story. Reserve `｜` for the loader. Give each article its own file and use a regular template table to choose among articles, as in the [national weather demo](../demo/national/weather-national.txt).
 
-`render` 按段显示双语结果，`explain` 再显示抽样来源。`draw` 给出原始字串。用 `reverse` 查找长文时原样传入完整字段，包括分隔符。反查接受中文、英文或两者，返回推导数量、精确概率质量和首条推导的绑定。它不对任意自然语言做模糊推断。
+`render` shows bilingual paragraphs and `explain` adds the source of each choice. `draw` returns the raw strings. To look up a document with `reverse`, pass the complete raw fields, including the separators. The engine accepts Chinese, English or both. It returns the number of matching derivations, their exact probability mass and bindings for the first derivation. Matching is exact.
 
-## 为什么南京的概率是绍兴的两倍
+## Why Nanjing is twice as likely as Shaoxing
 
-在开头的例子中，两省各占一半。浙江有两个候选，江苏只有一个。所以抽到南京的概率为 1/2，抽到绍兴的概率为 1/4。引擎只走选中的分支，重复物理行仍各自占一个选择位置。反查会把所有相容推导的概率相加。多解时可在 Rust 中用 `Forest::sample` 按条件概率抽样。词表行序、候选数和首次绑定顺序都会影响固定种子的输出。
+In the first example, each province has probability 1/2. Zhejiang offers two cities and Jiangsu offers one. Nanjing therefore has probability 1/2 and Shaoxing has probability 1/4. Generation follows only the selected branch. Duplicate rows still occupy separate positions in a draw. Reverse lookup sums the probabilities of all compatible derivations. If there are several, Rust callers can use `Forest::sample` to sample from the conditional distribution. Row order, the number of choices and the order in which slots are first bound can all change the output for a fixed seed.
 
-## 什么时候单列事实
+## When to list facts separately
 
-若两张已存在的表形成多对多关系，可以另写 `rel-X.txt` 和 `facts-X.txt`。前者只有一对模板，用同一角色的两个不同叶子类型，后者列出符合这对模板的双语事实。假设独立的 `school` 和 `major` 词表已经收录相应词项，可添加下面两份文件。
+For a many-to-many relation between two existing tables, add `rel-X.txt` and `facts-X.txt`. The first holds a single template pair whose two distinct leaf types share a named role. The second lists bilingual facts matching that template. Suppose separate `school` and `major` tables already contain the following entries. Add these two files.
 
 `rel-study.txt`
 
@@ -107,11 +107,11 @@ target/release/ontog-service reverse examples/address address zh 江苏苏州姑
 Shiguang College offers Cartography.
 ~~~
 
-加载时先用双语反查确认事实的两个端点。采样从有邻居的左端记录开始，再在该记录的所有邻居中选择。[简历示例](../demo/resume/resume.article)用学校直接选专业子表，更适合按学校分开维护。两种写法不能同时占用同一个槽。
+At load time, bilingual reverse lookup identifies both endpoints of every fact. Sampling starts with a left-hand row that has neighbors, then chooses among its neighbors. The [résumé demo](../demo/resume/resume.article) lets the school select a table of majors directly. This works well when schools maintain separate lists. A single slot cannot participate in both methods at once.
 
-## 从 Rust 调用
+## Using OntoG from Rust
 
-根包已经依赖 `core/` 中的 `ontog` 包。把下面的代码保存为 `examples/inspect.rs`，从仓库根目录运行。这里读取随附的 `demo/`，独立于开头的四份练习文件。
+The root package already depends on the `ontog` crate in `core/`. Save this program as `examples/inspect.rs` and run it from the repository root. It reads the bundled `demo/` independently of the four files from the first exercise.
 
 ~~~rust
 use ontog::{Engine, PyRandom};
@@ -133,4 +133,4 @@ fn main() -> std::io::Result<()> {
 cargo run --release --locked -p ontog-service --example inspect
 ~~~
 
-只需要生成时用 `draw` 即可。追踪时才额外保存选择路径。`render`、`bindings` 和 `explain` 的输入路径应当来自同一引擎、同一张表。
+Use `draw` for generation alone. Tracing also records the path of choices. Pass `render`, `bindings` and `explain` a path from the same engine and table.

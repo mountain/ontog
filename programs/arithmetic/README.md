@@ -1,8 +1,8 @@
-# 从一个数码到整数运算
+# From one digit to integer arithmetic
 
-[English](README.en.md) · [项目首页](../../README.md) · [用关系写程序](../README.md)
+[简体中文](README.zh-CN.md) · [Project home](../../README.md) · [Programming guide](../README.md)
 
-依照[运行说明](../README.md#运行)编译后，在仓库根目录试几组输入。
+Follow the [build instructions](../README.md#run-the-examples), then try these inputs from the repository root.
 
 ~~~sh
 target/release/ontog-service run target/arithmetic 求后继 '-1000#'
@@ -11,18 +11,18 @@ target/release/ontog-service run target/arithmetic 求差 '123,456#'
 target/release/ontog-service run target/arithmetic 求积 '-12,-13#'
 ~~~
 
-依次得到 `-999`、`-78`、`-333`、`156`。这四个入口都按日常顺序读写十进制整数。调用方负责使用规范的十进制写法，零写作 `0`，非零数不加前导零，负数前加 `-`。两个操作数以半角逗号隔开，输入以 `#` 结束。
+Successor, addition, subtraction and multiplication return `-999`, `-78`, `-333` and `156`, respectively. Each entry point reads and writes decimal integers in the usual order. Supply canonical decimal input. Write zero as `0`, omit leading zeros on nonzero numbers and prefix negative numbers with `-`. Separate two operands with an ASCII comma and end the input with `#`.
 
-## 后继
+## Successor
 
-[后继模板](successor-patterns.txt)中有一对规则。
+The [successor templates](successor-patterns.txt) include this pair.
 
 ~~~text
 求本位后继｜{不进位后继:本位}
 保留高位｜{不进位后继:本位}
 ~~~
 
-[不进位后继](不进位后继.txt)把 `0` 对应到 `1`、`1` 对应到 `2`，一直到 `8` 对应到 `9`。两行共用同一个槽，所以读到 `1` 会写回 `2`，然后保留剩下的高位。[边界事实](successor-facts.txt)单独处理 `9` 和 `#`。
+The [successor table for digits without a carry](不进位后继.txt) maps `0` to `1`, `1` to `2` and so on through `8` to `9`. Since both lines share a slot, reading `1` writes `2` and leaves the higher digits unchanged. The [boundary rules](successor-facts.txt) handle `9` and `#` separately.
 
 ~~~text
 求本位后继｜9
@@ -32,41 +32,41 @@ target/release/ontog-service run target/arithmetic 求积 '-12,-13#'
 结果｜1
 ~~~
 
-`求本位后继` 只处理非负数，个位在前。`求后继` 处理通常顺序的有符号数，把第二个加数补为 1，交给 `求和`。
+Reading `9` writes `0` and passes the carry to the next digit. If the carry reaches `#`, the program writes `1` and halts. The entry point `求本位后继` processes nonnegative integers with the units digit first. The signed entry point `求后继` takes the usual digit order, supplies 1 as a second operand and passes the pair to `求和`.
 
-## 加法
+## Addition
 
-算 17 + 28 时，个位 7 加 8 得 15。写下 5，下一列还需带进位。在[一位加法](一位加法.txt)中可直接找到这一对词项。
+In 17 + 28, the units digits 7 and 8 add to 15. Write 5 and carry 1 to the next column. The [single-digit addition table](一位加法.txt) includes this entry.
 
 ~~~text
 ，左项为七｜8
 ，带进位｜5
 ~~~
 
-[列运算模板](column-patterns.txt)把它与[加法用途](加法用途.txt)中的“本列求和”拼在一起。
+The [column templates](column-patterns.txt) combine this entry with `本列求和` (“add this column”) from the [addition contexts](加法用途.txt).
 
 ~~~text
 {加法用途:所求}{一位加法:列}
 {加法用途:所求}{一位加法:列}
 ~~~
 
-展开后，上行是 `本列求和，左项为七｜8`，下行是 `本列求和，带进位｜5`。十位再算 1 + 2 + 1，得到 4。可分别查看这一列和最终结果。
+The first line expands to `本列求和，左项为七｜8` and the second to `本列求和，带进位｜5`. The tens column then gives 1 + 2 + 1 = 4. Inspect the transition for the units column and the final answer separately.
 
 ~~~sh
 target/release/ontog-service reverse target/arithmetic dispatch zh '本列求和，左项为七｜8'
 target/release/ontog-service run target/arithmetic 求和 '17,28#'
 ~~~
 
-[符号规则](sign-facts.txt)决定求和、取负或相减。[对齐模板](align-patterns.txt)每轮取出两个数的末位，较短的一边补零。[输出模板](display-patterns.txt)恢复高位在前的顺序，去掉多余前导零和负零。全角 `｜` 分隔关系与字串，半角 `|` 是队列内部的标记。
+The [sign rules](sign-facts.txt) choose addition, negation or subtraction. The [alignment templates](align-patterns.txt) take the last digit of each operand in each round, supplying zeros for the shorter operand. The [display templates](display-patterns.txt) restore the most significant digit to the front and remove excess leading zeros and negative zero. The full-width bar `｜` separates a relation from a string. The ASCII bar `|` marks a position inside the queue.
 
-## 乘法
+## Multiplication
 
-[乘法模板](product-patterns.txt)从左到右读第一个数，每读到一个数码 d，就把已有部分积左移一位，再累加 d 次第二个数。“累加被乘数”和“本列求和”共用上面的逐位加法词表。以 123 × 456 为例。
+The [multiplication templates](product-patterns.txt) read the first operand from left to right. For each digit d, they shift the partial product left by one decimal place and add the second operand d times. `累加被乘数` (“accumulate the multiplicand”) and `本列求和` share the single-digit addition table. Here is how 123 × 456 proceeds.
 
-| 读入 | 这一轮怎样得到部分积 | 部分积 |
+| Digit | Update | Partial product |
 |---|---|---:|
 | 1 | 0 × 10 + 1 × 456 | 456 |
 | 2 | 456 × 10 + 2 × 456 | 5,472 |
 | 3 | 5,472 × 10 + 3 × 456 | 56,088 |
 
-每位至多累加九遍。对齐、移位和恢复显示顺序都需要反复扫描队列。两个输入等长时，这套竖式的步骤数随位数近似二次增长。
+Each digit takes at most nine additions. Alignment, shifting and restoring the display order all require repeated scans of the queue. For operands of equal length, the step count for this long multiplication algorithm grows approximately quadratically in the number of digits.

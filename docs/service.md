@@ -1,17 +1,17 @@
-# OntoG 本地只读服务
+# OntoG local read-only service
 
-[English](service.en.md) · [项目首页](../README.md) · [模板指南](templates.md) · [示例导读](../demo/README.md)
+[简体中文](service.zh-CN.md) · [Project home](../README.md) · [Template guide](templates.md) · [Demo guide](../demo/README.md)
 
-## 启动
+## Starting the service
 
-在项目根目录构建。这里用随附的 `demo/` 启动。传入的目录决定可用词表、关系和模板。服务先完成加载与编译，再开始监听。目录发生变化后，重启才会使用新内容。
+Build from the repository root. This example uses the bundled `demo/`. The directory you pass determines which vocabularies, relations and templates are available. The service loads and compiles the directory before it starts listening. Restart to pick up changes.
 
 ~~~sh
 cargo build --release --locked --bin ontog-service
 target/release/ontog-service serve demo
 ~~~
 
-首行会打印实际监听地址。缺省绑定 `127.0.0.1:0`，由操作系统选择端口，使用 VarInt + Bytes。另可显式指定端口和协议。下列命令任选一条运行。
+The first line prints the listening address. The default is `127.0.0.1:0` with VarInt + Bytes, which lets the operating system pick a port. To choose the port and protocol explicitly, run one of these commands.
 
 ~~~sh
 target/release/ontog-service serve demo 127.0.0.1:8731 var
@@ -19,9 +19,9 @@ target/release/ontog-service serve demo 127.0.0.1:8731 net
 target/release/ontog-service serve demo 127.0.0.1:8731 resp
 ~~~
 
-本版供可信的本地进程使用。各连接共享同一个只读引擎，采样状态彼此独立。每个连接一个线程，最多同时接受 64 个连接，超出的连接关闭。一次读写等待上限 120 秒。未实现 TLS、鉴权、在线更新和资源隔离。
+This version is intended for trusted local processes. Connections share a read-only engine and have independent random generators. Each connection gets one thread. The server accepts up to 64 concurrent connections and closes excess connections. Reads and writes have a timeout of 120 seconds each. TLS, authentication, live updates and resource isolation are unavailable.
 
-## 索引策略与可选的快照启动
+## Index policy and optional snapshots
 
 ~~~sh
 cargo build --release --locked --bin build_case --bin ontog-service
@@ -29,46 +29,46 @@ target/release/build_case demo data.ogi
 target/release/ontog-service serve-snapshot data.ogi 127.0.0.1:8731 var
 ~~~
 
-`serve` 递归加载目录，使用临时快照。`serve-snapshot` 直接打开本机已编译的 `ONTOG03` 快照。`build_case` 的输出为编译耗时的微秒数。快照应来自受信任的编译器并保持只读，不能就地改写正在映射的文件。若词库发生变动，重新构建并重启。目录和快照模式使用相同的协议和查询语义。快照保留每张物理表的两份散列索引，热度和联合索引存活于当前 `Engine`。
+`serve` loads a directory recursively using a temporary snapshot. `serve-snapshot` opens a local, precompiled `ONTOG03` snapshot. `build_case` prints the compilation time in microseconds. Use snapshots from a trusted compiler and keep them read-only. Never overwrite a memory-mapped file in place. Rebuild and restart after changing the vocabulary. Both modes use the same protocols and query semantics. The snapshot holds two hash indexes for each physical table. Demand counters and combined indexes live only for the lifetime of the current `Engine`.
 
-设 M 为某个父表及子表后缀对应的不同物理子表数，N 为这些表的物理行数之和。相同父行反复指向同一子表时，该表只计一次。一个给定的父族与后缀在不同模板间共用。环境变量 `ONTOG_INDEX` 控制同一个引擎的策略。
+A family consists of the distinct physical child tables selected by a given parent and child suffix. Let M be their count and N the total number of physical rows across them. Count a child table once even if several parent rows point to it. Templates using the same parent and suffix share the family. The `ONTOG_INDEX` environment variable sets the policy for the engine.
 
-| 取值 | 行为 |
+| Value | Behavior |
 |---|---|
-| `auto`，缺省 | M ≤ 4 或 N 超过 u32 范围时保持 mapped。其余若 M ≥ 512 且 ⌊N/M⌋ 不超过 256，启动时双语预建。其他按近期需求计数 |
-| `mapped` | 使用现有物理表散列索引，无附加联合索引 |
-| `eager` | 启动时为每个族建双语联合索引，单个族须能用 32 位行号表示 |
+| `auto` (default) | Stay in mapped mode if M ≤ 4 or N exceeds the range of a `u32`. Otherwise build both language indexes at startup if M ≥ 512 and ⌊N/M⌋ ≤ 256. For all other families, track recent demand. |
+| `mapped` | Use the existing per-table hash indexes alone. |
+| `eager` | Build combined indexes for both languages of every family at startup. Each family's rows must fit in 32-bit row IDs. |
 
-按需建索引的阈值为 `ceil(N / (4 × (M − 2)))`，限制在 8 到 4096 之间。中英文独立，按引擎单调时钟每 30 秒进入下一时段。在有新请求时，把旧分数按跨过的时段次数减半并向下取整，再加一。一次 `reverse` 中同一族同一语言只记一次。`related` 按它实际探测的方向记录。`draw` 和查看统计不计数。
+The threshold for an on-demand build is `ceil(N / (4 × (M − 2)))`, clamped to the range 8–4096. Demand is independent for Chinese and English. The engine's monotonic clock divides time into 30-second intervals. On a new request, halve the previous score once per elapsed interval, rounding down, then add one. A single `reverse` counts at most once per family and language. `related` counts the direction it probes. A `draw` or a statistics request adds nothing.
 
-N ≤ 1024 时，达到阈值的调用直接构建。更大的族交给本引擎的一条工作线程，最多排队 16 项。排队已满则保留原查询方式并在后续访问重试。各语言建成后分别发布，一次引擎生命周期内只发布一份，不自动回收或跨重启持久化。
+For N ≤ 1024, the call that reaches the threshold builds the index directly. A single worker thread per engine handles larger builds with up to 16 queued tasks. If the queue is full, queries continue on the existing indexes and a later request can retry. Each language's index becomes available independently, at most once per engine. It stays in memory until the engine exits and is lost on restart.
 
-Rust 的 `Engine::open` 和 `Engine::from_dir` 使用自动模式。显式策略使用 `Engine::open_with_policy` 或 `Engine::from_dir_with_policy`，传入 `IndexPolicy::Auto`、`IndexPolicy::Mapped` 或 `IndexPolicy::Eager`。`Engine::index_stats()` 对应下表中的 `index-stats` 命令。
+In Rust, `Engine::open` and `Engine::from_dir` use automatic mode. To set a policy, call `Engine::open_with_policy` or `Engine::from_dir_with_policy` with `IndexPolicy::Auto`, `IndexPolicy::Mapped` or `IndexPolicy::Eager`. The `Engine::index_stats()` method corresponds to the `index-stats` command below.
 
-## 命令
+## Commands
 
-每个请求帧和响应帧都是一串按顺序排列的 UTF-8 字串，包括种子、计数和概率。每个请求至多六个字段，含命令名。下表用空格分开字段，包含空格的文本仍为单个字段。线上不需要命令行的引号。
+Every request and response frame is an ordered sequence of UTF-8 strings, including seeds, counts and probabilities. Requests allow up to six fields including the command. The table uses spaces to separate fields. Text containing spaces is still one field. Omit shell quotes on the wire.
 
-| 请求 | 响应 |
+| Request | Response |
 |---|---|
 | `ping` | `ok pong` |
-| `index-stats` | ok，随后每个表族每种语言追加 11 个字串，字段顺序见下文 |
-| `stats` | `ok tables 表数 rows 双语行对数 templates 模板表数 relations 关系数` |
-| `draw 表名 [十进制种子]` | `ok 中文 英文` |
-| `reverse 表名 语言 文本 [英文]` | `ok 推导数 概率质量 中文 英文`，随后为每个外层绑定追加三个字串 `槽位 中文 英文` |
-| `related 来源表 语言 文本 [英文] 目标表` | `ok 结果数`，随后为每个结果追加两个字串 `中文 英文`。也可把命令名写成 `neighbors` |
+| `index-stats` | `ok` followed by 11 strings per family and language in the order given below |
+| `stats` | `ok tables TABLE_COUNT rows PAIR_COUNT templates TEMPLATE_TABLE_COUNT relations RELATION_COUNT` |
+| `draw TABLE [DECIMAL_SEED]` | `ok ZH EN` |
+| `reverse TABLE LANG TEXT [EN_TEXT]` | `ok DERIVATIONS MASS ZH EN` followed by three strings per outer binding, `SLOT ZH EN` |
+| `related SOURCE LANG TEXT [EN_TEXT] TARGET` | `ok COUNT` followed by two strings per result, `ZH EN`. The alias `neighbors` also works. |
 
-每组统计字段依次为父表或父后缀、子后缀、语言、状态、子表数、行数、阈值、发布前计数、已发布索引数组字节数、建造耗时纳秒数、建造尝试次数。状态为 mapped、adaptive、building 或 compact。阈值为零表示没有按需计数。发布前计数只统计按需族的访问，不随热度衰减。运行中的 TCP 服务会保留前面请求积累的热度和索引。统计中不直接显示热度分数。命令行每次都新建引擎，只显示启动状态。
+Each `index-stats` group gives the parent table or parent suffix, child suffix, language, state, child table count, row count, threshold, requests before publication, bytes of published index arrays, build time in nanoseconds and build attempts. States are `mapped`, `adaptive`, `building` and `compact`. A zero threshold means demand tracking is off. The pre-publication counter covers on-demand families only and never decays. The running TCP service retains the demand score and indexes across calls. The score itself is absent from the statistics. Each CLI invocation starts a fresh engine and shows only the startup state.
 
-语言填 `zh` 或 `en` 时只给一个文本，填 `both` 时依次给中文和英文。模板反查需要完整文本。`related` 用于从某个词条查到对应的其他词条，可以交换来源和目标。
+Use `zh` or `en` with one text field. With `both`, supply Chinese first and English second. A reverse lookup of a template needs the full text. For `related`, you can swap source and target to follow a relation in either direction.
 
-`draw` 显式传入种子时，用独立的 PyRandom 从该种子开始抽样，不推进连接的默认随机序列。省略时，用连接建立时初始化的随机数发生器继续抽样。
+A seeded `draw` starts a separate `PyRandom` at that seed and leaves the connection's default random sequence untouched. Without a seed, sampling continues from the generator initialized when the connection opened.
 
-`reverse` 的概率质量为所有匹配推导的概率之和，以精确分数或整数表示。多解时返回首条推导的双语结果和绑定。无解时只返回 `ok 0 0`。未找到关联项返回 `ok 0`。参数错误、未知词表等返回 `err 错误说明`，可继续发送下一条命令。
+The probability mass in a `reverse` reply sums all matching derivations and is an exact fraction or integer. If several match, the reply includes the first derivation's bilingual result and bindings. A miss yields `ok 0 0` for `reverse` or `ok 0` for `related`. Invalid arguments and unknown tables return `err DESCRIPTION`. You can continue sending commands on that connection.
 
-## 本地命令行
+## Local command line
 
-把目录放在命令名之后即可单次执行。`render` 和 `explain` 在本地将全角竖线分成段落，后者还会显示两列原文、所选文件和首行行号。这两个阅读视图不作为网络命令。`draw` 及其他命令输出 JSON 字串数组，TCP 使用选定的分帧协议。
+Put the directory after the command name for a single local call. The CLI-only views `render` and `explain` break text into paragraphs at the fullwidth vertical bar `｜`. The latter also shows both source lines, the file and the first line number of each choice. Local `draw` and other query commands print a JSON array of strings. TCP uses the selected framing protocol.
 
 ~~~sh
 target/release/ontog-service stats demo
@@ -80,17 +80,17 @@ target/release/ontog-service related demo city zh 杭州 province
 target/release/ontog-service related demo sky zh 北风增强 high
 ~~~
 
-## 分帧和互通测试
+## Framing and interoperability
 
-| 选项 | 编码 |
+| Option | Encoding |
 |---|---|
-| `var` | 先写字段数量，再依次写各字段的字节长度和原始字节。数量与长度用最短无符号 LEB128 编码 |
-| `net` | 每字段一个 Netstring，拼接后再包装为一个外层 Netstring |
-| `resp` | RESP2 数组，元素都是非 null 的 bulk string |
+| `var` | Field count, then each field's byte length and raw bytes. Use the shortest unsigned LEB128 encoding for counts and lengths. |
+| `net` | Encode each field as a netstring, concatenate them and wrap the result in one outer netstring. |
+| `resp` | A RESP2 array of non-null bulk strings. |
 
-一个端口使用一种协议。支持连续发送多个独立帧，服务端按同一连接内的请求顺序依次回复。输入每帧最多 1 MiB。输出上限 65,536 个字段，按每字段及帧头各预留 16 字节计算，总计不超过 32 MiB。无法继续解码的帧将导致连接关闭。
+One port serves one protocol. Clients may pipeline independent frames. Replies arrive in request order on each connection. Each input frame may be at most 1 MiB. Output is limited to 65,536 fields and 32 MiB, counting 16 reserved bytes for each field and another 16 for the frame header. An undecodable frame closes the connection.
 
-执行 `python3 tools/check_server.py` 可在临时目录上独立验证三种协议。脚本内的 `pack` 与 `unpack` 只依赖 Python 自带模块。若已用 `var` 启动了 `demo/` 服务，可在项目根目录用下列片段访问它，端口替换为启动时打印的端口。
+Run `python3 tools/check_server.py` to test all three protocols independently on a temporary directory. Its `pack` and `unpack` functions need no third-party Python packages. With `demo/` already running on `var`, try the following from the project root. Substitute the port printed on startup.
 
 ~~~python
 import socket
@@ -103,15 +103,15 @@ with socket.create_connection(("127.0.0.1", 8731)) as s, s.makefile("rb") as f:
         print(unpack("var", f))
 ~~~
 
-应当依次收到 `['ok', 'pong']` 和 `['ok', '1', '浙江', 'Zhejiang']`。
+Expect `['ok', 'pong']` followed by `['ok', '1', '浙江', 'Zhejiang']`.
 
-## 启动校验
+## Startup checks
 
-用 `target/release/ontog-service stats demo` 可在监听前单独检查数据目录。动态选表按父行英文值查找。例如 `Zhejiang` 对应 `zhejiang-city.txt`。这一步若找不到新名，旧中文文件名仍可用。此后级联必须使用完整英文路径。新旧两份同时存在、不同父词条占用同一个派生名、或缺失被引用的子表，均会让加载失败。英文名由模板内选择器自动解析。若直接用命令查询子表，填入完整表名，不带扩展名。根目录下 `@/` 中的相对路径按连字符连接。其余目录只组织文件，名称是全局的。加载器识别 `.txt`、`.ontog`、`.article` 三种文件，忽略符号链接。
+Run `target/release/ontog-service stats demo` to check the directory before listening. Dynamic selection looks up the English value in the parent row. For instance, `Zhejiang` selects `zhejiang-city.txt`. If the English name is missing, a legacy Chinese filename works at this first level. Further selections require the full English path. Loading fails if both filenames exist, distinct parent entries claim the same derived name or a referenced child table is missing. A selector resolves the English name automatically. To query a child table directly, give its full name without the extension. Relative paths under the root's `@/` join with hyphens. Elsewhere, subdirectories only organize files and table names are global. The loader recognizes `.txt`, `.ontog` and `.article` files and ignores symbolic links.
 
-## 级联示例
+## Cascading selections
 
-以 `target/release/ontog-service serve examples/address` 启动独立样例。请求字段如下。
+Start this separate example with `target/release/ontog-service serve examples/address`. Send the fields shown below.
 
 ~~~text
 draw address 42
@@ -121,20 +121,20 @@ related city en Suzhou district
 related district zh 姑苏区 city
 ~~~
 
-`related` 只查相邻两级。同一个输入值出现在不同分支时，返回各个分支去重后的并集。若需核对整个路径，使用 `reverse` 查询模板。省市未显示的 `district-only` 模板也能返回隐藏绑定及其概率。
+`related` follows one edge between adjacent levels. If the same value appears on several branches, it returns their union with duplicates removed. Use `reverse` on a template to check a complete path. The `district-only` template hides the province and city in its text. Reverse lookup still recovers those bindings and the probability mass.
 
-## 关系反馈
+## Relation-driven execution
 
-单个程序在 `dispatch.txt` 放一对模板，两行均为 `{relation:r}｜{{r}-rule:t}`。此版本用这个确切形状选择执行入口，槽名 r 和 t 也是约定的一部分。其他模板继续使用普通抽样和反查。`relation.txt` 为双列词表，每个第一列名唯一，第二列沿用英文键派生。程序文件由编译器按英文键命名。下一关系用第一列原文引用。“结果”为保留终点，不登记进词表。双列词表中的 `｜` 是全角竖线，模板解析器把它当普通文字，反馈执行器以它分隔字段。
+A program puts a single template pair in `dispatch.txt`, with `{relation:r}｜{{r}-rule:t}` on each line. This exact shape activates execution, including the slot names `r` and `t`. Other templates keep their ordinary sampling and reverse lookup behavior. In the two-column `relation.txt`, the first column gives unique labels. The compiler derives rule filenames from the English keys in the second column. Refer to the next relation by its exact first-column label. Reserve `结果` for the terminal state and leave it out of the vocabulary. The fullwidth vertical bar `｜` in a pair is ordinary text to the template parser. The executor uses it to separate fields.
 
-| 请求 | 返回的字串序列 |
+| Request | Response fields |
 |---|---|
-| `program-stats` | `ok relations 数量 transitions 数量 table_bytes 字节数` |
-| `run 关系 队列 [预算]` | `ok 结果 终局队列 本次步数` 或 `ok 未完成 下一关系 当前队列 本次步数` |
-| `trace 关系 队列 [预算]` | 同上，后接每一步的三个字串，依次为原关系、读到的字符、`下一关系｜写回串` |
+| `program-stats` | `ok relations COUNT transitions COUNT table_bytes BYTES` |
+| `run RELATION QUEUE [BUDGET]` | `ok 结果 FINAL_QUEUE STEPS` or `ok 未完成 NEXT_RELATION CURRENT_QUEUE STEPS` |
+| `trace RELATION QUEUE [BUDGET]` | Same reply, then three fields per step giving the previous relation, the character read and `NEXT_RELATION｜TEXT_TO_APPEND` |
 
-每一步从队首读一个 Unicode 标量，按照原动态选表指向的词表，追加零至两个标量。未定义转移或需要继续时队列已空会报错。输入队列不解释为模板。预算数值也按字串传递。run 默认 100 万、上限 1000 万步，trace 默认 2048、上限 8192 步，命令行与网络下限都是 1。trace 还限制日志字段内容总长 16 MiB。网络帧另受原协议限制，未完成队列与下一关系的 UTF-8 总字节数加上预留的 256 字节超过 1 MiB 时网络端报错，较大的计算可使用本地 Rust API。
+Each step consumes one Unicode scalar value from the front of the queue. The dynamically selected rule table specifies zero, one or two scalar values to append. An undefined transition or an empty queue when another step is needed causes an error. The input queue is literal text. Budgets travel as strings. For `run` the default is 1,000,000 steps and the maximum is 10,000,000. For `trace` the default is 2,048 and the maximum is 8,192. Both the network and CLI require at least one step. Trace log field contents are limited to 16 MiB in total. Network framing limits also apply. For an unfinished run the server returns an error if the queue and next relation together exceed 1 MiB of UTF-8 after adding a 256-byte allowance. Use the local Rust API for larger computations.
 
-以[数码后继示例](../examples/next/)为例，先运行 `target/release/ontog-service serve examples/next`。请求 `run 求本位后继 991# 2` 后得到 `ok 未完成 求本位后继 1#00 2`。再请求 `run 求本位后继 1#00 2`，得到 `ok 结果 002 2`。两次共四步。续跑只需同版本的词表、关系和队列，服务器不保存会话计算。结果可能包含空串，请按字段长度处理。
+Start the [digit successor example](../examples/next/) with `target/release/ontog-service serve examples/next`. Send `run 求本位后继 991# 2` to get `ok 未完成 求本位后继 1#00 2`. Then send `run 求本位后继 1#00 2` to get `ok 结果 002 2`. These calls take four steps in total. To resume you need the same vocabulary version, the relation and the queue. The server stores no computation between calls. Results can contain empty strings, so use the field lengths when reading replies.
 
-`Engine::program()?.run(entry,word,budget)` 用预先解析的子表执行。`Program::interpret` 每步调用普通反查。`Engine::memoized_feedback()?` 建立调用方持有的按需缓存，首次遇到一对关系与字符才做一次普通反查。后两项用于对照实验。缓存和通用反查可共用已有索引。`Program::verify` 逐条比较编译结果与普通反查。`program-stats` 中的字节数只计转移向量容量和各行描述，未计词表、名称、哈希表、分配器及运行队列。`stats` 中的 `relations` 统计显式关系与动态选表族的总数。
+`Engine::program()?.run(entry, word, budget)` executes with pre-resolved child tables. `Program::interpret` calls ordinary reverse lookup at each step. `Engine::memoized_feedback()?` gives the caller a cache that runs ordinary reverse lookup only on the first encounter with each relation and character pair. These last two methods support comparison tests. The cache and general reverse lookup can reuse existing indexes. `Program::verify` checks each compiled transition against ordinary reverse lookup. The byte count in `program-stats` covers transition vector capacity and row descriptors. It excludes vocabularies, names, hash tables, allocator overhead and the execution queue. The `relations` field in `stats` counts explicit relations and dynamic table families together.

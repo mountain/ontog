@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob: data:; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>几何题库 · OntoG</title>
+<title>Geometry workbook · OntoG</title>
 <style>
 :root{--paper:#f7f7f2;--panel:#fffefa;--ink:#193348;--teal:#006e64;--line:#d2dcd7;--mute:#506675;--hot:#b34521;--serif:Georgia,'Songti SC','Noto Serif CJK SC',serif;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans CJK SC",sans-serif;color:var(--ink);background:var(--paper)}
 *{box-sizing:border-box}body{margin:0}button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button{background:transparent;border:1px solid transparent;border-radius:8px;padding:8px 14px;line-height:1.4;font-size:14px;font-weight:550;white-space:nowrap}
@@ -98,7 +98,7 @@ h2,.steptext,.sourcePanel,#sourceKind{overflow-wrap:anywhere}
 <main>
 <header class="row">
 <div class="brand"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15.3" fill="none" stroke="#00786c" stroke-width="1.8"/><path d="M4 24L15 3L32 24ZM15 3V24" fill="none" stroke="#193348" stroke-width="1.8" stroke-linejoin="round"/><circle cx="15" cy="24" r="3" fill="#c24e26"/></svg>OntoG <span>GEOMETRY</span></div>
-<div class="lang"><button id="zh">中文</button><button id="dual">中英对照</button><button id="en">English</button></div>
+<div class="lang"><button id="en" lang="en">English</button><button id="dual">Bilingual</button><button id="zh" lang="zh-CN">中文</button></div>
 </header>
 <div class="row hero">
 <div><h1 id="title"></h1><p id="intro" class="sub"></p></div>
@@ -157,7 +157,7 @@ for(const p of bank){
   groups.get(p.group).push(p);
 }
 const sets=[...groups.keys()];
-let lang='dual',group=sets[0],selected=0,stage=0,alternate=false;
+let lang='en',group=sets[0],selected=0,stage=0,alternate=false;
 const t=(a,b)=>lang==='en'?b:a;
 const rec=()=>groups.get(group)[selected];
 const title=p=>p.title?t(...p.title):p.kind;
@@ -249,6 +249,7 @@ function paint(){
   document.documentElement.lang=t('zh-CN','en');
   document.title=t('几何题库','Geometry workbook')+' · OntoG';
   for(const l of ['zh','en','dual'])pressed($(l),l===lang);
+  txt('dual',t('中英对照','Bilingual'));
   txt('title',t('几何题库','Geometry workbook'));
   txt('intro',t('先读图解题，再逐步查看推导。打开模板，看看题面和图形如何共用数据。',
     'Solve a problem, reveal its steps, then explore the templates behind the text and diagram.'));

@@ -1,10 +1,10 @@
-# 用词表驱动一台十进制纸带机
+# A decimal tape machine driven by tables
 
-[English](README.en.md) · [项目首页](../../README.md) · [用关系写程序](../README.md)
+[简体中文](README.zh-CN.md) · [Project home](../../README.md) · [Programming guide](../README.md)
 
-这台图灵机计算非负整数的后继。读头从最高位开始向右走，读到右侧空白时退回个位。碰到 9 就写下 0 并向左进位。碰到 0 至 8 就写下该位的后继，在原处停机。如果左侧已经没有数字，就在空白处写 1。
+This Turing machine computes the successor of a nonnegative integer. The head starts on the most significant digit, moves right to the first blank and steps back to the units digit. At a 9 it writes 0 and carries to the left. At a digit from 0 to 8 it writes the successor and halts in place. If the carry runs past the leftmost digit, it writes 1 on the blank cell.
 
-依照[运行说明](../README.md#运行)编译后，在仓库根目录试三次。
+Follow the [build instructions](../README.md#run-the-examples), then try three runs from the repository root.
 
 ~~~sh
 target/release/ontog-service run target/turing 寻找个位 '/123#'
@@ -12,17 +12,17 @@ target/release/ontog-service run target/turing 寻找个位 '/199#'
 target/release/ontog-service run target/turing 寻找个位 '/999#'
 ~~~
 
-起点和终点写成 `L/R#`。`L` 存读头左方的数字，最靠近读头的一位排在最前。`R` 从当前格开始，按通常顺序向右排列。把 L 反转后接上 R 就能还原纸带。
+The initial and final queues use the form `L/R#`. `L` holds the digits left of the head with the nearest digit first. `R` starts at the current cell and proceeds right in the usual order. To reconstruct the tape, reverse L and concatenate R.
 
-| 输入 | 停机队列 | 读头停在 | 数值 | 队列步数 |
+| Input | Queue at halt | Final head position | Value | Queue steps |
 |---|---|---|---:|---:|
-| `/123#` | `21/4#` | 个位 | 124 | 27 |
-| `/199#` | `/200#` | 百位 | 200 | 47 |
-| `/999#` | `/1000#` | 新增的千位 | 1,000 | 58 |
+| `/123#` | `21/4#` | Units | 124 | 27 |
+| `/199#` | `/200#` | Hundreds | 200 | 47 |
+| `/999#` | `/1000#` | New thousands digit | 1,000 | 58 |
 
-## 观察读头的一次右移
+## Follow one move to the right
 
-执行“判断是否读完”时，队列已轮转成 `R#L/`，当前格就在队首。下面两对[模板](tape-patterns.txt)配合，把刚读过的数码放到左侧。
+By the time the machine reaches `判断是否读完` (“check for the end”), the queue has rotated to `R#L/` with the current cell at the front. These two [template pairs](tape-patterns.txt) transfer the digit just read to the left side.
 
 ~~~text
 判断是否读完｜{数转汉:本位}
@@ -32,17 +32,17 @@ target/release/ontog-service run target/turing 寻找个位 '/999#'
 寻找个位｜#{汉转数:本位}
 ~~~
 
-从 `/199#` 开始，先把 `/` 移到队尾。读走 `1` 后，关系变为“右移前读到一”，名字就记住了这一位。把两个 9 依次移到队尾，读到 `#` 时追加 `#1`。再把 `/` 移到队尾，得到 `99#1/`，下一次读到的就是十位。
+Start with `/199#` and move `/` to the back of the queue. Reading `1` changes the relation to `右移前读到一` (“read one before moving right”). The relation name remembers the digit. Move both nines to the back one by one. When the machine reads `#` it appends `#1`. Move `/` to the back again to obtain `99#1/`. The next read takes the tens digit.
 
-向左移时，“取左邻数位”读走 L 的第一位，到 `/` 处再把它写回 R 的开头。若 L 为空，[边界事实](tape-facts.txt)让程序写入 `/_`，下划线代表空白格。一次纸带移动可以包含多个队列步骤。
+On a left move, `取左邻数位` (“take the digit on the left”) consumes the first digit of L and writes it back at the start of R upon reaching `/`. If L is empty, a [boundary rule](tape-facts.txt) writes `/_`, where the underscore denotes a blank cell. One tape move can take several queue steps.
 
-## 分段执行
+## Pause and resume
 
 ~~~sh
 target/release/ontog-service trace target/turing 寻找个位 '/199#' 6
 target/release/ontog-service run target/turing 判断是否读完 '99#1/' 41
 ~~~
 
-第一条命令返回 `["ok","未完成","判断是否读完","99#1/","6",…]`，后面每三个字串记录一步的当前关系、读入字符和转移结果。第二条沿用返回的关系和队列，得到 `["ok","结果","/200#","41"]`。两段共 47 步，与一次执行一致。
+The first command returns `["ok","未完成","判断是否读完","99#1/","6",…]`. Each subsequent group of three strings records the current relation, the character read and the transition result for one step. The second command reuses the returned relation and queue and yields `["ok","结果","/200#","41"]`. Both runs together take 47 steps, the same as an uninterrupted run.
 
-这套模板描述一台具体的纸带机。[集成测试](../../tests/programs.rs)用独立的数组和读头模型，在每次模拟纸带转移时核对位置和整条纸带。
+These templates describe one particular tape machine. The [integration tests](../../tests/programs.rs) use an independent array and head model to check the head position and the entire tape at each simulated tape transition.

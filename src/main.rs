@@ -171,7 +171,7 @@ fn display(engine: &Engine, dir: &str, params: &[&str], explain: bool) -> Result
         let paths = ontog::snapshot::sources(Path::new(dir))?
             .into_iter()
             .collect::<std::collections::HashMap<_, _>>();
-        println!("\n取值来源 / Sources");
+        println!("\nSources / 取值来源");
         for row in engine.explain(id, &trace) {
             let indent = "  ".repeat(row.depth);
             let path = paths.get(row.table).ok_or("source directory changed")?;

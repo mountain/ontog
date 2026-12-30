@@ -1,47 +1,47 @@
-# 怎样在模板里画图
+# Drawing diagrams with templates
 
-[English](PROJECTIONS.en.md) · [项目首页](../README.md) · [几何题库](README.md)
+[简体中文](PROJECTIONS.zh-CN.md) · [Project home](../README.md) · [Geometry](README.md)
 
-每个题型都有一个 `figure/` 目录。文件名形如 `30-1.txt`。前段决定图层顺序，按文件名字典序从底到面，后段决定从哪一步开始显示。0 为学生题图，1 为解答第一步，依次类推。先画底色，再画线段，最后写标注。每个文件可以放多对模板，各对间留一空行。
+Each exercise family has a `figure/` directory. A filename such as `30-1.txt` controls both stacking order and visibility. The first part orders the layers from back to front by lexicographic filename order. The second part gives the first step at which the layer is visible. Stage 0 is the student's question, stage 1 the first solution step, and so on. Draw fills first, then segments and finally labels. Each file can contain multiple template pairs separated by a blank line.
 
-例如相交弦题的第一步要连接 A、C。在 `30-1.txt` 中写一对普通模板即可。
+The first step of the intersecting chords problem asks the reader to connect A and C. The following pair in `30-1.txt` draws the auxiliary line.
 
-```text
+~~~text
 连接 {p:A} 与 {p:C} 作辅助线。
 <path d="M{p:A} L{p:C}" stroke="#1b3548" stroke-width="2.2" stroke-dasharray="7 6"/>
-```
+~~~
 
-两行共享相同的槽位，允许调换顺序和重复使用。第二行是要输出的 SVG。要改颜色、线宽或虚实，直接编辑属性。要把线延迟到第二步出现，可把这对模板移入 `30-2.txt`。要让学生一开始就看到它，放入 `30-0.txt`。若改变教学步骤，记得同时调整解答文字和对应的测试预期。
+Both lines use the same slots. You can repeat them or change their order. The second line supplies the SVG. Edit the attributes directly to change the colour, width or dash pattern. Move the pair to `30-2.txt` to reveal the line in the second step, or to `30-0.txt` to show it from the start. If you change the teaching sequence, update the solution text and the expected test results as well.
 
-## 槽位速查
+## Slot reference
 
-点坐标已映射到 SVG 画布，横轴向右、纵轴向下。涉及两个点的槽名按顺序使用两个单字母点名。角的三个字母中间是顶点。下划线后的整数取画布单位，不随实际长度单位改变。下划线仍是原槽位名称的一部分。
+The points already use SVG coordinates, with x increasing to the right and y increasing downwards. A slot that refers to two points uses two single-letter names in order. The middle letter of a three-letter angle names its vertex. An integer after an underscore is in canvas units, independent of the units in the exercise. The underscore is part of the slot name.
 
-| 写法 | 值 | 常见用途 |
+| Slot | Value | Typical use |
 |---|---|---|
-| `{p:A}` | 横、纵坐标，以一个空格相隔 | 路径的端点 |
-| `{cx:A}`、`{cy:A}` | 点的横、纵坐标 | 圆心、点名 |
-| `{len:OA}` | 画布上 O 到 A 的距离 | 圆半径 |
-| `{mx:AB}`、`{my:AB}` | 线段中点的横、纵坐标 | 尺寸数字 |
-| `{nx:AB_22}`、`{ny:AB_22}` | 若 AB 的单位方向为 (dx, dy)，从中点沿 (dy, −dx) 偏移 22 后的横、纵坐标 | 标注不压线。换成 BA 即改到另一侧 |
-| `{ox:OA_24}`、`{oy:OA_24}` | 从 A 沿 O 指向 A 的方向再走 24 后的横、纵坐标 | 圆周外点名 |
-| `{right:PTO_13}` | 以 T 为顶点、边长 13 的直角记号路径 | 放进 path 的 d 属性。若并非直角则拒绝绘制 |
-| `{arc:APC_21}` | 以 P 为顶点、半径 21 的小圆弧路径 | 双弧可在 d 中并排写两槽，取不同半径 |
-| `{n:a}` | a 对应的数学值 | 已知长度 |
-| `{answer:x}` | 最后一步前为问号，最后一步为 x 对应的数学值 | 所求长度 |
+| `{p:A}` | x and y separated by one space | Path endpoint |
+| `{cx:A}`, `{cy:A}` | x or y coordinate of a point | Circle centre or point label |
+| `{len:OA}` | Distance from O to A on the canvas | Circle radius |
+| `{mx:AB}`, `{my:AB}` | x or y of the midpoint of AB | Length label |
+| `{nx:AB_22}`, `{ny:AB_22}` | For unit direction (dx, dy) from A to B, x or y of the midpoint shifted 22 units along (dy, −dx) | Offset a label from a segment. Reverse AB to BA to switch sides |
+| `{ox:OA_24}`, `{oy:OA_24}` | x or y of the point 24 units beyond A in the direction from O to A | Point label outside a circle |
+| `{right:PTO_13}` | Path for a right-angle mark at T with sides of length 13 | Use in a path's `d` attribute. Drawing fails if the angle is not a right angle |
+| `{arc:APC_21}` | Path for the minor arc of radius 21 centred at P | Put two slots with different radii together in `d` for a double arc |
+| `{n:a}` | Mathematical value of a | Given length |
+| `{answer:x}` | Question mark until the final step, then the value of x | Unknown length |
 
-要把题图连同条件用于自动核验，保留标注中的 `data-segment`、`data-point` 和主圆上的 `data-circle`。条件长度应使用 `{n:a}` 一类槽位。`{len:OA}` 是画布距离，只用来定位和作图。
+For automated checks against the givens, keep `data-segment` on the length labels, `data-point` on the points and `data-circle` on the main circle. Use slots such as `{n:a}` for given lengths. Reserve the canvas distance `{len:OA}` for drawing and positioning.
 
-## 例子
+## Example
 
-画圆和标注已知长度分成两对模板。
+One pair draws the circle. A second places the known length of PC beside the segment.
 
-```text
+~~~text
 以横坐标 {cx:O}、纵坐标 {cy:O} 定圆心，取 {len:OA} 为半径。
 <circle data-circle="main" cx="{cx:O}" cy="{cy:O}" r="{len:OA}" stroke="#1b3548" stroke-width="2.5"/>
 
 在 {nx:CP_22}、{ny:CP_22} 处标注 PC 的已知值 {n:c}。
 <text data-segment="PC" x="{nx:CP_22}" y="{ny:CP_22}" dy="7.35" font-size="21" fill="#00786c">{n:c}</text>
-```
+~~~
 
-这些投影只读已算出的点和数。新增题型时，如果能用现有几何操作构造点，再用这些投影填写 SVG，就只需编写模板。全新的几何算法或投影仍需先由引擎提供。此套固定画布模板没有自动排版消碰能力，换点名、数值范围或字体后需要预览标注。
+These projections only read previously computed points and numbers. If existing geometric operations can construct the points and these projections can fill the SVG, a new exercise family needs only templates. New geometric algorithms or projections require engine support. The fixed canvas has no automatic collision avoidance. Preview the labels after changing point names, numerical ranges or fonts.
