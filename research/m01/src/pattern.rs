@@ -32,16 +32,20 @@ impl Pattern {
             .next()
             .filter(|s| sorts.contains(*s))
             .ok_or_else(|| bad("expected a declared typecode"))?;
-        let mut source = vec![head.to_owned()];
+        // A raw typecode can itself be "{slot:v0}". Treat it exactly like
+        // other constants. The escapes are outside the ASCII math alphabet.
+        let literal = |s: &str| {
+            if raw {
+                s.replace('{', "\u{e000}").replace('}', "\u{e001}")
+            } else {
+                s.to_owned()
+            }
+        };
+        let mut source = vec![literal(head)];
         let mut index = BTreeMap::new();
         for word in words {
             if constants.contains(word) {
-                // These internal escapes cannot collide with printable ASCII math symbols.
-                if raw {
-                    source.push(word.replace('{', "\u{e000}").replace('}', "\u{e001}"));
-                } else {
-                    source.push(word.to_owned());
-                }
+                source.push(literal(word));
                 continue;
             }
             let (ty, v) = if raw {

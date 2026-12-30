@@ -1,0 +1,473 @@
+{
+  "proof_scaffold": {
+    "repository": "epistemic-frontier/proof-scaffold",
+    "version": "0.3.1",
+    "commit": "ae2bae2f984caf35765040ba9801d632e18b5109",
+    "path": "src/skfd/verifier/mmverify.py",
+    "sha256": "65c0e68edf5d5c46043599c0794be44a48f7143dff9da82f05e4cabe6ede93e5"
+  },
+  "mmverify_sha256": "a1586636b9f3b8378932e129a1a8299dab8ad39098eca22480583947d1f644b8",
+  "comparisons": 33,
+  "accepted": 15,
+  "probes": [
+    {
+      "case": "literal-type",
+      "database": "$c {slot:v0} wff A $. $v x $. fx $f wff x $. ax $a {slot:v0} x $. a $a wff A $.\ntest $p {slot:v0} A $= a ax $.\n",
+      "entered": [
+        "test"
+      ],
+      "python_entered": [
+        "test"
+      ],
+      "proof_scaffold": "ok",
+      "mmverify": "ok",
+      "m03_valid": true,
+      "reason": "ok"
+    },
+    {
+      "case": "false-type",
+      "database": "$c {slot:v0} wff A $. $v x $. fx $f wff x $. ax $a {slot:v0} x $. a $a wff A $.\ntest $p A A $= a ax $.\n",
+      "entered": [
+        "test"
+      ],
+      "python_entered": [
+        "test"
+      ],
+      "proof_scaffold": "claim-mismatch",
+      "mmverify": "claim-mismatch",
+      "m03_valid": false,
+      "reason": "claim-mismatch"
+    },
+    {
+      "case": "outer-e",
+      "database": "$c |- T F $.\nfact $a |- T $.\n${ h $e |- T $. ${ test $p |- T $= h $. $} $}\n",
+      "entered": [
+        "test"
+      ],
+      "python_entered": [
+        "test"
+      ],
+      "proof_scaffold": "ok",
+      "mmverify": "ok",
+      "m03_valid": true,
+      "reason": "ok"
+    },
+    {
+      "case": "fresh-e",
+      "database": "$c |- T F $.\nfact $a |- T $.\n${ old $e |- T $. $}\n${ fresh $e |- T $.\ntest $p |- T $= fresh $. $}\n",
+      "entered": [
+        "test"
+      ],
+      "python_entered": [
+        "test"
+      ],
+      "proof_scaffold": "ok",
+      "mmverify": "ok",
+      "m03_valid": true,
+      "reason": "ok"
+    },
+    {
+      "case": "expired-e",
+      "database": "$c |- T F $.\nfact $a |- T $.\n${ old $e |- T $. $}\n${ fresh $e |- T $.\ntest $p |- T $= old $. $}\n",
+      "entered": [
+        "test"
+      ],
+      "python_entered": [
+        "test"
+      ],
+      "proof_scaffold": "inactive-hypothesis",
+      "mmverify": "inactive-hypothesis",
+      "m03_valid": false,
+      "reason": "inactive-hypothesis"
+    },
+    {
+      "case": "axiom",
+      "database": "$c |- T F $.\nfact $a |- T $.\n${ old $e |- T $. $}\n${ fresh $e |- T $.\ntest $p |- T $= fact $. $}\n",
+      "entered": [
+        "test"
+      ],
+      "python_entered": [
+        "test"
+      ],
+      "proof_scaffold": "ok",
+      "mmverify": "ok",
+      "m03_valid": true,
+      "reason": "ok"
+    },
+    {
+      "case": "unknown",
+      "database": "$c |- T F $.\nfact $a |- T $.\n$( absent $a |- T $. $)\ntest $p |- T $= absent $.\n",
+      "entered": [
+        "test"
+      ],
+      "python_entered": [
+        "test"
+      ],
+      "proof_scaffold": "unknown-label",
+      "mmverify": "unknown-label",
+      "m03_valid": false,
+      "reason": "unknown-label"
+    },
+    {
+      "case": "forward",
+      "database": "$c |- T F $.\nfact $a |- T $.\ntest $p |- T $= later $.\nlater $p |- T $= fact $.\n",
+      "entered": [
+        "test"
+      ],
+      "python_entered": [
+        "test"
+      ],
+      "proof_scaffold": "unknown-label",
+      "mmverify": "unknown-label",
+      "m03_valid": false,
+      "reason": "forward-reference"
+    },
+    {
+      "case": "self",
+      "database": "$c |- T F $.\nfact $a |- T $.\ntest $p |- T $= test $.\n",
+      "entered": [
+        "test"
+      ],
+      "python_entered": [
+        "test"
+      ],
+      "proof_scaffold": "unknown-label",
+      "mmverify": "unknown-label",
+      "m03_valid": false,
+      "reason": "self-reference"
+    },
+    {
+      "case": "duplicate",
+      "database": "$c |- T F $.\nfact $a |- T $.\n${ h $e |- T $. $}\nh $a |- T $.\n",
+      "entered": [],
+      "python_entered": [],
+      "proof_scaffold": "duplicate-label",
+      "mmverify": "duplicate-label",
+      "m03_valid": false,
+      "reason": "duplicate-label"
+    },
+    {
+      "case": "exported-p",
+      "database": "$c |- T F $.\nfact $a |- T $.\n${ premise $e |- T $. lemma $p |- T $= premise $. $}\ntest $p |- T $= fact lemma $.\n",
+      "entered": [
+        "lemma",
+        "test"
+      ],
+      "python_entered": [
+        "lemma",
+        "test"
+      ],
+      "proof_scaffold": "ok",
+      "mmverify": "ok",
+      "m03_valid": true,
+      "reason": "ok"
+    },
+    {
+      "case": "missing-premise",
+      "database": "$c |- T F $.\nfact $a |- T $.\n${ premise $e |- T $. lemma $p |- T $= premise $. $}\ntest $p |- T $= lemma $.\n",
+      "entered": [
+        "lemma",
+        "test"
+      ],
+      "python_entered": [
+        "lemma",
+        "test"
+      ],
+      "proof_scaffold": "stack-underflow",
+      "mmverify": "stack-underflow",
+      "m03_valid": false,
+      "reason": "stack-underflow"
+    },
+    {
+      "case": "failed-p",
+      "database": "$c |- T F $.\nfact $a |- T $.\nlemma $p |- F $= fact $.\ntest $p |- F $= lemma $.\n",
+      "entered": [
+        "lemma"
+      ],
+      "python_entered": [
+        "lemma"
+      ],
+      "proof_scaffold": "claim-mismatch",
+      "mmverify": "claim-mismatch",
+      "m03_valid": false,
+      "reason": "claim-mismatch"
+    },
+    {
+      "case": "exported-a",
+      "database": "$c |- T F $.\nfact $a |- T $.\n$c wff $.\n${ $v x $. wx $f wff x $. hx $e |- x $. transfer $a |- F $. $}\nwt $a wff T $. other $a |- F $.\ntest $p |- F $= wt fact transfer $.\n",
+      "entered": [
+        "test"
+      ],
+      "python_entered": [
+        "test"
+      ],
+      "proof_scaffold": "ok",
+      "mmverify": "ok",
+      "m03_valid": true,
+      "reason": "ok"
+    },
+    {
+      "case": "wrong-premise",
+      "database": "$c |- T F $.\nfact $a |- T $.\n$c wff $.\n${ $v x $. wx $f wff x $. hx $e |- x $. transfer $a |- F $. $}\nwt $a wff T $. other $a |- F $.\ntest $p |- F $= wt other transfer $.\n",
+      "entered": [
+        "test"
+      ],
+      "python_entered": [
+        "test"
+      ],
+      "proof_scaffold": "essential-mismatch",
+      "mmverify": "essential-mismatch",
+      "m03_valid": false,
+      "reason": "essential-mismatch"
+    },
+    {
+      "case": "extra-origin",
+      "database": "$c |- T F $.\nfact $a |- T $.\ntest $p |- T $= fact fact $.\n",
+      "entered": [
+        "test"
+      ],
+      "python_entered": [
+        "test"
+      ],
+      "proof_scaffold": "stack-size",
+      "mmverify": "stack-size",
+      "m03_valid": false,
+      "reason": "stack-size"
+    },
+    {
+      "case": "outer-f",
+      "database": "$c wff $. $v x $. wx $f wff x $. ${ test $p wff x $= wx $. $}\n",
+      "entered": [
+        "test"
+      ],
+      "python_entered": [
+        "test"
+      ],
+      "proof_scaffold": "ok",
+      "mmverify": "ok",
+      "m03_valid": true,
+      "reason": "ok"
+    },
+    {
+      "case": "fresh-f",
+      "database": "$c wff $.\n${ $v x $. old $f wff x $. $}\n${ $v x $. fresh $f wff x $.\ntest $p wff x $= fresh $. $}\n",
+      "entered": [
+        "test"
+      ],
+      "python_entered": [
+        "test"
+      ],
+      "proof_scaffold": "ok",
+      "mmverify": "ok",
+      "m03_valid": true,
+      "reason": "ok"
+    },
+    {
+      "case": "expired-f",
+      "database": "$c wff $.\n${ $v x $. old $f wff x $. $}\n${ $v x $. fresh $f wff x $.\ntest $p wff x $= old $. $}\n",
+      "entered": [
+        "test"
+      ],
+      "python_entered": [
+        "test"
+      ],
+      "proof_scaffold": "inactive-hypothesis",
+      "mmverify": "inactive-hypothesis",
+      "m03_valid": false,
+      "reason": "inactive-hypothesis"
+    },
+    {
+      "case": "inactive-variable",
+      "database": "$c wff $. ${ $v x $. $} wx $f wff x $.\n",
+      "entered": [],
+      "python_entered": [],
+      "proof_scaffold": "inactive-variable",
+      "mmverify": "inactive-variable",
+      "m03_valid": false,
+      "reason": "inactive-variable"
+    },
+    {
+      "case": "untyped",
+      "database": "$c wff $.\n$v x $.\n${ old $f wff x $. $}\nbad $a wff x $.\n",
+      "entered": [],
+      "python_entered": [],
+      "proof_scaffold": "untyped-variable",
+      "mmverify": "untyped-variable",
+      "m03_valid": false,
+      "reason": "untyped-variable"
+    },
+    {
+      "case": "double-type",
+      "database": "$c wff $. $v x $. wx $f wff x $. ${ again $f wff x $. $}\n",
+      "entered": [],
+      "python_entered": [],
+      "proof_scaffold": "duplicate-floating",
+      "mmverify": "duplicate-floating",
+      "m03_valid": false,
+      "reason": "duplicate-floating"
+    },
+    {
+      "case": "retained-d",
+      "database": "$c wff |- $.\n$v x y $. wx $f wff x $. wy $f wff y $.\n${ $d x y $. pair $a |- x y $. lemma $p |- x y $= wx wy pair $. $}\n$d x y $. test $p |- y x $= wy wx lemma $.\n",
+      "entered": [
+        "lemma",
+        "test"
+      ],
+      "python_entered": [
+        "lemma",
+        "test"
+      ],
+      "proof_scaffold": "ok",
+      "mmverify": "ok",
+      "m03_valid": true,
+      "reason": "ok"
+    },
+    {
+      "case": "expired-d",
+      "database": "$c wff |- $.\n$v x y $. wx $f wff x $. wy $f wff y $.\n${ $d x y $. pair $a |- x y $. lemma $p |- x y $= wx wy pair $. $}\ntest $p |- y x $= wy wx lemma $.\n",
+      "entered": [
+        "lemma",
+        "test"
+      ],
+      "python_entered": [
+        "lemma",
+        "test"
+      ],
+      "proof_scaffold": "disjoint-failure",
+      "mmverify": "disjoint-failure",
+      "m03_valid": false,
+      "reason": "disjoint-failure"
+    },
+    {
+      "case": "overlapping-d",
+      "database": "$c wff |- $.\n$v x y $. wx $f wff x $. wy $f wff y $.\n${ $d x y $. pair $a |- x y $. lemma $p |- x y $= wx wy pair $. $}\n$d x y $. test $p |- x x $= wx wx pair $.\n",
+      "entered": [
+        "lemma",
+        "test"
+      ],
+      "python_entered": [
+        "lemma",
+        "test"
+      ],
+      "proof_scaffold": "disjoint-failure",
+      "mmverify": "disjoint-failure",
+      "m03_valid": false,
+      "reason": "disjoint-failure"
+    },
+    {
+      "case": "outer-d",
+      "database": "$c wff |- $.\n$v x y $. wx $f wff x $. wy $f wff y $.\n${ $d x y $. pair $a |- x y $. lemma $p |- x y $= wx wy pair $. $}\n$d x y $. ${ $d y x $. $} test $p |- y x $= wy wx pair $.\n",
+      "entered": [
+        "lemma",
+        "test"
+      ],
+      "python_entered": [
+        "lemma",
+        "test"
+      ],
+      "proof_scaffold": "ok",
+      "mmverify": "ok",
+      "m03_valid": true,
+      "reason": "ok"
+    },
+    {
+      "case": "later-d",
+      "database": "$c wff |- $.\n$v x y $. wx $f wff x $. wy $f wff y $.\npair $a |- x y $. $d x y $. test $p |- x x $= wx wx pair $.\n",
+      "entered": [
+        "test"
+      ],
+      "python_entered": [
+        "test"
+      ],
+      "proof_scaffold": "ok",
+      "mmverify": "ok",
+      "m03_valid": true,
+      "reason": "ok"
+    },
+    {
+      "case": "optional-d",
+      "database": "$c wff |- $.\n$v x y $. wx $f wff x $. wy $f wff y $.\n${ $d x y $. one $a |- x $. $} test $p |- y $= wy one $.\n",
+      "entered": [
+        "test"
+      ],
+      "python_entered": [
+        "test"
+      ],
+      "proof_scaffold": "ok",
+      "mmverify": "ok",
+      "m03_valid": true,
+      "reason": "ok"
+    },
+    {
+      "case": "same-e-last",
+      "database": "$c |- T F $.\nfact $a |- T $.\nfirst $e |- T $. last $e |- T $. test $p |- T $= last $.\n",
+      "entered": [
+        "test"
+      ],
+      "python_entered": [
+        "test"
+      ],
+      "proof_scaffold": "ok",
+      "mmverify": "ok",
+      "m03_valid": true,
+      "reason": "ok"
+    }
+  ],
+  "differentials": [
+    {
+      "case": "retyped-variable",
+      "database": "$c A B $. ${ $v x $. a $f A x $. p $p A x $= a $. $}\n${ $v x $. b $f B x $. q $p B x $= b $. $}\n",
+      "entered": [],
+      "python_entered": [
+        "p",
+        "q"
+      ],
+      "proof_scaffold": "ok",
+      "mmverify": "ok",
+      "m03_valid": false,
+      "reason": "inconsistent-type"
+    },
+    {
+      "case": "same-e-first",
+      "database": "$c |- T F $.\nfact $a |- T $.\nfirst $e |- T $. last $e |- T $. test $p |- T $= first $.\n",
+      "entered": [
+        "test"
+      ],
+      "python_entered": [
+        "test"
+      ],
+      "proof_scaffold": "ok",
+      "mmverify": "inactive-hypothesis",
+      "m03_valid": true,
+      "reason": "ok"
+    },
+    {
+      "case": "mixed",
+      "database": "$c |- T F $.\nfact $a |- T $.\n$c wff $.\n${ premise $e |- T $. ${ $v x $. wx $f wff x $. rule $a |- x $. $} $}\nwt $a wff T $.\ntest $p |- T $= fact wt rule $.\n",
+      "entered": [
+        "test"
+      ],
+      "python_entered": [
+        "test"
+      ],
+      "proof_scaffold": "ok",
+      "mmverify": "type-mismatch",
+      "m03_valid": true,
+      "reason": "ok"
+    },
+    {
+      "case": "mixed-grouped",
+      "database": "$c |- T F $.\nfact $a |- T $.\n$c wff $.\n${ premise $e |- T $. ${ $v x $. wx $f wff x $. rule $a |- x $. $} $}\nwt $a wff T $.\ntest $p |- T $= wt fact rule $.\n",
+      "entered": [
+        "test"
+      ],
+      "python_entered": [
+        "test"
+      ],
+      "proof_scaffold": "type-mismatch",
+      "mmverify": "ok",
+      "m03_valid": false,
+      "reason": "type-mismatch"
+    }
+  ]
+}

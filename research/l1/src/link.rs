@@ -195,7 +195,10 @@ impl Builder<'_> {
 }
 impl Sets {
     pub fn load(root: impl AsRef<Path>, ns: &str) -> Result<Self> {
-        let bundle = Bundle::load(root)?;
+        Self::from_bundle(Bundle::load(root)?, ns)
+    }
+    /// Link ordinary inputs prepared in memory without rescanning the deployment.
+    pub fn from_bundle(bundle: Bundle, ns: &str) -> Result<Self> {
         let cat = &bundle.catalog;
         let config = table(cat, ns, "sets", "schemeta")?;
         columns(

@@ -1,0 +1,17 @@
+{marker:kind}｜{lifetime:extent}｜{operation:operation}
+
+$f
+block
+push
+
+$e
+block
+push
+
+$a
+database
+apply
+
+$p
+database
+verify

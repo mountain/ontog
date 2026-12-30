@@ -1,0 +1,1258 @@
+{
+  "siblings": {
+    "attempts": 0,
+    "completed": {
+      "keys": [
+        [
+          "name",
+          "theorem"
+        ],
+        [
+          "integer",
+          "root"
+        ]
+      ],
+      "rows": []
+    },
+    "dependencies": {
+      "keys": [
+        [
+          "integer",
+          "consumer"
+        ],
+        [
+          "role",
+          "role"
+        ],
+        [
+          "name",
+          "formal"
+        ],
+        [
+          "integer",
+          "node"
+        ]
+      ],
+      "rows": []
+    },
+    "entered": [
+      "test"
+    ],
+    "failure": {
+      "height": "0",
+      "reference": "old",
+      "step": "1",
+      "theorem": "test"
+    },
+    "nodes": {
+      "keys": [
+        [
+          "integer",
+          "node"
+        ],
+        [
+          "name",
+          "theorem"
+        ],
+        [
+          "integer",
+          "step"
+        ],
+        [
+          "name",
+          "label"
+        ],
+        [
+          "sequence",
+          "expression"
+        ]
+      ],
+      "rows": []
+    },
+    "reason": "inactive-hypothesis",
+    "references": {
+      "keys": [
+        [
+          "name",
+          "theorem"
+        ],
+        [
+          "integer",
+          "use"
+        ],
+        [
+          "integer",
+          "caller"
+        ],
+        [
+          "integer",
+          "step"
+        ],
+        [
+          "name",
+          "label"
+        ],
+        [
+          "marker",
+          "kind"
+        ],
+        [
+          "position",
+          "declaration"
+        ],
+        [
+          "scope",
+          "owner"
+        ],
+        [
+          "reading",
+          "resolution"
+        ]
+      ],
+      "rows": [
+        [
+          "test",
+          "9",
+          "2",
+          "1",
+          "old",
+          "$e",
+          "4",
+          "1",
+          "inactive-hypothesis"
+        ]
+      ]
+    },
+    "scopes": {
+      "keys": [
+        [
+          "integer",
+          "block"
+        ],
+        [
+          "integer",
+          "parent"
+        ],
+        [
+          "integer",
+          "open"
+        ],
+        [
+          "integer",
+          "end"
+        ]
+      ],
+      "rows": [
+        [
+          "0",
+          "0",
+          "0",
+          "11"
+        ],
+        [
+          "1",
+          "0",
+          "3",
+          "6"
+        ],
+        [
+          "2",
+          "0",
+          "7",
+          "10"
+        ]
+      ]
+    },
+    "support": null,
+    "valid": false,
+    "work": {
+      "hits": 0,
+      "proofs": 1,
+      "steps": 1
+    }
+  },
+  "ancestor": {
+    "attempts": 0,
+    "completed": {
+      "keys": [
+        [
+          "name",
+          "theorem"
+        ],
+        [
+          "integer",
+          "root"
+        ]
+      ],
+      "rows": [
+        [
+          "lemma",
+          "2"
+        ],
+        [
+          "test",
+          "3"
+        ]
+      ]
+    },
+    "dependencies": {
+      "keys": [
+        [
+          "integer",
+          "consumer"
+        ],
+        [
+          "role",
+          "role"
+        ],
+        [
+          "name",
+          "formal"
+        ],
+        [
+          "integer",
+          "node"
+        ]
+      ],
+      "rows": [
+        [
+          "3",
+          "argument",
+          "old",
+          "1"
+        ],
+        [
+          "3",
+          "proof",
+          "lemma",
+          "2"
+        ]
+      ]
+    },
+    "entered": [
+      "test",
+      "lemma"
+    ],
+    "failure": {},
+    "nodes": {
+      "keys": [
+        [
+          "integer",
+          "node"
+        ],
+        [
+          "name",
+          "theorem"
+        ],
+        [
+          "integer",
+          "step"
+        ],
+        [
+          "name",
+          "label"
+        ],
+        [
+          "sequence",
+          "expression"
+        ]
+      ],
+      "rows": [
+        [
+          "1",
+          "test",
+          "1",
+          "old",
+          "|- T"
+        ],
+        [
+          "2",
+          "lemma",
+          "1",
+          "old",
+          "|- T"
+        ],
+        [
+          "3",
+          "test",
+          "2",
+          "lemma",
+          "|- T"
+        ]
+      ]
+    },
+    "reason": "ok",
+    "references": {
+      "keys": [
+        [
+          "name",
+          "theorem"
+        ],
+        [
+          "integer",
+          "use"
+        ],
+        [
+          "integer",
+          "caller"
+        ],
+        [
+          "integer",
+          "step"
+        ],
+        [
+          "name",
+          "label"
+        ],
+        [
+          "marker",
+          "kind"
+        ],
+        [
+          "position",
+          "declaration"
+        ],
+        [
+          "scope",
+          "owner"
+        ],
+        [
+          "reading",
+          "resolution"
+        ]
+      ],
+      "rows": [
+        [
+          "test",
+          "8",
+          "2",
+          "1",
+          "old",
+          "$e",
+          "4",
+          "1",
+          "push"
+        ],
+        [
+          "test",
+          "8",
+          "2",
+          "2",
+          "lemma",
+          "$p",
+          "5",
+          "1",
+          "verify"
+        ],
+        [
+          "lemma",
+          "5",
+          "1",
+          "1",
+          "old",
+          "$e",
+          "4",
+          "1",
+          "push"
+        ]
+      ]
+    },
+    "scopes": {
+      "keys": [
+        [
+          "integer",
+          "block"
+        ],
+        [
+          "integer",
+          "parent"
+        ],
+        [
+          "integer",
+          "open"
+        ],
+        [
+          "integer",
+          "end"
+        ]
+      ],
+      "rows": [
+        [
+          "0",
+          "0",
+          "0",
+          "11"
+        ],
+        [
+          "1",
+          "0",
+          "3",
+          "10"
+        ],
+        [
+          "2",
+          "1",
+          "6",
+          "9"
+        ]
+      ]
+    },
+    "support": null,
+    "valid": true,
+    "work": {
+      "hits": 0,
+      "proofs": 2,
+      "steps": 3
+    }
+  },
+  "normal": {
+    "attempts": 0,
+    "completed": {
+      "keys": [
+        [
+          "name",
+          "theorem"
+        ],
+        [
+          "integer",
+          "root"
+        ]
+      ],
+      "rows": [
+        [
+          "lemma",
+          "2"
+        ],
+        [
+          "test",
+          "3"
+        ]
+      ]
+    },
+    "dependencies": {
+      "keys": [
+        [
+          "integer",
+          "consumer"
+        ],
+        [
+          "role",
+          "role"
+        ],
+        [
+          "name",
+          "formal"
+        ],
+        [
+          "integer",
+          "node"
+        ]
+      ],
+      "rows": [
+        [
+          "3",
+          "argument",
+          "old",
+          "1"
+        ],
+        [
+          "3",
+          "proof",
+          "lemma",
+          "2"
+        ]
+      ]
+    },
+    "entered": [
+      "test",
+      "lemma"
+    ],
+    "failure": {},
+    "nodes": {
+      "keys": [
+        [
+          "integer",
+          "node"
+        ],
+        [
+          "name",
+          "theorem"
+        ],
+        [
+          "integer",
+          "step"
+        ],
+        [
+          "name",
+          "label"
+        ],
+        [
+          "sequence",
+          "expression"
+        ]
+      ],
+      "rows": [
+        [
+          "1",
+          "test",
+          "1",
+          "fresh",
+          "|- T"
+        ],
+        [
+          "2",
+          "lemma",
+          "1",
+          "old",
+          "|- T"
+        ],
+        [
+          "3",
+          "test",
+          "2",
+          "lemma",
+          "|- T"
+        ]
+      ]
+    },
+    "reason": "ok",
+    "references": {
+      "keys": [
+        [
+          "name",
+          "theorem"
+        ],
+        [
+          "integer",
+          "use"
+        ],
+        [
+          "integer",
+          "caller"
+        ],
+        [
+          "integer",
+          "step"
+        ],
+        [
+          "name",
+          "label"
+        ],
+        [
+          "marker",
+          "kind"
+        ],
+        [
+          "position",
+          "declaration"
+        ],
+        [
+          "scope",
+          "owner"
+        ],
+        [
+          "reading",
+          "resolution"
+        ]
+      ],
+      "rows": [
+        [
+          "test",
+          "9",
+          "2",
+          "1",
+          "fresh",
+          "$e",
+          "8",
+          "2",
+          "push"
+        ],
+        [
+          "test",
+          "9",
+          "2",
+          "2",
+          "lemma",
+          "$p",
+          "5",
+          "1",
+          "verify"
+        ],
+        [
+          "lemma",
+          "5",
+          "1",
+          "1",
+          "old",
+          "$e",
+          "4",
+          "1",
+          "push"
+        ]
+      ]
+    },
+    "scopes": {
+      "keys": [
+        [
+          "integer",
+          "block"
+        ],
+        [
+          "integer",
+          "parent"
+        ],
+        [
+          "integer",
+          "open"
+        ],
+        [
+          "integer",
+          "end"
+        ]
+      ],
+      "rows": [
+        [
+          "0",
+          "0",
+          "0",
+          "11"
+        ],
+        [
+          "1",
+          "0",
+          "3",
+          "6"
+        ],
+        [
+          "2",
+          "0",
+          "7",
+          "10"
+        ]
+      ]
+    },
+    "support": {
+      "keys": [
+        [
+          "integer",
+          "consumer"
+        ],
+        [
+          "role",
+          "role"
+        ],
+        [
+          "name",
+          "formal"
+        ],
+        [
+          "integer",
+          "node"
+        ],
+        [
+          "name",
+          "theorem"
+        ],
+        [
+          "integer",
+          "step"
+        ],
+        [
+          "name",
+          "label"
+        ],
+        [
+          "sequence",
+          "expression"
+        ],
+        [
+          "integer",
+          "use"
+        ],
+        [
+          "integer",
+          "caller"
+        ],
+        [
+          "marker",
+          "kind"
+        ],
+        [
+          "position",
+          "declaration"
+        ],
+        [
+          "scope",
+          "owner"
+        ],
+        [
+          "reading",
+          "resolution"
+        ]
+      ],
+      "rows": [
+        [
+          "3",
+          "argument",
+          "old",
+          "1",
+          "test",
+          "1",
+          "fresh",
+          "|- T",
+          "9",
+          "2",
+          "$e",
+          "8",
+          "2",
+          "push"
+        ],
+        [
+          "3",
+          "proof",
+          "lemma",
+          "2",
+          "lemma",
+          "1",
+          "old",
+          "|- T",
+          "5",
+          "1",
+          "$e",
+          "4",
+          "1",
+          "push"
+        ]
+      ]
+    },
+    "valid": true,
+    "work": {
+      "hits": 0,
+      "proofs": 2,
+      "steps": 3
+    }
+  },
+  "local-only": {
+    "attempts": 0,
+    "completed": {
+      "keys": [
+        [
+          "name",
+          "theorem"
+        ],
+        [
+          "integer",
+          "root"
+        ]
+      ],
+      "rows": []
+    },
+    "dependencies": {
+      "keys": [
+        [
+          "integer",
+          "consumer"
+        ],
+        [
+          "role",
+          "role"
+        ],
+        [
+          "name",
+          "formal"
+        ],
+        [
+          "integer",
+          "node"
+        ]
+      ],
+      "rows": []
+    },
+    "entered": [
+      "test"
+    ],
+    "failure": {
+      "height": "1",
+      "reference": "lemma",
+      "step": "2",
+      "theorem": "test"
+    },
+    "nodes": {
+      "keys": [
+        [
+          "integer",
+          "node"
+        ],
+        [
+          "name",
+          "theorem"
+        ],
+        [
+          "integer",
+          "step"
+        ],
+        [
+          "name",
+          "label"
+        ],
+        [
+          "sequence",
+          "expression"
+        ]
+      ],
+      "rows": [
+        [
+          "1",
+          "test",
+          "1",
+          "fresh",
+          "|- T"
+        ]
+      ]
+    },
+    "reason": "hidden-assertion",
+    "references": {
+      "keys": [
+        [
+          "name",
+          "theorem"
+        ],
+        [
+          "integer",
+          "use"
+        ],
+        [
+          "integer",
+          "caller"
+        ],
+        [
+          "integer",
+          "step"
+        ],
+        [
+          "name",
+          "label"
+        ],
+        [
+          "marker",
+          "kind"
+        ],
+        [
+          "position",
+          "declaration"
+        ],
+        [
+          "scope",
+          "owner"
+        ],
+        [
+          "reading",
+          "resolution"
+        ]
+      ],
+      "rows": [
+        [
+          "test",
+          "9",
+          "2",
+          "1",
+          "fresh",
+          "$e",
+          "8",
+          "2",
+          "push"
+        ],
+        [
+          "test",
+          "9",
+          "2",
+          "2",
+          "lemma",
+          "$p",
+          "5",
+          "1",
+          "hidden-assertion"
+        ]
+      ]
+    },
+    "scopes": {
+      "keys": [
+        [
+          "integer",
+          "block"
+        ],
+        [
+          "integer",
+          "parent"
+        ],
+        [
+          "integer",
+          "open"
+        ],
+        [
+          "integer",
+          "end"
+        ]
+      ],
+      "rows": [
+        [
+          "0",
+          "0",
+          "0",
+          "11"
+        ],
+        [
+          "1",
+          "0",
+          "3",
+          "6"
+        ],
+        [
+          "2",
+          "0",
+          "7",
+          "10"
+        ]
+      ]
+    },
+    "support": null,
+    "valid": false,
+    "work": {
+      "hits": 0,
+      "proofs": 1,
+      "steps": 2
+    }
+  },
+  "unchecked": {
+    "entered": [],
+    "reason": "unsafe or ambiguous visibility rule",
+    "valid": false
+  },
+  "escaped": {
+    "entered": [],
+    "reason": "unsafe or ambiguous visibility rule",
+    "valid": false
+  },
+  "origins": {
+    "attempts": 0,
+    "completed": {
+      "keys": [
+        [
+          "name",
+          "theorem"
+        ],
+        [
+          "integer",
+          "root"
+        ]
+      ],
+      "rows": [
+        [
+          "lemma",
+          "2"
+        ],
+        [
+          "test",
+          "3"
+        ]
+      ]
+    },
+    "dependencies": {
+      "keys": [
+        [
+          "integer",
+          "consumer"
+        ],
+        [
+          "role",
+          "role"
+        ],
+        [
+          "name",
+          "formal"
+        ],
+        [
+          "integer",
+          "node"
+        ]
+      ],
+      "rows": [
+        [
+          "3",
+          "argument",
+          "old",
+          "1"
+        ],
+        [
+          "3",
+          "proof",
+          "lemma",
+          "2"
+        ]
+      ]
+    },
+    "entered": [
+      "test",
+      "lemma"
+    ],
+    "failure": {},
+    "nodes": {
+      "keys": [
+        [
+          "integer",
+          "node"
+        ],
+        [
+          "name",
+          "theorem"
+        ],
+        [
+          "integer",
+          "step"
+        ],
+        [
+          "name",
+          "label"
+        ],
+        [
+          "sequence",
+          "expression"
+        ]
+      ],
+      "rows": [
+        [
+          "1",
+          "test",
+          "1",
+          "fresh",
+          "|- T"
+        ],
+        [
+          "2",
+          "lemma",
+          "1",
+          "old",
+          "|- T"
+        ],
+        [
+          "3",
+          "test",
+          "2",
+          "lemma",
+          "|- T"
+        ]
+      ]
+    },
+    "reason": "ok",
+    "references": {
+      "keys": [
+        [
+          "name",
+          "theorem"
+        ],
+        [
+          "integer",
+          "use"
+        ],
+        [
+          "integer",
+          "caller"
+        ],
+        [
+          "integer",
+          "step"
+        ],
+        [
+          "name",
+          "label"
+        ],
+        [
+          "marker",
+          "kind"
+        ],
+        [
+          "position",
+          "declaration"
+        ],
+        [
+          "scope",
+          "owner"
+        ],
+        [
+          "reading",
+          "resolution"
+        ]
+      ],
+      "rows": [
+        [
+          "test",
+          "9",
+          "2",
+          "1",
+          "fresh",
+          "$e",
+          "8",
+          "2",
+          "push"
+        ],
+        [
+          "test",
+          "9",
+          "2",
+          "2",
+          "lemma",
+          "$p",
+          "5",
+          "1",
+          "verify"
+        ],
+        [
+          "lemma",
+          "5",
+          "1",
+          "1",
+          "old",
+          "$e",
+          "4",
+          "1",
+          "push"
+        ]
+      ]
+    },
+    "scopes": {
+      "keys": [
+        [
+          "integer",
+          "block"
+        ],
+        [
+          "integer",
+          "parent"
+        ],
+        [
+          "integer",
+          "open"
+        ],
+        [
+          "integer",
+          "end"
+        ]
+      ],
+      "rows": [
+        [
+          "0",
+          "0",
+          "0",
+          "11"
+        ],
+        [
+          "1",
+          "0",
+          "3",
+          "6"
+        ],
+        [
+          "2",
+          "0",
+          "7",
+          "10"
+        ]
+      ]
+    },
+    "support": {
+      "keys": [
+        [
+          "integer",
+          "node"
+        ],
+        [
+          "name",
+          "theorem"
+        ],
+        [
+          "integer",
+          "step"
+        ],
+        [
+          "name",
+          "label"
+        ],
+        [
+          "sequence",
+          "expression"
+        ],
+        [
+          "integer",
+          "use"
+        ],
+        [
+          "integer",
+          "caller"
+        ],
+        [
+          "marker",
+          "kind"
+        ],
+        [
+          "position",
+          "declaration"
+        ],
+        [
+          "scope",
+          "owner"
+        ],
+        [
+          "reading",
+          "resolution"
+        ]
+      ],
+      "rows": [
+        [
+          "1",
+          "test",
+          "1",
+          "fresh",
+          "|- T",
+          "9",
+          "2",
+          "$e",
+          "8",
+          "2",
+          "push"
+        ],
+        [
+          "2",
+          "lemma",
+          "1",
+          "old",
+          "|- T",
+          "5",
+          "1",
+          "$e",
+          "4",
+          "1",
+          "push"
+        ],
+        [
+          "3",
+          "test",
+          "2",
+          "lemma",
+          "|- T",
+          "9",
+          "2",
+          "$p",
+          "5",
+          "1",
+          "verify"
+        ]
+      ]
+    },
+    "valid": true,
+    "work": {
+      "hits": 0,
+      "proofs": 2,
+      "steps": 3
+    }
+  }
+}

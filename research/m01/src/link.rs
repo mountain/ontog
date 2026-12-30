@@ -42,7 +42,10 @@ fn distinct(s: &str, declared: impl Fn(&str) -> bool) -> Result<Vec<String>> {
 }
 impl Machine {
     pub fn load(root: impl AsRef<Path>, ns: &str) -> Result<Self> {
-        let sets = Sets::load(root, ns)?;
+        Self::from_bundle(ontog_wd1::Bundle::load(root)?, ns)
+    }
+    pub fn from_bundle(bundle: ontog_wd1::Bundle, ns: &str) -> Result<Self> {
+        let sets = Sets::from_bundle(bundle, ns)?;
         let cat = &sets.bundle().catalog;
         let spec = &cat.get(cat.resolve(ns, "substitution")?)?.data;
         let name = |role| spec.one(&[], role);

@@ -165,7 +165,16 @@ impl Linker<'_> {
 impl Machine {
     pub fn load(root: impl AsRef<Path>, ns: &str) -> Result<Self> {
         let root = root.as_ref();
-        let sub = Substitution::load(root, ns)?;
+        Self::from_bundle(root, ns, ontog_wd1::Bundle::load(root)?, &BTreeMap::new())
+    }
+    /// A source reader can supply the active hypothesis frames as ordered tables.
+    pub fn from_bundle(
+        root: &Path,
+        ns: &str,
+        bundle: ontog_wd1::Bundle,
+        frames: &BTreeMap<String, Table>,
+    ) -> Result<Self> {
+        let sub = Substitution::from_bundle(bundle, ns)?;
         let sets = sub.sets();
         let cat = &sets.bundle().catalog;
         let profile = &cat.get(cat.resolve(ns, "application")?)?.data;
@@ -197,15 +206,22 @@ impl Machine {
             plan: &plan,
         };
         let mut rules = BTreeMap::new();
+        let schema = "{marker:kind}｜{label:label}｜{expression:body}";
+        let shape = header(schema)?.keys;
+        let column = defs
+            .keys
+            .iter()
+            .position(|(_, key)| key == &plan.conclusion)
+            .ok_or_else(|| bad("missing conclusion field"))?;
         for r in &defs.rows {
-            let h = table(
-                cat,
-                ns,
-                &r[1],
-                "relation",
-                "{marker:kind}｜{label:label}｜{expression:body}",
-            )?;
-            let conclusion = defs.one(&[("name", &r[0])], &plan.conclusion)?;
+            let h = match frames.get(&r[1]) {
+                Some(t) if t.keys == shape && t.rows.iter().all(|row| row.len() == shape.len()) => {
+                    t
+                }
+                Some(_) => return Err(bad("bad hypothesis frame")),
+                None => table(cat, ns, &r[1], "relation", schema)?,
+            };
+            let conclusion = &r[column];
             let groups = distinct.select(&[("assertion", &r[0])], "distinct")?;
             unique(&mut rules, &r[0], linker.compile(h, conclusion, groups)?)?;
         }

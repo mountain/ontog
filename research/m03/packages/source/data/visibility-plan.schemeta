@@ -1,0 +1,30 @@
+{relation:result}｜{relation:reading}｜{relation:source}｜{template:argument}
+
+# A proof cannot use itself or a later declaration.
+prior-source
+join
+candidate
+preceding
+
+# A marker determines both the extent required and the stack operation.
+interpretation
+join
+prior-source
+policy
+
+visible
+join
+interpretation
+extent
+
+# Retain the declaration behind each successful occurrence.
+origins
+join
+proof-nodes
+reference-log
+
+# A consuming step has argument edges and, for a theorem, a proof edge.
+support
+join
+dependency-edges
+origins

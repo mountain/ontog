@@ -146,3 +146,14 @@ impl Machine {
         Err(bad("proposal budget exhausted"))
     }
 }
+
+impl Machine {
+    pub fn substitution(&self) -> &Substitution {
+        &self.sub
+    }
+
+    /// Formal labels for the consumed stack suffix, in declaration order.
+    pub fn mandatory(&self, assertion: &str) -> Result<&[String]> {
+        Ok(&get(&self.rules, assertion)?.labels)
+    }
+}
