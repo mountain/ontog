@@ -2,6 +2,8 @@
 
 Trial 8 · 2026-12-30 · [简体中文](README.zh-CN.md) · [Original tasks and sources](MSE12.md) · [Results](reports/mse5/profile.tsv) · [Test log](reports/mse5/checks.txt)
 
+**Trial 9** · [Pruning impossible prefixes](PREFIX.md) compares the current default with the Trial 8 measurements below. Use `ONTOG_PREFIX=off` to replay the full-trace path.
+
 Each of twelve mathematics templates generated 100 accepted bilingual questions. **All 1,200 warm trials passed, covering 652 different prompts and 2,980 answer rows.** Independent replay reproduced the first admissible sample from each seed, including 262,427 full proposal draws. Every resumed evaluation produced the same rows and work counter as a fresh evaluation.
 
 This is a research build. The runtime adapter is in [src/bin/mse5](src/bin/mse5/). The grammar, interpreter, arithmetic, execution packages, sampling code and twelve mathematical solutions are unchanged. The new binary reads additional data under [queries](examples/queries/data/exercises/) and [questions](examples/questions/data/). Code retains the MIT license with upstream notices. The crate is built separately from the main workspace.
@@ -66,7 +68,7 @@ all
 
 ## Sampling and limits
 
-Select a family and use the original recursive `traced` draw and `PyRandom` stream. Chinese and English share the whole trace. A type mismatch, failed constraint, empty result or disallowed multiplicity rejects the entire draw. No list of valid inputs is materialized. No draw is weighted by its number of solutions.
+The reference path selects a family and uses the original recursive `traced` draw and `PyRandom` stream. Chinese and English share the whole trace. A type mismatch, failed constraint, empty result or disallowed multiplicity rejects the entire draw. No list of valid inputs is materialized. No draw is weighted by its number of solutions.
 
 With independent proposals of probability P(t) and admissible set A, successful paths have mass P(t)/P(A) on A. Thus relative weights among admissible paths survive filtering. Raw integer draws include zero and negatives and are not uniform over positive magnitudes. Replay compares the exact sequence, including singleton selections. The default 100,000-try cap reports exhaustion with no fallback. An ambiguous parse or exhausted 5,000,000-unit solver budget is an error.
 
@@ -110,7 +112,7 @@ The 48 fixed input sets include 42 solvable and six intentionally empty cases. A
 
 Verification accepts the complete set of distinct numeric rows. When submitting both languages, corresponding lines must align. Matching uses exact registered forms. The verifier reuses the mathematical definition in a new session. For an independent mathematical test, [the Python oracle](bench/oracle.py) and [sampling replay](bench/check_sampling.py) verified 1,212 records and 265,682 complete draws including warm-up. An offline exercise also checked 71,936 positive input combinations and 18 type violations. [Earlier WD1 and sampling regressions](reports/mse5/replay.txt) passed.
 
-C2 accounts for 94.5% of all attempted draws. Its 100 accepted questions required 248,083 attempts, with a maximum of 13,664 for one seed. The median direct solve was 0.16 ms. Skipping infeasible prefixes would require a separate test of distribution and exact seed replay. P3 accounts for 74.9% of total cycle time. It scans for the best score and then enumerates all ties, with a fresh execution at verification. Reusing grouped counts within each solve is a separate opportunity.
+C2 accounts for 94.5% of all attempted draws. Its 100 accepted questions required 248,083 attempts, with a maximum of 13,664 for one seed. The median direct solve was 0.16 ms. The [prefix experiment](PREFIX.md) tests the distribution and every RNG state. P3 accounts for 74.9% of total cycle time. It scans for the best score and then enumerates all ties, with a fresh execution at verification. Reusing grouped counts within each solve is a separate opportunity.
 
 ## Run from a checkout
 

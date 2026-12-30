@@ -1,0 +1,23 @@
+{
+  "expected_attempts": "1166400/557",
+  "linear_first_mass": "7/216",
+  "linear_first_prefixes": 17,
+  "linear_mass": "11/21600",
+  "linear_pairs": 81,
+  "overflow_pairs": 28,
+  "pair_counts_by_conditional_probability": {
+    "1/557": 27,
+    "10/557": 23,
+    "100/557": 3
+  },
+  "valid_mass": "557/1166400",
+  "valid_pairs": 53,
+  "warm_replay": {
+    "accepted": 100,
+    "attempts": 248083,
+    "first_cut": 240158,
+    "overflow": 5,
+    "positive_pairs": 27388,
+    "second_cut": 7820
+  }
+}

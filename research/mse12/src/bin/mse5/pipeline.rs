@@ -9,6 +9,9 @@ use std::{
     path::Path,
 };
 
+#[path = "prefix.rs"]
+mod prefix;
+
 pub type R<T> = io::Result<T>;
 pub type Values = BTreeMap<String, String>;
 pub type Input<'a> = [Option<&'a str>; 2];
@@ -44,6 +47,7 @@ struct Exercise {
     inputs: BTreeSet<String>,
     positive: BTreeSet<String>,
     outputs: Vec<String>,
+    prefix: std::cell::OnceCell<Option<prefix::Plan>>,
 }
 impl Exercise {
     fn typed(&self, args: &Values) -> bool {
@@ -55,6 +59,7 @@ impl Exercise {
 }
 pub struct Suite {
     p: Program,
+    specialize: bool,
     cases: Vec<Exercise>,
 }
 #[derive(Debug, PartialEq, Eq, Clone)]
@@ -65,6 +70,8 @@ pub struct Request {
 pub struct Draw<'a> {
     pub attempts: usize,
     pub entered: usize,
+    pub prefix_cuts: usize,
+    pub skipped_slots: usize,
     pub pair: Pair,
     pub request: Request,
     pub session: Session<'a>,
@@ -106,6 +113,7 @@ fn form_roles(b: &Bound) -> BTreeSet<String> {
 }
 impl Suite {
     pub fn load(dir: impl AsRef<Path>) -> R<Self> {
+        let dir = dir.as_ref();
         let p = Program::load(dir)?;
         let c = &p.bundle().catalog;
         let e = p.bundle().engine()?;
@@ -174,10 +182,18 @@ impl Suite {
                 inputs,
                 positive,
                 outputs,
+                prefix: Default::default(),
             });
         }
         ensure(!cases.is_empty(), "no exercises")?;
-        Ok(Self { p, cases })
+        let specialize = std::env::var_os("ONTOG_PREFIX").as_deref()
+            != Some(std::ffi::OsStr::new("off"))
+            && prefix::supported(dir, c).is_some();
+        Ok(Self {
+            p,
+            cases,
+            specialize,
+        })
     }
     pub fn ids(&self) -> impl Iterator<Item = &str> {
         self.cases.iter().map(|x| x.id.as_str())
@@ -225,7 +241,7 @@ impl Suite {
         self.p
             .start("numbers", &self.cases[r.case].solutions, &inputs)
     }
-    /// Sample one *whole* original trace on every attempt. No drawing from answer rows.
+    /// Spend one full original random path per attempt. Materialize only surviving paths.
     /// The type boundary of the existing numeric law solver is positive integers.
     /// An exhausted budget, ambiguous template or solver error never counts as evidence.
     pub fn construct(&self, id: &str, seed: u64, cap: usize) -> R<Draw<'_>> {
@@ -236,9 +252,27 @@ impl Suite {
             .ok_or_else(|| invalid("unknown exercise"))?;
         let ex = &self.cases[case];
         let mut rng = PyRandom::new(seed);
-        let mut entered = 0;
+        let plan = if self.specialize {
+            ex.prefix
+                .get_or_init(|| prefix::Plan::compile(&self.p.bundle().catalog, ex))
+                .as_ref()
+        } else {
+            None
+        };
+        let (mut entered, mut prefix_cuts, mut skipped_slots) = (0, 0, 0);
         for attempts in 1..=cap {
-            let (pair, trace) = e.traced(ex.question, &mut rng);
+            let (pair, trace) = if let Some(plan) = plan {
+                match plan.probe(&mut rng) {
+                    Ok(trace) => (e.render(ex.question, &trace), trace),
+                    Err(skipped) => {
+                        prefix_cuts += 1;
+                        skipped_slots += skipped;
+                        continue;
+                    }
+                }
+            } else {
+                e.traced(ex.question, &mut rng)
+            };
             let params = bindings(e, ex.question, &trace)?;
             if !ex.typed(&params) {
                 continue;
@@ -256,6 +290,8 @@ impl Suite {
                     return Ok(Draw {
                         attempts,
                         entered,
+                        prefix_cuts,
+                        skipped_slots,
                         pair,
                         request,
                         session,

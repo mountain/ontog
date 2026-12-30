@@ -40,6 +40,8 @@ pub struct Record {
     pub request: Request,
     pub attempts: usize,
     pub entered: usize,
+    pub prefix_cuts: usize,
+    pub skipped_slots: usize,
     pub work: usize,
     pub table: Table,
     pub answer: Pair,
@@ -48,7 +50,7 @@ impl Record {
     pub fn value(&self, suite: &Suite, seed: u64) -> R<Value> {
         Ok(
             json!({"id":suite.name(&self.request),"seed":seed,"attempts":self.attempts,
-            "entered":self.entered,"work":self.work,"params":params(&self.request),
+            "entered":self.entered,"prefix_cuts":self.prefix_cuts,"skipped_slots":self.skipped_slots,"work":self.work,"params":params(&self.request),
             "question":self.question,"answer":self.answer,"rows":rows(&self.table)?,
             "verified":true}),
         )
@@ -78,6 +80,8 @@ pub fn cycle<M: Probe>(
             request: r,
             attempts: d.attempts,
             entered: d.entered,
+            prefix_cuts: d.prefix_cuts,
+            skipped_slots: d.skipped_slots,
             work: t.stats.work,
             table: t.table,
             answer: a,

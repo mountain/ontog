@@ -1,0 +1,15 @@
+Finished `release` profile [optimized] target(s) in 9.46s
+     Running unittests src/bin/mse5/main.rs (target/release/deps/mse5-8fe34384fadf0b3e)
+
+running 3 tests
+test pipeline::prefix::tests::all_decimal_prefixes_cover_the_linear_domain ... ok
+test pipeline::prefix::tests::projections_follow_the_laws_and_refuse_uncertain_readings ... ok
+Compared 265682 complete RNG states, 264278 cuts and 1212 first hits.
+test pipeline::prefix::tests::every_proposal_matches_the_unfiltered_engine ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.88s
+
+    Finished `release` profile [optimized] target(s) in 0.01s
+Writing to target/prefix.VECFikEj
+C2 solver starts 27388 -> 105
+Results in target/prefix.VECFikEj
