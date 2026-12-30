@@ -1,0 +1,297 @@
+{
+  "compiled_trace_sha256": "384686a2d5c16ce6dccb3508fb18bc7fcda19fd95f7db7881053e24408a0cbd2",
+  "cpu": 6,
+  "deployed_files": 119,
+  "median": {
+    "compiled": {
+      "cpu_ns": 15567328000,
+      "peak_rss_kib": 149780,
+      "setup_ns": 68441922,
+      "verify_ns": 15618360448,
+      "wall_ns": 15758534440
+    },
+    "layout": {
+      "cpu_ns": 18218682000,
+      "peak_rss_kib": 149908,
+      "setup_ns": 91528394,
+      "verify_ns": 18090010255,
+      "wall_ns": 18316280053
+    },
+    "original": {
+      "cpu_ns": 20367405000,
+      "peak_rss_kib": 149864,
+      "setup_ns": 130746383,
+      "verify_ns": 20336132497,
+      "wall_ns": 20560277768
+    }
+  },
+  "original_trace_sha256": "384686a2d5c16ce6dccb3508fb18bc7fcda19fd95f7db7881053e24408a0cbd2",
+  "rejections": {
+    "unfinished": "Error: Custom { kind: InvalidData, error: \"young2d: bad proof character at 308\" }",
+    "wrong-claim": "Error: Custom { kind: InvalidData, error: \"young2d: claim-mismatch young2d at token 7\" }"
+  },
+  "runs": [
+    {
+      "arm": "original",
+      "axioms": 3094,
+      "checks": 1953230,
+      "cpu_ns": 19399707000,
+      "dependencies": 1541519,
+      "events": 28283452,
+      "most_events": [
+        "fourierdlem103",
+        26684
+      ],
+      "most_nodes": [
+        "fourierdlem103",
+        13122
+      ],
+      "nodes": 18462720,
+      "peak_rss_kib": 149932,
+      "proofs": 16232284,
+      "reads": 3727313,
+      "retained_edges": 1541519,
+      "retained_graphs": 0,
+      "round": 0,
+      "saves": 1064498,
+      "setup_ns": 449595953,
+      "steps": 9954986,
+      "theorems": 48699,
+      "verify_ns": 19035110215,
+      "wall_ns": 19576152666
+    },
+    {
+      "arm": "layout",
+      "axioms": 3094,
+      "checks": 1953230,
+      "cpu_ns": 17626343000,
+      "dependencies": 1541519,
+      "events": 28283452,
+      "most_events": [
+        "fourierdlem103",
+        26684
+      ],
+      "most_nodes": [
+        "fourierdlem103",
+        13122
+      ],
+      "nodes": 18462720,
+      "peak_rss_kib": 149984,
+      "proofs": 16232284,
+      "reads": 3727313,
+      "retained_edges": 1541519,
+      "retained_graphs": 0,
+      "round": 0,
+      "saves": 1064498,
+      "setup_ns": 66360455,
+      "steps": 9954986,
+      "theorems": 48699,
+      "verify_ns": 17618823732,
+      "wall_ns": 17774473599
+    },
+    {
+      "arm": "compiled",
+      "axioms": 3094,
+      "checks": 1953230,
+      "cpu_ns": 14754969000,
+      "dependencies": 1541519,
+      "events": 28283452,
+      "most_events": [
+        "fourierdlem103",
+        26684
+      ],
+      "most_nodes": [
+        "fourierdlem103",
+        13122
+      ],
+      "nodes": 18462720,
+      "peak_rss_kib": 149688,
+      "proofs": 16232284,
+      "reads": 3727313,
+      "retained_edges": 1541519,
+      "retained_graphs": 0,
+      "round": 0,
+      "saves": 1064498,
+      "setup_ns": 68668554,
+      "steps": 9954986,
+      "theorems": 48699,
+      "verify_ns": 14696611866,
+      "wall_ns": 14871125729
+    },
+    {
+      "arm": "layout",
+      "axioms": 3094,
+      "checks": 1953230,
+      "cpu_ns": 18218682000,
+      "dependencies": 1541519,
+      "events": 28283452,
+      "most_events": [
+        "fourierdlem103",
+        26684
+      ],
+      "most_nodes": [
+        "fourierdlem103",
+        13122
+      ],
+      "nodes": 18462720,
+      "peak_rss_kib": 149908,
+      "proofs": 16232284,
+      "reads": 3727313,
+      "retained_edges": 1541519,
+      "retained_graphs": 0,
+      "round": 1,
+      "saves": 1064498,
+      "setup_ns": 91528394,
+      "steps": 9954986,
+      "theorems": 48699,
+      "verify_ns": 18090010255,
+      "wall_ns": 18316280053
+    },
+    {
+      "arm": "compiled",
+      "axioms": 3094,
+      "checks": 1953230,
+      "cpu_ns": 20986301000,
+      "dependencies": 1541519,
+      "events": 28283452,
+      "most_events": [
+        "fourierdlem103",
+        26684
+      ],
+      "most_nodes": [
+        "fourierdlem103",
+        13122
+      ],
+      "nodes": 18462720,
+      "peak_rss_kib": 149780,
+      "proofs": 16232284,
+      "reads": 3727313,
+      "retained_edges": 1541519,
+      "retained_graphs": 0,
+      "round": 1,
+      "saves": 1064498,
+      "setup_ns": 68441922,
+      "steps": 9954986,
+      "theorems": 48699,
+      "verify_ns": 20883928584,
+      "wall_ns": 21092082659
+    },
+    {
+      "arm": "original",
+      "axioms": 3094,
+      "checks": 1953230,
+      "cpu_ns": 20367405000,
+      "dependencies": 1541519,
+      "events": 28283452,
+      "most_events": [
+        "fourierdlem103",
+        26684
+      ],
+      "most_nodes": [
+        "fourierdlem103",
+        13122
+      ],
+      "nodes": 18462720,
+      "peak_rss_kib": 149840,
+      "proofs": 16232284,
+      "reads": 3727313,
+      "retained_edges": 1541519,
+      "retained_graphs": 0,
+      "round": 1,
+      "saves": 1064498,
+      "setup_ns": 130746383,
+      "steps": 9954986,
+      "theorems": 48699,
+      "verify_ns": 20336132497,
+      "wall_ns": 20560277768
+    },
+    {
+      "arm": "compiled",
+      "axioms": 3094,
+      "checks": 1953230,
+      "cpu_ns": 15567328000,
+      "dependencies": 1541519,
+      "events": 28283452,
+      "most_events": [
+        "fourierdlem103",
+        26684
+      ],
+      "most_nodes": [
+        "fourierdlem103",
+        13122
+      ],
+      "nodes": 18462720,
+      "peak_rss_kib": 149836,
+      "proofs": 16232284,
+      "reads": 3727313,
+      "retained_edges": 1541519,
+      "retained_graphs": 0,
+      "round": 2,
+      "saves": 1064498,
+      "setup_ns": 65221244,
+      "steps": 9954986,
+      "theorems": 48699,
+      "verify_ns": 15618360448,
+      "wall_ns": 15758534440
+    },
+    {
+      "arm": "original",
+      "axioms": 3094,
+      "checks": 1953230,
+      "cpu_ns": 22737266000,
+      "dependencies": 1541519,
+      "events": 28283452,
+      "most_events": [
+        "fourierdlem103",
+        26684
+      ],
+      "most_nodes": [
+        "fourierdlem103",
+        13122
+      ],
+      "nodes": 18462720,
+      "peak_rss_kib": 149864,
+      "proofs": 16232284,
+      "reads": 3727313,
+      "retained_edges": 1541519,
+      "retained_graphs": 0,
+      "round": 2,
+      "saves": 1064498,
+      "setup_ns": 69699371,
+      "steps": 9954986,
+      "theorems": 48699,
+      "verify_ns": 22630578592,
+      "wall_ns": 22853425911
+    },
+    {
+      "arm": "layout",
+      "axioms": 3094,
+      "checks": 1953230,
+      "cpu_ns": 34615880000,
+      "dependencies": 1541519,
+      "events": 28283452,
+      "most_events": [
+        "fourierdlem103",
+        26684
+      ],
+      "most_nodes": [
+        "fourierdlem103",
+        13122
+      ],
+      "nodes": 18462720,
+      "peak_rss_kib": 149860,
+      "proofs": 16232284,
+      "reads": 3727313,
+      "retained_edges": 1541519,
+      "retained_graphs": 0,
+      "round": 2,
+      "saves": 1064498,
+      "setup_ns": 115010716,
+      "steps": 9954986,
+      "theorems": 48699,
+      "verify_ns": 34537143872,
+      "wall_ns": 34910492857
+    }
+  ],
+  "set_mm_sha256": "64629d385b79eec75efba7e7b7461e2c35b9dfdbd545cc3d0d85affc78961bbc"
+}

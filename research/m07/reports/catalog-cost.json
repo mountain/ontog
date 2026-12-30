@@ -1,0 +1,47 @@
+{
+  "cpu": 1,
+  "proof_rows_sha256": "384686a2d5c16ce6dccb3508fb18bc7fcda19fd95f7db7881053e24408a0cbd2",
+  "decisions_sha256": "cc70fd61e22a5215269ca93e5540052a895ed4bc995b569f25288fa423ab9741",
+  "median_ns": {
+    "interpreted": 1822857613,
+    "compiled": 153232
+  },
+  "runs": [
+    {
+      "compiled": false,
+      "labels": 48699,
+      "round": 0,
+      "total_ns": 1289149628
+    },
+    {
+      "compiled": true,
+      "labels": 48699,
+      "round": 0,
+      "total_ns": 153232
+    },
+    {
+      "compiled": true,
+      "labels": 48699,
+      "round": 1,
+      "total_ns": 133046
+    },
+    {
+      "compiled": false,
+      "labels": 48699,
+      "round": 1,
+      "total_ns": 2487290913
+    },
+    {
+      "compiled": false,
+      "labels": 48699,
+      "round": 2,
+      "total_ns": 1822857613
+    },
+    {
+      "compiled": true,
+      "labels": 48699,
+      "round": 2,
+      "total_ns": 160861
+    }
+  ]
+}
