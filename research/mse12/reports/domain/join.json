@@ -1,0 +1,583 @@
+{
+  "all": {
+    "rows": [
+      [
+        4,
+        1430
+      ],
+      [
+        6,
+        858
+      ],
+      [
+        8,
+        660
+      ],
+      [
+        10,
+        588
+      ],
+      [
+        12,
+        588
+      ],
+      [
+        14,
+        660
+      ],
+      [
+        16,
+        858
+      ],
+      [
+        18,
+        1430
+      ]
+    ],
+    "stats": {
+      "laws": {
+        "math/positive/successor.law": 63,
+        "numbers/allow-chord-sides.law": 8,
+        "numbers/candidate-count.law": 1,
+        "numbers/catalan-combine.law": 8,
+        "numbers/catalan-left-count.law": 8,
+        "numbers/catalan-left-index.law": 8,
+        "numbers/catalan-next.law": 56,
+        "numbers/catalan-right-count.law": 8,
+        "numbers/catalan-right-index.law": 8,
+        "numbers/catalan-split.law": 16,
+        "numbers/partner-at.law": 8
+      },
+      "rows": 8,
+      "stops": {
+        "numbers/catalan-at.once": 16
+      },
+      "visits": {
+        "input/selected.progression": 1,
+        "numbers/allow-chord-sides.law": 8,
+        "numbers/allow-chord.collect": 8,
+        "numbers/candidate-count.law": 1,
+        "numbers/candidate-indices.interval": 8,
+        "numbers/catalan-at.once": 16,
+        "numbers/catalan-ceiling.relation": 16,
+        "numbers/catalan-chord.collect": 8,
+        "numbers/catalan-combine.law": 8,
+        "numbers/catalan-left-count.law": 8,
+        "numbers/catalan-left-index.law": 8,
+        "numbers/catalan-left-region.collect": 8,
+        "numbers/catalan-numbers.scan": 72,
+        "numbers/catalan-right-count.law": 8,
+        "numbers/catalan-right-index.law": 8,
+        "numbers/catalan-right-region.collect": 8,
+        "numbers/catalan-split.law": 16,
+        "numbers/chord-choices.collect": 8,
+        "numbers/exercise-c2.collect": 8,
+        "numbers/partner-at.law": 8,
+        "numbers/positions.interval": 72
+      },
+      "work": 1195
+    }
+  },
+  "empty": {
+    "rows": [],
+    "stats": {
+      "laws": {},
+      "rows": 0,
+      "stops": {},
+      "visits": {},
+      "work": 4
+    }
+  },
+  "exhaustive": {
+    "6": {
+      "answers": [
+        [
+          4,
+          1
+        ]
+      ],
+      "candidates": 1
+    },
+    "8": {
+      "answers": [
+        [
+          4,
+          2
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "candidates": 2
+    },
+    "10": {
+      "answers": [
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          8,
+          5
+        ]
+      ],
+      "candidates": 3
+    },
+    "12": {
+      "answers": [
+        [
+          4,
+          14
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          10,
+          14
+        ]
+      ],
+      "candidates": 4
+    },
+    "14": {
+      "answers": [
+        [
+          4,
+          42
+        ],
+        [
+          6,
+          28
+        ],
+        [
+          8,
+          25
+        ],
+        [
+          10,
+          28
+        ],
+        [
+          12,
+          42
+        ]
+      ],
+      "candidates": 5
+    },
+    "16": {
+      "answers": [
+        [
+          4,
+          132
+        ],
+        [
+          6,
+          84
+        ],
+        [
+          8,
+          70
+        ],
+        [
+          10,
+          70
+        ],
+        [
+          12,
+          84
+        ],
+        [
+          14,
+          132
+        ]
+      ],
+      "candidates": 6
+    },
+    "18": {
+      "answers": [
+        [
+          4,
+          429
+        ],
+        [
+          6,
+          264
+        ],
+        [
+          8,
+          210
+        ],
+        [
+          10,
+          196
+        ],
+        [
+          12,
+          210
+        ],
+        [
+          14,
+          264
+        ],
+        [
+          16,
+          429
+        ]
+      ],
+      "candidates": 7
+    },
+    "20": {
+      "answers": [
+        [
+          4,
+          1430
+        ],
+        [
+          6,
+          858
+        ],
+        [
+          8,
+          660
+        ],
+        [
+          10,
+          588
+        ],
+        [
+          12,
+          588
+        ],
+        [
+          14,
+          660
+        ],
+        [
+          16,
+          858
+        ],
+        [
+          18,
+          1430
+        ]
+      ],
+      "candidates": 8
+    },
+    "22": {
+      "answers": [
+        [
+          4,
+          4862
+        ],
+        [
+          6,
+          2860
+        ],
+        [
+          8,
+          2145
+        ],
+        [
+          10,
+          1848
+        ],
+        [
+          12,
+          1764
+        ],
+        [
+          14,
+          1848
+        ],
+        [
+          16,
+          2145
+        ],
+        [
+          18,
+          2860
+        ],
+        [
+          20,
+          4862
+        ]
+      ],
+      "candidates": 9
+    },
+    "24": {
+      "answers": [
+        [
+          6,
+          9724
+        ],
+        [
+          8,
+          7150
+        ],
+        [
+          10,
+          6006
+        ],
+        [
+          12,
+          5544
+        ],
+        [
+          14,
+          5544
+        ],
+        [
+          16,
+          6006
+        ],
+        [
+          18,
+          7150
+        ],
+        [
+          20,
+          9724
+        ]
+      ],
+      "candidates": 8
+    },
+    "26": {
+      "answers": [],
+      "candidates": 7
+    },
+    "28": {
+      "answers": [],
+      "candidates": 6
+    },
+    "30": {
+      "answers": [],
+      "candidates": 5
+    },
+    "32": {
+      "answers": [],
+      "candidates": 4
+    },
+    "34": {
+      "answers": [],
+      "candidates": 3
+    },
+    "36": {
+      "answers": [],
+      "candidates": 2
+    },
+    "38": {
+      "answers": [],
+      "candidates": 1
+    }
+  },
+  "first": {
+    "rows": [
+      [
+        4,
+        1430
+      ]
+    ],
+    "stats": {
+      "laws": {
+        "math/positive/successor.law": 7,
+        "numbers/allow-chord-sides.law": 1,
+        "numbers/candidate-count.law": 1,
+        "numbers/catalan-combine.law": 1,
+        "numbers/catalan-left-count.law": 1,
+        "numbers/catalan-left-index.law": 1,
+        "numbers/catalan-next.law": 7,
+        "numbers/catalan-right-count.law": 1,
+        "numbers/catalan-right-index.law": 1,
+        "numbers/catalan-split.law": 2,
+        "numbers/partner-at.law": 1
+      },
+      "rows": 1,
+      "stops": {
+        "numbers/first-chord.once": 1
+      },
+      "visits": {
+        "input/selected.progression": 1,
+        "numbers/allow-chord-sides.law": 1,
+        "numbers/allow-chord.collect": 1,
+        "numbers/candidate-count.law": 1,
+        "numbers/candidate-indices.interval": 1,
+        "numbers/catalan-at.once": 2,
+        "numbers/catalan-ceiling.relation": 2,
+        "numbers/catalan-chord.collect": 1,
+        "numbers/catalan-combine.law": 1,
+        "numbers/catalan-left-count.law": 1,
+        "numbers/catalan-left-index.law": 1,
+        "numbers/catalan-left-region.collect": 1,
+        "numbers/catalan-numbers.scan": 9,
+        "numbers/catalan-right-count.law": 1,
+        "numbers/catalan-right-index.law": 1,
+        "numbers/catalan-right-region.collect": 1,
+        "numbers/catalan-split.law": 2,
+        "numbers/chord-choices.collect": 1,
+        "numbers/exercise-c2.collect": 1,
+        "numbers/first-chord.once": 1,
+        "numbers/partner-at.law": 1,
+        "numbers/positions.interval": 9
+      },
+      "work": 161
+    }
+  },
+  "middle": {
+    "rows": [
+      [
+        6,
+        858
+      ],
+      [
+        8,
+        660
+      ]
+    ],
+    "stats": {
+      "laws": {
+        "math/positive/successor.law": 15,
+        "numbers/allow-chord-sides.law": 2,
+        "numbers/candidate-count.law": 1,
+        "numbers/catalan-combine.law": 2,
+        "numbers/catalan-left-count.law": 2,
+        "numbers/catalan-left-index.law": 2,
+        "numbers/catalan-next.law": 14,
+        "numbers/catalan-right-count.law": 2,
+        "numbers/catalan-right-index.law": 2,
+        "numbers/catalan-split.law": 4,
+        "numbers/partner-at.law": 2
+      },
+      "rows": 2,
+      "stops": {
+        "numbers/catalan-at.once": 4
+      },
+      "visits": {
+        "input/selected.progression": 1,
+        "numbers/allow-chord-sides.law": 2,
+        "numbers/allow-chord.collect": 2,
+        "numbers/candidate-count.law": 1,
+        "numbers/candidate-indices.interval": 2,
+        "numbers/catalan-at.once": 4,
+        "numbers/catalan-ceiling.relation": 4,
+        "numbers/catalan-chord.collect": 2,
+        "numbers/catalan-combine.law": 2,
+        "numbers/catalan-left-count.law": 2,
+        "numbers/catalan-left-index.law": 2,
+        "numbers/catalan-left-region.collect": 2,
+        "numbers/catalan-numbers.scan": 18,
+        "numbers/catalan-right-count.law": 2,
+        "numbers/catalan-right-index.law": 2,
+        "numbers/catalan-right-region.collect": 2,
+        "numbers/catalan-split.law": 4,
+        "numbers/chord-choices.collect": 2,
+        "numbers/exercise-c2.collect": 2,
+        "numbers/partner-at.law": 2,
+        "numbers/positions.interval": 18
+      },
+      "work": 307
+    }
+  },
+  "overflow": {
+    "rows": [],
+    "stats": {
+      "laws": {
+        "math/positive/successor.law": 76,
+        "numbers/allow-chord-sides.law": 7,
+        "numbers/candidate-count.law": 1,
+        "numbers/catalan-combine.law": 7,
+        "numbers/catalan-left-count.law": 7,
+        "numbers/catalan-left-index.law": 7,
+        "numbers/catalan-next.law": 70,
+        "numbers/catalan-right-count.law": 7,
+        "numbers/catalan-right-index.law": 7,
+        "numbers/catalan-split.law": 14,
+        "numbers/partner-at.law": 7
+      },
+      "rows": 0,
+      "stops": {
+        "numbers/catalan-at.once": 14
+      },
+      "visits": {
+        "input/selected.progression": 1,
+        "numbers/allow-chord-sides.law": 7,
+        "numbers/allow-chord.collect": 7,
+        "numbers/candidate-count.law": 1,
+        "numbers/candidate-indices.interval": 7,
+        "numbers/catalan-at.once": 14,
+        "numbers/catalan-ceiling.relation": 14,
+        "numbers/catalan-left-count.law": 7,
+        "numbers/catalan-left-index.law": 7,
+        "numbers/catalan-left-region.collect": 7,
+        "numbers/catalan-numbers.scan": 84,
+        "numbers/catalan-right-count.law": 7,
+        "numbers/catalan-right-index.law": 7,
+        "numbers/catalan-right-region.collect": 7,
+        "numbers/catalan-split.law": 14,
+        "numbers/partner-at.law": 7,
+        "numbers/positions.interval": 84
+      },
+      "work": 1152
+    }
+  },
+  "selected": {
+    "rows": [
+      [
+        8,
+        660
+      ]
+    ],
+    "stats": {
+      "laws": {
+        "math/positive/successor.law": 7,
+        "numbers/allow-chord-sides.law": 1,
+        "numbers/candidate-count.law": 1,
+        "numbers/catalan-combine.law": 1,
+        "numbers/catalan-left-count.law": 1,
+        "numbers/catalan-left-index.law": 1,
+        "numbers/catalan-next.law": 7,
+        "numbers/catalan-right-count.law": 1,
+        "numbers/catalan-right-index.law": 1,
+        "numbers/catalan-split.law": 2,
+        "numbers/partner-at.law": 1
+      },
+      "rows": 1,
+      "stops": {
+        "numbers/catalan-at.once": 2
+      },
+      "visits": {
+        "input/selected.progression": 1,
+        "numbers/allow-chord-sides.law": 1,
+        "numbers/allow-chord.collect": 1,
+        "numbers/candidate-count.law": 1,
+        "numbers/candidate-indices.interval": 1,
+        "numbers/catalan-at.once": 2,
+        "numbers/catalan-ceiling.relation": 2,
+        "numbers/catalan-chord.collect": 1,
+        "numbers/catalan-combine.law": 1,
+        "numbers/catalan-left-count.law": 1,
+        "numbers/catalan-left-index.law": 1,
+        "numbers/catalan-left-region.collect": 1,
+        "numbers/catalan-numbers.scan": 9,
+        "numbers/catalan-right-count.law": 1,
+        "numbers/catalan-right-index.law": 1,
+        "numbers/catalan-right-region.collect": 1,
+        "numbers/catalan-split.law": 2,
+        "numbers/chord-choices.collect": 1,
+        "numbers/exercise-c2.collect": 1,
+        "numbers/partner-at.law": 1,
+        "numbers/positions.interval": 9
+      },
+      "work": 159
+    }
+  }
+}

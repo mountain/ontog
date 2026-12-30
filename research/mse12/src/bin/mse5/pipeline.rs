@@ -9,6 +9,8 @@ use std::{
     path::Path,
 };
 
+#[path = "domain.rs"]
+mod domain;
 #[path = "prefix.rs"]
 mod prefix;
 
@@ -60,6 +62,7 @@ impl Exercise {
 pub struct Suite {
     p: Program,
     specialize: bool,
+    algebra: std::cell::OnceCell<Option<std::rc::Rc<domain::Algebra>>>,
     cases: Vec<Exercise>,
 }
 #[derive(Debug, PartialEq, Eq, Clone)]
@@ -193,6 +196,7 @@ impl Suite {
             p,
             cases,
             specialize,
+            algebra: Default::default(),
         })
     }
     pub fn ids(&self) -> impl Iterator<Item = &str> {
@@ -241,6 +245,20 @@ impl Suite {
         self.p
             .start("numbers", &self.cases[r.case].solutions, &inputs)
     }
+    fn plan<'a>(&self, ex: &'a Exercise) -> Option<&'a prefix::Plan> {
+        if !self.specialize {
+            return None;
+        }
+        ex.prefix
+            .get_or_init(|| {
+                let b = self.p.bundle();
+                let algebra = self
+                    .algebra
+                    .get_or_init(|| domain::Algebra::link(&b.catalog).map(std::rc::Rc::new));
+                prefix::Plan::link(b, ex, algebra.clone()?)
+            })
+            .as_ref()
+    }
     /// Spend one full original random path per attempt. Materialize only surviving paths.
     /// The type boundary of the existing numeric law solver is positive integers.
     /// An exhausted budget, ambiguous template or solver error never counts as evidence.
@@ -252,13 +270,7 @@ impl Suite {
             .ok_or_else(|| invalid("unknown exercise"))?;
         let ex = &self.cases[case];
         let mut rng = PyRandom::new(seed);
-        let plan = if self.specialize {
-            ex.prefix
-                .get_or_init(|| prefix::Plan::compile(self.p.bundle(), ex))
-                .as_ref()
-        } else {
-            None
-        };
+        let plan = self.plan(ex);
         let (mut entered, mut prefix_cuts, mut skipped_slots) = (0, 0, 0);
         for attempts in 1..=cap {
             let (pair, trace) = if let Some(plan) = plan {

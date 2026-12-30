@@ -1,0 +1,18 @@
+{value:left}｜{operation:using}｜{value:right}｜{value:bind}
+
+# The origin is an earlier binding, or zero.
+
+lower
+plus
+origin
+first
+
+upper
+plus
+origin
+last
+
+step
+plus
+zero
+stride

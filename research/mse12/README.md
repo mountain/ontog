@@ -2,7 +2,9 @@
 
 Trial 8 · 2026-12-30 · [简体中文](README.zh-CN.md) · [Original tasks and sources](MSE12.md) · [Results](reports/mse5/profile.tsv) · [Test log](reports/mse5/checks.txt)
 
-**Trial 10** · [Relational propagation and prefix pruning](PROPAGATION.md) now drives the generator. The tables below preserve Trial 8.
+**Trial 11** · [Domains, intersection and continued solving](DOMAINS.md) is the current experimental adapter.
+
+**Trial 10** · [Relational propagation and prefix pruning](PROPAGATION.md). The tables below preserve Trial 8.
 
 **Trial 9** · [Pruning impossible prefixes](PREFIX.md) compares the original Rust optimization with the Trial 8 measurements below. Use `ONTOG_PREFIX=off` to replay the full-trace path.
 

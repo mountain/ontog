@@ -1,0 +1,23 @@
+{kind:kind}｜{role:anchor}｜{role:stride}｜{relation:project}｜{relation:intersect}｜{relation:compatible}
+
+# The kind of the right operand chooses how to narrow the left one.
+interval
+zero
+unit
+translate
+clip
+nonempty
+
+progression
+zero
+step
+translate
+meet
+nonempty
+
+domain
+relative
+step
+translate
+meet
+nonempty

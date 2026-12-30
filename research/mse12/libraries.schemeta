@@ -1,5 +1,10 @@
 {namespace:space}｜{library:origin}｜{revision:revision}｜{digest:digest}
 
+domains
+urn:ontog:packages:domains
+trial-11
+sha256:7586d5d09ce5cbd06723b5640009f735e5e8eae1104f139320d768708578b9b4
+
 lesson
 urn:ontog:packages:lesson
 trial-8

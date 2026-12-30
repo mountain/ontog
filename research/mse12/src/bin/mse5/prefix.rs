@@ -1,6 +1,7 @@
 //! Read partial bindings as ordinary WD1 facts. Only certified affine
 //! projections can reject a prefix. The original solver decides acceptance.
 use super::*;
+use domain::{Algebra, Span};
 use ontog_wd1::{Bundle, Catalog, Numbers};
 
 // Bundle::load has validated the lock. Keep the existing decimal draw and
@@ -178,17 +179,17 @@ fn observations(
     Some(out)
 }
 
-struct Window {
-    relative: bool,
-    lo: i64,
-    hi: i64,
-    step: i64,
-}
 pub(super) struct Plan {
-    tests: Vec<Vec<Window>>,
+    pub roles: Vec<String>,
+    pub tests: Vec<Vec<(bool, Span)>>,
+    algebra: std::rc::Rc<Algebra>,
 }
 impl Plan {
-    pub(super) fn compile(b: &Bundle, ex: &Exercise) -> Option<Self> {
+    #[cfg(test)]
+    fn compile(b: &Bundle, ex: &Exercise) -> Option<Self> {
+        Self::link(b, ex, std::rc::Rc::new(Algebra::link(&b.catalog)?))
+    }
+    pub(super) fn link(b: &Bundle, ex: &Exercise, algebra: std::rc::Rc<Algebra>) -> Option<Self> {
         let c = &b.catalog;
         if ex.positive != ex.inputs || !(1..=2).contains(&ex.inputs.len()) {
             return None;
@@ -230,7 +231,7 @@ impl Plan {
         };
         let use_step = pruning(policy("pruning")?)?;
         let data = observations(b, guard, &inputs, policy("bindings")?)?;
-        let mut tests: Vec<Vec<Window>> = (0..inputs.len()).map(|_| vec![]).collect();
+        let mut tests: Vec<Vec<(bool, Span)>> = (0..inputs.len()).map(|_| vec![]).collect();
         let projections = policy("projections")?;
         let targets = projections.column("target").ok()?;
         let anchors = projections.column("relative").ok()?;
@@ -247,37 +248,22 @@ impl Plan {
                 v.get(name)?.checked_sub(r)
             };
             let x = value(&data.first()?.0)?;
-            let (mut lo, mut hi, mut step) = (x, x, 0i64);
-            for (values, span) in &data[1..] {
-                let delta = value(values)?.checked_sub(x)?;
-                let width = delta.checked_mul(*span)?;
-                lo = lo.checked_add(width.min(0))?;
-                hi = hi.checked_add(width.max(0))?;
-                let mut d = delta.checked_abs()?;
-                while d > 0 {
-                    (step, d) = (d, step % d)
-                }
-            }
-            if lo < -1_000_000 || hi > 1_000_000 {
-                return None;
-            }
-            tests.get_mut(target)?.push(Window {
-                relative,
-                lo,
-                hi,
-                step: if use_step { step.max(1) } else { 1 },
-            });
+            let deltas = data[1..]
+                .iter()
+                .map(|(v, n)| Some((value(v)?.checked_sub(x)?, *n)));
+            tests[target].push((relative, algebra.lift(x, deltas, use_step)?));
         }
-        Some(Self { tests })
-    }
-
-    fn possible(&self, idx: usize, first: i64, lo: i64, hi: i64) -> bool {
-        self.tests[idx].iter().all(|w| {
-            let base = if w.relative { first } else { 0 };
-            let start = w.lo.max(lo - base);
-            let end = w.hi.min(hi - base);
-            start <= end && (w.lo - start).rem_euclid(w.step) <= end - start
+        Some(Self {
+            tests,
+            roles: inputs,
+            algebra,
         })
+    }
+    #[cfg(test)]
+    fn possible(&self, idx: usize, first: i64, lo: i64, hi: i64) -> bool {
+        self.algebra
+            .projected(&self.tests[idx], first)
+            .is_none_or(|s| self.algebra.possible(s, lo, hi))
     }
     // Only store live prefixes. On a cut the remaining choices still matter:
     // below(1) and rejection inside below(n) affect later CPython RNG words.
@@ -298,7 +284,13 @@ impl Plan {
             }
             let width = rng.below(4);
             let mut place = [1, 10, 100, 1000][width];
-            if cut.is_none() && !self.possible(idx, first, place, 10 * place - 1) {
+            let support = if cut.is_none() {
+                self.algebra.projected(&self.tests[idx], first)
+            } else {
+                None
+            };
+            let possible = |lo, hi| support.is_none_or(|s| self.algebra.possible(s, lo, hi));
+            if !possible(place, 10 * place - 1) {
                 cut = Some(idx);
             }
             let mut value = 0;
@@ -309,7 +301,7 @@ impl Plan {
                 }
                 digits[idx][pos] = row as u8;
                 value += (row as i64 + i64::from(pos == 0)) * place;
-                if !self.possible(idx, first, value, value + place - 1) {
+                if !possible(value, value + place - 1) {
                     cut = Some(idx);
                 }
                 place /= 10;
@@ -466,25 +458,7 @@ mod tests {
         let plan = ex.prefix.get().unwrap().as_ref().unwrap();
         let b = s.p.bundle();
         let roles = ["points".to_string(), "partner".to_string()];
-        let mut windows = Table::parse(
-            "windows.relation",
-            "{role:target}｜{role:relative}｜{integer:lower}｜{integer:upper}｜{integer:step}",
-        )?;
-        for (name, tests) in roles.iter().zip(&plan.tests) {
-            for w in tests {
-                windows.rows.push(vec![
-                    name.clone(),
-                    if w.relative {
-                        roles[0].clone()
-                    } else {
-                        "zero".into()
-                    },
-                    w.lo.to_string(),
-                    w.hi.to_string(),
-                    w.step.to_string(),
-                ]);
-            }
-        }
+        let windows = plan.table(&b.catalog).unwrap();
         let basis = &b.catalog.get("propagation/plane.relation")?.data;
         let rows = observations(b, "allow-chord", &roles, basis).unwrap();
         let mut bindings = Table::parse(
@@ -538,8 +512,8 @@ mod tests {
         assert!(plan.possible(0, 0, 7, 7));
         assert!(plan.possible(1, 7, 5, 5));
         assert!(!plan.possible(1, 7, 4, 4));
-        assert_eq!(plan.tests[1][0].step, 3);
-        assert_eq!(plan.tests[0][0].step, 1);
+        assert_eq!(plan.tests[1][0].1.step, 3);
+        assert_eq!(plan.tests[0][0].1.step, 1);
         // A binding row can move without changing its associated span.
         b.catalog
             .files

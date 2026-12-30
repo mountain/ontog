@@ -1,0 +1,9 @@
+{relation:name}｜{template:inputs}｜{template:columns}
+
+chord-choices
+{positive:points}
+{integer:partner}｜{integer:ways}
+
+first-chord
+{positive:points}
+{integer:partner}｜{integer:ways}

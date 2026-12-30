@@ -1,0 +1,40 @@
+{
+  "c2": {
+    "clipped_at_5_to_9": [
+      6,
+      8
+    ],
+    "excluded_point_bindings": 8,
+    "linear_pairs": 81,
+    "partner_at_20": [
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18
+    ],
+    "points": 17,
+    "reverse_projections": 9,
+    "valid_pairs": 53
+  },
+  "chained_intersections": 5,
+  "invalid_inputs": [
+    "backwards",
+    "missing_stride",
+    "multiple",
+    "negative_stride",
+    "off_stride",
+    "zero_stride"
+  ],
+  "new_kind": "span",
+  "ordered_intersections": 22,
+  "strict_singleton": false,
+  "untrusted_arithmetic": {
+    "attempts": 3086,
+    "entered": 359
+  },
+  "wd1_round_trips": 3
+}

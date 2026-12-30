@@ -1,0 +1,17 @@
+{value:left}｜{operation:using}｜{value:right}｜{value:bind}
+
+# If x - y is bounded and x has been supplied, y = x - (x - y).
+origin
+minus
+upper
+first
+
+origin
+minus
+lower
+last
+
+step
+plus
+zero
+stride

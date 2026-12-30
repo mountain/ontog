@@ -1,0 +1,10 @@
+{template:zh}｜{template:math}
+
+{n:index} × {n:step} = {n:distance}
+{n:index} × {n:step} = {n:distance}
+
+{n:lower} + {n:distance} = {n:beyond}
+{n:lower} + {n:distance} = {n:beyond}
+
+{n:partner} + {n:step} = {n:beyond}
+{n:partner} + {n:step} = {n:beyond}

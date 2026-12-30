@@ -29,3 +29,6 @@ packages/mechanism/data
 
 propagation
 packages/propagation/data
+
+domains
+packages/domains/data

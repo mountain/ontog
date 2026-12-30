@@ -1,0 +1,24 @@
+{
+  "trial10": {
+    "files": {
+      "main.rs": 118,
+      "pipeline.rs": 404,
+      "prefix.rs": 324,
+      "run.rs": 97
+    },
+    "total": 943,
+    "binary_bytes": 2685816
+  },
+  "trial11": {
+    "files": {
+      "domain.rs": 220,
+      "domain_io.rs": 146,
+      "main.rs": 126,
+      "pipeline.rs": 416,
+      "prefix.rs": 307,
+      "run.rs": 97
+    },
+    "total": 1312,
+    "binary_bytes": 2740000
+  }
+}

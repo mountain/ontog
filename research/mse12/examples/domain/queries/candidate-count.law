@@ -1,0 +1,10 @@
+{template:zh}｜{template:math}
+
+{n:upper} + {n:step} = {n:stop}
+{n:upper} + {n:step} = {n:stop}
+
+{n:lower} + {n:width} = {n:stop}
+{n:lower} + {n:width} = {n:stop}
+
+{n:size} × {n:step} = {n:width}
+{n:size} × {n:step} = {n:width}

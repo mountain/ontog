@@ -1,0 +1,13 @@
+{value:left}｜{operation:using}｜{value:right}｜{value:bind}
+
+# Both a common residue and a representative inside the bounds are necessary.
+
+first
+at-most
+last
+inside
+
+inside
+and
+aligned
+compatible

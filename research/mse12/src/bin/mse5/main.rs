@@ -7,7 +7,7 @@ use serde_json::json;
 use std::{env, time::Instant};
 
 const CAP: usize = 100_000;
-const HELP:&str="mse5 generate|draw ID SEED [MAX_TRIES] | parse|ask zh|en TEXT | verify zh|en TEXT ANSWER | verify both ZH EN ZH_ANSWER EN_ANSWER | bench START COUNT [ID] | baseline";
+const HELP:&str="mse5 generate|draw ID SEED [MAX_TRIES] | parse|ask zh|en TEXT | verify zh|en TEXT ANSWER | verify both ZH EN ZH_ANSWER EN_ANSWER | bench START COUNT [ID] | baseline | domain ID | project FILE ROLE [NAME=INT ...] | intersect X Y | compatible X Y";
 fn n<T: std::str::FromStr>(s: &str) -> R<T> {
     s.parse().map_err(|_| invalid("invalid numeric input"))
 }
@@ -31,6 +31,14 @@ fn main() -> R<()> {
     let args = env::args().skip(1).collect::<Vec<_>>();
     let (suite, load) = Clock.measure(|| Suite::load("."))?;
     match args.as_slice() {
+        [op, ..]
+            if matches!(
+                op.as_str(),
+                "domain" | "intersect" | "project" | "compatible"
+            ) =>
+        {
+            print!("{}", ontog_finite::encode(&suite.domain_command(&args)?)?);
+        }
         [op] if op == "load" => println!("{}", json!({"load_ns":load,"kib":memory()})),
         [op, id, s, rest @ ..] if (op == "generate" || op == "draw") && rest.len() <= 1 => {
             let cap = rest.first().map(|x| n(x)).transpose()?.unwrap_or(CAP);
