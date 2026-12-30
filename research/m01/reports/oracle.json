@@ -1,0 +1,161 @@
+{
+  "mmverify_sha256": "a1586636b9f3b8378932e129a1a8299dab8ad39098eca22480583947d1f644b8",
+  "prelude": "$c wff setvar |- ( -> ) T $.\n$v P Q R X Y Z u v w x $.\nwp $f wff P $.\nwq $f wff Q $.\nwr $f wff R $.\nwx $f wff X $.\nwy $f wff Y $.\nwz $f wff Z $.\nwu $f wff u $.\nwv $f wff v $.\nww $f wff w $.\nsx $f setvar x $.\nwi $a wff ( P -> Q ) $.\ntt $a wff T $.\nempty $a wff $.\n",
+  "comparisons": 14,
+  "accepted": 7,
+  "probes": [
+    {
+      "case": "nested",
+      "claim": "|- ( ( ( Q -> R ) -> ( R -> P ) ) -> ( Q -> R ) )",
+      "proof": "rule $a |- ( ( P -> Q ) -> P ) $.\ntest $p |- ( ( ( Q -> R ) -> ( R -> P ) ) -> ( Q -> R ) ) $= wq wr wi wr wp wi rule $.\n",
+      "mmverify": "valid",
+      "m01_valid": true,
+      "reason": "ok",
+      "witness": {}
+    },
+    {
+      "case": "nested",
+      "claim": "|- ( ( ( ( R -> P ) -> R ) -> ( R -> P ) ) -> ( ( R -> P ) -> R ) )",
+      "proof": "rule $a |- ( ( P -> Q ) -> P ) $.\ntest $p |- ( ( ( ( R -> P ) -> R ) -> ( R -> P ) ) -> ( ( R -> P ) -> R ) ) $= wq wr wi wr wp wi rule $.\n",
+      "mmverify": "claim",
+      "m01_valid": false,
+      "reason": "claim-mismatch",
+      "witness": {
+        "derived": "|- ( ( ( Q -> R ) -> ( R -> P ) ) -> ( Q -> R ) )"
+      }
+    },
+    {
+      "case": "self",
+      "claim": "|- ( ( Q -> P ) -> R )",
+      "proof": "rule $a |- ( P -> Q ) $.\ntest $p |- ( ( Q -> P ) -> R ) $= wq wp wi wr rule $.\n",
+      "mmverify": "valid",
+      "m01_valid": true,
+      "reason": "ok",
+      "witness": {}
+    },
+    {
+      "case": "self",
+      "claim": "|- ( ( R -> P ) -> R )",
+      "proof": "rule $a |- ( P -> Q ) $.\ntest $p |- ( ( R -> P ) -> R ) $= wq wp wi wr rule $.\n",
+      "mmverify": "claim",
+      "m01_valid": false,
+      "reason": "claim-mismatch",
+      "witness": {
+        "derived": "|- ( ( Q -> P ) -> R )"
+      }
+    },
+    {
+      "case": "swap",
+      "claim": "|- ( Q -> P )",
+      "proof": "rule $a |- ( P -> Q ) $.\ntest $p |- ( Q -> P ) $= wq wp rule $.\n",
+      "mmverify": "valid",
+      "m01_valid": true,
+      "reason": "ok",
+      "witness": {}
+    },
+    {
+      "case": "swap",
+      "claim": "|- ( P -> P )",
+      "proof": "rule $a |- ( P -> Q ) $.\ntest $p |- ( P -> P ) $= wq wp rule $.\n",
+      "mmverify": "claim",
+      "m01_valid": false,
+      "reason": "claim-mismatch",
+      "witness": {
+        "derived": "|- ( Q -> P )"
+      }
+    },
+    {
+      "case": "empty",
+      "claim": "|- ( -> R )",
+      "proof": "rule $a |- ( P -> Q ) $.\ntest $p |- ( -> R ) $= empty wr rule $.\n",
+      "mmverify": "valid",
+      "m01_valid": true,
+      "reason": "ok",
+      "witness": {}
+    },
+    {
+      "case": "bad-type",
+      "claim": "|- ( x -> R )",
+      "proof": "rule $a |- ( P -> Q ) $.\ntest $p |- ( x -> R ) $= sx wr rule $.\n",
+      "mmverify": "type",
+      "m01_valid": false,
+      "reason": "type-mismatch",
+      "witness": {
+        "formal": "P",
+        "sort": "wff"
+      }
+    },
+    {
+      "case": "dv-ok",
+      "claim": "|- ( ( u -> v ) -> w )",
+      "proof": "${ $d X Y $. rule $a |- ( X -> Y ) $. $}\n$d u w $. $d v w $.\ntest $p |- ( ( u -> v ) -> w ) $= wu wv wi ww rule $.\n",
+      "mmverify": "valid",
+      "m01_valid": true,
+      "reason": "ok",
+      "witness": {}
+    },
+    {
+      "case": "dv-missing",
+      "claim": "|- ( ( u -> v ) -> w )",
+      "proof": "${ $d X Y $. rule $a |- ( X -> Y ) $. $}\n$d u w $.\ntest $p |- ( ( u -> v ) -> w ) $= wu wv wi ww rule $.\n",
+      "mmverify": "dv",
+      "m01_valid": false,
+      "reason": "disjoint-failure",
+      "witness": {
+        "first-formal": "X",
+        "left": "v",
+        "pair": "1",
+        "right": "w",
+        "second-formal": "Y"
+      }
+    },
+    {
+      "case": "dv-overlap",
+      "claim": "|- ( ( u -> v ) -> v )",
+      "proof": "${ $d X Y $. rule $a |- ( X -> Y ) $. $}\n$d u v w $.\ntest $p |- ( ( u -> v ) -> v ) $= wu wv wi wv rule $.\n",
+      "mmverify": "dv",
+      "m01_valid": false,
+      "reason": "disjoint-failure",
+      "witness": {
+        "first-formal": "X",
+        "left": "v",
+        "pair": "1",
+        "right": "v",
+        "second-formal": "Y"
+      }
+    },
+    {
+      "case": "dv-constant",
+      "claim": "|- ( T -> T )",
+      "proof": "${ $d X Y $. rule $a |- ( X -> Y ) $. $}\ntest $p |- ( T -> T ) $= tt tt rule $.\n",
+      "mmverify": "valid",
+      "m01_valid": true,
+      "reason": "ok",
+      "witness": {}
+    },
+    {
+      "case": "dv-group",
+      "claim": "|- ( ( u -> v ) -> w )",
+      "proof": "${ $d X Y Z $. rule $a |- ( ( X -> Y ) -> Z ) $. $}\n$d u v w $.\ntest $p |- ( ( u -> v ) -> w ) $= wu wv ww rule $.\n",
+      "mmverify": "valid",
+      "m01_valid": true,
+      "reason": "ok",
+      "witness": {}
+    },
+    {
+      "case": "dv-group-missing",
+      "claim": "|- ( ( u -> v ) -> w )",
+      "proof": "${ $d X Y Z $. rule $a |- ( ( X -> Y ) -> Z ) $. $}\n$d u v $. $d u w $.\ntest $p |- ( ( u -> v ) -> w ) $= wu wv ww rule $.\n",
+      "mmverify": "dv",
+      "m01_valid": false,
+      "reason": "disjoint-failure",
+      "witness": {
+        "first-formal": "Y",
+        "left": "v",
+        "pair": "3",
+        "right": "w",
+        "second-formal": "Z"
+      }
+    }
+  ]
+}

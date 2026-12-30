@@ -1,0 +1,43 @@
+{sequence:name}｜{sequence:expression}
+
+imp-qr
+wff ( Q -> R )
+
+imp-rp
+wff ( R -> P )
+
+imp-qp
+wff ( Q -> P )
+
+imp-uv
+wff ( u -> v )
+
+wff-p
+wff P
+
+wff-q
+wff Q
+
+wff-r
+wff R
+
+wff-u
+wff u
+
+wff-v
+wff v
+
+wff-w
+wff w
+
+truth
+wff T
+
+nil
+wff
+
+var-x
+setvar x
+
+unlisted
+wff absent

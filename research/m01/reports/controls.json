@@ -1,0 +1,90 @@
+{
+  "add-reverse-declaration-and-delete": [
+    {
+      "attempts": 0,
+      "fills": 0,
+      "obligations": 1,
+      "output": null,
+      "reason": "disjoint-failure",
+      "tokens": 6,
+      "valid": false,
+      "visits": 253,
+      "witness": {
+        "first-formal": "X",
+        "left": "v",
+        "pair": "1",
+        "right": "w",
+        "second-formal": "Y"
+      }
+    },
+    {
+      "attempts": 0,
+      "fills": 2,
+      "obligations": 1,
+      "output": "|- ( ( u -> v ) -> w )",
+      "reason": "ok",
+      "tokens": 6,
+      "valid": true,
+      "visits": 272,
+      "witness": {}
+    },
+    {
+      "attempts": 0,
+      "fills": 0,
+      "obligations": 1,
+      "output": null,
+      "reason": "disjoint-failure",
+      "tokens": 6,
+      "valid": false,
+      "visits": 253,
+      "witness": {
+        "first-formal": "X",
+        "left": "v",
+        "pair": "1",
+        "right": "w",
+        "second-formal": "Y"
+      }
+    }
+  ],
+  "additional-check": {
+    "attempts": 0,
+    "fills": 0,
+    "obligations": 0,
+    "output": null,
+    "reason": "local-policy",
+    "tokens": 1,
+    "valid": false,
+    "visits": 61,
+    "witness": {
+      "formal": "s",
+      "position": "1",
+      "symbol": "x"
+    }
+  },
+  "malformed-group": "invalid distinct group",
+  "new-type": {
+    "attempts": 0,
+    "fills": 1,
+    "obligations": 0,
+    "output": "|- x = x",
+    "reason": "ok",
+    "tokens": 1,
+    "valid": true,
+    "visits": 56,
+    "witness": {}
+  },
+  "unused-cases": {
+    "count": 4096,
+    "unchanged": {
+      "attempts": 0,
+      "fills": 2,
+      "obligations": 0,
+      "output": "|- ( ( ( Q -> R ) -> ( R -> P ) ) -> ( Q -> R ) )",
+      "reason": "ok",
+      "tokens": 10,
+      "valid": true,
+      "visits": 175,
+      "witness": {}
+    }
+  }
+}

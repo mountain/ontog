@@ -1,0 +1,29 @@
+{pattern:name}｜{reading:reading}｜{template:expression}
+
+arrow
+slots
+|- ( {wff:P} -> {wff:Q} )
+
+nested
+slots
+|- ( ( {wff:P} -> {wff:Q} ) -> {wff:P} )
+
+apart
+slots
+|- ( {wff:X} -> {wff:Y} )
+
+triple
+slots
+|- ( ( {wff:X} -> {wff:Y} ) -> {wff:Z} )
+
+plain
+tokens
+|- ( ( P -> Q ) -> P )
+
+literal
+tokens
+|- { p.1 PP }
+
+unit
+slots
+wff T

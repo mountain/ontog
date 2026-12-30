@@ -1,0 +1,72 @@
+[
+  {
+    "n": 1,
+    "mode": "first-missing",
+    "visits": 138,
+    "median_us": 8.362,
+    "peak_bytes": 3685
+  },
+  {
+    "n": 1,
+    "mode": "all-licensed",
+    "visits": 157,
+    "median_us": 9.12,
+    "peak_bytes": 4381
+  },
+  {
+    "n": 4,
+    "mode": "first-missing",
+    "visits": 435,
+    "median_us": 11.859,
+    "peak_bytes": 4945
+  },
+  {
+    "n": 4,
+    "mode": "all-licensed",
+    "visits": 997,
+    "median_us": 22.922,
+    "peak_bytes": 6445
+  },
+  {
+    "n": 16,
+    "mode": "first-missing",
+    "visits": 2703,
+    "median_us": 29.69,
+    "peak_bytes": 10995
+  },
+  {
+    "n": 16,
+    "mode": "all-licensed",
+    "visits": 23977,
+    "median_us": 247.391,
+    "peak_bytes": 16131
+  },
+  {
+    "n": 32,
+    "mode": "first-missing",
+    "visits": 8415,
+    "median_us": 75.568,
+    "peak_bytes": 19320
+  },
+  {
+    "n": 32,
+    "mode": "all-licensed",
+    "visits": 159001,
+    "median_us": 1055.604,
+    "peak_bytes": 29123
+  },
+  {
+    "n": 64,
+    "mode": "first-missing",
+    "visits": 29055,
+    "median_us": 150.25,
+    "peak_bytes": 37312
+  },
+  {
+    "n": 64,
+    "mode": "all-licensed",
+    "visits": 1155577,
+    "median_us": 6334.037,
+    "peak_bytes": 55107
+  }
+]

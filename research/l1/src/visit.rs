@@ -32,6 +32,21 @@ impl Sets {
     /// Run a plan over borrowed input tables for this call only. No mutation
     /// of the deployment, no use of its cached occurrence counts.
     pub fn evaluate(&self, name: &str, inputs: &[(&str, &Table)]) -> Result<Table> {
+        let mut rows = vec![];
+        let keys = self.visit_with(name, inputs, |r| {
+            rows.push(r.clone());
+            Ok(true)
+        })?;
+        Ok(Table { keys, rows })
+    }
+
+    /// Like evaluate, but a consumer may stop at the first counterexample.
+    pub fn visit_with(
+        &self,
+        name: &str,
+        inputs: &[(&str, &Table)],
+        mut emit: impl FnMut(&Vec<String>) -> Result<bool>,
+    ) -> Result<Vec<(String, String)>> {
         let id = self.start(name)?;
         let mut tables = BTreeMap::new();
         for &(input, t) in inputs {
@@ -53,15 +68,8 @@ impl Sets {
                 return Err(bad(format!("bad or duplicate input {input}")));
             }
         }
-        let mut rows = vec![];
-        self.read(id, &vec![], &tables, &mut |r| {
-            rows.push(r.clone());
-            Ok(true)
-        })?;
-        Ok(Table {
-            keys: self.nodes[id].keys.clone(),
-            rows,
-        })
+        self.read(id, &vec![], &tables, &mut emit)?;
+        Ok(self.nodes[id].keys.clone())
     }
     /// Pushing an equality through stable distinct is sound because all
     /// occurrences of an identical projected tuple pass or fail together.

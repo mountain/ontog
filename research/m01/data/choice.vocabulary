@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+|- ( {wff:X} -> {wff:Y} )
+|- ( {wff:X} -> {wff:Y} )

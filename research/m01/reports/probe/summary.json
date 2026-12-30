@@ -1,0 +1,120 @@
+{
+  "cpu": 8,
+  "median_rss": {
+    "before_kib": 1560,
+    "loaded_kib": 2920,
+    "first_kib": 2924
+  },
+  "rows": [
+    {
+      "operation": "load",
+      "n": 21,
+      "heaps": 21,
+      "median_us": 1469.908,
+      "p95_us": 1885.082,
+      "extra_peak_bytes": 134551,
+      "net_bytes": 131401,
+      "allocated_bytes": 762147,
+      "calls": 15492
+    },
+    {
+      "operation": "first",
+      "n": 21,
+      "heaps": 21,
+      "median_us": 19.039,
+      "p95_us": 19.583,
+      "extra_peak_bytes": 3491,
+      "net_bytes": 51,
+      "allocated_bytes": 10030,
+      "calls": 239
+    },
+    {
+      "operation": "nested",
+      "n": 350,
+      "heaps": 42,
+      "median_us": 7.109,
+      "p95_us": 8.894,
+      "extra_peak_bytes": 3491.0,
+      "net_bytes": 51.0,
+      "allocated_bytes": 10030.0,
+      "calls": 239.0
+    },
+    {
+      "operation": "self",
+      "n": 350,
+      "heaps": 42,
+      "median_us": 6.376,
+      "p95_us": 7.371,
+      "extra_peak_bytes": 2853.0,
+      "net_bytes": 24.0,
+      "allocated_bytes": 8601.0,
+      "calls": 213.0
+    },
+    {
+      "operation": "swap",
+      "n": 350,
+      "heaps": 42,
+      "median_us": 5.7225,
+      "p95_us": 6.686,
+      "extra_peak_bytes": 2591.0,
+      "net_bytes": 15.0,
+      "allocated_bytes": 7674.0,
+      "calls": 187.0
+    },
+    {
+      "operation": "dv-ok",
+      "n": 350,
+      "heaps": 42,
+      "median_us": 11.2385,
+      "p95_us": 13.195,
+      "extra_peak_bytes": 5184.0,
+      "net_bytes": 24.0,
+      "allocated_bytes": 13862.0,
+      "calls": 391.0
+    },
+    {
+      "operation": "dv-missing",
+      "n": 350,
+      "heaps": 42,
+      "median_us": 10.457,
+      "p95_us": 12.151,
+      "extra_peak_bytes": 4984.0,
+      "net_bytes": 603.0,
+      "allocated_bytes": 13219.0,
+      "calls": 365.0
+    },
+    {
+      "operation": "dv-overlap",
+      "n": 350,
+      "heaps": 42,
+      "median_us": 10.8485,
+      "p95_us": 12.085,
+      "extra_peak_bytes": 5084.0,
+      "net_bytes": 603.0,
+      "allocated_bytes": 13694.0,
+      "calls": 383.0
+    },
+    {
+      "operation": "bad-type",
+      "n": 350,
+      "heaps": 42,
+      "median_us": 4.63,
+      "p95_us": 5.103,
+      "extra_peak_bytes": 2594.0,
+      "net_bytes": 571.0,
+      "allocated_bytes": 6830.0,
+      "calls": 150.0
+    },
+    {
+      "operation": "bound",
+      "n": 350,
+      "heaps": 42,
+      "median_us": 0.173,
+      "p95_us": 0.351,
+      "extra_peak_bytes": 330.0,
+      "net_bytes": 98.0,
+      "allocated_bytes": 330.0,
+      "calls": 7.0
+    }
+  ]
+}

@@ -60,6 +60,7 @@ The [linker](src/link.rs) compiles a typed acyclic graph up to depth 64. The [vi
 | `members` | Return distinct complete tuples in first-seen order. |
 | `occurrences` | Materialize the ordered output, preserving any multiplicity left by the plan. |
 | `evaluate` | Borrow compatible input tables for this call only, bypassing sampling caches. |
+| `visit_with` | Borrow input tables and stop the producer when the consumer returns `false`. |
 | `sample` | Choose a uniform occurrence in the resulting relation. |
 | `propose` | Draw in declared source order, test the complete proposal and return the first hit and its attempt number. |
 
