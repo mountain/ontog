@@ -1,8 +1,11 @@
 //! Small demand-driven adapter for the existing finite evaluator.
-//! A query owns a scoped, mutable fact map. Derived tables are immutable snapshots.
+//! Legacy inquiries are independent. A Board shares one store across scoped views.
+mod scope;
 use ontog::{bound::Bound, Pair, PyRandom};
 use ontog_finite::{Collection, Program};
 use ontog_wd1::Table;
+pub use scope::Board;
+use scope::Scopes;
 use std::{
     collections::{BTreeMap, BTreeSet},
     io::{Error, Result},
@@ -83,6 +86,7 @@ fn distinct(t: &Table, spec: &str) -> Result<Table> {
     Ok(out)
 }
 
+#[derive(Clone)]
 struct Edge {
     reading: String,
     source: String,
@@ -100,8 +104,71 @@ pub struct Lab {
     inputs: Table,
     facts: Collection,
     domain: Vec<(String, Bound)>,
+    base: Graph,
+    scopes: Scopes,
+}
+struct Graph {
     edges: BTreeMap<String, Edge>,
     affected: BTreeSet<String>,
+}
+impl Graph {
+    fn link(
+        program: &Program,
+        name: &str,
+        input: &str,
+        mut edges: BTreeMap<String, Edge>,
+    ) -> Result<Self> {
+        let cat = &program.bundle().catalog;
+        let deps = file(program, name)?;
+
+        for result in deps.column("result")? {
+            let value = |k| deps.one(&[("result", result)], k).map(str::to_owned);
+            let edge = Edge {
+                reading: value("reading")?,
+                source: value("source")?,
+                arg: value("argument")?,
+            };
+            if (result == "question" || result == input) || cat.resolve("numbers", result).is_ok() {
+                return Err(bad(format!("shadowed relation {result}")));
+            }
+            if !matches!(
+                edge.reading.as_str(),
+                "join" | "without" | "apply" | "reduce" | "distinct" | "unpivot"
+            ) {
+                return Err(bad("unknown reading"));
+            }
+            edges.insert(result.to_owned(), edge);
+        }
+        // Topological validation also covers negative dependencies. No cycles
+        // through absence, and no dependency can be forgotten on deletion.
+        let mut ready = BTreeSet::new();
+        let mut affected = BTreeSet::from([input.to_owned()]);
+        for edge in edges.values() {
+            for key in edge.inputs().filter(|k| !edges.contains_key(*k)) {
+                if key != "question" && key != input {
+                    file(program, key)?;
+                }
+            }
+        }
+        while ready.len() < edges.len() {
+            let before = ready.len();
+            for (k, edge) in &edges {
+                if edge
+                    .inputs()
+                    .all(|s| !edges.contains_key(s) || ready.contains(s))
+                {
+                    ready.insert(k.clone());
+                    if edge.inputs().any(|s| affected.contains(s)) {
+                        affected.insert(k.clone());
+                    }
+                }
+            }
+            if before == ready.len() || ready.len() > 128 {
+                return Err(bad("cyclic or excessive dependency graph"));
+            }
+        }
+        Ok(Self { edges, affected })
+    }
 }
 impl Lab {
     pub fn load(dir: impl AsRef<Path>) -> Result<Self> {
@@ -123,62 +190,16 @@ impl Lab {
         {
             domain.push((kind.into(), Bound::new(pattern, pattern)?))
         }
-        let deps = file(&program, "dependencies")?;
-        let mut edges = BTreeMap::new();
-        for result in deps.column("result")? {
-            let value = |k| deps.one(&[("result", result)], k).map(str::to_owned);
-            let edge = Edge {
-                reading: value("reading")?,
-                source: value("source")?,
-                arg: value("argument")?,
-            };
-            if matches!(result, "question" | "evidence") || cat.resolve("numbers", result).is_ok() {
-                return Err(bad(format!("shadowed relation {result}")));
-            }
-            if !matches!(
-                edge.reading.as_str(),
-                "join" | "without" | "apply" | "reduce" | "distinct" | "unpivot"
-            ) {
-                return Err(bad("unknown reading"));
-            }
-            edges.insert(result.to_owned(), edge);
-        }
-        // Topological validation also covers negative dependencies. No cycles
-        // through absence, and no dependency can be forgotten on deletion.
-        let mut ready = BTreeSet::new();
-        let mut affected = BTreeSet::from(["evidence".to_owned()]);
-        for edge in edges.values() {
-            for key in edge.inputs().filter(|k| !edges.contains_key(*k)) {
-                if !matches!(key, "question" | "evidence") {
-                    file(&program, key)?;
-                }
-            }
-        }
-        while ready.len() < edges.len() {
-            let before = ready.len();
-            for (k, edge) in &edges {
-                if edge
-                    .inputs()
-                    .all(|s| !edges.contains_key(s) || ready.contains(s))
-                {
-                    ready.insert(k.clone());
-                    if edge.inputs().any(|s| affected.contains(s)) {
-                        affected.insert(k.clone());
-                    }
-                }
-            }
-            if before == ready.len() || ready.len() > 128 {
-                return Err(bad("cyclic or excessive dependency graph"));
-            }
-        }
+        let base = Graph::link(&program, "dependencies", "evidence", BTreeMap::new())?;
+        let scopes = Scopes::load(&program, &base)?;
         Ok(Self {
             program,
             prompt,
             inputs,
             facts,
             domain,
-            edges,
-            affected,
+            base,
+            scopes,
         })
     }
     pub fn draw(&self, rng: &mut PyRandom) -> Result<Pair> {
@@ -256,6 +277,7 @@ impl Lab {
         cache.insert("question".into(), Rc::new(question));
         Ok(Some(Inquiry {
             lab: self,
+            graph: &self.base,
             names,
             scene: scene.into(),
             facts: self.facts.clone(),
@@ -269,7 +291,9 @@ fn valid(s: &str) -> bool {
     !s.trim().is_empty() && !s.contains(['\n', '\r'])
 }
 
+#[derive(Clone)]
 pub struct Inquiry<'a> {
+    graph: &'a Graph,
     lab: &'a Lab,
     names: BTreeMap<String, String>,
     scene: String,
@@ -283,7 +307,7 @@ impl Inquiry<'_> {
     // here. A previous caller may still hold an immutable snapshot.
     fn invalidate(&mut self) {
         self.computed.clear();
-        self.cache.retain(|k, _| !self.lab.affected.contains(k));
+        self.cache.retain(|k, _| !self.graph.affected.contains(k));
     }
     pub fn put(&mut self, id: &str, scene: &str, event: &str, person: &str) -> Result<bool> {
         if !valid(id) || !valid(scene) {
@@ -354,7 +378,7 @@ impl Inquiry<'_> {
             return Ok(t.clone());
         }
         let lab = self.lab;
-        let t = if name == "evidence" {
+        let t = if name == "evidence" && !self.graph.edges.contains_key(name) {
             let scene = pos(&self.facts, "scene")?;
             Table {
                 keys: self.facts.keys.clone(),
@@ -366,7 +390,7 @@ impl Inquiry<'_> {
                     .cloned()
                     .collect(),
             }
-        } else if let Some(edge) = lab.edges.get(name) {
+        } else if let Some(edge) = self.graph.edges.get(name) {
             let a = self.get(&edge.source)?;
             let arg = edge.arg.as_str();
             match edge.reading.as_str() {
@@ -405,9 +429,12 @@ impl Inquiry<'_> {
     /// A presentation over ordinary proof rows. Source ids, negative guards
     /// and alternative witnesses stay inspectable as separate relations.
     pub fn explain(&mut self) -> Result<Table> {
+        self.render_reasons("reasons")
+    }
+    fn render_reasons(&mut self, spec_name: &str) -> Result<Table> {
         let mut out =
             header("{relation:premise}｜{text:claim}｜{text:basis}｜{text:zh}｜{text:en}")?;
-        let spec = file(&self.lab.program, "reasons")?;
+        let spec = file(&self.lab.program, spec_name)?;
         let labels = file(&self.lab.program, "labels")?;
         let q = self.cache["question"].clone();
         for row in &spec.rows {

@@ -1,0 +1,166 @@
+{
+  "timing_process_rss": {
+    "load_kib": 3528,
+    "first_kib": 3908,
+    "end_kib": 4940,
+    "peak_kib": 4940
+  },
+  "paired": {
+    "put": {
+      "faster": 199,
+      "samples": 200,
+      "median_saved_us": 3827.25
+    },
+    "delete": {
+      "faster": 197,
+      "samples": 200,
+      "median_saved_us": 3795.1545
+    }
+  },
+  "profile": [
+    {
+      "phase": "load",
+      "timings": 21,
+      "heap_samples": 21,
+      "median_us": 10923.043,
+      "p95_us": 13390.888,
+      "median_peak_kib": 426.261,
+      "max_peak_kib": 426.261,
+      "median_live_delta_kib": 381.699,
+      "median_traffic_kib": 2913.377,
+      "median_calls": 58969
+    },
+    {
+      "phase": "first",
+      "timings": 21,
+      "heap_samples": 21,
+      "median_us": 7645.061,
+      "p95_us": 10783.214,
+      "median_peak_kib": 234.629,
+      "max_peak_kib": 234.629,
+      "median_live_delta_kib": 233.135,
+      "median_traffic_kib": 2626.695,
+      "median_calls": 43969
+    },
+    {
+      "phase": "fresh",
+      "timings": 200,
+      "heap_samples": 20,
+      "median_us": 4652.075,
+      "p95_us": 7892.616,
+      "median_peak_kib": 228.936,
+      "max_peak_kib": 228.936,
+      "median_live_delta_kib": 227.441,
+      "median_traffic_kib": 2165.008,
+      "median_calls": 38096.0
+    },
+    {
+      "phase": "cached",
+      "timings": 200,
+      "heap_samples": 20,
+      "median_us": 4.1835,
+      "p95_us": 5.662,
+      "median_peak_kib": 0.0,
+      "max_peak_kib": 0.0,
+      "median_live_delta_kib": 0.0,
+      "median_traffic_kib": 0.0,
+      "median_calls": 0.0
+    },
+    {
+      "phase": "put.edit",
+      "timings": 200,
+      "heap_samples": 20,
+      "median_us": 18.277,
+      "p95_us": 68.857,
+      "median_peak_kib": 0.958,
+      "max_peak_kib": 0.958,
+      "median_live_delta_kib": -23.841,
+      "median_traffic_kib": 1.611,
+      "median_calls": 26.0
+    },
+    {
+      "phase": "put.total",
+      "timings": 200,
+      "heap_samples": 20,
+      "median_us": 178.2395,
+      "p95_us": 1202.603,
+      "median_peak_kib": 12.23,
+      "max_peak_kib": 12.23,
+      "median_live_delta_kib": 9.335,
+      "median_traffic_kib": 104.299,
+      "median_calls": 2342.0
+    },
+    {
+      "phase": "put.rebuild",
+      "timings": 200,
+      "heap_samples": 20,
+      "median_us": 4075.436,
+      "p95_us": 7573.909,
+      "median_peak_kib": 237.918,
+      "max_peak_kib": 237.918,
+      "median_live_delta_kib": 236.424,
+      "median_traffic_kib": 2159.514,
+      "median_calls": 37983.0
+    },
+    {
+      "phase": "put.explain",
+      "timings": 200,
+      "heap_samples": 20,
+      "median_us": 166.4485,
+      "p95_us": 1550.268,
+      "median_peak_kib": 32.774,
+      "max_peak_kib": 32.774,
+      "median_live_delta_kib": 28.492,
+      "median_traffic_kib": 114.308,
+      "median_calls": 2207.0
+    },
+    {
+      "phase": "delete.edit",
+      "timings": 200,
+      "heap_samples": 20,
+      "median_us": 17.831,
+      "p95_us": 34.604,
+      "median_peak_kib": 0.44,
+      "max_peak_kib": 0.44,
+      "median_live_delta_kib": -26.331,
+      "median_traffic_kib": 0.65,
+      "median_calls": 5.0
+    },
+    {
+      "phase": "delete.total",
+      "timings": 200,
+      "heap_samples": 20,
+      "median_us": 363.804,
+      "p95_us": 1952.223,
+      "median_peak_kib": 0.923,
+      "max_peak_kib": 0.923,
+      "median_live_delta_kib": -2.096,
+      "median_traffic_kib": 109.618,
+      "median_calls": 2455.0
+    },
+    {
+      "phase": "delete.rebuild",
+      "timings": 200,
+      "heap_samples": 20,
+      "median_us": 4269.152,
+      "p95_us": 8011.883,
+      "median_peak_kib": 228.936,
+      "max_peak_kib": 228.936,
+      "median_live_delta_kib": 227.441,
+      "median_traffic_kib": 2165.008,
+      "median_calls": 38096.0
+    },
+    {
+      "phase": "delete.explain",
+      "timings": 200,
+      "heap_samples": 20,
+      "median_us": 165.305,
+      "p95_us": 821.919,
+      "median_peak_kib": 34.546,
+      "max_peak_kib": 34.546,
+      "median_live_delta_kib": 30.24,
+      "median_traffic_kib": 111.877,
+      "median_calls": 2176.0
+    }
+  ]
+}

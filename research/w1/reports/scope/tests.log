@@ -1,0 +1,64 @@
+    Finished `release` profile [optimized] target(s) in 0.03s
+     Running unittests src/lib.rs (target/release/deps/ontog_w1-19d96cbecdd49821)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/release/deps/ontog_w1-955ad815ca5eedab)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/sampling.rs (target/release/deps/sampling-253401dde8f192b5)
+
+running 1 test
+Matched 1000 first hits and continuations from 1907 full draws.
+test complete_proposals_and_continuations ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.07s
+
+     Running tests/scope_sampling.rs (target/release/deps/scope_sampling-6f5dccd7bac9425d)
+
+running 1 test
+Scoped generation matched 1000 first hits, states and continuations from 1907 full draws.
+test scoped_proposals_do_not_change_the_random_stream ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.78s
+
+     Running tests/scopes.rs (target/release/deps/scopes-3073adcce2af0802)
+
+running 5 tests
+test empty_scope_subscription_and_live_access ... ok
+test rule_scope_and_late_materialization ... ok
+test policy_records_use_the_same_revision_path ... ok
+test moving_replacing_and_retracting_a_source ... ok
+Verified 476 scoped snapshots; 208 unaffected views reused all five tables without solving.
+test every_subset_of_overlapping_duties ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.00s
+
+     Running tests/w1.rs (target/release/deps/w1-64c578b897643975)
+
+running 5 tests
+test cache_is_scoped_and_lazy ... ok
+test independent_sources_conflict_and_repair ... ok
+test missing_model_and_invalid_inputs_are_distinct ... ok
+test same_answer_new_reason ... ok
+test bilingual_revisions_match_fresh_replay ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.16s
+
+   Doc-tests ontog_w1
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+    Finished `release` profile [optimized] target(s) in 0.03s
+Verified 1212 sampled questions from 265682 complete draws.
+Verified 1212 sampled questions from 265682 complete draws.
+Verified 1,212 paired cycles, repeated warm-ups and both independent replays.
+W1 functional replay, evidence, sampling and paired MSE checks passed.
+W1 scoped rules, shift edits, lazy calendar, generation and five-stage regression passed.

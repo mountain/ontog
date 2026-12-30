@@ -27,3 +27,11 @@ best
 cardinality
 {string:answer}
 {integer:count}
+
+granted
+{source:id}
+{bool:licensed}
+
+undefeated
+{source:id}
+{bool:clear}

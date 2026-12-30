@@ -14,3 +14,12 @@ python3 -B bench/w1.py --check reports/w1 >target/w1.log
 python3 -B bench/mse.py check reports/mse
 python3 -B bench/resident.py check reports/resident >target/resident.json
 echo "W1 functional replay, evidence, sampling and paired MSE checks passed."
+bash shifts.sh >target/shifts.jsonl
+cmp target/shifts.jsonl reports/shifts.jsonl
+python3 -B bench/extent_controls.py >target/extent-controls.json
+cmp target/extent-controls.json reports/extent-controls.json
+python3 -B bench/calendar.py >target/calendar.json
+cmp target/calendar.json reports/scope/calendar.json
+python3 -B bench/scope.py --check reports/scope >target/scope.log
+python3 -B bench/scoped_mse.py check reports/scope-mse >target/scoped-mse.log
+echo "W1 scoped rules, shift edits, lazy calendar, generation and five-stage regression passed."

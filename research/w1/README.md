@@ -1,5 +1,7 @@
 # W1 · Who gets the easier cases?
 
+[Shared scopes, dated exceptions and measurements](SCOPES.md) extend the single-inquiry experiment documented below.
+
 [简体中文](README.zh-CN.md) · [Five snapshots](reports/trace.jsonl) · [Dependencies](data/dependencies.schemeta) · [Bilingual reasons](data/reasons.relation) · [Measurements](MEASUREMENTS.md)
 
 W1 is a research deployment on [OntoG Trial 11](https://github.com/mountain/ontog/commit/c4c557704543f338d3205c95d7103c474992e44e). It introduces a small Rust adapter and an ordinary WD1 data package. It leaves the service, syntax, generator, finite interpreter and MSE fixtures untouched. The supplied English example was attributed to WinoGrande. This is one controlled interpretation, with no dataset score or claim about actual clinical practice.

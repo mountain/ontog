@@ -1,0 +1,19 @@
+{relation:source}｜{role:key}｜{template:match}
+
+# Each scope projects one or more named coordinates of a calendar record.
+
+hospitals
+scope
+{hospital:hospital}
+
+shifts
+scope
+{hospital:hospital}｜{shift:shift}
+
+dates
+scope
+{hospital:hospital}｜{date:date}
+
+calendar
+scene
+{hospital:hospital}｜{date:date}｜{shift:shift}

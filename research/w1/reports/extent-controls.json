@@ -1,0 +1,147 @@
+[
+  {
+    "control": "original",
+    "initial": [
+      [
+        "Xiao Li"
+      ],
+      [],
+      [
+        "Xiao Li"
+      ],
+      [],
+      [
+        "Xiao Li"
+      ],
+      [],
+      []
+    ],
+    "cover": "unique",
+    "date_edit": [
+      "day-2",
+      "night-2"
+    ],
+    "day_rule": [
+      "day-1",
+      "day-2",
+      "day-3"
+    ]
+  },
+  {
+    "control": "global-shift",
+    "initial": [
+      [
+        "Xiao Li"
+      ],
+      [],
+      [
+        "Xiao Li"
+      ],
+      [],
+      [
+        "Xiao Li"
+      ],
+      [],
+      [
+        "Xiao Li"
+      ]
+    ],
+    "cover": "unique",
+    "date_edit": [
+      "day-2",
+      "night-2"
+    ],
+    "day_rule": [
+      "day-1",
+      "day-2",
+      "day-3",
+      "other-day"
+    ]
+  },
+  {
+    "control": "move-date",
+    "initial": [
+      [
+        "Xiao Li"
+      ],
+      [],
+      [
+        "Xiao Li"
+      ],
+      [],
+      [
+        "Xiao Li"
+      ],
+      [],
+      []
+    ],
+    "cover": "unique",
+    "date_edit": [
+      "day-3",
+      "night-3"
+    ],
+    "day_rule": [
+      "day-1",
+      "day-2",
+      "day-3"
+    ]
+  },
+  {
+    "control": "no-override",
+    "initial": [
+      [
+        "Xiao Li"
+      ],
+      [],
+      [
+        "Xiao Li"
+      ],
+      [],
+      [
+        "Xiao Li"
+      ],
+      [],
+      []
+    ],
+    "cover": "infeasible",
+    "date_edit": [
+      "day-2",
+      "night-2"
+    ],
+    "day_rule": [
+      "day-1",
+      "day-2",
+      "day-3"
+    ]
+  },
+  {
+    "control": "narrow-license",
+    "initial": [
+      [],
+      [],
+      [
+        "Xiao Li"
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "cover": "unique",
+    "date_edit": [
+      "day-2",
+      "night-2"
+    ],
+    "day_rule": [
+      "day-2"
+    ]
+  },
+  {
+    "control": "malformed-key",
+    "rejected": "unknown scope coordinate"
+  },
+  {
+    "control": "duplicate-coordinate",
+    "rejected": "duplicate exact coordinates"
+  }
+]

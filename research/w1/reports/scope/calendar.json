@@ -1,0 +1,38 @@
+{
+  "opened_at_end": 258,
+  "rows": 10000,
+  "windows": [
+    {
+      "cached": 1,
+      "local_work": 40,
+      "opened": 2,
+      "undo_work": 59,
+      "wide_invalidated": 1,
+      "wide_read_one_work": 67
+    },
+    {
+      "cached": 8,
+      "local_work": 40,
+      "opened": 9,
+      "undo_work": 59,
+      "wide_invalidated": 8,
+      "wide_read_one_work": 67
+    },
+    {
+      "cached": 64,
+      "local_work": 40,
+      "opened": 65,
+      "undo_work": 59,
+      "wide_invalidated": 64,
+      "wide_read_one_work": 67
+    },
+    {
+      "cached": 256,
+      "local_work": 40,
+      "opened": 257,
+      "undo_work": 59,
+      "wide_invalidated": 256,
+      "wide_read_one_work": 67
+    }
+  ]
+}

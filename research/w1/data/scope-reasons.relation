@@ -1,0 +1,31 @@
+{relation:premise}｜{template:claim}｜{template:basis}｜{template:zh}｜{template:en}
+
+claims
+applies-{event:event}
+{source:id}
+记录 {source:id} 的适用范围 {scope:scope} 包含 {scene:scene}。
+Record {source:id} applies to {scene:scene} through {scope:scope}.
+
+displaced
+displace-{event:event}
+{source:id}
+同一班次有替班记录，原排班 {source:id} 暂停生效。
+A cover applies to this shift and displaces roster {source:id}.
+
+supported-rule
+authorize-{rule:rule}
+{source:id}
+依据 {source:id}，本班次采用“{rule:rule}”的偏好。
+Record {source:id} authorizes the preference for {rule:rule} on this shift.
+
+challengers
+blocks-{class:category}
+{source:id}
+替班记录 {source:id} 在本班次优先于常规排班。
+Cover {source:id} takes precedence over regular duty on this shift.
+
+no-rule
+no-authority
+local-register
+本班次没有登记适用的能力分配规则，也没有轮班规则。两人的偏好权重相同。
+No skill or rotation policy is registered for this shift. Both participants have equal weights.
