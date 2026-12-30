@@ -6,6 +6,28 @@ fn main() -> Result<(), Box<dyn Error>> {
     let help =
         "ontog-kind DIR PAGE.ontog NAME.relation SEED OUTPUT[,OUTPUT...] DEST [KEY=VALUE ...]";
     let dir = args.next().ok_or(help)?;
+    if dir == "check" {
+        let usage = "ontog-kind check DIR PROGRAM.ontog";
+        let mut lib = Library::new(args.next().ok_or(usage)?);
+        let name = args.next().ok_or(usage)?;
+        if args.next().is_some() {
+            return Err(usage.into());
+        }
+        let report = lib.verify_flow(&name)?;
+        if report.checks == 0 {
+            println!("accepted pure flow (interface checks only)");
+            return Ok(());
+        }
+        println!(
+            "accepted configurations={} transitions={} consuming={} sinks={} checks={}",
+            report.configurations,
+            report.transitions,
+            report.consuming,
+            report.sinks,
+            report.checks
+        );
+        return Ok(());
+    }
     if dir == "flow" {
         let usage = "ontog-kind flow DIR PROGRAM.ontog [SEED]";
         let mut lib = Library::new(args.next().ok_or(usage)?);

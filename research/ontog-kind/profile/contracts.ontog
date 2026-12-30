@@ -1,0 +1,184 @@
+# The host checks these contracts before invoking a program.
+# A flow can request an additional check with its own verification.schemeta.
+verification.schemeta {
+
+    {form:input}｜{resource:start}｜{relation:actions}｜{relation:costs}｜{relation:stops}
+
+    none
+    idle
+    outcomes.relation
+    costs.relation
+    settled.relation
+
+    text
+    waiting
+    outcomes.relation
+    costs.relation
+    settled.relation
+
+    bytes
+    waiting
+    outcomes.relation
+    costs.relation
+    settled.relation
+}
+
+# Which resource must an action find? What does each event leave behind?
+outcomes.relation {
+
+    {resource:before}｜{action:apply}｜{event:on}｜{resource:after}｜{cost:effect}
+
+    waiting
+    read
+    piece
+    partial
+    advance
+
+    waiting
+    read
+    eof
+    ended
+    observe
+
+    waiting
+    scan
+    piece
+    partial
+    advance
+
+    waiting
+    scan
+    boundary
+    record
+    delimit
+
+    waiting
+    scan
+    eof
+    ended
+    observe
+
+    partial
+    scan
+    piece
+    partial
+    advance
+
+    partial
+    scan
+    boundary
+    record
+    delimit
+
+    partial
+    scan
+    tail
+    record
+    observe
+
+    # A source without input can start a publication immediately.
+    idle
+    resolve
+    ready
+    publishing
+    stage
+
+    partial
+    resolve
+    ready
+    replying
+    stage
+
+    record
+    resolve
+    ready
+    replying
+    stage
+
+    publishing
+    write
+    more
+    publishing
+    deliver
+
+    publishing
+    write
+    done
+    idle
+    finish
+
+    replying
+    write
+    more
+    replying
+    deliver
+
+    replying
+    write
+    done
+    waiting
+    finish
+}
+
+# The first two amounts bound the old queue. Spend before producing.
+# A span or a delimiter always consumes at least one external byte.
+costs.relation {
+
+    {cost:name}｜{count:least}｜{count:most}｜{count:take}｜{count:give}｜{signal:input}
+
+    observe
+    0
+    0
+    0
+    0
+    none
+
+    advance
+    0
+    0
+    0
+    0
+    span
+
+    delimit
+    0
+    0
+    0
+    0
+    delimiter
+
+    stage
+    0
+    0
+    0
+    sinks
+    none
+
+    deliver
+    2
+    sinks
+    1
+    0
+    none
+
+    finish
+    1
+    1
+    1
+    0
+    none
+}
+
+settled.relation {
+
+    {resource:at}｜{count:left}
+
+    idle
+    0
+
+    waiting
+    0
+
+    ended
+    0
+}

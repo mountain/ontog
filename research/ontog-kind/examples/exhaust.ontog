@@ -1,0 +1,25 @@
+# Accept a stream only when every successful exit has seen empty EOF.
+verification.schemeta {
+
+    {form:input}｜{resource:start}｜{relation:actions}｜{relation:costs}｜{relation:stops}
+
+    bytes
+    waiting
+    outcomes.relation
+    costs.relation
+    exhausted.relation
+
+    text
+    waiting
+    outcomes.relation
+    costs.relation
+    exhausted.relation
+}
+
+exhausted.relation {
+
+    {resource:at}｜{count:left}
+
+    ended
+    0
+}

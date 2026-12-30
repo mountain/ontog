@@ -1,0 +1,17 @@
+program	sinks	verdict	cases
+diagram	1	cycle	64
+diagram	1	ok	64
+diagram	1	underflow	128
+diagram	2	cycle	32
+diagram	2	ok	32
+diagram	2	underflow	64
+diagram	2	undrained	128
+diagram	3	cycle	24
+diagram	3	ok	24
+diagram	3	underflow	48
+diagram	3	undrained	160
+echo	1	ok	8
+echo	1	unsafe	248
+echo	2	ok	2
+echo	2	unsafe	254
+1280 graphs, 130 accepted, 247440 stdout bytes per binary

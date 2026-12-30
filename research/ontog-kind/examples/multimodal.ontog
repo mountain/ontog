@@ -1,0 +1,28 @@
+# Five publications share the same triangle and solution.
+flow.schemeta {
+
+    {relation:entry}｜{reading:mode}
+
+    connections.relation
+    once
+}
+
+connections.relation {
+
+    {port:from}｜{port:to}
+
+    {geometry:zh}
+    {_put:stdout}
+
+    {geometry:en}
+    {_put:stdout}
+
+    {geometry:solution-zh}
+    {_put:stdout}
+
+    {geometry:solution-en}
+    {_put:stdout}
+
+    [geometry:svg]
+    [_put:stdout]
+}

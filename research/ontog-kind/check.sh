@@ -26,3 +26,15 @@ printf 'a||b|' | cmp - target/zero.bin
 if [ -n "${ONTOG_BASELINE:-}" ]; then
     python3 tests/transition_diff.py "$ONTOG_BASELINE" "$bin"
 fi
+for example in complete broadcast multimodal; do
+    "$bin" check examples "$example.ontog"
+done
+if "$bin" check examples double.ontog >target/double.out 2>target/double.err; then
+    echo "expected rejection of output-only loop" >&2
+    exit 1
+fi
+test ! -s target/double.out
+grep -F 'present[idle,0] -> publish[publishing,2] -> again[publishing,1] -> present[idle,0]' target/double.err
+if [ -n "${ONTOG_BASELINE:-}" ]; then
+    python3 tests/contract_diff.py "$ONTOG_BASELINE" "$bin"
+fi

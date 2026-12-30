@@ -122,6 +122,7 @@ impl Plan {
             }
         }
         let mut plan = Plan {
+            proof: Default::default(),
             modules: Default::default(),
             driver,
             inputs: Default::default(),
@@ -226,12 +227,21 @@ impl Plan {
         {
             return Err(bad("stream has no input reachable from an output"));
         }
-        if let Some(machine) = &plan.driver.machine {
-            machine.check(
-                plan.driver.reads(),
-                plan.driver.output == "text",
+        if let Some(machine) = &mut plan.driver.machine {
+            plan.proof = machine.verify(
+                module,
+                &plan.driver.input,
+                &plan.driver.output,
                 plan.effects.len(),
             )?;
+            // The executable proof now owns all reachable successors.
+            for step in &mut machine.steps {
+                step.next.clear();
+            }
+        } else if module.contains("verification.schemeta")? {
+            return Err(bad(
+                "a pure flow cannot request an I/O verification profile",
+            ));
         }
         Ok(plan)
     }

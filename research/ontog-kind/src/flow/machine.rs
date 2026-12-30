@@ -2,29 +2,26 @@
 //! Strategy names, event routes and framing constants belong to the profile.
 use crate::{bad, source, Module};
 use ontog_wd1::Table;
-use std::{
-    collections::{BTreeMap, BTreeSet},
-    io,
-    sync::OnceLock,
-};
+use std::{collections::BTreeMap, io, sync::OnceLock};
 
 type Tables = BTreeMap<String, Table>;
 
-fn profile(m: &Module, table: &str) -> io::Result<Table> {
-    if m.contains(table)? {
-        return m.facts(table);
-    }
+pub(super) fn builtin(table: &str) -> io::Result<Table> {
     static DEFAULT: OnceLock<io::Result<Tables>> = OnceLock::new();
     let defaults = DEFAULT
         .get_or_init(|| {
-            source::parse(include_str!("../../profile/streams.ontog"))?
-                .definitions
-                .into_iter()
-                .map(|(name, text)| {
-                    let value = Table::parse(&name, &text)?;
-                    Ok((name, value))
-                })
-                .collect()
+            source::parse(concat!(
+                include_str!("../../profile/streams.ontog"),
+                "\n",
+                include_str!("../../profile/contracts.ontog")
+            ))?
+            .definitions
+            .into_iter()
+            .map(|(name, text)| {
+                let value = Table::parse(&name, &text)?;
+                Ok((name, value))
+            })
+            .collect()
         })
         .as_ref()
         .map_err(|e| bad(e.to_string()))?;
@@ -34,20 +31,40 @@ fn profile(m: &Module, table: &str) -> io::Result<Table> {
         .ok_or_else(|| bad(format!("missing profile {table}")))
 }
 
+pub(super) fn profile(m: &Module, table: &str) -> io::Result<Table> {
+    if m.contains(table)? {
+        m.facts(table)
+    } else {
+        builtin(table)
+    }
+}
+
 #[derive(Clone, Copy, Debug)]
 pub(super) enum Action {
     Get { until: Option<u8>, limit: usize },
     Resolve { trim: Option<u8> },
     Put { append: Option<u8> },
 }
+/// Raw observations, indexed in this order. Only the first consumes no input.
+#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
+pub(super) enum Signal {
+    None,
+    Span,
+    Delimiter,
+}
 impl Action {
-    fn events(self) -> &'static [&'static str] {
+    // Host boundary: which observations can this implementation return?
+    pub(super) fn interface(self) -> (&'static str, &'static [Signal]) {
+        use Signal::{Delimiter, Span};
         match self {
-            Self::Get { until: None, .. } => &["piece", "eof"],
-            Self::Get { .. } => &["piece", "boundary", "tail", "eof"],
-            Self::Resolve { .. } => &["ready"],
-            Self::Put { .. } => &["more", "done"],
+            Self::Get { until: None, .. } => ("read", &[Signal::None, Span]),
+            Self::Get { .. } => ("scan", &[Signal::None, Span, Delimiter]),
+            Self::Resolve { .. } => ("resolve", &[Signal::None]),
+            Self::Put { .. } => ("write", &[Signal::None]),
         }
+    }
+    pub(super) fn supports(self, output: &str) -> bool {
+        output != "text" || !matches!(self, Self::Put { append:Some(b) } if !b.is_ascii())
     }
 }
 
@@ -167,7 +184,7 @@ impl Machine {
                 });
                 steps.len() - 1
             });
-            if steps[idx].operation != op || !action.events().contains(&on) {
+            if steps[idx].operation != op {
                 return Err(bad(format!(
                     "conflicting action or event at {from}: {op}/{on}"
                 )));
@@ -191,83 +208,9 @@ impl Machine {
                 return Err(bad(format!("ambiguous transition {} / {on}", step.name)));
             }
         }
-        for step in &steps {
-            for event in step.action.events() {
-                if !step.next.contains_key(*event) {
-                    return Err(bad(format!("missing {} / {event}", step.name)));
-                }
-            }
-        }
         Ok(Self {
             start: lookup(start)?,
             steps,
         })
-    }
-
-    // Abstract resources at entry to an action. A pending queue must be drained,
-    // empty EOF cannot drive another read, and a partial payload cannot vanish.
-    pub(super) fn check(&self, reads: bool, text_output: bool, sinks: usize) -> io::Result<()> {
-        use Action::*;
-        #[derive(PartialEq, Eq, PartialOrd, Ord, Clone, Copy)]
-        enum Resource {
-            Empty,
-            Partial,
-            Record,
-            Queue(usize),
-            End,
-        }
-        use Resource::*;
-        let mut todo = vec![(Some(self.start), Empty)];
-        let mut checked = BTreeSet::new();
-        while let Some((target, r)) = todo.pop() {
-            let Some(idx) = target else {
-                if !matches!(r, End | Empty) {
-                    return Err(bad("premature stop with live data"));
-                }
-                continue;
-            };
-            if !checked.insert((idx, r)) {
-                // Without input the next event is determined by the queue
-                // length. Revisiting a configuration would repeat forever.
-                if !reads {
-                    return Err(bad("cycle without input progress"));
-                }
-                continue;
-            }
-            let step = &self.steps[idx];
-            let next = |event: &str| step.next[event];
-            match (step.action, r) {
-                (Get { until, .. }, Empty | Partial)
-                    if reads && (r == Empty || until.is_some()) =>
-                {
-                    todo.push((next("piece"), Partial));
-                    todo.push(if r == Empty {
-                        (next("eof"), End)
-                    } else {
-                        (next("tail"), Record)
-                    });
-                    if until.is_some() {
-                        todo.push((next("boundary"), Record));
-                    }
-                }
-                (Resolve { .. }, Partial | Record) | (Resolve { .. }, Empty)
-                    if r != Empty || !reads =>
-                {
-                    todo.push((next("ready"), Queue(sinks)));
-                }
-                (Put { append }, Queue(n)) if n > 0 => {
-                    if text_output && append.is_some_and(|b| !b.is_ascii()) {
-                        return Err(bad(format!("non-UTF-8 suffix at {}", step.name)));
-                    }
-                    todo.push(if n > 1 {
-                        (next("more"), Queue(n - 1))
-                    } else {
-                        (next("done"), Empty)
-                    });
-                }
-                _ => return Err(bad(format!("illegal resource use at {}", step.name))),
-            }
-        }
-        Ok(())
     }
 }

@@ -241,3 +241,171 @@ fn a_weather_record_is_solved_once_then_published_in_order() -> io::Result<()> {
     assert_eq!((st.reads, st.writes, st.draws, st.solves), (1, 2, 2, 1));
     Ok(())
 }
+
+const CONTRACTS: &str = include_str!("../../profile/contracts.ontog");
+
+#[test]
+fn a_local_check_can_require_consumption_through_eof() -> io::Result<()> {
+    let lab = Lab::new();
+    let mut lib = Library::new("examples");
+    let echo = lib.verify_flow("echo.ontog")?;
+    let mut strengthened = lib.verify_flow("complete.ontog")?;
+    assert_eq!(strengthened.checks, 2);
+    strengthened.checks -= 1;
+    assert_eq!(echo, strengthened);
+    let mut dst = vec![];
+    lib.run_io("complete.ontog", 42, &mut &b"\xff\n\0"[..], &mut dst)?;
+    assert_eq!(dst, b"\xff\n\0");
+    assert!(lib.verify_flow("first.ontog").is_ok());
+    let mut restricted = lab.source("{first.ontog}\n{exhaust.ontog}\n");
+    let mut input = &b"not consumed\n"[..];
+    dst.clear();
+    let e = restricted
+        .run_io("local.ontog", 0, &mut input, &mut dst)
+        .unwrap_err();
+    assert!(
+        e.to_string()
+            .contains("additional check failed: premature stop"),
+        "{e}"
+    );
+    assert_eq!(input, b"not consumed\n");
+    assert!(dst.is_empty());
+    // The only edit: allow 'waiting,0' as an additional legal exit.
+    let permission = include_str!("../../examples/exhaust.ontog")
+        .replace("    ended\n    0", "    ended\n    0\n\n    waiting\n    0");
+    let mut relaxed = lab.source(&format!("{{first.ontog}}\n{permission}"));
+    assert_eq!(relaxed.verify_flow("local.ontog")?.checks, 2);
+    Ok(())
+}
+
+#[test]
+fn the_host_graph_cannot_be_weakened_or_hidden_by_local_facts() {
+    let lab = Lab::new();
+    let fake = CONTRACTS.replace("    sinks\n    none", "    1\n    none");
+    let mut lib = lab.source(&format!("{{double.ontog}}\n{fake}"));
+    let msg = lib.verify_flow("local.ontog").unwrap_err().to_string();
+    assert!(
+        msg.contains(
+            "present[idle,0] -> publish[publishing,2] -> again[publishing,1] -> present[idle,0]"
+        ),
+        "{msg}"
+    );
+    let mut lib = lab.source(&format!("{{squared.ontog}}\n{CONTRACTS}"));
+    assert!(lib
+        .verify_flow("local.ontog")
+        .unwrap_err()
+        .to_string()
+        .contains("pure flow"));
+}
+
+#[test]
+fn bogus_balances_or_observations_are_rejected_before_io() {
+    let lab = Lab::new();
+    let mutations = [
+        (
+            "diagram",
+            CONTRACTS
+                .replace("finish\n    1\n    1\n    1", "finish\n    1\n    1\n    0")
+                .replace("    idle\n    0", "    idle\n    1"),
+            "host contract mismatch",
+        ),
+        (
+            "multimodal",
+            CONTRACTS.replace(
+                "deliver\n    2\n    sinks\n    1\n    0",
+                "deliver\n    2\n    sinks\n    2\n    1",
+            ),
+            "noncanonical",
+        ),
+        (
+            "broadcast",
+            CONTRACTS
+                .replace("    span\n", "    temporary\n")
+                .replace("    delimiter\n", "    span\n")
+                .replace("    temporary\n", "    delimiter\n"),
+            "host contract mismatch",
+        ),
+        (
+            "broadcast",
+            CONTRACTS.replace(
+                "    advance\n    0\n    0\n    0\n    0\n    span",
+                "    advance\n    1\n    1\n    0\n    0\n    span",
+            ),
+            "incomplete contract",
+        ),
+        (
+            "echo",
+            CONTRACTS.replace("    0\n    sinks\n    none", "    0\n    2\n    none"),
+            "bound violated",
+        ),
+        (
+            "diagram",
+            CONTRACTS.replace("finish\n    1\n    1\n    1", "finish\n    1\n    1\n    2"),
+            "bound violated",
+        ),
+        (
+            "diagram",
+            CONTRACTS.replace("    deliver\n    2", "    deliver\n    1"),
+            "host contract mismatch",
+        ),
+        (
+            "echo",
+            CONTRACTS.replace("    span\n", "    never\n"),
+            "unknown input observation",
+        ),
+    ];
+    for (name, profile, reason) in mutations {
+        assert_ne!(profile, CONTRACTS);
+        let mut lib = lab.source(&format!("{{{name}.ontog}}\n{profile}"));
+        let mut input = &b"hangzhou\n"[..];
+        let mut dst = vec![];
+        let err = lib
+            .run_io("local.ontog", 42, &mut input, &mut dst)
+            .unwrap_err();
+        assert!(
+            err.to_string().contains(reason),
+            "{name}: {err} expected {reason}"
+        );
+        assert_eq!(input, b"hangzhou\n");
+        assert!(dst.is_empty());
+    }
+}
+
+#[test]
+fn successful_preflight_does_not_advance_randomness_or_execute_payloads() -> io::Result<()> {
+    let lab = Lab::new();
+    // Alternate phase names and an additional table must produce the same events.
+    let renamed = CONTRACTS
+        .replace("waiting", "open")
+        .replace("replying", "responding")
+        .replace("outcomes.relation", "local-events.relation");
+    let mut lib = lab.source(&format!("{{broadcast.ontog}}\n{renamed}"));
+    let report = lib.verify_flow("local.ontog")?;
+    assert_eq!(
+        (
+            report.configurations,
+            report.transitions,
+            report.consuming,
+            report.sinks,
+            report.checks
+        ),
+        (6, 10, 4, 2, 2)
+    );
+    assert_eq!(report, lib.verify_flow("local.ontog")?);
+    let mut plain = Library::new("examples");
+    for seed in 0..128 {
+        let input = b"hangzhou\r\nnanjing\nhangzhou";
+        let (mut a, mut b) = (vec![], vec![]);
+        let old = plain.run_io("broadcast.ontog", seed, &mut &input[..], &mut a)?;
+        let new = lib.run_io("local.ontog", seed, &mut &input[..], &mut b)?;
+        assert_eq!(old, new);
+        assert_eq!(a, b);
+    }
+    // Successful verification covers the protocol, not a future weather value.
+    let mut out = vec![];
+    assert!(lib
+        .run_io("local.ontog", 0, &mut &b"unknown\n"[..], &mut out)
+        .is_err());
+    assert!(out.is_empty());
+    Ok(())
+}

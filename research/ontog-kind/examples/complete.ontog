@@ -1,0 +1,3 @@
+# Attach a second proof obligation without changing the echo program.
+{echo.ontog}
+{exhaust.ontog}

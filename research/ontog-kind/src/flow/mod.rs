@@ -1,5 +1,7 @@
 //! One result of a pure module may supply another module's named input.
 //! Native effects occur only in the host's ordered stream driver.
+mod check;
+pub use check::Verification;
 mod machine;
 mod plan;
 mod stream;
@@ -16,6 +18,7 @@ struct Endpoint {
 // existing allocation through nested programs, without a UTF-8 round trip.
 pub(crate) type Values = BTreeMap<String, Value>;
 pub(crate) struct Plan {
+    proof: check::Proof,
     modules: BTreeMap<String, String>,
     driver: machine::Driver,
     inputs: BTreeMap<String, &'static str>,

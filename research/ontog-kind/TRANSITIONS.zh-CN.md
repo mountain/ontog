@@ -1,6 +1,6 @@
 # 写完以后，谁决定下一步？
 
-[English](TRANSITIONS.md) · [默认关系](profile/streams.ontog) · [端口与读写](FLOW.zh-CN.md) · [验证用例](tests/flow/transitions.rs)
+[English](TRANSITIONS.md) · [默认关系](profile/streams.ontog) · [端口与读写](FLOW.zh-CN.md) · [验证用例](tests/flow/transitions.rs) · [动作契约与执行前校验](CONTRACTS.zh-CN.md)
 
 本轮从 `8225542` 继续。改动限于 v0.0.2 研究原型，原有示例不需要改写，WD1 的语法和服务程序保持原样。
 

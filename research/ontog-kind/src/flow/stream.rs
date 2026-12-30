@@ -1,4 +1,7 @@
-use super::{machine::Action, Values};
+use super::{
+    machine::{Action, Signal},
+    Values,
+};
 use crate::{bad, Library, Value};
 use std::{
     collections::VecDeque,
@@ -23,7 +26,7 @@ fn get(
     buf: &mut Vec<u8>,
     until: Option<u8>,
     limit: usize,
-) -> io::Result<&'static str> {
+) -> io::Result<Signal> {
     let Some(delimiter) = until else {
         debug_assert!(buf.is_empty());
         buf.resize(limit, 0);
@@ -34,7 +37,7 @@ fn get(
             }
         };
         buf.truncate(n);
-        return Ok(if n == 0 { "eof" } else { "piece" });
+        return Ok(if n == 0 { Signal::None } else { Signal::Span });
     };
     let block = loop {
         match reader.fill_buf() {
@@ -46,7 +49,7 @@ fn get(
         .checked_sub(buf.len())
         .ok_or_else(|| bad("receive limit exceeded"))?;
     if block.is_empty() {
-        return Ok(if buf.is_empty() { "eof" } else { "tail" });
+        return Ok(Signal::None);
     }
     let span = &block[..block.len().min(remaining + 1)];
     let end = span.iter().position(|&byte| byte == delimiter);
@@ -59,7 +62,11 @@ fn get(
     }
     buf.extend_from_slice(&span[..end.unwrap_or(used)]);
     reader.consume(used);
-    Ok(if end.is_some() { "boundary" } else { "piece" })
+    Ok(if end.is_some() {
+        Signal::Delimiter
+    } else {
+        Signal::Span
+    })
 }
 
 impl Library {
@@ -95,10 +102,12 @@ impl Library {
         let mut buf = Vec::new();
         let args = Values::new();
         let mut pending = VecDeque::<Value>::new();
-        let mut pc = Some(machine.start);
+        let code = &plan.proof.code;
+        let mut pc = Some(0usize);
         while let Some(idx) = pc {
-            let step = &machine.steps[idx];
-            let event = match step.action {
+            let instruction = &code[idx];
+            let step = &machine.steps[instruction.step];
+            let signal = match step.action {
                 Action::Get { until, limit } => get(reader, &mut buf, until, limit)?,
                 Action::Resolve { trim } => {
                     if trim.is_some() && buf.last() == trim.as_ref() {
@@ -141,7 +150,7 @@ impl Library {
                     // Release occurrence-local choices. Preserve the RNG.
                     session.calls.clear();
                     session.bindings.clear();
-                    "ready"
+                    Signal::None
                 }
                 Action::Put { append } => {
                     let data = pending
@@ -153,19 +162,19 @@ impl Library {
                     }
                     writer.flush()?;
                     stats.writes += 1;
-                    if pending.is_empty() {
-                        "done"
-                    } else {
-                        "more"
-                    }
+                    Signal::None
                 }
             };
-            pc = step.next[event];
+            let (event, next) = &instruction.routes[signal as usize];
+            pc = *next;
+            if pending.len() != pc.map_or(0, |j| code[j].count) {
+                return Err(bad("host output count disagrees with contract"));
+            }
             observe(
                 &step.name,
                 &step.operation,
                 event,
-                pc.map_or("stop", |j| machine.steps[j].name.as_str()),
+                pc.map_or("stop", |j| machine.steps[code[j].step].name.as_str()),
             );
         }
         Ok(stats)

@@ -1,6 +1,6 @@
 # Who decides what happens after a write?
 
-[简体中文](TRANSITIONS.zh-CN.md) · [Default relations](profile/streams.ontog) · [Ports and effects](FLOW.md) · [Tests](tests/flow/transitions.rs)
+[简体中文](TRANSITIONS.zh-CN.md) · [Default relations](profile/streams.ontog) · [Ports and effects](FLOW.md) · [Tests](tests/flow/transitions.rs) · [Action contracts and preflight](CONTRACTS.md)
 
 This v0.0.2 experiment starts from `8225542`. It changes only the research crate. Existing source files and WD1 syntax stay unchanged.
 

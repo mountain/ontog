@@ -1,0 +1,6 @@
+echo 0 5
+first 0 2
+zero 0 5
+broadcast 0 590
+multimodal 0 1640
+double 1 0
