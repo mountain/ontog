@@ -1,5 +1,55 @@
 use super::*;
 use ontog_m01::{Binding, Work as BindingWork};
+use std::borrow::Cow;
+
+/// Trusted value representation for the same frame checks. Stack entries
+/// are either full strings (the default) or request-local immutable handles.
+pub trait Expressions {
+    fn literal(&mut self, text: &str) -> Result<String> {
+        Ok(text.to_owned())
+    }
+    fn start(&mut self, _node: usize, _origins: &[usize], _parameters: &Table) -> Result<()> {
+        Ok(())
+    }
+    /// A checked value may summarize the variables of an image for $d.
+    fn evidence<'a>(&mut self, entry: &'a str, _distinct: bool) -> Result<Cow<'a, str>> {
+        Ok(Cow::Borrowed(entry))
+    }
+    fn expand(
+        &mut self,
+        sub: &Substitution,
+        pattern: &str,
+        binding: &Binding<'_>,
+        _entries: &Table,
+    ) -> Result<String> {
+        sub.expand(pattern, binding)
+    }
+    fn mismatch(&mut self, r: &mut Report, lhs: &str, rhs: &str) -> Result<()> {
+        r.annotate("expected", lhs);
+        r.annotate("received", rhs);
+        let mut x = lhs.split_ascii_whitespace();
+        let mut y = rhs.split_ascii_whitespace();
+        for n in 0.. {
+            let (a, b) = (x.next(), y.next());
+            if a != b {
+                r.annotate("position", n);
+                if let Some(v) = a {
+                    r.annotate("expected-token", v);
+                }
+                if let Some(v) = b {
+                    r.annotate("received-token", v);
+                }
+                return Ok(());
+            }
+            if a.is_none() {
+                break;
+            }
+        }
+        Err(bad("checker rejects identical expressions"))
+    }
+}
+pub struct Text;
+impl Expressions for Text {}
 
 impl Report {
     fn failure(&mut self, reason: &str) {
@@ -23,15 +73,19 @@ impl Machine {
         rule: &Rule,
         tail: &[Vec<String>],
         binding: &Binding<'_>,
+        values: &mut impl Expressions,
         r: &mut Report,
     ) -> Result<()> {
         for premise in &rule.essentials {
             r.work.premises += 1;
             let mut expected = self.sequence.clone();
             let mut received = self.sequence.clone();
-            expected
-                .rows
-                .push(vec![self.sub.expand(&premise.pattern, binding)?]);
+            expected.rows.push(vec![values.expand(
+                &self.sub,
+                &premise.pattern,
+                binding,
+                &r.bindings,
+            )?]);
             received.rows.push(vec![canonical(&tail[premise.slot][0])]);
             let mut mismatch = false;
             let sets = self.sub.sets();
@@ -50,26 +104,7 @@ impl Machine {
                 r.failure("essential-mismatch");
                 r.annotate("label", &premise.label);
                 r.annotate("slot", premise.slot + 1);
-                r.annotate("expected", lhs);
-                r.annotate("received", rhs);
-                let mut x = lhs.split_ascii_whitespace();
-                let mut y = rhs.split_ascii_whitespace();
-                for n in 0.. {
-                    let (a, b) = (x.next(), y.next());
-                    if a != b {
-                        r.annotate("position", n);
-                        if let Some(v) = a {
-                            r.annotate("expected-token", v);
-                        }
-                        if let Some(v) = b {
-                            r.annotate("received-token", v);
-                        }
-                        break;
-                    }
-                    if a.is_none() {
-                        return Err(bad("checker rejects identical expressions"));
-                    }
-                }
+                values.mismatch(r, lhs, rhs)?;
                 break;
             }
         }
@@ -79,6 +114,18 @@ impl Machine {
     /// A step sees only a borrowed suffix. Peeking is non-destructive and
     /// commit uses the linked collection operations after every check passes.
     pub fn apply(&self, assertion: &str, context: &str, stack: &mut Stack) -> Result<Report> {
+        self.apply_with(assertion, context, stack, &mut Text, 0, &[])
+    }
+
+    pub fn apply_with(
+        &self,
+        assertion: &str,
+        context: &str,
+        stack: &mut Stack,
+        values: &mut impl Expressions,
+        node: usize,
+        origins: &[usize],
+    ) -> Result<Report> {
         let rule = get(&self.rules, assertion)?;
         if !self.sub.has_context(context) {
             return Err(bad("unknown active context"));
@@ -106,6 +153,11 @@ impl Machine {
             return Ok(r);
         };
         let tail = &stack.0.rows[start..];
+        values.start(
+            node,
+            origins.get(start..).unwrap_or_default(),
+            &rule.parameters,
+        )?;
         // The slot number is a position in the mandatory suffix, never a
         // type-based search. Essential entries are read only when reached.
         let mut entries = self.entries.clone();
@@ -125,10 +177,16 @@ impl Machine {
         )?;
         r.work.visits = sets.work().visits;
         r.bindings = (*m).clone();
+        let summaries = m
+            .rows
+            .iter()
+            .map(|a| values.evidence(&a[1], !rule.groups.is_empty()))
+            .collect::<Result<Vec<_>>>()?;
         let args = m
             .rows
             .iter()
-            .map(|a| (a[0].as_str(), a[1].as_str()))
+            .zip(&summaries)
+            .map(|(a, v)| (a[0].as_str(), v.as_ref()))
             .collect::<Vec<_>>();
         let (binding, work) = match self.sub.bind(&rule.signature, &args)? {
             Ok(pair) => pair,
@@ -160,13 +218,13 @@ impl Machine {
                 r.work.obligations = w.obligations;
                 r.work.visits += w.visits;
             } else {
-                self.match_premises(rule, tail, &binding, &mut r)?;
+                self.match_premises(rule, tail, &binding, values, &mut r)?;
             }
             if !r.reason.is_empty() {
                 return Ok(r);
             }
         }
-        let result = self.sub.expand(&rule.conclusion, &binding)?;
+        let result = values.expand(&self.sub, &rule.conclusion, &binding, &r.bindings)?;
         // All stacks are private instances of a checked one-column
         // push/top/pop prototype. No failing user checks after this point.
         for _ in 0..arity {

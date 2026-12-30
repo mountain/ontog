@@ -11,6 +11,8 @@ use std::{
 
 mod link;
 mod step;
+pub use ontog_m01::{Binding, Machine as SubstitutionEngine};
+pub use step::{Expressions, Text};
 
 fn bad(s: impl ToString) -> Error {
     Error::new(ErrorKind::InvalidData, s.to_string())

@@ -12,6 +12,7 @@ use std::{
 mod link;
 pub mod reader;
 mod verify;
+pub use ontog_m02::{Expressions, Text};
 pub use verify::{Instruction, Instructions, Position};
 
 fn bad(s: impl ToString) -> Error {
@@ -182,12 +183,22 @@ impl Machine {
         script: Option<&[String]>,
         reader: &mut I,
     ) -> Result<Report> {
+        self.replay_with(target, script, reader, &mut Text)
+    }
+    pub fn replay_with<I: Instructions>(
+        &self,
+        target: Option<&str>,
+        script: Option<&[String]>,
+        reader: &mut I,
+        values: &mut impl Expressions,
+    ) -> Result<Report> {
         match target {
-            Some(name) => self.execute(&[name], script, reader),
+            Some(name) => self.execute(&[name], script, reader, values),
             None if script.is_none() => self.execute(
                 &self.order.iter().map(String::as_str).collect::<Vec<_>>(),
                 None,
                 reader,
+                values,
             ),
             None => Err(bad("script requires a target")),
         }

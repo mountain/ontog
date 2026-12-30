@@ -1,0 +1,1180 @@
+{
+  "cpu": 8,
+  "rounds": 7,
+  "rows": [
+    {
+      "engine": "m04",
+      "depth": 0,
+      "saved": false,
+      "input_bytes": 143,
+      "tokens": 2,
+      "formula_bytes": 5,
+      "nodes": 3,
+      "unique_nodes": null,
+      "lookup_batch": 0,
+      "load": {
+        "median_us": 6924.341,
+        "extra_peak_bytes": 441027,
+        "net_bytes": 226752,
+        "allocated_bytes": 3384889,
+        "calls": 66494
+      },
+      "verify": {
+        "median_us": 102.85,
+        "extra_peak_bytes": 8320,
+        "net_bytes": 3834,
+        "allocated_bytes": 62290,
+        "calls": 1462
+      },
+      "warm": {
+        "median_us": 63.495,
+        "extra_peak_bytes": 8320,
+        "net_bytes": 3834,
+        "allocated_bytes": 62290,
+        "calls": 1462
+      },
+      "lookup": null,
+      "trace": null,
+      "render": null
+    },
+    {
+      "engine": "m05",
+      "depth": 0,
+      "saved": false,
+      "input_bytes": 143,
+      "tokens": 2,
+      "formula_bytes": 5,
+      "nodes": 3,
+      "unique_nodes": 2,
+      "lookup_batch": 128,
+      "load": {
+        "median_us": 7163.259,
+        "extra_peak_bytes": 513125,
+        "net_bytes": 264567,
+        "allocated_bytes": 3923816,
+        "calls": 76802
+      },
+      "verify": {
+        "median_us": 123.874,
+        "extra_peak_bytes": 13316,
+        "net_bytes": 6730,
+        "allocated_bytes": 78251,
+        "calls": 1879
+      },
+      "warm": {
+        "median_us": 75.484,
+        "extra_peak_bytes": 13316,
+        "net_bytes": 6730,
+        "allocated_bytes": 78251,
+        "calls": 1879
+      },
+      "lookup": {
+        "median_us": 0.0084921875,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 15.312,
+        "extra_peak_bytes": 4360,
+        "net_bytes": 772,
+        "allocated_bytes": 9101,
+        "calls": 181
+      },
+      "render": {
+        "median_us": 0.22,
+        "extra_peak_bytes": 16,
+        "net_bytes": 8,
+        "allocated_bytes": 19,
+        "calls": 3
+      }
+    },
+    {
+      "engine": "m04",
+      "depth": 0,
+      "saved": true,
+      "input_bytes": 144,
+      "tokens": 2,
+      "formula_bytes": 5,
+      "nodes": 3,
+      "unique_nodes": null,
+      "lookup_batch": 0,
+      "load": {
+        "median_us": 6623.434,
+        "extra_peak_bytes": 441028,
+        "net_bytes": 226753,
+        "allocated_bytes": 3384891,
+        "calls": 66494
+      },
+      "verify": {
+        "median_us": 109.966,
+        "extra_peak_bytes": 8334,
+        "net_bytes": 4516,
+        "allocated_bytes": 64735,
+        "calls": 1545
+      },
+      "warm": {
+        "median_us": 60.265,
+        "extra_peak_bytes": 8334,
+        "net_bytes": 4516,
+        "allocated_bytes": 64735,
+        "calls": 1545
+      },
+      "lookup": null,
+      "trace": null,
+      "render": null
+    },
+    {
+      "engine": "m05",
+      "depth": 0,
+      "saved": true,
+      "input_bytes": 144,
+      "tokens": 2,
+      "formula_bytes": 5,
+      "nodes": 3,
+      "unique_nodes": 2,
+      "lookup_batch": 128,
+      "load": {
+        "median_us": 7215.201,
+        "extra_peak_bytes": 513126,
+        "net_bytes": 264568,
+        "allocated_bytes": 3923818,
+        "calls": 76802
+      },
+      "verify": {
+        "median_us": 160.494,
+        "extra_peak_bytes": 13997,
+        "net_bytes": 7283,
+        "allocated_bytes": 79009,
+        "calls": 1910
+      },
+      "warm": {
+        "median_us": 79.626,
+        "extra_peak_bytes": 13997,
+        "net_bytes": 7283,
+        "allocated_bytes": 79009,
+        "calls": 1910
+      },
+      "lookup": {
+        "median_us": 0.0084765625,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 16.352,
+        "extra_peak_bytes": 4360,
+        "net_bytes": 1074,
+        "allocated_bytes": 9619,
+        "calls": 192
+      },
+      "render": {
+        "median_us": 0.171,
+        "extra_peak_bytes": 16,
+        "net_bytes": 8,
+        "allocated_bytes": 19,
+        "calls": 3
+      }
+    },
+    {
+      "engine": "m04",
+      "depth": 4,
+      "saved": false,
+      "input_bytes": 151,
+      "tokens": 17,
+      "formula_bytes": 35,
+      "nodes": 11,
+      "unique_nodes": null,
+      "lookup_batch": 0,
+      "load": {
+        "median_us": 5882.13,
+        "extra_peak_bytes": 441035,
+        "net_bytes": 226760,
+        "allocated_bytes": 3384905,
+        "calls": 66494
+      },
+      "verify": {
+        "median_us": 200.37,
+        "extra_peak_bytes": 13610,
+        "net_bytes": 8637,
+        "allocated_bytes": 157297,
+        "calls": 4016
+      },
+      "warm": {
+        "median_us": 150.237,
+        "extra_peak_bytes": 13610,
+        "net_bytes": 8637,
+        "allocated_bytes": 157297,
+        "calls": 4016
+      },
+      "lookup": null,
+      "trace": null,
+      "render": null
+    },
+    {
+      "engine": "m05",
+      "depth": 4,
+      "saved": false,
+      "input_bytes": 151,
+      "tokens": 17,
+      "formula_bytes": 35,
+      "nodes": 11,
+      "unique_nodes": 6,
+      "lookup_batch": 128,
+      "load": {
+        "median_us": 7107.905,
+        "extra_peak_bytes": 513133,
+        "net_bytes": 264575,
+        "allocated_bytes": 3923832,
+        "calls": 76802
+      },
+      "verify": {
+        "median_us": 232.981,
+        "extra_peak_bytes": 22791,
+        "net_bytes": 16012,
+        "allocated_bytes": 193672,
+        "calls": 5015
+      },
+      "warm": {
+        "median_us": 261.215,
+        "extra_peak_bytes": 22791,
+        "net_bytes": 16012,
+        "allocated_bytes": 193672,
+        "calls": 5015
+      },
+      "lookup": {
+        "median_us": 0.012875,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 22.147,
+        "extra_peak_bytes": 4360,
+        "net_bytes": 2090,
+        "allocated_bytes": 11379,
+        "calls": 226
+      },
+      "render": {
+        "median_us": 0.762,
+        "extra_peak_bytes": 99,
+        "net_bytes": 35,
+        "allocated_bytes": 142,
+        "calls": 5
+      }
+    },
+    {
+      "engine": "m04",
+      "depth": 4,
+      "saved": true,
+      "input_bytes": 148,
+      "tokens": 17,
+      "formula_bytes": 35,
+      "nodes": 7,
+      "unique_nodes": null,
+      "lookup_batch": 0,
+      "load": {
+        "median_us": 6332.208,
+        "extra_peak_bytes": 441032,
+        "net_bytes": 226757,
+        "allocated_bytes": 3384899,
+        "calls": 66494
+      },
+      "verify": {
+        "median_us": 160.244,
+        "extra_peak_bytes": 12001,
+        "net_bytes": 6798,
+        "allocated_bytes": 114204,
+        "calls": 2871
+      },
+      "warm": {
+        "median_us": 142.887,
+        "extra_peak_bytes": 12001,
+        "net_bytes": 6798,
+        "allocated_bytes": 114204,
+        "calls": 2871
+      },
+      "lookup": null,
+      "trace": null,
+      "render": null
+    },
+    {
+      "engine": "m05",
+      "depth": 4,
+      "saved": true,
+      "input_bytes": 148,
+      "tokens": 17,
+      "formula_bytes": 35,
+      "nodes": 7,
+      "unique_nodes": 6,
+      "lookup_batch": 128,
+      "load": {
+        "median_us": 7120.579,
+        "extra_peak_bytes": 513130,
+        "net_bytes": 264572,
+        "allocated_bytes": 3923826,
+        "calls": 76802
+      },
+      "verify": {
+        "median_us": 197.642,
+        "extra_peak_bytes": 19779,
+        "net_bytes": 12769,
+        "allocated_bytes": 142847,
+        "calls": 3677
+      },
+      "warm": {
+        "median_us": 173.847,
+        "extra_peak_bytes": 19779,
+        "net_bytes": 12769,
+        "allocated_bytes": 142847,
+        "calls": 3677
+      },
+      "lookup": {
+        "median_us": 0.0126484375,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 19.685,
+        "extra_peak_bytes": 4360,
+        "net_bytes": 2393,
+        "allocated_bytes": 11898,
+        "calls": 237
+      },
+      "render": {
+        "median_us": 0.715,
+        "extra_peak_bytes": 99,
+        "net_bytes": 35,
+        "allocated_bytes": 142,
+        "calls": 5
+      }
+    },
+    {
+      "engine": "m04",
+      "depth": 8,
+      "saved": false,
+      "input_bytes": 159,
+      "tokens": 257,
+      "formula_bytes": 515,
+      "nodes": 19,
+      "unique_nodes": null,
+      "lookup_batch": 0,
+      "load": {
+        "median_us": 6435.081,
+        "extra_peak_bytes": 441043,
+        "net_bytes": 226768,
+        "allocated_bytes": 3384921,
+        "calls": 66494
+      },
+      "verify": {
+        "median_us": 577.833,
+        "extra_peak_bytes": 55435,
+        "net_bytes": 15556,
+        "allocated_bytes": 470486,
+        "calls": 10679
+      },
+      "warm": {
+        "median_us": 534.848,
+        "extra_peak_bytes": 55435,
+        "net_bytes": 15556,
+        "allocated_bytes": 470486,
+        "calls": 10679
+      },
+      "lookup": null,
+      "trace": null,
+      "render": null
+    },
+    {
+      "engine": "m05",
+      "depth": 8,
+      "saved": false,
+      "input_bytes": 159,
+      "tokens": 257,
+      "formula_bytes": 515,
+      "nodes": 19,
+      "unique_nodes": 10,
+      "lookup_batch": 128,
+      "load": {
+        "median_us": 6855.976,
+        "extra_peak_bytes": 513141,
+        "net_bytes": 264583,
+        "allocated_bytes": 3923848,
+        "calls": 76802
+      },
+      "verify": {
+        "median_us": 333.505,
+        "extra_peak_bytes": 32822,
+        "net_bytes": 26221,
+        "allocated_bytes": 310667,
+        "calls": 8144
+      },
+      "warm": {
+        "median_us": 317.193,
+        "extra_peak_bytes": 32822,
+        "net_bytes": 26221,
+        "allocated_bytes": 310667,
+        "calls": 8144
+      },
+      "lookup": {
+        "median_us": 0.0191953125,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 25.639,
+        "extra_peak_bytes": 4360,
+        "net_bytes": 3529,
+        "allocated_bytes": 13874,
+        "calls": 271
+      },
+      "render": {
+        "median_us": 2.88,
+        "extra_peak_bytes": 643,
+        "net_bytes": 515,
+        "allocated_bytes": 750,
+        "calls": 6
+      }
+    },
+    {
+      "engine": "m04",
+      "depth": 8,
+      "saved": true,
+      "input_bytes": 152,
+      "tokens": 257,
+      "formula_bytes": 515,
+      "nodes": 11,
+      "unique_nodes": null,
+      "lookup_batch": 0,
+      "load": {
+        "median_us": 5819.414,
+        "extra_peak_bytes": 441036,
+        "net_bytes": 226761,
+        "allocated_bytes": 3384907,
+        "calls": 66494
+      },
+      "verify": {
+        "median_us": 359.594,
+        "extra_peak_bytes": 51028,
+        "net_bytes": 10733,
+        "allocated_bytes": 309407,
+        "calls": 6930
+      },
+      "warm": {
+        "median_us": 279.428,
+        "extra_peak_bytes": 51028,
+        "net_bytes": 10733,
+        "allocated_bytes": 309407,
+        "calls": 6930
+      },
+      "lookup": null,
+      "trace": null,
+      "render": null
+    },
+    {
+      "engine": "m05",
+      "depth": 8,
+      "saved": true,
+      "input_bytes": 152,
+      "tokens": 257,
+      "formula_bytes": 515,
+      "nodes": 11,
+      "unique_nodes": 10,
+      "lookup_batch": 128,
+      "load": {
+        "median_us": 6999.434,
+        "extra_peak_bytes": 513134,
+        "net_bytes": 264576,
+        "allocated_bytes": 3923834,
+        "calls": 76802
+      },
+      "verify": {
+        "median_us": 322.013,
+        "extra_peak_bytes": 26171,
+        "net_bytes": 19154,
+        "allocated_bytes": 208237,
+        "calls": 5442
+      },
+      "warm": {
+        "median_us": 205.288,
+        "extra_peak_bytes": 26171,
+        "net_bytes": 19154,
+        "allocated_bytes": 208237,
+        "calls": 5442
+      },
+      "lookup": {
+        "median_us": 0.0190859375,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 27.153,
+        "extra_peak_bytes": 4360,
+        "net_bytes": 3819,
+        "allocated_bytes": 14380,
+        "calls": 282
+      },
+      "render": {
+        "median_us": 2.849,
+        "extra_peak_bytes": 643,
+        "net_bytes": 515,
+        "allocated_bytes": 750,
+        "calls": 6
+      }
+    },
+    {
+      "engine": "m04",
+      "depth": 12,
+      "saved": false,
+      "input_bytes": 167,
+      "tokens": 4097,
+      "formula_bytes": 8195,
+      "nodes": 27,
+      "unique_nodes": null,
+      "lookup_batch": 0,
+      "load": {
+        "median_us": 6415.822,
+        "extra_peak_bytes": 441051,
+        "net_bytes": 226776,
+        "allocated_bytes": 3384937,
+        "calls": 66494
+      },
+      "verify": {
+        "median_us": 3165.872,
+        "extra_peak_bytes": 665643,
+        "net_bytes": 50124,
+        "allocated_bytes": 4278331,
+        "calls": 82203
+      },
+      "warm": {
+        "median_us": 2967.837,
+        "extra_peak_bytes": 665643,
+        "net_bytes": 50124,
+        "allocated_bytes": 4278331,
+        "calls": 82203
+      },
+      "lookup": null,
+      "trace": null,
+      "render": null
+    },
+    {
+      "engine": "m05",
+      "depth": 12,
+      "saved": false,
+      "input_bytes": 167,
+      "tokens": 4097,
+      "formula_bytes": 8195,
+      "nodes": 27,
+      "unique_nodes": 14,
+      "lookup_batch": 128,
+      "load": {
+        "median_us": 7033.459,
+        "extra_peak_bytes": 513149,
+        "net_bytes": 264591,
+        "allocated_bytes": 3923864,
+        "calls": 76802
+      },
+      "verify": {
+        "median_us": 719.239,
+        "extra_peak_bytes": 43299,
+        "net_bytes": 33618,
+        "allocated_bytes": 424824,
+        "calls": 11270
+      },
+      "warm": {
+        "median_us": 570.015,
+        "extra_peak_bytes": 43299,
+        "net_bytes": 33618,
+        "allocated_bytes": 424824,
+        "calls": 11270
+      },
+      "lookup": {
+        "median_us": 0.02696875,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 30.695,
+        "extra_peak_bytes": 4778,
+        "net_bytes": 4778,
+        "allocated_bytes": 15987,
+        "calls": 315
+      },
+      "render": {
+        "median_us": 31.228,
+        "extra_peak_bytes": 8323,
+        "net_bytes": 8195,
+        "allocated_bytes": 8430,
+        "calls": 6
+      }
+    },
+    {
+      "engine": "m04",
+      "depth": 12,
+      "saved": true,
+      "input_bytes": 156,
+      "tokens": 4097,
+      "formula_bytes": 8195,
+      "nodes": 15,
+      "unique_nodes": null,
+      "lookup_batch": 0,
+      "load": {
+        "median_us": 6217.247,
+        "extra_peak_bytes": 441040,
+        "net_bytes": 226765,
+        "allocated_bytes": 3384915,
+        "calls": 66494
+      },
+      "verify": {
+        "median_us": 2092.494,
+        "extra_peak_bytes": 651251,
+        "net_bytes": 35700,
+        "allocated_bytes": 2833140,
+        "calls": 54218
+      },
+      "warm": {
+        "median_us": 2092.11,
+        "extra_peak_bytes": 651251,
+        "net_bytes": 35700,
+        "allocated_bytes": 2833140,
+        "calls": 54218
+      },
+      "lookup": null,
+      "trace": null,
+      "render": null
+    },
+    {
+      "engine": "m05",
+      "depth": 12,
+      "saved": true,
+      "input_bytes": 156,
+      "tokens": 4097,
+      "formula_bytes": 8195,
+      "nodes": 15,
+      "unique_nodes": 14,
+      "lookup_batch": 128,
+      "load": {
+        "median_us": 7000.803,
+        "extra_peak_bytes": 513138,
+        "net_bytes": 264580,
+        "allocated_bytes": 3923842,
+        "calls": 76802
+      },
+      "verify": {
+        "median_us": 348.109,
+        "extra_peak_bytes": 33404,
+        "net_bytes": 23691,
+        "allocated_bytes": 272663,
+        "calls": 7204
+      },
+      "warm": {
+        "median_us": 353.403,
+        "extra_peak_bytes": 33404,
+        "net_bytes": 23691,
+        "allocated_bytes": 272663,
+        "calls": 7204
+      },
+      "lookup": {
+        "median_us": 0.026953125,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 30.14,
+        "extra_peak_bytes": 5070,
+        "net_bytes": 5070,
+        "allocated_bytes": 16495,
+        "calls": 326
+      },
+      "render": {
+        "median_us": 30.87,
+        "extra_peak_bytes": 8323,
+        "net_bytes": 8195,
+        "allocated_bytes": 8430,
+        "calls": 6
+      }
+    },
+    {
+      "engine": "m04",
+      "depth": 14,
+      "saved": false,
+      "input_bytes": 171,
+      "tokens": 16385,
+      "formula_bytes": 32771,
+      "nodes": 31,
+      "unique_nodes": null,
+      "lookup_batch": 0,
+      "load": {
+        "median_us": 6187.423,
+        "extra_peak_bytes": 441055,
+        "net_bytes": 226780,
+        "allocated_bytes": 3384945,
+        "calls": 66494
+      },
+      "verify": {
+        "median_us": 11963.977,
+        "extra_peak_bytes": 2615456,
+        "net_bytes": 150352,
+        "allocated_bytes": 16275844,
+        "calls": 304613
+      },
+      "warm": {
+        "median_us": 11188.911,
+        "extra_peak_bytes": 2615456,
+        "net_bytes": 150352,
+        "allocated_bytes": 16275844,
+        "calls": 304613
+      },
+      "lookup": null,
+      "trace": null,
+      "render": null
+    },
+    {
+      "engine": "m05",
+      "depth": 14,
+      "saved": false,
+      "input_bytes": 171,
+      "tokens": 16385,
+      "formula_bytes": 32771,
+      "nodes": 31,
+      "unique_nodes": 16,
+      "lookup_batch": 128,
+      "load": {
+        "median_us": 7107.177,
+        "extra_peak_bytes": 513153,
+        "net_bytes": 264595,
+        "allocated_bytes": 3923872,
+        "calls": 76802
+      },
+      "verify": {
+        "median_us": 630.589,
+        "extra_peak_bytes": 47015,
+        "net_bytes": 37708,
+        "allocated_bytes": 481372,
+        "calls": 12831
+      },
+      "warm": {
+        "median_us": 518.26,
+        "extra_peak_bytes": 47015,
+        "net_bytes": 37708,
+        "allocated_bytes": 481372,
+        "calls": 12831
+      },
+      "lookup": {
+        "median_us": 0.0327734375,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 34.47,
+        "extra_peak_bytes": 5405,
+        "net_bytes": 5405,
+        "allocated_bytes": 17046,
+        "calls": 337
+      },
+      "render": {
+        "median_us": 159.203,
+        "extra_peak_bytes": 32899,
+        "net_bytes": 32771,
+        "allocated_bytes": 33006,
+        "calls": 6
+      }
+    },
+    {
+      "engine": "m04",
+      "depth": 14,
+      "saved": true,
+      "input_bytes": 158,
+      "tokens": 16385,
+      "formula_bytes": 32771,
+      "nodes": 17,
+      "unique_nodes": null,
+      "lookup_batch": 0,
+      "load": {
+        "median_us": 6383.35,
+        "extra_peak_bytes": 441042,
+        "net_bytes": 226767,
+        "allocated_bytes": 3384919,
+        "calls": 66494
+      },
+      "verify": {
+        "median_us": 8071.433,
+        "extra_peak_bytes": 2575910,
+        "net_bytes": 111542,
+        "allocated_bytes": 10821905,
+        "calls": 202293
+      },
+      "warm": {
+        "median_us": 6627.208,
+        "extra_peak_bytes": 2575910,
+        "net_bytes": 111542,
+        "allocated_bytes": 10821905,
+        "calls": 202293
+      },
+      "lookup": null,
+      "trace": null,
+      "render": null
+    },
+    {
+      "engine": "m05",
+      "depth": 14,
+      "saved": true,
+      "input_bytes": 158,
+      "tokens": 16385,
+      "formula_bytes": 32771,
+      "nodes": 17,
+      "unique_nodes": 16,
+      "lookup_batch": 128,
+      "load": {
+        "median_us": 7083.054,
+        "extra_peak_bytes": 513140,
+        "net_bytes": 264582,
+        "allocated_bytes": 3923846,
+        "calls": 76802
+      },
+      "verify": {
+        "median_us": 430.837,
+        "extra_peak_bytes": 36070,
+        "net_bytes": 27883,
+        "allocated_bytes": 307391,
+        "calls": 8087
+      },
+      "warm": {
+        "median_us": 352.41,
+        "extra_peak_bytes": 36070,
+        "net_bytes": 27883,
+        "allocated_bytes": 307391,
+        "calls": 8087
+      },
+      "lookup": {
+        "median_us": 0.0348359375,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 34.768,
+        "extra_peak_bytes": 5699,
+        "net_bytes": 5699,
+        "allocated_bytes": 17556,
+        "calls": 348
+      },
+      "render": {
+        "median_us": 113.207,
+        "extra_peak_bytes": 32899,
+        "net_bytes": 32771,
+        "allocated_bytes": 33006,
+        "calls": 6
+      }
+    },
+    {
+      "engine": "m05",
+      "depth": 20,
+      "saved": false,
+      "input_bytes": 183,
+      "tokens": 1048577,
+      "formula_bytes": 2097155,
+      "nodes": 43,
+      "unique_nodes": 22,
+      "lookup_batch": 128,
+      "load": {
+        "median_us": 6906.267,
+        "extra_peak_bytes": 513165,
+        "net_bytes": 264607,
+        "allocated_bytes": 3923896,
+        "calls": 76802
+      },
+      "verify": {
+        "median_us": 813.079,
+        "extra_peak_bytes": 65140,
+        "net_bytes": 54227,
+        "allocated_bytes": 660740,
+        "calls": 17522
+      },
+      "warm": {
+        "median_us": 655.095,
+        "extra_peak_bytes": 65140,
+        "net_bytes": 54227,
+        "allocated_bytes": 660740,
+        "calls": 17522
+      },
+      "lookup": {
+        "median_us": 0.04478125,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 36.459,
+        "extra_peak_bytes": 7687,
+        "net_bytes": 7687,
+        "allocated_bytes": 21008,
+        "calls": 404
+      },
+      "render": {
+        "median_us": 8878.621,
+        "extra_peak_bytes": 2097411,
+        "net_bytes": 2097155,
+        "allocated_bytes": 2097646,
+        "calls": 7
+      }
+    },
+    {
+      "engine": "m05",
+      "depth": 20,
+      "saved": true,
+      "input_bytes": 164,
+      "tokens": 1048577,
+      "formula_bytes": 2097155,
+      "nodes": 23,
+      "unique_nodes": 22,
+      "lookup_batch": 128,
+      "load": {
+        "median_us": 7156.593,
+        "extra_peak_bytes": 513146,
+        "net_bytes": 264588,
+        "allocated_bytes": 3923858,
+        "calls": 76802
+      },
+      "verify": {
+        "median_us": 540.92,
+        "extra_peak_bytes": 47589,
+        "net_bytes": 36644,
+        "allocated_bytes": 405171,
+        "calls": 10728
+      },
+      "warm": {
+        "median_us": 468.946,
+        "extra_peak_bytes": 47589,
+        "net_bytes": 36644,
+        "allocated_bytes": 405171,
+        "calls": 10728
+      },
+      "lookup": {
+        "median_us": 0.0439609375,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 36.981,
+        "extra_peak_bytes": 7985,
+        "net_bytes": 7985,
+        "allocated_bytes": 21522,
+        "calls": 415
+      },
+      "render": {
+        "median_us": 8808.464,
+        "extra_peak_bytes": 2097411,
+        "net_bytes": 2097155,
+        "allocated_bytes": 2097646,
+        "calls": 7
+      }
+    },
+    {
+      "engine": "m05",
+      "depth": 40,
+      "saved": false,
+      "input_bytes": 223,
+      "tokens": 1099511627777,
+      "formula_bytes": 2199023255555,
+      "nodes": 83,
+      "unique_nodes": 42,
+      "lookup_batch": 128,
+      "load": {
+        "median_us": 7331.195,
+        "extra_peak_bytes": 513205,
+        "net_bytes": 264647,
+        "allocated_bytes": 3923976,
+        "calls": 76802
+      },
+      "verify": {
+        "median_us": 1399.792,
+        "extra_peak_bytes": 117080,
+        "net_bytes": 103123,
+        "allocated_bytes": 1245580,
+        "calls": 33139
+      },
+      "warm": {
+        "median_us": 1545.285,
+        "extra_peak_bytes": 117080,
+        "net_bytes": 103123,
+        "allocated_bytes": 1245580,
+        "calls": 33139
+      },
+      "lookup": {
+        "median_us": 0.090984375,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 63.599,
+        "extra_peak_bytes": 14937,
+        "net_bytes": 14937,
+        "allocated_bytes": 33346,
+        "calls": 625
+      },
+      "render": null
+    },
+    {
+      "engine": "m05",
+      "depth": 40,
+      "saved": true,
+      "input_bytes": 184,
+      "tokens": 1099511627777,
+      "formula_bytes": 2199023255555,
+      "nodes": 43,
+      "unique_nodes": 42,
+      "lookup_batch": 128,
+      "load": {
+        "median_us": 7871.449,
+        "extra_peak_bytes": 513166,
+        "net_bytes": 264608,
+        "allocated_bytes": 3923898,
+        "calls": 76802
+      },
+      "verify": {
+        "median_us": 824.068,
+        "extra_peak_bytes": 81349,
+        "net_bytes": 67360,
+        "allocated_bytes": 733411,
+        "calls": 19525
+      },
+      "warm": {
+        "median_us": 967.089,
+        "extra_peak_bytes": 81349,
+        "net_bytes": 67360,
+        "allocated_bytes": 733411,
+        "calls": 19525
+      },
+      "lookup": {
+        "median_us": 0.0908125,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 58.389,
+        "extra_peak_bytes": 15247,
+        "net_bytes": 15247,
+        "allocated_bytes": 33872,
+        "calls": 636
+      },
+      "render": null
+    },
+    {
+      "engine": "m05",
+      "depth": 60,
+      "saved": false,
+      "input_bytes": 263,
+      "tokens": 1152921504606846977,
+      "formula_bytes": 2305843009213693955,
+      "nodes": 123,
+      "unique_nodes": 62,
+      "lookup_batch": 128,
+      "load": {
+        "median_us": 7939.096,
+        "extra_peak_bytes": 513245,
+        "net_bytes": 264687,
+        "allocated_bytes": 3924056,
+        "calls": 76802
+      },
+      "verify": {
+        "median_us": 1966.809,
+        "extra_peak_bytes": 158397,
+        "net_bytes": 141051,
+        "allocated_bytes": 1809245,
+        "calls": 48747
+      },
+      "warm": {
+        "median_us": 1914.383,
+        "extra_peak_bytes": 158397,
+        "net_bytes": 141051,
+        "allocated_bytes": 1809245,
+        "calls": 48747
+      },
+      "lookup": {
+        "median_us": 0.1354140625,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 76.641,
+        "extra_peak_bytes": 21704,
+        "net_bytes": 21704,
+        "allocated_bytes": 44433,
+        "calls": 845
+      },
+      "render": null
+    },
+    {
+      "engine": "m05",
+      "depth": 60,
+      "saved": true,
+      "input_bytes": 204,
+      "tokens": 1152921504606846977,
+      "formula_bytes": 2305843009213693955,
+      "nodes": 63,
+      "unique_nodes": 62,
+      "lookup_batch": 128,
+      "load": {
+        "median_us": 7415.989,
+        "extra_peak_bytes": 513186,
+        "net_bytes": 264628,
+        "allocated_bytes": 3923938,
+        "calls": 76802
+      },
+      "verify": {
+        "median_us": 1378.913,
+        "extra_peak_bytes": 108141,
+        "net_bytes": 90756,
+        "allocated_bytes": 1047843,
+        "calls": 28313
+      },
+      "warm": {
+        "median_us": 1262.387,
+        "extra_peak_bytes": 108141,
+        "net_bytes": 90756,
+        "allocated_bytes": 1047843,
+        "calls": 28313
+      },
+      "lookup": {
+        "median_us": 0.1353515625,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 81.607,
+        "extra_peak_bytes": 21981,
+        "net_bytes": 21981,
+        "allocated_bytes": 44926,
+        "calls": 856
+      },
+      "render": null
+    }
+  ]
+}

@@ -182,13 +182,14 @@ impl Machine {
         targets: &[&'a str],
         script: Option<&'a [String]>,
     ) -> Result<Report> {
-        self.execute(targets, script, &mut Labels)
+        self.execute(targets, script, &mut Labels, &mut ontog_m02::Text)
     }
     pub(super) fn execute<'a, I: Instructions>(
         &'a self,
         targets: &[&'a str],
         script: Option<&'a [String]>,
         reader: &mut I,
+        values: &mut impl ontog_m02::Expressions,
     ) -> Result<Report> {
         let mut report = Report::new()?;
         let mut done = BTreeMap::new();
@@ -264,7 +265,8 @@ impl Machine {
                         if f.origins.len() != 1 {
                             return Ok(report.reject(f, "stack-size", None));
                         }
-                        let expected = &self.source.rows[f.declaration.at - 1][2];
+                        let expected =
+                            values.literal(&self.source.rows[f.declaration.at - 1][2])?;
                         if f.stack.top() != Some(expected.as_str()) {
                             report.failure.insert("expected".into(), expected.clone());
                             report
@@ -293,7 +295,8 @@ impl Machine {
                 match op.as_str() {
                     "push" => {
                         let d = &self.labels[reference];
-                        f.stack.push(&self.source.rows[d.at - 1][2])?;
+                        f.stack
+                            .push(&values.literal(&self.source.rows[d.at - 1][2])?)?;
                     }
                     "apply" | "verify" => {
                         let mut proof = None;
@@ -309,7 +312,14 @@ impl Machine {
                                 continue;
                             }
                         }
-                        let result = self.app.apply(reference, f.goal, &mut f.stack)?;
+                        let result = self.app.apply_with(
+                            reference,
+                            f.goal,
+                            &mut f.stack,
+                            values,
+                            node,
+                            &f.origins,
+                        )?;
                         if !result.valid {
                             report.failure = result.witness;
                             return Ok(report.reject(f, &result.reason, Some(reference)));

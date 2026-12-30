@@ -1,0 +1,63 @@
+{relation:result}｜{relation:reading}｜{relation:source}｜{template:argument}
+
+# Preserve every source position, including repeated variables.
+ordered
+join
+terms
+fragments
+
+# Only the instance with this pattern and these ordered arguments is eligible.
+reusable
+join
+wanted
+known
+
+# Control reading. Recompute every application, including equal ones.
+rebuild
+without
+reusable
+reusable
+
+# Recover each use of a shared instance in its own frame.
+slot-uses
+join
+expansions
+sites
+
+origins-of-slots
+join
+slot-uses
+local-bindings
+
+brief-origins
+project
+origins-of-slots
+{integer:node}｜{pattern:pattern}｜{integer:position}｜{integer:producer}
+
+# Resolve each occurrence to an existing body and its width. Only the
+# sequence nodes mentioned by this pattern are supplied to the join.
+with-width
+join
+ordered
+sequence-nodes
+
+pieces
+project
+with-width
+{integer:position}｜{role:kind}｜{symbol:name}｜{integer:body}｜{integer:length}
+
+# Inspect the graph of typed values without spelling out their tokens.
+result-values
+join
+expansions
+typed-values
+
+result-structure
+join
+result-values
+sequence-nodes
+
+result-lengths
+project
+result-structure
+{integer:node}｜{pattern:pattern}｜{integer:value}｜{integer:length}

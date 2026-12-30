@@ -73,8 +73,19 @@ impl Machine {
         Ok(Self { base, plan })
     }
     fn run(&self, target: Option<&str>, script: Option<&[String]>) -> Result<Report> {
+        self.run_with(target, script, &mut ontog_m03::Text)
+    }
+    pub fn base(&self) -> &Base {
+        &self.base
+    }
+    pub fn run_with(
+        &self,
+        target: Option<&str>,
+        script: Option<&[String]>,
+        values: &mut impl ontog_m03::Expressions,
+    ) -> Result<Report> {
         let mut reader = decode::Reader::new(&self.plan);
-        let mut proof = self.base.replay(target, script, &mut reader)?;
+        let mut proof = self.base.replay_with(target, script, &mut reader, values)?;
         if !proof.valid {
             if let Some(n) = reader.failure_offset {
                 proof.failure.insert("offset".into(), n.to_string());

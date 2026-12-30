@@ -1,0 +1,127 @@
+[
+  {
+    "k": 4,
+    "shifted": false,
+    "width": 256,
+    "proof_steps": 11,
+    "status": "ok",
+    "sequences": 10
+  },
+  {
+    "k": 4,
+    "shifted": true,
+    "width": 272,
+    "proof_steps": 12,
+    "status": "ok",
+    "sequences": 79
+  },
+  {
+    "k": 6,
+    "shifted": false,
+    "width": 4096,
+    "proof_steps": 15,
+    "status": "ok",
+    "sequences": 14
+  },
+  {
+    "k": 6,
+    "shifted": true,
+    "width": 4160,
+    "proof_steps": 16,
+    "status": "ok",
+    "sequences": 319
+  },
+  {
+    "k": 8,
+    "shifted": false,
+    "width": 65536,
+    "proof_steps": 19,
+    "status": "ok",
+    "sequences": 18
+  },
+  {
+    "k": 8,
+    "shifted": true,
+    "width": 65792,
+    "proof_steps": 20,
+    "status": "ok",
+    "sequences": 1279
+  },
+  {
+    "k": 10,
+    "shifted": false,
+    "width": 1048576,
+    "proof_steps": 23,
+    "status": "ok",
+    "sequences": 22
+  },
+  {
+    "k": 10,
+    "shifted": true,
+    "width": 1049600,
+    "proof_steps": 24,
+    "status": "ok",
+    "sequences": 5119
+  },
+  {
+    "k": 12,
+    "shifted": false,
+    "width": 16777216,
+    "proof_steps": 27,
+    "status": "ok",
+    "sequences": 26
+  },
+  {
+    "k": 12,
+    "shifted": true,
+    "width": 16781312,
+    "proof_steps": 28,
+    "status": "ok",
+    "sequences": 20479
+  },
+  {
+    "k": 14,
+    "shifted": false,
+    "width": 268435456,
+    "proof_steps": 31,
+    "status": "ok",
+    "sequences": 30
+  },
+  {
+    "k": 14,
+    "shifted": true,
+    "width": 268451840,
+    "proof_steps": 32,
+    "status": "budget"
+  },
+  {
+    "k": 20,
+    "shifted": false,
+    "width": 1099511627776,
+    "proof_steps": 43,
+    "status": "ok",
+    "sequences": 42
+  },
+  {
+    "k": 20,
+    "shifted": true,
+    "width": 1099512676352,
+    "proof_steps": 44,
+    "status": "budget"
+  },
+  {
+    "k": 30,
+    "shifted": false,
+    "width": 1152921504606846976,
+    "proof_steps": 63,
+    "status": "ok",
+    "sequences": 62
+  },
+  {
+    "k": 30,
+    "shifted": true,
+    "width": 1152921505680588800,
+    "proof_steps": 64,
+    "status": "budget"
+  }
+]
