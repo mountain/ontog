@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+将{integer:total}无序分拆为每项至少是三的整数，计入单项分拆，共有{integer:ways}种。
+Counting the single-part case, the number of partitions of {integer:total} into parts of size at least three is {integer:ways}.

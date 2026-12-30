@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+{integer:i}把椅子围成一圈，选出互不相邻的椅子共有{integer:n}种选法，不超过{integer:limit}种，其中选第一把有{integer:left}种，不选第一把有{integer:right}种。
+For {integer:i} chairs in a circle, the count of nonadjacent selections is {integer:n} (at most {integer:limit}), with {integer:left} including the first chair and {integer:right} excluding it.

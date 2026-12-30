@@ -1,0 +1,8 @@
+OntoG finite-world candidate, 2026-12-30. MIT. See the root LICENSE.
+Definitions were authored for this experiment. Arithmetic predicate dictionaries
+in math/positive also include paired patterns from engine/geometry/dictionary
+at mountain/ontog 0f57fd73925e73f8ee63148e11aeb7e75af899d3 (engine/LICENSE).
+The mathematical meanings are time-independent. English and Chinese labels
+are editorial. Keep the row order, role identifiers, sampling choices and
+bounded profiles under version control. See libraries.schemeta for source pins.
+Review changes against the root replay and both bilingual guides before reuse.

@@ -1,0 +1,15 @@
+input	opposite
+0	0
+-360	360
+999	-999
+1000	-1000
+-4181	4181
+9999	-9999
+-9999	9999
+-0	reject
+01	reject
+0001	reject
+-0001	reject
++1000	reject
+10000	reject
+-10000	reject

@@ -1,0 +1,6 @@
+OntoG structure candidate, 2026-12-30. MIT. See the root LICENSE.
+Original definitions for this offline experiment. No observed data or imported
+implementation code. The roles, key order and occurrence order participate in
+the behavior. Review any change against the package tests, sampling tests and
+checkpoint replay. Source digests are in the deployment libraries.schemeta.
+Trial 5 uses the operation definitions under packages/structure/data.

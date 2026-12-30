@@ -1,0 +1,4 @@
+{template:zh}｜{template:math}
+
+{n:state} 与 1 的和为 {n:next}。
+{n:state} + 1 = {n:next}

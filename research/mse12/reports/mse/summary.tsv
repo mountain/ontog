@@ -1,0 +1,13 @@
+id	target	rows	work	relation_names_visited	median_cli_ms
+P1	prime-digits	1	1276	22	28.908
+P2	prime-squares	1	2953	20	34.592
+P3	prime-goldbach	1	447697	18	367.266
+C1	catalan-trees	1	55	7	17.153
+C2	catalan-chord	1	132	13	29.524
+C3	catalan-gcd	3	114	4	36.149
+L1	lucas-seats	17	1677	6	22.084
+L2	lucas-shift	3	2094	13	35.528
+L3	lucas-factor	6	19491	18	47.810
+D1	partition-profile	1	1095	17	36.174
+D2	partition-large	1	134	6	22.313
+D3	partition-primes	4	7734	24	34.266

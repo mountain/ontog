@@ -1,0 +1,4 @@
+{template:zh}｜{template:math}
+
+{n:n} 的取值范围为 2 至 {n:n}。
+2 ≤ {n:n} ≤ {n:n}

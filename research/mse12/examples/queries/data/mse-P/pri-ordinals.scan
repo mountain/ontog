@@ -1,0 +1,6 @@
+{relation:source}｜{relation:seed}｜{relation:step}｜{template:next}
+
+pri-pairs
+pri-one
+pri-more
+{integer:next}

@@ -1,0 +1,6 @@
+{relation:source}｜{relation:seed}｜{relation:step}｜{template:next}
+
+part-indices
+part-base
+part-pentagonal
+{integer:next}｜{integer:h1}｜{integer:h2}｜{integer:h3}｜{integer:h4}｜{integer:h5}｜{integer:h6}｜{integer:h7}｜{integer:h8}｜{integer:h9}｜{integer:h10}｜{integer:h11}｜{integer:h12}｜{integer:h13}｜{integer:h14}｜{integer:h15}｜{integer:h16}｜{integer:h17}｜{integer:h18}｜{integer:h19}｜{integer:h20}｜{integer:h21}｜{integer:h22}｜{integer:h23}｜{integer:h24}｜{integer:h25}

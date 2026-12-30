@@ -1,0 +1,16 @@
+{template:zh}｜{template:math}
+
+5 × {n:a} = {n:lower}
+5 × {n:a} = {n:lower}
+
+{n:lower} + 10 = {n:required}
+{n:lower} + 10 = {n:required}
+
+{n:required} ≤ {n:total} ≤ {n:total}
+{n:required} ≤ {n:total} ≤ {n:total}
+
+{n:a} + 1 = {n:minb}
+{n:a} + 1 = {n:minb}
+
+{n:a} + {n:balance} = {n:total}
+{n:a} + {n:balance} = {n:total}

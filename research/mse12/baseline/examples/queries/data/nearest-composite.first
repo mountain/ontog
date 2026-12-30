@@ -1,0 +1,5 @@
+{relation:source}｜{template:item}｜{template:result}
+
+composites-down
+{integer:n}
+{integer:n}

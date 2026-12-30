@@ -1,0 +1,6 @@
+input	opposite
+0	0
+-360	360
+999	-999
+-0	reject
+01	reject

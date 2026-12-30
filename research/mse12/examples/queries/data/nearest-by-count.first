@@ -1,0 +1,5 @@
+{relation:source}｜{template:item}｜{template:result}
+
+primes-down-by-count
+{integer:n}
+{integer:n}

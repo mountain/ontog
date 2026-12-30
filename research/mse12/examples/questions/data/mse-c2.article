@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+圆周上依次编号的{integer:points}个点，指定1号与{integer:partner}号相连。从含2号点的一侧说起，两侧各有几对、各有几种配法，共有几种不交叉的完全配对？
+Number {integer:points} points consecutively around a circle and join 1 to {integer:partner}. Starting with the side containing point 2, give the pair counts and noncrossing matching counts on both sides and the total.

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OntoG · MSE-12 × 5</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:#1b302e;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1120px;margin:auto;padding:24px 34px 48px}header,.row,.between{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,.between{justify-content:space-between}
+header{border-bottom:1px solid #a1afa8;padding:0 0 13px;margin-bottom:18px}
+.brand{font:700 25px Georgia;color:#075a51}small,.muted,footer{color:#4e6761;font-size:14px}
+h1{font:600 clamp(26px,3vw,36px)/1.4 Georgia,"Songti SC",serif;margin:12px 0 8px}h2{font-size:18px;margin:0 0 10px}p{margin:6px 0}
+button,select,input{font:inherit;max-width:100%;color:inherit;border:1px solid #b4c5bb;background:#fff;padding:6px 11px;border-radius:7px;cursor:pointer}
+button:hover{background:#ebf7f1}button:disabled{opacity:.5;cursor:default}input{width:82px}select{font-weight:600}
+nav{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:18px 0 15px}
+.cols{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:15px}
+section,aside,details{border:1px solid #d6dfd9;background:#fff;border-radius:12px;padding:20px;min-width:0}
+#question{font:600 21px/1.7 Georgia,"Songti SC",serif}
+.en{font:17px/1.55 Georgia,serif;color:#45605b;margin-top:12px}
+.label{font-size:13px;letter-spacing:.08em;font-weight:650;color:#076b5c;margin-bottom:9px}
+.sep{border-top:1px solid #dfebe6;margin:18px 0 14px}
+#answer,#english{white-space:pre-wrap;overflow-wrap:anywhere}#answer{line-height:1.85}
+#tick{border-radius:8px;font-size:13px;background:#e4f4ea;color:#0b664e;padding:4px 10px}#time{font:600 30px Georgia;color:#0b6858}
+.band{height:8px;border-radius:4px;background:#f0f2ed;overflow:hidden;margin-top:2px}
+.bar{background:#137566;height:100%;border-radius:4px}
+.stage{margin-bottom:13px;font-size:14px}.stage:first-child .bar,.stage:last-child .bar{background:#b46a32}
+code,pre,.num{font:14px/1.5 ui-monospace,monospace;color:#174e48;font-variant-numeric:tabular-nums}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f5f7f3;border-radius:6px;padding:12px;margin:6px 0}
+#binding{overflow-wrap:anywhere}
+details{margin-top:15px}summary{cursor:pointer;font-weight:600}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}.grid>div{min-width:0}
+footer{margin-top:18px}strong{color:#136957}.table{overflow:auto}table{font-variant-numeric:tabular-nums;border-collapse:collapse;font-size:14px}th,td{text-align:right;padding:4px 12px;border-bottom:1px solid #e4e9e3}th{color:#477069}
+@media(max-width:790px){.cols,.grid{grid-template-columns:1fr}main{padding:16px}section,aside,details{padding:16px}nav{gap:8px}#question{font-size:19px}select{width:100%}header small{font-size:12px}}
+</style>
+</head><body><main>
+<header><div class="brand">OntoG <span style="color:#9faea5">/</span> MSE-12 × 5</div><small>试验 08　·　Rust release　·　2026-12-30</small></header>
+<h1>一道题的五个环节</h1>
+<p class="muted" id="intro"></p>
+<nav><select aria-label="题型" id="family"></select><label for="seed">种子</label><input type="number" min="1" max="100" id="seed" value="1">
+<button id="prev">上一题</button><button id="next">下一题</button><button id="rare">查看尝试最多的一题</button></nav>
+<div class="cols">
+<section><div class="between"><div class="label">01　构造 / 02　解析</div><span id="tick">✓ 双语验答通过</span></div>
+<p id="question"></p><p class="en" id="enq"></p>
+<div class="sep"></div><div class="label">03　关系求解</div>
+<code id="binding"></code><div class="table"><table id="rows"></table></div>
+<div class="sep"></div>
+<div class="label">04　回答 / 05　验证</div>
+<p id="answer"></p><p class="en" id="english"></p>
+</section>
+<aside><div class="label">本次完整耗时</div><div id="time"></div>
+<p id="tries" class="muted"></p>
+<div class="sep"></div><div id="durations"></div>
+<div class="sep"></div><p class="muted" id="control"></p>
+<p class="muted">构造含参数检查与寻找首解。单解题还要确认只有一解。求解阶段接着执行，验答则从双语文本重新计算。图中各条表示耗时占比。</p>
+</aside></div>
+<details open><summary>读程序　·　栈从下向上执行</summary>
+<div class="grid"><div>准入与求解<pre id="stack"></pre></div><div>求解目标的定义<pre id="plan"></pre></div></div>
+</details>
+<details><summary>双语题面与回答模板</summary><div class="grid"><div>题面<pre id="form"></pre></div><div>每行答案<pre id="reply"></pre></div></div></details>
+<footer>本页离线浏览已记录的 Rust 实测样本。切换种子会读取对应记录。要生成新题或提交自己的答案，请使用研究包中的 mse5 命令。时间含求解与重新验答，未计入进程启动和 JSON 输出。</footer>
+</main>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>
+const $=id=>document.getElementById(id), data=JSON.parse($('data').textContent), cases=data.cases;
+const names=['各位均为质数','两个质数的平方和','双质数分拆最多','二叉搜索树','固定弦与不交叉配对','卡特兰数与公因子','环形选座','卢卡斯数减一','模四余三的质因子','分拆的四种计数','每项至少为三','五个互异质数之和'];
+const phases={construct:'构造',parse:'解析',solve_remaining:'继续求解',answer:'回答',verify:'验证'};
+const fmt=x=>x>=1e6?(x/1e6).toFixed(2)+' ms':(x/1e3).toFixed(2)+' µs';
+const el=(tag,text,cls)=>{let node=document.createElement(tag);if(cls)node.className=cls;if(text!=null)node.textContent=text;return node;};
+const set=(id,text)=>$(id).textContent=text;
+Object.keys(cases).forEach((id,k)=>{let o=el('option',id+'　'+names[k]);o.value=id;$('family').append(o)});
+const all=data.stats.warm;
+set('intro','每题 100 个种子，共 1,200 次实测，得到 '+all.different_questions+' 道不同题面。全流程中位数 '+all.median_ms.toFixed(2)+' ms，P95 为 '+all.p95_ms.toFixed(2)+' ms。');
+function show(seed){
+  seed=Math.min(100,Math.max(1,Math.round(Number(seed)||1)));$('seed').value=seed;
+  $('prev').disabled=seed<=1;$('next').disabled=seed>=100;
+  const x=cases[$('family').value],r=x.samples[seed];
+  set('question',r.question[0]);set('enq',r.question[1]);set('answer',r.answer[0]);set('english',r.answer[1]);
+  set('tick',r.verified?'✓ 双语验答通过':'未通过');
+  set('binding',x.target+' '+Object.entries(r.params).map(([k,v])=>k+'='+v).join(' '));
+  $('rows').replaceChildren();[x.roles,...r.rows].forEach((row,k)=>{const tr=el('tr');row.forEach(v=>tr.append(el(k?'td':'th',v)));$('rows').append(tr)});
+  for(const k of ['stack','plan','form','reply'])set(k,x[k].trim());
+  set('time',fmt(r.total_ns));set('tries','完整抽样 '+r.attempts+' 次，其中 '+r.entered+' 次进入关系求解器。');
+  set('control','对照组从头求解同一题用了 '+fmt(r.fresh_ns)+'。这项时间单独统计。');
+  $('durations').replaceChildren();
+  for(const [key,name] of Object.entries(phases)){let item=el('div',null,'stage'),head=el('div',null,'between'),band=el('div',null,'band'),bar=el('div',null,'bar');head.append(el('span',name),el('span',fmt(r.ns[key]),'num'));bar.style.width=(100*r.ns[key]/r.total_ns)+'%';band.append(bar);item.append(head,band);$('durations').append(item)}
+}
+$('family').onchange=()=>show($('seed').value);$('seed').onchange=()=>show($('seed').value);
+$('prev').onclick=()=>show(+$('seed').value-1);$('next').onclick=()=>show(+$('seed').value+1);
+$('rare').onclick=()=>{const s=cases[$('family').value].samples;show(Object.keys(s).sort((a,b)=>s[b].attempts-s[a].attempts)[0]);};
+$('family').value='C2';show(1);
+</script></body></html>

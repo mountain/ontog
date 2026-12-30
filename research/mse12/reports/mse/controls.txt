@@ -1,0 +1,4 @@
+D1 and D2 matched the independent dynamic programs at every total from 3 through 32.
+L3 index then witness | 6 identical rows | 2270 candidates | 19491 work
+L3 witness then index | 6 identical rows | 15998 candidates | 130648 work
+L2 with only the seed changed to (1,1) | (index,Fibonacci,prime) [(4, 3, 2), (6, 8, 7)]

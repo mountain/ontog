@@ -1,0 +1,19 @@
+{template:zh}｜{template:math}
+
+2 ≤ {n:p} ≤ {n:q}
+2 ≤ {n:p} ≤ {n:q}
+
+{n:p}² = {n:a}
+{n:p}² = {n:a}
+
+{n:q}² = {n:b}
+{n:q}² = {n:b}
+
+{n:a} + {n:b} = {n:n}
+{n:a} + {n:b} = {n:n}
+
+1 ≤ {n:n} ≤ {n:limit}
+1 ≤ {n:n} ≤ {n:limit}
+
+1 ≤ {n:n} ≤ 99
+1 ≤ {n:n} ≤ 99

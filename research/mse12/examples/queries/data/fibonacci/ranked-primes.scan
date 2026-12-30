@@ -1,0 +1,6 @@
+{relation:source}｜{relation:seed}｜{relation:step}｜{template:next}
+
+prime-terms
+initial-rank
+advance-rank
+{integer:next}

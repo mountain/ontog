@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+用从1到{integer:keys}的每个整数各作一次键，能构成多少棵二叉搜索树？
+How many binary search trees use each key from 1 through {integer:keys} exactly once?

@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+在不超过{integer:limit}且能写成两个质数的平方和的质数中，最大的是{integer:n}。
+The largest prime at most {integer:limit} expressible as the sum of the squares of two primes is {integer:n}.

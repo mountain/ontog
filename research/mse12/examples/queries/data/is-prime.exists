@@ -1,0 +1,5 @@
+{relation:source}｜{template:item}｜{template:result}
+
+prime
+{integer:n}
+{bool:prime}

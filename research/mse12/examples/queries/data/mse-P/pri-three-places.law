@@ -1,0 +1,10 @@
+{template:zh}｜{template:math}
+
+{n:prefix} × 10 = {n:shifted}
+{n:prefix} × 10 = {n:shifted}
+
+{n:shifted} + {n:p} = {n:n}
+{n:shifted} + {n:p} = {n:n}
+
+100 ≤ {n:n} ≤ {n:limit}
+100 ≤ {n:n} ≤ {n:limit}

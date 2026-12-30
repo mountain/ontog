@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+在不超过{integer:limit}的两位数中，{integer:n}有{integer:ways}种写成两个质数之和的分法，次序不计，在此范围内分法最多。
+Among two-digit integers up to {integer:limit}, {integer:n} has the maximum number of representations as an unordered sum of two primes, with {integer:ways} in all.

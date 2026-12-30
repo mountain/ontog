@@ -1,0 +1,14 @@
+OntoG mechanism experiment, 2026-12-30. MIT. See the root LICENSE.
+
+The first three transition tables come from the OntoG trial 3 execution experiment.
+Only their qualified names changed. Each body and header is byte-identical.
+
+logic/finite/enumerate.relation              mechanism/walk.relation
+logic/finite/sequence-of-relations.relation  mechanism/compose.relation
+logic/finite/summary.relation                mechanism/fold.relation
+
+These are authored control relations with no observed facts. Review changes to
+action names, order, destinations and early termination against both package tests
+and the root replay before reuse. The deployment records digests in libraries.schemeta.
+
+Trial 6 adds accumulate.relation and take-one.relation for tuple scans and first matches.

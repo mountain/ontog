@@ -1,0 +1,6 @@
+{relation:source}｜{relation:seed}｜{relation:step}｜{template:next}
+
+positions
+lucas-seed
+advance-pair
+{integer:following}｜{integer:sum}

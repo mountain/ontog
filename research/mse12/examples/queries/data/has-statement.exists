@@ -1,0 +1,5 @@
+{relation:source}｜{template:item}｜{template:result}
+
+flags
+{bool:prime}
+{bool:present}

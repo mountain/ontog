@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+{integer:n}有多少个正约数？
+How many positive divisors does {integer:n} have?

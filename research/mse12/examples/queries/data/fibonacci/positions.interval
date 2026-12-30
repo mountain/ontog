@@ -1,0 +1,7 @@
+{template:first}｜{template:last}｜{relation:step}｜{template:member}｜{integer:stride}
+
+1
+9999
+successor
+{integer:i}
+1

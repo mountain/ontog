@@ -1,0 +1,51 @@
+{
+  "bound": 360,
+  "divisibility": 64980,
+  "primes": 72,
+  "readback": {
+    "draws_per_view": 10000,
+    "exact_reverse_per_view": 1080,
+    "last_divisors": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "8",
+      "9",
+      "10",
+      "12",
+      "15",
+      "18",
+      "20",
+      "24",
+      "30",
+      "36",
+      "40",
+      "45",
+      "60",
+      "72",
+      "90",
+      "120",
+      "180",
+      "360"
+    ],
+    "number_first": {
+      "per_record": "1/360",
+      "true": 2020
+    },
+    "prime_rows": 72,
+    "seed": 42,
+    "truth_first": {
+      "per_record": {
+        "false": "1/576",
+        "true": "1/144"
+      },
+      "true": 4955
+    }
+  },
+  "signed": 721,
+  "two_definitions_agree": 360,
+  "witnesses": 2186
+}

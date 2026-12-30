@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+用从1到{integer:keys}的每个整数各作一次键，共能构成{integer:ways}棵二叉搜索树。
+For the keys 1 through {integer:keys}, the number of distinct binary search trees is {integer:ways}.

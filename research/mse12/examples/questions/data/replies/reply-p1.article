@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+在不超过{integer:limit}的三位质数中，{integer:n}是各位数字均为质数的最大值。
+The largest three-digit prime at most {integer:limit} whose digits are all prime is {integer:n}.

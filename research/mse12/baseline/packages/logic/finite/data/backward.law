@@ -1,0 +1,4 @@
+{template:zh}｜{template:math}
+
+{n:y} 与 1 的和为 {n:x}。
+{n:y} + 1 = {n:x}

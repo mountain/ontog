@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+{integer:limit}以内的斐波那契素数有哪些？
+Which Fibonacci primes are at most {integer:limit}?

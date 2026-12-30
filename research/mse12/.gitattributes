@@ -1,0 +1,4 @@
+reports/** linguist-generated=true
+examples/world/data/*.relation linguist-generated=true
+examples/snapshots/** linguist-generated=true
+*.sha256 linguist-generated=true

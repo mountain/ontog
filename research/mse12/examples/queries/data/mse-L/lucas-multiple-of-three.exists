@@ -1,0 +1,5 @@
+{relation:source}｜{template:item}｜{template:result}
+
+lucas-third
+{integer:third}
+{bool:found}

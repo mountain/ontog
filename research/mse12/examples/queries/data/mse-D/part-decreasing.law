@@ -1,0 +1,10 @@
+{template:zh}｜{template:math}
+
+{n:z} + {n:y} = {n:tail}
+{n:z} + {n:y} = {n:tail}
+
+{n:x} + {n:tail} = {n:shifted}
+{n:x} + {n:tail} = {n:shifted}
+
+{n:y} ≤ {n:x} ≤ {n:shifted}
+{n:y} ≤ {n:x} ≤ {n:shifted}

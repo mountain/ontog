@@ -1,0 +1,7 @@
+{template:zh}｜{template:math}
+
+{n:p} + {n:q} = {n:n}
+{n:p} + {n:q} = {n:n}
+
+2 ≤ {n:p} ≤ {n:q}
+2 ≤ {n:p} ≤ {n:q}

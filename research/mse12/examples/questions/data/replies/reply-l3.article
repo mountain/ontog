@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+下标为{integer:i}的卢卡斯数是{integer:n}，不超过{integer:limit}，它的质因子中模四余三的最小者是{integer:p}。
+The Lucas number at index {integer:i} is {integer:n}, at most {integer:limit}, and its least prime factor congruent to three modulo four is {integer:p}.

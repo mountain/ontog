@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+下标为{integer:i}的卡特兰数是{integer:n}，不超过{integer:limit}，它加一和减一所得的两个数有公因子2。
+The Catalan number at index {integer:i} is {integer:n}, at most {integer:limit}, and the integers one below and one above it are both even.

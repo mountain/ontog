@@ -1,0 +1,6 @@
+{relation:source}｜{relation:seed}｜{relation:step}｜{template:next}
+
+positions
+lucas-fib-seed
+lucas-fib-step
+{integer:right}｜{integer:next}

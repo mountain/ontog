@@ -1,0 +1,13 @@
+{relation:target}｜{role:role}｜{integer:value}
+
+sixth-prime
+limit
+9999
+
+nth-prime
+limit
+9999
+
+composite-at-prime
+limit
+9999

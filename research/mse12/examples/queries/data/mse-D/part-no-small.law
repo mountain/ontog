@@ -1,0 +1,10 @@
+{template:zh}｜{template:math}
+
+{n:h1} + {n:h4} = {n:included}
+{n:h1} + {n:h4} = {n:included}
+
+{n:h2} + {n:h3} = {n:excluded}
+{n:h2} + {n:h3} = {n:excluded}
+
+{n:ways} + {n:excluded} = {n:included}
+{n:ways} + {n:excluded} = {n:included}

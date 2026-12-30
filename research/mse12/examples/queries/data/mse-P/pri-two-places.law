@@ -1,0 +1,7 @@
+{template:zh}｜{template:math}
+
+{n:p} × 10 = {n:tens}
+{n:p} × 10 = {n:tens}
+
+{n:tens} + {n:q} = {n:prefix}
+{n:tens} + {n:q} = {n:prefix}

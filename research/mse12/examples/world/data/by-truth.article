@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+“{{prime}-integer:n} 是质数”的真值为{bool:prime}。
+The statement “{{prime}-integer:n} is prime” is {bool:prime}.

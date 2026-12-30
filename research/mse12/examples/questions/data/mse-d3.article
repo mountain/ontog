@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+把{integer:total}写成五个互异质数之和，按递增次序列出所有分拆。
+List every partition of {integer:total} into five distinct primes, writing each in increasing order.

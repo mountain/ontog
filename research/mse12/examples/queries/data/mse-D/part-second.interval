@@ -1,0 +1,7 @@
+{template:first}｜{template:last}｜{relation:step}｜{template:member}｜{integer:stride}
+
+{integer:minb}
+{integer:total}
+successor
+{integer:b}
+1

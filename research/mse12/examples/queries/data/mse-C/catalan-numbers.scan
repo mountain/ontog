@@ -1,0 +1,6 @@
+{relation:source}｜{relation:seed}｜{relation:step}｜{template:next}
+
+positions
+catalan-seed
+catalan-next
+{integer:next}

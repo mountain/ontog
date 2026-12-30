@@ -1,0 +1,16 @@
+{relation:name}｜{role:key}
+
+bindings.map
+id
+
+bindings.map
+role
+
+registers.map
+owner
+
+registers.map
+role
+
+returns.map
+child

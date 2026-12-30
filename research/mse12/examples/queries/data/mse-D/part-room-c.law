@@ -1,0 +1,13 @@
+{template:zh}｜{template:math}
+
+{n:b} + 1 = {n:minc}
+{n:b} + 1 = {n:minc}
+
+{n:b} + {n:tail} = {n:balance}
+{n:b} + {n:tail} = {n:balance}
+
+3 × {n:minc} = {n:least}
+3 × {n:minc} = {n:least}
+
+{n:least} ≤ {n:tail} ≤ {n:total}
+{n:least} ≤ {n:tail} ≤ {n:total}

@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+把{integer:total}无序分拆，任意个正部件、至少三个正部件、至多三个正部件、恰好三个非负部件各有几种？
+Count partitions of {integer:total} with any number, at least three, or at most three positive parts, and with exactly three nonnegative parts.

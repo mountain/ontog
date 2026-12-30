@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+不超过{integer:limit}的两位数中，哪些写成两个质数之和的无序分法最多？各有几种？
+Among two-digit integers up to {integer:limit}, which have the most unordered prime pairs summing to them, and how many?

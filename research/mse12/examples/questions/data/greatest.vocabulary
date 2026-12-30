@@ -1,0 +1,7 @@
+{template:zh}｜{template:en}
+
+{integer:limit}以内最大的质数
+Largest prime at most {integer:limit}
+
+求{integer:limit}以内最大的质数
+Find the largest prime at most {integer:limit}

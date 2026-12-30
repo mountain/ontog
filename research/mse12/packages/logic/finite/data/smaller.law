@@ -1,0 +1,7 @@
+{template:zh}｜{template:math}
+
+{n:item} 的取值范围为 {n:item} 至 {n:state}。
+{n:item} ≤ {n:item} ≤ {n:state}
+
+{n:item} 与 1 的积为 {n:next}。
+{n:item} × 1 = {n:next}

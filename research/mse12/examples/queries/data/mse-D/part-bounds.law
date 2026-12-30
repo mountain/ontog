@@ -1,0 +1,7 @@
+{template:zh}｜{template:math}
+
+{n:total} + 1 = {n:end}
+{n:total} + 1 = {n:end}
+
+{n:total} + 3 = {n:shifted}
+{n:total} + 3 = {n:shifted}

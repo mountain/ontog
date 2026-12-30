@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+{integer:d}是{integer:n}的约数吗？
+Is {integer:d} a divisor of {integer:n}?

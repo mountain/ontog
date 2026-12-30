@@ -1,0 +1,16 @@
+    Blocking waiting for file lock on build directory
+    Finished `release` profile [optimized] target(s) in 4.75s
+Verified 24 sampled questions from 4362 complete draws.
+Verified 1212 sampled questions from 265682 complete draws.
+allow-three-digits: 900 accepted from 10000 positive inputs
+allow-small-upper: 99 accepted from 10000 positive inputs
+allow-two-digits: 90 accepted from 10000 positive inputs
+allow-keys: 9 accepted from 10000 positive inputs
+allow-four-digits: 9999 accepted from 10000 positive inputs
+allow-partition: 30 accepted from 10000 positive inputs
+allow-five-primes: 27 accepted from 10000 positive inputs
+allow-chord: 81 accepted from 1936 positive inputs
+Passed 71,936 positive inputs and 18 nonpositive type checks.
+{"conflicting_question": 12, "empty": 12, "false_bilingual": 12, "false_duplicate": 24, "false_empty": 12, "false_extra": 34, "false_input": 24, "false_malformed": 24, "false_missing": 34, "false_sides": 2, "false_value": 84, "parse": 96, "solved_and_rendered": 84, "true": 84, "true_unordered": 34}
+Budget, unsupported, over-limit, eligibility, cardinality and bilingual schema checks passed.
+Fresh files in target/five.wK2bZpLt

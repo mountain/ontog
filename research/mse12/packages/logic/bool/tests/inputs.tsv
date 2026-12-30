@@ -1,0 +1,4 @@
+operation	x	y	out
+and	true	false	false
+or	true	false	true
+not	false		true

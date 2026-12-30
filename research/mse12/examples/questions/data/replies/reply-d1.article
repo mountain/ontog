@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+{integer:total}共有{integer:all}种无序分拆，其中至少含三个正部件的有{integer:atleast}种，至多含三个正部件的有{integer:atmost}种，若恰用三个非负部件则有{integer:padded}种。
+For {integer:total}, the ordinary partition count is {integer:all}, with {integer:atleast} using at least three parts and {integer:atmost} using at most three, while the count with exactly three nonnegative parts is {integer:padded}.

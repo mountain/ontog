@@ -1,0 +1,7 @@
+{template:first}｜{template:last}｜{relation:step}｜{template:member}｜{integer:stride}
+
+{integer:limit}
+1
+backward
+{integer:n}
+-1

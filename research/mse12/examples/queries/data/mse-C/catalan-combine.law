@@ -1,0 +1,7 @@
+{template:zh}｜{template:math}
+
+{n:a} × {n:b} = {n:ways}
+{n:a} × {n:b} = {n:ways}
+
+1 ≤ {n:ways} ≤ 9999
+1 ≤ {n:ways} ≤ 9999

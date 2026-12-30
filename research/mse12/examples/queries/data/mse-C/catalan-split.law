@@ -1,0 +1,13 @@
+{template:zh}｜{template:math}
+
+{n:leftPoints} + 2 = {n:partner}
+{n:leftPoints} + 2 = {n:partner}
+
+{n:partner} + {n:rightPoints} = {n:points}
+{n:partner} + {n:rightPoints} = {n:points}
+
+2 × {n:left} = {n:leftPoints}
+2 × {n:left} = {n:leftPoints}
+
+2 × {n:right} = {n:rightPoints}
+2 × {n:right} = {n:rightPoints}

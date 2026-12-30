@@ -1,0 +1,1 @@
+{"laws":{"math/positive/divides.law":1},"rows":1,"stops":{"numbers/has-divisor.exists":1},"visits":{"math/positive/divides.law":1,"numbers/divisors.collect":1,"numbers/has-divisor.exists":1,"numbers/trials.interval":1},"work":19}

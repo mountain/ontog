@@ -1,0 +1,16 @@
+{state:from}｜{relation:action}｜{state:yes}｜{state:no}
+
+start
+read
+update
+done
+
+update
+advance
+publish
+cut
+
+publish
+emit
+done
+done

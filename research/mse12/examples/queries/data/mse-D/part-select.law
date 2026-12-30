@@ -1,0 +1,7 @@
+{template:zh}｜{template:math}
+
+{n:total} × 1 = {n:i}
+{n:total} × 1 = {n:i}
+
+1 ≤ {n:total} ≤ 32
+1 ≤ {n:total} ≤ 32

@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+{integer:limit}以内最大的合数
+Largest composite at most {integer:limit}

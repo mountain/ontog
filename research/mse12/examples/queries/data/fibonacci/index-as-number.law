@@ -1,0 +1,4 @@
+{template:zh}｜{template:math}
+
+{n:i} 与 1 的积为 {n:n}。
+{n:i} × 1 = {n:n}

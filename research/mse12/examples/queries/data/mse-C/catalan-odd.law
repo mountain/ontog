@@ -1,0 +1,7 @@
+{template:zh}｜{template:math}
+
+{n:n} + 1 = {n:above}
+{n:n} + 1 = {n:above}
+
+2 × {n:half} = {n:above}
+2 × {n:half} = {n:above}

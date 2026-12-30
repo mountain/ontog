@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+把{integer:total}无序分拆为每项至少是三的整数，允许单项，共有几种？
+How many unordered partitions of {integer:total} have every part at least three, allowing a single part?

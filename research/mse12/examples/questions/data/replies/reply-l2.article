@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+下标为{integer:i}的卢卡斯数是{integer:n}，不超过{integer:limit}，减一得到质数{integer:p}。
+The Lucas number at index {integer:i} is {integer:n}, at most {integer:limit}, and subtracting one gives the prime {integer:p}.

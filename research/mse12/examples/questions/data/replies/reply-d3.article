@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+{integer:total}可以拆成五个互异质数之和，即{integer:a} + {integer:b} + {integer:c} + {integer:d} + {integer:e}。
+One partition into five distinct primes is {integer:total} = {integer:a} + {integer:b} + {integer:c} + {integer:d} + {integer:e}.

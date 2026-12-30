@@ -1,0 +1,64 @@
+{template:zh}｜{template:math}
+
+1 ≤ {n:i} ≤ 32
+1 ≤ {n:i} ≤ 32
+
+{n:h1} + {n:h2} = {n:near}
+{n:h1} + {n:h2} = {n:near}
+
+{n:h12} + {n:h15} = {n:far}
+{n:h12} + {n:h15} = {n:far}
+
+{n:near} + {n:far} = {n:plus}
+{n:near} + {n:far} = {n:plus}
+
+{n:plus} + 1 = {n:adjusted}
+{n:plus} + 1 = {n:adjusted}
+
+{n:h5} + {n:h7} = {n:a}
+{n:h5} + {n:h7} = {n:a}
+
+{n:h22} + {n:h26} = {n:b}
+{n:h22} + {n:h26} = {n:b}
+
+{n:a} + {n:b} = {n:minus}
+{n:a} + {n:b} = {n:minus}
+
+{n:next} + {n:minus} = {n:adjusted}
+{n:next} + {n:minus} = {n:adjusted}
+
+{n:h3} ≤ {n:h2} ≤ {n:h1}
+{n:h3} ≤ {n:h2} ≤ {n:h1}
+
+{n:h5} ≤ {n:h4} ≤ {n:h1}
+{n:h5} ≤ {n:h4} ≤ {n:h1}
+
+{n:h7} ≤ {n:h6} ≤ {n:h1}
+{n:h7} ≤ {n:h6} ≤ {n:h1}
+
+{n:h9} ≤ {n:h8} ≤ {n:h1}
+{n:h9} ≤ {n:h8} ≤ {n:h1}
+
+{n:h11} ≤ {n:h10} ≤ {n:h1}
+{n:h11} ≤ {n:h10} ≤ {n:h1}
+
+{n:h13} ≤ {n:h12} ≤ {n:h1}
+{n:h13} ≤ {n:h12} ≤ {n:h1}
+
+{n:h15} ≤ {n:h14} ≤ {n:h1}
+{n:h15} ≤ {n:h14} ≤ {n:h1}
+
+{n:h17} ≤ {n:h16} ≤ {n:h1}
+{n:h17} ≤ {n:h16} ≤ {n:h1}
+
+{n:h19} ≤ {n:h18} ≤ {n:h1}
+{n:h19} ≤ {n:h18} ≤ {n:h1}
+
+{n:h21} ≤ {n:h20} ≤ {n:h1}
+{n:h21} ≤ {n:h20} ≤ {n:h1}
+
+{n:h23} ≤ {n:h22} ≤ {n:h1}
+{n:h23} ≤ {n:h22} ≤ {n:h1}
+
+{n:h25} ≤ {n:h24} ≤ {n:h1}
+{n:h25} ≤ {n:h24} ≤ {n:h1}

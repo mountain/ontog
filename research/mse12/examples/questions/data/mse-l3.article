@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+不超过{integer:limit}且下标为偶数又不是三的倍数的卢卡斯数，各自模四余三的最小质因子是什么？
+For Lucas numbers up to {integer:limit} at even indices not divisible by three, give the least prime factor congruent to three modulo four.

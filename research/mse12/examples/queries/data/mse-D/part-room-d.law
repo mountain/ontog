@@ -1,0 +1,13 @@
+{template:zh}｜{template:math}
+
+{n:c} + 1 = {n:mind}
+{n:c} + 1 = {n:mind}
+
+{n:c} + {n:pair} = {n:tail}
+{n:c} + {n:pair} = {n:tail}
+
+2 × {n:mind} = {n:floor}
+2 × {n:mind} = {n:floor}
+
+{n:floor} ≤ {n:pair} ≤ {n:total}
+{n:floor} ≤ {n:pair} ≤ {n:total}

@@ -1,0 +1,22 @@
+{template:zh}｜{template:math}
+
+4 × {n:i} = {n:scaled}
+4 × {n:i} = {n:scaled}
+
+{n:factor} + 2 = {n:scaled}
+{n:factor} + 2 = {n:scaled}
+
+{n:i} + 1 = {n:denominator}
+{n:i} + 1 = {n:denominator}
+
+{n:n} × {n:factor} = {n:numerator}
+{n:n} × {n:factor} = {n:numerator}
+
+{n:denominator} × {n:next} = {n:numerator}
+{n:denominator} × {n:next} = {n:numerator}
+
+1 ≤ {n:next} ≤ {n:limit}
+1 ≤ {n:next} ≤ {n:limit}
+
+1 ≤ {n:next} ≤ 9999
+1 ≤ {n:next} ≤ 9999

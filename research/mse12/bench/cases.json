@@ -1,0 +1,363 @@
+[
+  {
+    "id": "P1",
+    "source": "https://math.stackexchange.com/questions/2878989",
+    "author": "A.Rin",
+    "date": "2018-08-11",
+    "origin": "numeric",
+    "target": "prime-digits",
+    "schema": [
+      "n"
+    ],
+    "params": {
+      "limit": 999
+    },
+    "variants": [
+      {
+        "limit": 222
+      },
+      {
+        "limit": 223
+      },
+      {
+        "limit": 772
+      }
+    ],
+    "zh": "不超过{integer:limit}且每一位都是质数的最大三位质数是多少？",
+    "en": "What is the largest three-digit prime at most {integer:limit} whose digits are all prime?",
+    "domain": "100 <= limit <= 999"
+  },
+  {
+    "id": "P2",
+    "source": "https://math.stackexchange.com/questions/1672226",
+    "author": "Mathinator06",
+    "date": "2016-02-25",
+    "origin": "numeric",
+    "target": "prime-squares",
+    "schema": [
+      "n"
+    ],
+    "params": {
+      "limit": 99
+    },
+    "variants": [
+      {
+        "limit": 12
+      },
+      {
+        "limit": 13
+      },
+      {
+        "limit": 52
+      }
+    ],
+    "zh": "不超过{integer:limit}且能写成两个质数的平方和的最大质数是多少？",
+    "en": "What is the largest prime at most {integer:limit} that is a sum of two prime squares?",
+    "domain": "1 <= limit <= 99"
+  },
+  {
+    "id": "P3",
+    "source": "https://math.stackexchange.com/questions/4673943",
+    "author": "user874087",
+    "date": "2023-04-06",
+    "origin": "numeric",
+    "target": "prime-goldbach",
+    "schema": [
+      "n",
+      "ways"
+    ],
+    "params": {
+      "limit": 99
+    },
+    "variants": [
+      {
+        "limit": 14
+      },
+      {
+        "limit": 70
+      },
+      {
+        "limit": 89
+      }
+    ],
+    "zh": "不超过{integer:limit}的两位数中，哪些写成两个质数之和的无序分法最多？各有几种？",
+    "en": "Among two-digit integers up to {integer:limit}, which have the most unordered prime pairs summing to them, and how many?",
+    "domain": "10 <= limit <= 99"
+  },
+  {
+    "id": "C1",
+    "source": "https://math.stackexchange.com/questions/1131049",
+    "author": "user180834",
+    "date": "2015-02-02",
+    "origin": "numeric",
+    "target": "catalan-trees",
+    "schema": [
+      "ways"
+    ],
+    "params": {
+      "keys": 5
+    },
+    "variants": [
+      {
+        "keys": 1
+      },
+      {
+        "keys": 6
+      },
+      {
+        "keys": 9
+      }
+    ],
+    "zh": "用从1到{integer:keys}的每个整数各作一次键，能构成多少棵二叉搜索树？",
+    "en": "How many binary search trees use each key from 1 through {integer:keys} exactly once?",
+    "domain": "1 <= keys <= 9"
+  },
+  {
+    "id": "C2",
+    "source": "https://math.stackexchange.com/questions/2565257",
+    "author": "zipzip12",
+    "date": "2017-12-13",
+    "origin": "numeric",
+    "target": "catalan-chord",
+    "schema": [
+      "left",
+      "right",
+      "a",
+      "b",
+      "ways"
+    ],
+    "params": {
+      "points": 24,
+      "partner": 10
+    },
+    "variants": [
+      {
+        "points": 8,
+        "partner": 4
+      },
+      {
+        "points": 12,
+        "partner": 6
+      },
+      {
+        "points": 10,
+        "partner": 5
+      }
+    ],
+    "zh": "圆周上依次编号的{integer:points}个点，指定1号与{integer:partner}号相连。从含2号点的一侧说起，两侧各有几对、各有几种配法，共有几种不交叉的完全配对？",
+    "en": "Number {integer:points} points consecutively around a circle and join 1 to {integer:partner}. Starting with the side containing point 2, give the pair counts and noncrossing matching counts on both sides and the total.",
+    "domain": "points even. 2 <= partner - 2 <= 18 and 2 <= points - partner <= 18. For even regions, product <= 9999. Odd regions yield no row."
+  },
+  {
+    "id": "C3",
+    "source": "https://math.stackexchange.com/questions/2135251",
+    "author": "Mare",
+    "date": "2017-02-08",
+    "origin": "bounded",
+    "target": "catalan-gcd",
+    "schema": [
+      "i",
+      "n"
+    ],
+    "params": {
+      "limit": 9999
+    },
+    "variants": [
+      {
+        "limit": 4
+      },
+      {
+        "limit": 428
+      },
+      {
+        "limit": 429
+      }
+    ],
+    "zh": "正下标的卡特兰数中，哪些不超过{integer:limit}且加一与减一所得两数的最大公约数大于一？",
+    "en": "For positive indices, which Catalan numbers up to {integer:limit} have a predecessor and successor with a common divisor greater than one?",
+    "domain": "1 <= limit <= 9999, applied to C_i with i >= 1"
+  },
+  {
+    "id": "L1",
+    "source": "https://math.stackexchange.com/questions/1166269",
+    "author": "dosmath",
+    "date": "2015-02-26",
+    "origin": "bounded",
+    "target": "lucas-seats",
+    "schema": [
+      "i",
+      "n",
+      "left",
+      "right"
+    ],
+    "params": {
+      "limit": 9999
+    },
+    "variants": [
+      {
+        "limit": 3
+      },
+      {
+        "limit": 47
+      },
+      {
+        "limit": 322
+      }
+    ],
+    "zh": "至少三把椅子围成一圈，选出互不相邻的椅子，允许空选。总数不超过{integer:limit}时，按圈长列出总数以及首席选与不选的分项。",
+    "en": "For cycles of at least three chairs with at most {integer:limit} nonadjacent subsets including the empty set, give the size and counts in total, with the first chair and without it.",
+    "domain": "1 <= limit <= 9999, applied to L_i with i >= 3"
+  },
+  {
+    "id": "L2",
+    "source": "https://math.stackexchange.com/questions/4247252",
+    "author": "dodicta",
+    "date": "2021-09-11",
+    "origin": "bounded",
+    "target": "lucas-shift",
+    "schema": [
+      "i",
+      "n",
+      "p"
+    ],
+    "params": {
+      "limit": 9999
+    },
+    "variants": [
+      {
+        "limit": 2
+      },
+      {
+        "limit": 17
+      },
+      {
+        "limit": 18
+      }
+    ],
+    "zh": "不超过{integer:limit}的卢卡斯数中，哪些减一后是质数？",
+    "en": "Which Lucas numbers at most {integer:limit} become prime when decreased by one?",
+    "domain": "1 <= limit <= 9999, applied to L_i with i >= 1"
+  },
+  {
+    "id": "L3",
+    "source": "https://math.stackexchange.com/questions/2196760",
+    "author": "Student",
+    "date": "2017-03-21",
+    "origin": "bounded",
+    "target": "lucas-factor",
+    "schema": [
+      "i",
+      "n",
+      "p"
+    ],
+    "params": {
+      "limit": 9999
+    },
+    "variants": [
+      {
+        "limit": 7
+      },
+      {
+        "limit": 123
+      },
+      {
+        "limit": 2206
+      }
+    ],
+    "zh": "不超过{integer:limit}且下标为偶数又不是三的倍数的卢卡斯数，各自模四余三的最小质因子是什么？",
+    "en": "For Lucas numbers up to {integer:limit} at even indices not divisible by three, give the least prime factor congruent to three modulo four.",
+    "domain": "1 <= limit <= 9999, applied to L_i with i >= 1"
+  },
+  {
+    "id": "D1",
+    "source": "https://math.stackexchange.com/questions/2293589",
+    "author": "user448692",
+    "date": "2017-05-23",
+    "origin": "numeric",
+    "target": "partition-profile",
+    "schema": [
+      "all",
+      "atleast",
+      "atmost",
+      "padded"
+    ],
+    "params": {
+      "total": 8
+    },
+    "variants": [
+      {
+        "total": 3
+      },
+      {
+        "total": 7
+      },
+      {
+        "total": 12
+      }
+    ],
+    "zh": "把{integer:total}无序分拆，任意个正部件、至少三个正部件、至多三个正部件、恰好三个非负部件各有几种？",
+    "en": "Count partitions of {integer:total} with any number, at least three, or at most three positive parts, and with exactly three nonnegative parts.",
+    "domain": "3 <= total <= 32"
+  },
+  {
+    "id": "D2",
+    "source": "https://math.stackexchange.com/questions/33300",
+    "author": "Losy",
+    "date": "2011-04-16",
+    "origin": "numeric",
+    "target": "partition-large",
+    "schema": [
+      "ways"
+    ],
+    "params": {
+      "total": 13
+    },
+    "variants": [
+      {
+        "total": 3
+      },
+      {
+        "total": 10
+      },
+      {
+        "total": 32
+      }
+    ],
+    "zh": "把{integer:total}无序分拆为每项至少是三的整数，允许单项，共有几种？",
+    "en": "How many unordered partitions of {integer:total} have every part at least three, allowing a single part?",
+    "domain": "3 <= total <= 32"
+  },
+  {
+    "id": "D3",
+    "source": "https://math.stackexchange.com/questions/45496",
+    "author": "Alexandros Marinos",
+    "date": "2011-06-15",
+    "origin": "answer-example",
+    "example_by": "Henry",
+    "target": "partition-primes",
+    "schema": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e"
+    ],
+    "params": {
+      "total": 40
+    },
+    "variants": [
+      {
+        "total": 27
+      },
+      {
+        "total": 28
+      },
+      {
+        "total": 53
+      }
+    ],
+    "zh": "把{integer:total}写成五个互异质数之和，按递增次序列出所有分拆。",
+    "en": "List every partition of {integer:total} into five distinct primes, writing each in increasing order.",
+    "domain": "27 <= total <= 53"
+  }
+]

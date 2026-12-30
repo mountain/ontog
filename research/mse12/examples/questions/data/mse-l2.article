@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+不超过{integer:limit}的卢卡斯数中，哪些减一后是质数？
+Which Lucas numbers at most {integer:limit} become prime when decreased by one?

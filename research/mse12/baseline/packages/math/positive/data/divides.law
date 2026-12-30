@@ -1,0 +1,4 @@
+{template:zh}｜{template:math}
+
+{n:d} 是 {n:n} 的正约数，商为 {n:q}。
+{n:d} × {n:q} = {n:n}

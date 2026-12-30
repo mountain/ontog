@@ -1,0 +1,5 @@
+{relation:source}｜{template:item}｜{template:result}
+
+with-three-divisors
+{integer:n}
+{integer:n}

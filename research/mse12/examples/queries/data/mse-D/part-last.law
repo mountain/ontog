@@ -1,0 +1,10 @@
+{template:zh}｜{template:math}
+
+{n:d} + {n:e} = {n:pair}
+{n:d} + {n:e} = {n:pair}
+
+{n:d} + 1 = {n:mine}
+{n:d} + 1 = {n:mine}
+
+{n:mine} ≤ {n:e} ≤ {n:total}
+{n:mine} ≤ {n:e} ≤ {n:total}

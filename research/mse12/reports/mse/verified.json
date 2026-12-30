@@ -1,0 +1,1603 @@
+{
+  "cases": [
+    {
+      "id": "P1",
+      "params": {
+        "limit": 999
+      },
+      "rows": [
+        [
+          773
+        ]
+      ],
+      "schema": [
+        "n"
+      ],
+      "work": 1276
+    },
+    {
+      "id": "P1-1",
+      "params": {
+        "limit": 222
+      },
+      "rows": [],
+      "schema": [
+        "n"
+      ],
+      "work": 10002
+    },
+    {
+      "id": "P1-2",
+      "params": {
+        "limit": 223
+      },
+      "rows": [
+        [
+          223
+        ]
+      ],
+      "schema": [
+        "n"
+      ],
+      "work": 10085
+    },
+    {
+      "id": "P1-3",
+      "params": {
+        "limit": 772
+      },
+      "rows": [
+        [
+          757
+        ]
+      ],
+      "schema": [
+        "n"
+      ],
+      "work": 1555
+    },
+    {
+      "id": "P2",
+      "params": {
+        "limit": 99
+      },
+      "rows": [
+        [
+          53
+        ]
+      ],
+      "schema": [
+        "n"
+      ],
+      "work": 2953
+    },
+    {
+      "id": "P2-1",
+      "params": {
+        "limit": 12
+      },
+      "rows": [],
+      "schema": [
+        "n"
+      ],
+      "work": 2401
+    },
+    {
+      "id": "P2-2",
+      "params": {
+        "limit": 13
+      },
+      "rows": [
+        [
+          13
+        ]
+      ],
+      "schema": [
+        "n"
+      ],
+      "work": 2469
+    },
+    {
+      "id": "P2-3",
+      "params": {
+        "limit": 52
+      },
+      "rows": [
+        [
+          29
+        ]
+      ],
+      "schema": [
+        "n"
+      ],
+      "work": 2700
+    },
+    {
+      "id": "P3",
+      "params": {
+        "limit": 99
+      },
+      "rows": [
+        [
+          90,
+          9
+        ]
+      ],
+      "schema": [
+        "n",
+        "ways"
+      ],
+      "work": 447697
+    },
+    {
+      "id": "P3-1",
+      "params": {
+        "limit": 14
+      },
+      "rows": [
+        [
+          10,
+          2
+        ],
+        [
+          14,
+          2
+        ]
+      ],
+      "schema": [
+        "n",
+        "ways"
+      ],
+      "work": 4935
+    },
+    {
+      "id": "P3-2",
+      "params": {
+        "limit": 70
+      },
+      "rows": [
+        [
+          60,
+          6
+        ],
+        [
+          66,
+          6
+        ]
+      ],
+      "schema": [
+        "n",
+        "ways"
+      ],
+      "work": 218177
+    },
+    {
+      "id": "P3-3",
+      "params": {
+        "limit": 89
+      },
+      "rows": [
+        [
+          84,
+          8
+        ]
+      ],
+      "schema": [
+        "n",
+        "ways"
+      ],
+      "work": 358549
+    },
+    {
+      "id": "C1",
+      "params": {
+        "keys": 5
+      },
+      "rows": [
+        [
+          42
+        ]
+      ],
+      "schema": [
+        "ways"
+      ],
+      "work": 55
+    },
+    {
+      "id": "C1-1",
+      "params": {
+        "keys": 1
+      },
+      "rows": [
+        [
+          1
+        ]
+      ],
+      "schema": [
+        "ways"
+      ],
+      "work": 27
+    },
+    {
+      "id": "C1-2",
+      "params": {
+        "keys": 6
+      },
+      "rows": [
+        [
+          132
+        ]
+      ],
+      "schema": [
+        "ways"
+      ],
+      "work": 62
+    },
+    {
+      "id": "C1-3",
+      "params": {
+        "keys": 9
+      },
+      "rows": [
+        [
+          4862
+        ]
+      ],
+      "schema": [
+        "ways"
+      ],
+      "work": 83
+    },
+    {
+      "id": "C2",
+      "params": {
+        "partner": 10,
+        "points": 24
+      },
+      "rows": [
+        [
+          4,
+          7,
+          14,
+          429,
+          6006
+        ]
+      ],
+      "schema": [
+        "left",
+        "right",
+        "a",
+        "b",
+        "ways"
+      ],
+      "work": 132
+    },
+    {
+      "id": "C2-1",
+      "params": {
+        "partner": 4,
+        "points": 8
+      },
+      "rows": [
+        [
+          1,
+          2,
+          1,
+          2,
+          2
+        ]
+      ],
+      "schema": [
+        "left",
+        "right",
+        "a",
+        "b",
+        "ways"
+      ],
+      "work": 76
+    },
+    {
+      "id": "C2-2",
+      "params": {
+        "partner": 6,
+        "points": 12
+      },
+      "rows": [
+        [
+          2,
+          3,
+          2,
+          5,
+          10
+        ]
+      ],
+      "schema": [
+        "left",
+        "right",
+        "a",
+        "b",
+        "ways"
+      ],
+      "work": 90
+    },
+    {
+      "id": "C2-3",
+      "params": {
+        "partner": 5,
+        "points": 10
+      },
+      "rows": [],
+      "schema": [
+        "left",
+        "right",
+        "a",
+        "b",
+        "ways"
+      ],
+      "work": 5
+    },
+    {
+      "id": "C3",
+      "params": {
+        "limit": 9999
+      },
+      "rows": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          7,
+          429
+        ]
+      ],
+      "schema": [
+        "i",
+        "n"
+      ],
+      "work": 114
+    },
+    {
+      "id": "C3-1",
+      "params": {
+        "limit": 4
+      },
+      "rows": [
+        [
+          1,
+          1
+        ]
+      ],
+      "schema": [
+        "i",
+        "n"
+      ],
+      "work": 33
+    },
+    {
+      "id": "C3-2",
+      "params": {
+        "limit": 428
+      },
+      "rows": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "schema": [
+        "i",
+        "n"
+      ],
+      "work": 79
+    },
+    {
+      "id": "C3-3",
+      "params": {
+        "limit": 429
+      },
+      "rows": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          7,
+          429
+        ]
+      ],
+      "schema": [
+        "i",
+        "n"
+      ],
+      "work": 92
+    },
+    {
+      "id": "L1",
+      "params": {
+        "limit": 9999
+      },
+      "rows": [
+        [
+          3,
+          4,
+          1,
+          3
+        ],
+        [
+          4,
+          7,
+          2,
+          5
+        ],
+        [
+          5,
+          11,
+          3,
+          8
+        ],
+        [
+          6,
+          18,
+          5,
+          13
+        ],
+        [
+          7,
+          29,
+          8,
+          21
+        ],
+        [
+          8,
+          47,
+          13,
+          34
+        ],
+        [
+          9,
+          76,
+          21,
+          55
+        ],
+        [
+          10,
+          123,
+          34,
+          89
+        ],
+        [
+          11,
+          199,
+          55,
+          144
+        ],
+        [
+          12,
+          322,
+          89,
+          233
+        ],
+        [
+          13,
+          521,
+          144,
+          377
+        ],
+        [
+          14,
+          843,
+          233,
+          610
+        ],
+        [
+          15,
+          1364,
+          377,
+          987
+        ],
+        [
+          16,
+          2207,
+          610,
+          1597
+        ],
+        [
+          17,
+          3571,
+          987,
+          2584
+        ],
+        [
+          18,
+          5778,
+          1597,
+          4181
+        ],
+        [
+          19,
+          9349,
+          2584,
+          6765
+        ]
+      ],
+      "schema": [
+        "i",
+        "n",
+        "left",
+        "right"
+      ],
+      "work": 1677
+    },
+    {
+      "id": "L1-1",
+      "params": {
+        "limit": 3
+      },
+      "rows": [],
+      "schema": [
+        "i",
+        "n",
+        "left",
+        "right"
+      ],
+      "work": 62
+    },
+    {
+      "id": "L1-2",
+      "params": {
+        "limit": 47
+      },
+      "rows": [
+        [
+          3,
+          4,
+          1,
+          3
+        ],
+        [
+          4,
+          7,
+          2,
+          5
+        ],
+        [
+          5,
+          11,
+          3,
+          8
+        ],
+        [
+          6,
+          18,
+          5,
+          13
+        ],
+        [
+          7,
+          29,
+          8,
+          21
+        ],
+        [
+          8,
+          47,
+          13,
+          34
+        ]
+      ],
+      "schema": [
+        "i",
+        "n",
+        "left",
+        "right"
+      ],
+      "work": 401
+    },
+    {
+      "id": "L1-3",
+      "params": {
+        "limit": 322
+      },
+      "rows": [
+        [
+          3,
+          4,
+          1,
+          3
+        ],
+        [
+          4,
+          7,
+          2,
+          5
+        ],
+        [
+          5,
+          11,
+          3,
+          8
+        ],
+        [
+          6,
+          18,
+          5,
+          13
+        ],
+        [
+          7,
+          29,
+          8,
+          21
+        ],
+        [
+          8,
+          47,
+          13,
+          34
+        ],
+        [
+          9,
+          76,
+          21,
+          55
+        ],
+        [
+          10,
+          123,
+          34,
+          89
+        ],
+        [
+          11,
+          199,
+          55,
+          144
+        ],
+        [
+          12,
+          322,
+          89,
+          233
+        ]
+      ],
+      "schema": [
+        "i",
+        "n",
+        "left",
+        "right"
+      ],
+      "work": 767
+    },
+    {
+      "id": "L2",
+      "params": {
+        "limit": 9999
+      },
+      "rows": [
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          3
+        ],
+        [
+          6,
+          18,
+          17
+        ]
+      ],
+      "schema": [
+        "i",
+        "n",
+        "p"
+      ],
+      "work": 2094
+    },
+    {
+      "id": "L2-1",
+      "params": {
+        "limit": 2
+      },
+      "rows": [],
+      "schema": [
+        "i",
+        "n",
+        "p"
+      ],
+      "work": 20
+    },
+    {
+      "id": "L2-2",
+      "params": {
+        "limit": 17
+      },
+      "rows": [
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          3
+        ]
+      ],
+      "schema": [
+        "i",
+        "n",
+        "p"
+      ],
+      "work": 274
+    },
+    {
+      "id": "L2-3",
+      "params": {
+        "limit": 18
+      },
+      "rows": [
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          3
+        ],
+        [
+          6,
+          18,
+          17
+        ]
+      ],
+      "schema": [
+        "i",
+        "n",
+        "p"
+      ],
+      "work": 369
+    },
+    {
+      "id": "L3",
+      "params": {
+        "limit": 9999
+      },
+      "rows": [
+        [
+          2,
+          3,
+          3
+        ],
+        [
+          4,
+          7,
+          7
+        ],
+        [
+          8,
+          47,
+          47
+        ],
+        [
+          10,
+          123,
+          3
+        ],
+        [
+          14,
+          843,
+          3
+        ],
+        [
+          16,
+          2207,
+          2207
+        ]
+      ],
+      "schema": [
+        "i",
+        "n",
+        "p"
+      ],
+      "work": 19491
+    },
+    {
+      "id": "L3-1",
+      "params": {
+        "limit": 7
+      },
+      "rows": [
+        [
+          2,
+          3,
+          3
+        ],
+        [
+          4,
+          7,
+          7
+        ]
+      ],
+      "schema": [
+        "i",
+        "n",
+        "p"
+      ],
+      "work": 306
+    },
+    {
+      "id": "L3-2",
+      "params": {
+        "limit": 123
+      },
+      "rows": [
+        [
+          2,
+          3,
+          3
+        ],
+        [
+          4,
+          7,
+          7
+        ],
+        [
+          8,
+          47,
+          47
+        ],
+        [
+          10,
+          123,
+          3
+        ]
+      ],
+      "schema": [
+        "i",
+        "n",
+        "p"
+      ],
+      "work": 1010
+    },
+    {
+      "id": "L3-3",
+      "params": {
+        "limit": 2206
+      },
+      "rows": [
+        [
+          2,
+          3,
+          3
+        ],
+        [
+          4,
+          7,
+          7
+        ],
+        [
+          8,
+          47,
+          47
+        ],
+        [
+          10,
+          123,
+          3
+        ],
+        [
+          14,
+          843,
+          3
+        ]
+      ],
+      "schema": [
+        "i",
+        "n",
+        "p"
+      ],
+      "work": 1194
+    },
+    {
+      "id": "D1",
+      "params": {
+        "total": 8
+      },
+      "rows": [
+        [
+          22,
+          17,
+          10,
+          10
+        ]
+      ],
+      "schema": [
+        "all",
+        "atleast",
+        "atmost",
+        "padded"
+      ],
+      "work": 1095
+    },
+    {
+      "id": "D1-1",
+      "params": {
+        "total": 3
+      },
+      "rows": [
+        [
+          3,
+          1,
+          3,
+          3
+        ]
+      ],
+      "schema": [
+        "all",
+        "atleast",
+        "atmost",
+        "padded"
+      ],
+      "work": 336
+    },
+    {
+      "id": "D1-2",
+      "params": {
+        "total": 7
+      },
+      "rows": [
+        [
+          15,
+          11,
+          8,
+          8
+        ]
+      ],
+      "schema": [
+        "all",
+        "atleast",
+        "atmost",
+        "padded"
+      ],
+      "work": 904
+    },
+    {
+      "id": "D1-3",
+      "params": {
+        "total": 12
+      },
+      "rows": [
+        [
+          77,
+          70,
+          19,
+          19
+        ]
+      ],
+      "schema": [
+        "all",
+        "atleast",
+        "atmost",
+        "padded"
+      ],
+      "work": 2015
+    },
+    {
+      "id": "D2",
+      "params": {
+        "total": 13
+      },
+      "rows": [
+        [
+          10
+        ]
+      ],
+      "schema": [
+        "ways"
+      ],
+      "work": 134
+    },
+    {
+      "id": "D2-1",
+      "params": {
+        "total": 3
+      },
+      "rows": [
+        [
+          1
+        ]
+      ],
+      "schema": [
+        "ways"
+      ],
+      "work": 44
+    },
+    {
+      "id": "D2-2",
+      "params": {
+        "total": 10
+      },
+      "rows": [
+        [
+          5
+        ]
+      ],
+      "schema": [
+        "ways"
+      ],
+      "work": 107
+    },
+    {
+      "id": "D2-3",
+      "params": {
+        "total": 32
+      },
+      "rows": [
+        [
+          468
+        ]
+      ],
+      "schema": [
+        "ways"
+      ],
+      "work": 305
+    },
+    {
+      "id": "D3",
+      "params": {
+        "total": 40
+      },
+      "rows": [
+        [
+          2,
+          3,
+          5,
+          7,
+          23
+        ],
+        [
+          2,
+          3,
+          5,
+          11,
+          19
+        ],
+        [
+          2,
+          3,
+          5,
+          13,
+          17
+        ],
+        [
+          2,
+          3,
+          7,
+          11,
+          17
+        ]
+      ],
+      "schema": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "work": 7734
+    },
+    {
+      "id": "D3-1",
+      "params": {
+        "total": 27
+      },
+      "rows": [],
+      "schema": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "work": 1816
+    },
+    {
+      "id": "D3-2",
+      "params": {
+        "total": 28
+      },
+      "rows": [
+        [
+          2,
+          3,
+          5,
+          7,
+          11
+        ]
+      ],
+      "schema": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "work": 2138
+    },
+    {
+      "id": "D3-3",
+      "params": {
+        "total": 53
+      },
+      "rows": [
+        [
+          3,
+          7,
+          11,
+          13,
+          19
+        ],
+        [
+          5,
+          7,
+          11,
+          13,
+          17
+        ]
+      ],
+      "schema": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "work": 20281
+    }
+  ],
+  "counters": {
+    "C1": {
+      "laws": {
+        "math/positive/successor.law": 4,
+        "numbers/catalan-keys-count.law": 1,
+        "numbers/catalan-keys-index.law": 1,
+        "numbers/catalan-next.law": 4
+      },
+      "rows": 1,
+      "stops": {
+        "numbers/catalan-at.once": 1
+      },
+      "visits": {
+        "numbers/catalan-at.once": 1,
+        "numbers/catalan-ceiling.relation": 1,
+        "numbers/catalan-keys-count.law": 1,
+        "numbers/catalan-keys-index.law": 1,
+        "numbers/catalan-numbers.scan": 5,
+        "numbers/catalan-trees.collect": 1,
+        "numbers/positions.interval": 5
+      },
+      "work": 55
+    },
+    "C2": {
+      "laws": {
+        "math/positive/successor.law": 9,
+        "numbers/catalan-combine.law": 1,
+        "numbers/catalan-left-count.law": 1,
+        "numbers/catalan-left-index.law": 1,
+        "numbers/catalan-next.law": 9,
+        "numbers/catalan-right-count.law": 1,
+        "numbers/catalan-right-index.law": 1,
+        "numbers/catalan-split.law": 1
+      },
+      "rows": 1,
+      "stops": {
+        "numbers/catalan-at.once": 2
+      },
+      "visits": {
+        "numbers/catalan-at.once": 2,
+        "numbers/catalan-ceiling.relation": 2,
+        "numbers/catalan-chord.collect": 1,
+        "numbers/catalan-combine.law": 1,
+        "numbers/catalan-left-count.law": 1,
+        "numbers/catalan-left-index.law": 1,
+        "numbers/catalan-left-region.collect": 1,
+        "numbers/catalan-numbers.scan": 11,
+        "numbers/catalan-right-count.law": 1,
+        "numbers/catalan-right-index.law": 1,
+        "numbers/catalan-right-region.collect": 1,
+        "numbers/catalan-split.law": 1,
+        "numbers/positions.interval": 11
+      },
+      "work": 132
+    },
+    "C3": {
+      "laws": {
+        "math/positive/successor.law": 9,
+        "numbers/catalan-next.law": 9,
+        "numbers/catalan-odd.law": 9
+      },
+      "rows": 3,
+      "stops": {
+        "numbers/catalan-numbers.scan": 1
+      },
+      "visits": {
+        "numbers/catalan-gcd.collect": 3,
+        "numbers/catalan-numbers.scan": 9,
+        "numbers/catalan-odd.law": 3,
+        "numbers/positions.interval": 10
+      },
+      "work": 114
+    },
+    "D1": {
+      "laws": {
+        "logic/finite/increment.law": 13,
+        "math/positive/successor.law": 95,
+        "numbers/part-bounds.law": 2,
+        "numbers/part-decreasing.law": 90,
+        "numbers/part-pentagonal.law": 7,
+        "numbers/part-select.law": 1,
+        "numbers/part-summary.law": 1,
+        "numbers/part-unshift.law": 8
+      },
+      "rows": 1,
+      "stops": {},
+      "visits": {
+        "numbers/part-at.collect": 1,
+        "numbers/part-blank.relation": 1,
+        "numbers/part-bounds.law": 2,
+        "numbers/part-decreasing.law": 20,
+        "numbers/part-indices.interval": 8,
+        "numbers/part-memory.scan": 8,
+        "numbers/part-select.law": 1,
+        "numbers/part-summary.law": 1,
+        "numbers/part-triples.collect": 20,
+        "numbers/part-two.collect": 5,
+        "numbers/part-unshift.law": 8,
+        "numbers/part-uptothree.count": 1,
+        "numbers/part-uptotwo.count": 1,
+        "numbers/part-y.interval": 90,
+        "numbers/part-z.interval": 18,
+        "numbers/partition-numbers.collect": 8,
+        "numbers/partition-profile.collect": 1
+      },
+      "work": 1095
+    },
+    "D2": {
+      "laws": {
+        "math/positive/successor.law": 12,
+        "numbers/part-no-small.law": 1,
+        "numbers/part-pentagonal.law": 12,
+        "numbers/part-select.law": 1
+      },
+      "rows": 1,
+      "stops": {},
+      "visits": {
+        "numbers/part-indices.interval": 13,
+        "numbers/part-memory.scan": 13,
+        "numbers/part-no-small.law": 1,
+        "numbers/part-select.law": 1,
+        "numbers/part-with-history.collect": 13,
+        "numbers/partition-large.collect": 1
+      },
+      "work": 134
+    },
+    "D3": {
+      "laws": {
+        "math/positive/nontrivial.law": 343,
+        "math/positive/successor.law": 654,
+        "numbers/part-last.law": 96,
+        "numbers/part-pass-a.law": 5,
+        "numbers/part-pass-b.law": 14,
+        "numbers/part-pass-c.law": 23,
+        "numbers/part-pass-d.law": 25,
+        "numbers/part-pass-e.law": 7,
+        "numbers/part-room-c.law": 110,
+        "numbers/part-room-d.law": 155,
+        "numbers/part-room.law": 39
+      },
+      "rows": 4,
+      "stops": {
+        "numbers/has-factor.exists": 49
+      },
+      "visits": {
+        "math/positive/nontrivial.law": 49,
+        "numbers/has-factor.exists": 74,
+        "numbers/inner-pairs.collect": 49,
+        "numbers/negative.relation": 25,
+        "numbers/part-first.interval": 39,
+        "numbers/part-fourth.interval": 96,
+        "numbers/part-last.law": 25,
+        "numbers/part-pass-a.law": 5,
+        "numbers/part-pass-b.law": 14,
+        "numbers/part-pass-c.law": 23,
+        "numbers/part-pass-d.law": 25,
+        "numbers/part-pass-e.law": 7,
+        "numbers/part-prime-a.collect": 3,
+        "numbers/part-prime-b.collect": 6,
+        "numbers/part-prime-c.collect": 5,
+        "numbers/part-prime-d.collect": 7,
+        "numbers/part-prime-e.collect": 4,
+        "numbers/part-room-c.law": 14,
+        "numbers/part-room-d.law": 23,
+        "numbers/part-room.law": 5,
+        "numbers/part-second.interval": 110,
+        "numbers/part-third.interval": 155,
+        "numbers/partition-primes.collect": 4,
+        "numbers/trials.interval": 343
+      },
+      "work": 7734
+    },
+    "L1": {
+      "laws": {
+        "math/positive/successor.law": 190,
+        "numbers/advance-pair.law": 19,
+        "numbers/lucas-fib-step.law": 171,
+        "numbers/lucas-seating-split.law": 19
+      },
+      "rows": 17,
+      "stops": {
+        "numbers/lucas-neighbors.once": 19,
+        "numbers/lucas-numbers.scan": 1
+      },
+      "visits": {
+        "numbers/lucas-fib-pairs.scan": 190,
+        "numbers/lucas-neighbors.once": 19,
+        "numbers/lucas-numbers.scan": 19,
+        "numbers/lucas-seating-split.law": 17,
+        "numbers/lucas-seats.collect": 17,
+        "numbers/positions.interval": 210
+      },
+      "work": 1677
+    },
+    "L2": {
+      "laws": {
+        "math/positive/eligible.law": 18,
+        "math/positive/nontrivial.law": 116,
+        "math/positive/successor.law": 120,
+        "numbers/advance-pair.law": 19,
+        "numbers/lucas-candidate-as-number.law": 18,
+        "numbers/lucas-predecessor.law": 19,
+        "numbers/next-candidate.law": 101
+      },
+      "rows": 3,
+      "stops": {
+        "numbers/has-small-factor.exists": 15,
+        "numbers/lucas-numbers.scan": 1,
+        "numbers/small-candidates.scan": 3
+      },
+      "visits": {
+        "math/positive/eligible.law": 18,
+        "math/positive/nontrivial.law": 15,
+        "numbers/has-small-factor.exists": 18,
+        "numbers/lucas-candidate-as-number.law": 18,
+        "numbers/lucas-numbers.scan": 19,
+        "numbers/lucas-predecessor.law": 18,
+        "numbers/lucas-prime.collect": 3,
+        "numbers/lucas-shift.collect": 3,
+        "numbers/negative.relation": 3,
+        "numbers/positions.interval": 139,
+        "numbers/prime-value.collect": 3,
+        "numbers/small-candidates.scan": 116,
+        "numbers/small-pairs.collect": 15
+      },
+      "work": 2094
+    },
+    "L3": {
+      "laws": {
+        "math/positive/eligible.law": 6,
+        "math/positive/nontrivial.law": 57,
+        "math/positive/successor.law": 2340,
+        "numbers/advance-pair.law": 19,
+        "numbers/lucas-candidate-as-number.law": 6,
+        "numbers/lucas-even-index.law": 19,
+        "numbers/lucas-factor-test.law": 2270,
+        "numbers/lucas-third.law": 9,
+        "numbers/next-candidate.law": 57
+      },
+      "rows": 6,
+      "stops": {
+        "numbers/lucas-multiple-of-three.exists": 3,
+        "numbers/lucas-numbers.scan": 1,
+        "numbers/lucas-witness.once": 6,
+        "numbers/small-candidates.scan": 6
+      },
+      "visits": {
+        "math/positive/eligible.law": 6,
+        "numbers/has-small-factor.exists": 6,
+        "numbers/lucas-candidate-as-number.law": 6,
+        "numbers/lucas-candidates.interval": 2270,
+        "numbers/lucas-eligible-index.collect": 6,
+        "numbers/lucas-even-index.law": 9,
+        "numbers/lucas-factor-test.law": 6,
+        "numbers/lucas-factor.collect": 6,
+        "numbers/lucas-multiple-of-three.exists": 9,
+        "numbers/lucas-numbers.scan": 19,
+        "numbers/lucas-prime.collect": 6,
+        "numbers/lucas-third.law": 3,
+        "numbers/lucas-witness.once": 6,
+        "numbers/lucas-witnesses.collect": 6,
+        "numbers/negative.relation": 12,
+        "numbers/positions.interval": 83,
+        "numbers/prime-value.collect": 6,
+        "numbers/small-candidates.scan": 57
+      },
+      "work": 19491
+    },
+    "P1": {
+      "laws": {
+        "logic/finite/backward.law": 10,
+        "math/positive/eligible.law": 16,
+        "math/positive/nontrivial.law": 83,
+        "math/positive/successor.law": 68,
+        "numbers/next-candidate.law": 33,
+        "numbers/pri-digit-as-p.law": 4,
+        "numbers/pri-digit-as-q.law": 1,
+        "numbers/pri-three-places.law": 3,
+        "numbers/pri-two-places.law": 1
+      },
+      "rows": 1,
+      "stops": {
+        "numbers/has-factor.exists": 8,
+        "numbers/has-small-factor.exists": 2,
+        "numbers/prime-digits.once": 1,
+        "numbers/small-candidates.scan": 1
+      },
+      "visits": {
+        "math/positive/eligible.law": 16,
+        "math/positive/nontrivial.law": 10,
+        "numbers/has-factor.exists": 13,
+        "numbers/has-small-factor.exists": 3,
+        "numbers/inner-pairs.collect": 8,
+        "numbers/negative.relation": 6,
+        "numbers/positions.interval": 36,
+        "numbers/pri-digit-as-p.law": 4,
+        "numbers/pri-digit-as-q.law": 1,
+        "numbers/pri-digit-p.collect": 4,
+        "numbers/pri-digit-q.collect": 1,
+        "numbers/pri-digits-down.interval": 13,
+        "numbers/pri-prefix.collect": 1,
+        "numbers/pri-three-digit-primes.collect": 1,
+        "numbers/pri-three-places.law": 3,
+        "numbers/pri-two-places.law": 1,
+        "numbers/prime-by-absence.collect": 5,
+        "numbers/prime-digits.once": 1,
+        "numbers/prime-value.collect": 1,
+        "numbers/small-candidates.scan": 35,
+        "numbers/small-pairs.collect": 2,
+        "numbers/trials.interval": 48
+      },
+      "work": 1276
+    },
+    "P2": {
+      "laws": {
+        "logic/finite/backward.law": 35,
+        "logic/finite/identity.law": 1,
+        "logic/finite/larger.law": 2,
+        "math/positive/eligible.law": 50,
+        "math/positive/nontrivial.law": 159,
+        "math/positive/successor.law": 112,
+        "numbers/next-candidate.law": 22,
+        "numbers/pri-add-squares.law": 16,
+        "numbers/pri-digit-as-p.law": 4,
+        "numbers/pri-digit-as-q.law": 16
+      },
+      "rows": 1,
+      "stops": {
+        "numbers/has-factor.exists": 20,
+        "numbers/has-small-factor.exists": 7,
+        "numbers/small-candidates.scan": 3
+      },
+      "visits": {
+        "math/positive/eligible.law": 50,
+        "math/positive/nontrivial.law": 27,
+        "numbers/has-factor.exists": 40,
+        "numbers/has-small-factor.exists": 10,
+        "numbers/inner-pairs.collect": 20,
+        "numbers/negative.relation": 23,
+        "numbers/positions.interval": 32,
+        "numbers/pri-add-squares.law": 10,
+        "numbers/pri-digit-as-p.law": 4,
+        "numbers/pri-digit-as-q.law": 16,
+        "numbers/pri-digit-p.collect": 4,
+        "numbers/pri-digit-q.collect": 16,
+        "numbers/pri-digits-down.interval": 40,
+        "numbers/pri-prime-square-sums.collect": 3,
+        "numbers/prime-by-absence.collect": 20,
+        "numbers/prime-squares.maximum": 1,
+        "numbers/prime-value.collect": 3,
+        "numbers/small-candidates.scan": 29,
+        "numbers/small-pairs.collect": 7,
+        "numbers/trials.interval": 130
+      },
+      "work": 2953
+    },
+    "P3": {
+      "laws": {
+        "logic/finite/identity.law": 1,
+        "logic/finite/larger.law": 199,
+        "math/positive/nontrivial.law": 18020,
+        "math/positive/successor.law": 23368,
+        "numbers/next-candidate.law": 13740,
+        "numbers/pri-complement.law": 9630,
+        "numbers/pri-more.law": 268,
+        "numbers/pri-number-p.law": 4680,
+        "numbers/pri-number-q.law": 1668
+      },
+      "rows": 1,
+      "stops": {
+        "numbers/has-small-factor.exists": 4280,
+        "numbers/small-candidates.scan": 2068
+      },
+      "visits": {
+        "math/positive/nontrivial.law": 4280,
+        "numbers/has-small-factor.exists": 6348,
+        "numbers/negative.relation": 2068,
+        "numbers/positions.interval": 20088,
+        "numbers/pri-addends.interval": 9630,
+        "numbers/pri-complement.law": 4680,
+        "numbers/pri-highest.maximum": 1,
+        "numbers/pri-number-p.law": 4680,
+        "numbers/pri-number-q.law": 1668,
+        "numbers/pri-ordinals.scan": 400,
+        "numbers/pri-pairs.collect": 400,
+        "numbers/pri-prime-p.collect": 1668,
+        "numbers/pri-prime-q.collect": 400,
+        "numbers/pri-scores.collect": 400,
+        "numbers/pri-sums.interval": 180,
+        "numbers/prime-goldbach.collect": 1,
+        "numbers/small-candidates.scan": 18020,
+        "numbers/small-pairs.collect": 4280
+      },
+      "work": 447697
+    }
+  },
+  "probes": {
+    "catalan-numbers": {
+      "params": {
+        "limit": 9999
+      },
+      "rows": 9,
+      "work": 69
+    },
+    "lucas-numbers": {
+      "params": {
+        "limit": 9999
+      },
+      "rows": 19,
+      "work": 139
+    },
+    "partition-numbers": {
+      "params": {
+        "total": 33
+      },
+      "rows": 32,
+      "work": 425
+    },
+    "pri-ordinals": {
+      "params": {
+        "n": 90
+      },
+      "rows": 9,
+      "work": 4690
+    }
+  }
+}

@@ -1,0 +1,3 @@
+{template:columns}
+
+# Bind columns to the schema of the public query.

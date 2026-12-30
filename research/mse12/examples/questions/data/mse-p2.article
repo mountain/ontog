@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+不超过{integer:limit}且能写成两个质数的平方和的最大质数是多少？
+What is the largest prime at most {integer:limit} that is a sum of two prime squares?

@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+正下标的卡特兰数中，哪些不超过{integer:limit}且加一与减一所得两数的最大公约数大于一？
+For positive indices, which Catalan numbers up to {integer:limit} have a predecessor and successor with a common divisor greater than one?

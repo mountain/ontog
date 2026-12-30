@@ -1,0 +1,34 @@
+{
+  "base_archive": "OntoG-Fibonacci.zip",
+  "base_sha256": "cdeea709034719e92cd689b78e5e032033b2ed9a4c40511046c9cb0b2adf6edc",
+  "tested_base_binary_sha256": "6fd6ed975382798deffa2369dc1bc1ed0752551e2114587c667ad9afb6725f80",
+  "host": "Linux x86_64, Intel Xeon Platinum 8573C, shared environment",
+  "rust": "1.89.0",
+  "python": "3.12.16",
+  "new_query_directories": {
+    "mse-C": {
+      "files": 22,
+      "stacks": 3,
+      "laws": 10,
+      "bytes": 2217
+    },
+    "mse-D": {
+      "files": 45,
+      "stacks": 4,
+      "laws": 16,
+      "bytes": 7048
+    },
+    "mse-L": {
+      "files": 25,
+      "stacks": 4,
+      "laws": 7,
+      "bytes": 2050
+    },
+    "mse-P": {
+      "files": 31,
+      "stacks": 4,
+      "laws": 9,
+      "bytes": 2674
+    }
+  }
+}

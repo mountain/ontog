@@ -1,0 +1,19 @@
+    Finished `release` profile [optimized] target(s) in 0.02s
+P1  1+3 exact   22 visited relations      1276 work     40.615 ms
+P2  1+3 exact   20 visited relations      2953 work     20.160 ms
+P3  1+3 exact   18 visited relations    447697 work    691.226 ms
+C1  1+3 exact   7 visited relations        55 work     34.671 ms
+C2  1+3 exact   13 visited relations       132 work     41.382 ms
+C3  1+3 exact   4 visited relations       114 work     31.765 ms
+L1  1+3 exact   6 visited relations      1677 work     37.984 ms
+L2  1+3 exact   13 visited relations      2094 work     18.384 ms
+L3  1+3 exact   18 visited relations     19491 work     30.985 ms
+D1  1+3 exact   17 visited relations      1095 work     19.887 ms
+D2  1+3 exact   6 visited relations       134 work     17.676 ms
+D3  1+3 exact   24 visited relations      7734 work     28.075 ms
+PASS  12 primary, 36 parameter changes, 96 bilingual checks, 4 stream/witness checks
+D1 and D2 matched the independent dynamic programs at every total from 3 through 32.
+L3 index then witness | 6 identical rows | 2270 candidates | 19491 work
+L3 witness then index | 6 identical rows | 15998 candidates | 130648 work
+L2 with only the seed changed to (1,1) | (index,Fibonacci,prime) [(4, 3, 2), (6, 8, 7)]
+Fresh MSE-12 run in target/mse.tVyjgS30

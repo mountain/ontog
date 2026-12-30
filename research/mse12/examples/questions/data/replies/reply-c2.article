@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+圆周上有{integer:points}个点，连接1号和{integer:partner}号后，含2号点的一侧配成{integer:left}对，另一侧配成{integer:right}对，分别有{integer:a}种和{integer:b}种配法，共有{integer:ways}种不交叉的完全配对。
+On a circle with {integer:points} points, joining 1 to {integer:partner} leaves {integer:left} pairs on the side containing point 2 and {integer:right} on the other, giving {integer:a} × {integer:b} = {integer:ways} noncrossing perfect matchings.

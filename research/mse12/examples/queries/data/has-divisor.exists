@@ -1,0 +1,5 @@
+{relation:source}｜{template:item}｜{template:result}
+
+divisors
+{integer:d}
+{bool:found}

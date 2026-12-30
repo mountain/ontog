@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+不超过{integer:limit}且每一位都是质数的最大三位质数是多少？
+What is the largest three-digit prime at most {integer:limit} whose digits are all prime?

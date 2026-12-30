@@ -1,0 +1,4 @@
+{template:zh}｜{template:en}
+
+至少三把椅子围成一圈，选出互不相邻的椅子，允许空选。总数不超过{integer:limit}时，按圈长列出总数以及首席选与不选的分项。
+For cycles of at least three chairs with at most {integer:limit} nonadjacent subsets including the empty set, give the size and counts in total, with the first chair and without it.

@@ -1,0 +1,8 @@
+{profile:format}｜{relation:root}｜{integer:steps}｜{integer:work}｜{integer:budget}｜{bool:complete}
+
+wd1-execution-2
+numbers/composite-at-prime.collect
+1950
+1909
+5000000
+false

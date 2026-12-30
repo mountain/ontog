@@ -1,0 +1,8 @@
+{profile:format}｜{relation:root}｜{integer:steps}｜{integer:work}｜{integer:budget}｜{bool:complete}
+
+wd1-execution-2
+numbers/nearest-prime.first
+277
+281
+5000000
+false

@@ -1,0 +1,7 @@
+{operation:load}｜{operation:scan}｜{operation:find}｜{operation:write}｜{operation:remove}
+
+push
+top
+top
+push
+pop

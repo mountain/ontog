@@ -1,0 +1,7 @@
+{template:zh}｜{template:en}
+
+{integer:n}的所有约数
+All divisors of {integer:n}
+
+求{integer:n}的所有正约数
+Find all positive divisors of {integer:n}

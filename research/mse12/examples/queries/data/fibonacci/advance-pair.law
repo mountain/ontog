@@ -1,0 +1,10 @@
+{template:zh}｜{template:math}
+
+{n:following} 的取值范围为 1 至 {n:limit}。
+1 ≤ {n:following} ≤ {n:limit}
+
+{n:following} 的取值范围为 1 至 9999。
+1 ≤ {n:following} ≤ 9999
+
+{n:n} 与 {n:following} 的和为 {n:sum}。
+{n:n} + {n:following} = {n:sum}
