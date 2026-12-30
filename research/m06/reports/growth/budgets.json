@@ -1,0 +1,56 @@
+[
+  {
+    "depth": 14,
+    "engine": "m05",
+    "family": "shifted",
+    "input_bytes": 199,
+    "nodes": 32,
+    "reason": "sequence normalization budget exceeded",
+    "tokens": 268451841
+  },
+  {
+    "depth": 14,
+    "engine": "m05",
+    "family": "regroup",
+    "input_bytes": 244,
+    "nodes": 47,
+    "reason": "sequence normalization budget exceeded",
+    "tokens": 268451841
+  },
+  {
+    "depth": 20,
+    "engine": "m05",
+    "family": "shifted",
+    "input_bytes": 211,
+    "nodes": 44,
+    "reason": "sequence normalization budget exceeded",
+    "tokens": 1099512676353
+  },
+  {
+    "depth": 20,
+    "engine": "m05",
+    "family": "regroup",
+    "input_bytes": 262,
+    "nodes": 65,
+    "reason": "sequence normalization budget exceeded",
+    "tokens": 1099512676353
+  },
+  {
+    "depth": 30,
+    "engine": "m05",
+    "family": "shifted",
+    "input_bytes": 231,
+    "nodes": 64,
+    "reason": "sequence normalization budget exceeded",
+    "tokens": 1152921505680588801
+  },
+  {
+    "depth": 30,
+    "engine": "m05",
+    "family": "regroup",
+    "input_bytes": 292,
+    "nodes": 95,
+    "reason": "sequence normalization budget exceeded",
+    "tokens": 1152921505680588801
+  }
+]

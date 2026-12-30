@@ -1,0 +1,46 @@
+{relation:result}｜{relation:reading}｜{relation:source}｜{template:argument}
+
+# Which action can discharge the current interval?
+comparison
+join
+encounter
+policy-for-intervals
+
+# Split both bodies at the chosen relative offset.
+from-left
+join
+left-boundary
+boundaries
+
+from-right
+join
+right-boundary
+boundaries
+
+# Only a completed proof of the same two spans is eligible.
+prior-equality
+join
+interval-goal
+interval-equalities
+
+# Control. Require a new derivation on every encounter.
+prove-again
+without
+prior-equality
+prior-equality
+
+# Keep the current demand separate from the origin of the evidence.
+witnessed
+join
+interval-uses
+interval-equalities
+
+justifications
+join
+witnessed
+demands
+
+brief-justifications
+project
+justifications
+{integer:request}｜{integer:event}｜{method:path}｜{integer:proof}｜{integer:origin}

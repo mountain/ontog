@@ -13,7 +13,21 @@ use std::{
 };
 mod arena;
 mod store;
-use arena::{Arena, Id};
+pub use arena::Arena;
+use arena::Id;
+pub use ontog_m02::Site;
+
+/// A trusted verifier of ordered values returns the first unequal token
+/// position (including type at zero), or None for exact equality.
+pub trait Comparison {
+    fn compare(
+        &mut self,
+        arena: &Arena,
+        site: Site<'_>,
+        expected: usize,
+        received: usize,
+    ) -> Result<Option<usize>>;
+}
 use store::{Plan, Store};
 
 fn table(h: &str) -> Result<Table> {
@@ -72,7 +86,7 @@ impl Machine {
             plan,
         })
     }
-    fn sets(&self) -> &Sets {
+    pub fn sets(&self) -> &Sets {
         self.base.base().applications().substitution().sets()
     }
     pub fn scopes(&self) -> Result<Table> {
@@ -109,7 +123,15 @@ impl Machine {
         )
     }
     fn run(&self, target: Option<&str>, script: Option<&[String]>) -> Result<Report> {
-        let mut values = Store::new(self);
+        self.run_with(target, script, None)
+    }
+    pub fn run_with<'a>(
+        &'a self,
+        target: Option<&str>,
+        script: Option<&[String]>,
+        comparison: Option<&'a mut dyn Comparison>,
+    ) -> Result<Report> {
+        let mut values = Store::new(self, comparison);
         let mut proof = self.base.run_with(target, script, &mut values)?;
         if !proof.valid && values.has_attempt(proof.nodes.rows.len() + 1) {
             let attempt = proof.nodes.rows.len() + 1;
@@ -128,6 +150,9 @@ impl Machine {
     }
     pub fn check_script(&self, target: &str, script: &[String]) -> Result<Report> {
         self.run(Some(target), Some(script))
+    }
+    pub fn proposal(&self) -> usize {
+        self.plan.proposal
     }
     pub fn draw(&self, target: &str, rng: &mut PyRandom, limit: usize) -> Result<(Report, usize)> {
         let engine = self.sets().bundle().engine()?;

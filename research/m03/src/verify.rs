@@ -267,7 +267,18 @@ impl Machine {
                         }
                         let expected =
                             values.literal(&self.source.rows[f.declaration.at - 1][2])?;
-                        if f.stack.top() != Some(expected.as_str()) {
+                        let derived = f
+                            .stack
+                            .top()
+                            .ok_or_else(|| bad("missing final expression"))?;
+                        let site = ontog_m02::Site::Claim {
+                            label: f.goal,
+                            producer: f.origins[0],
+                        };
+                        if !values
+                            .compare(site, &expected, derived)?
+                            .unwrap_or(expected == derived)
+                        {
                             report.failure.insert("expected".into(), expected.clone());
                             report
                                 .failure

@@ -1,0 +1,1 @@
+{integer:request}｜{role:role}｜{name:label}｜{source:consumer}｜{source:slot}｜{integer:producer}｜{integer:expected}｜{integer:received}｜{result:outcome}｜{source:root}｜{offset:position}

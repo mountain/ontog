@@ -1,0 +1,2292 @@
+{
+  "cpu": 8,
+  "rounds": 7,
+  "rows": [
+    {
+      "engine": "m05",
+      "family": "doubling",
+      "depth": 0,
+      "input_bytes": 144,
+      "tokens": 2,
+      "formula_bytes": 5,
+      "nodes": 3,
+      "unique_nodes": 2,
+      "equalities": null,
+      "comparisons": null,
+      "reuse_hits": null,
+      "lookup_batch": 128,
+      "trace_steps": 2,
+      "load": {
+        "median_us": 8033.27,
+        "extra_peak_bytes": 513106,
+        "net_bytes": 264568,
+        "allocated_bytes": 3923771,
+        "calls": 76801
+      },
+      "verify": {
+        "median_us": 132.052,
+        "extra_peak_bytes": 13997,
+        "net_bytes": 7283,
+        "allocated_bytes": 79009,
+        "calls": 1910
+      },
+      "warm": {
+        "median_us": 79.823,
+        "extra_peak_bytes": 13997,
+        "net_bytes": 7283,
+        "allocated_bytes": 79009,
+        "calls": 1910
+      },
+      "lookup": {
+        "median_us": 0.0083203125,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 16.513,
+        "extra_peak_bytes": 4360,
+        "net_bytes": 1074,
+        "allocated_bytes": 9619,
+        "calls": 192
+      },
+      "render": {
+        "median_us": 0.194,
+        "extra_peak_bytes": 16,
+        "net_bytes": 8,
+        "allocated_bytes": 19,
+        "calls": 3
+      }
+    },
+    {
+      "engine": "m06",
+      "family": "doubling",
+      "depth": 0,
+      "input_bytes": 144,
+      "tokens": 2,
+      "formula_bytes": 5,
+      "nodes": 3,
+      "unique_nodes": 2,
+      "equalities": 1,
+      "comparisons": 2,
+      "reuse_hits": 1,
+      "lookup_batch": 128,
+      "trace_steps": 2,
+      "load": {
+        "median_us": 8970.734,
+        "extra_peak_bytes": 577197,
+        "net_bytes": 302782,
+        "allocated_bytes": 4514903,
+        "calls": 87485
+      },
+      "verify": {
+        "median_us": 149.391,
+        "extra_peak_bytes": 17668,
+        "net_bytes": 10999,
+        "allocated_bytes": 87836,
+        "calls": 2181
+      },
+      "warm": {
+        "median_us": 95.817,
+        "extra_peak_bytes": 17668,
+        "net_bytes": 10999,
+        "allocated_bytes": 87836,
+        "calls": 2181
+      },
+      "lookup": {
+        "median_us": 0.0084140625,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 17.103,
+        "extra_peak_bytes": 4360,
+        "net_bytes": 1074,
+        "allocated_bytes": 9619,
+        "calls": 192
+      },
+      "render": {
+        "median_us": 0.243,
+        "extra_peak_bytes": 16,
+        "net_bytes": 8,
+        "allocated_bytes": 19,
+        "calls": 3
+      }
+    },
+    {
+      "engine": "m05",
+      "family": "doubling",
+      "depth": 4,
+      "input_bytes": 148,
+      "tokens": 17,
+      "formula_bytes": 35,
+      "nodes": 7,
+      "unique_nodes": 6,
+      "equalities": null,
+      "comparisons": null,
+      "reuse_hits": null,
+      "lookup_batch": 128,
+      "trace_steps": 6,
+      "load": {
+        "median_us": 7815.437,
+        "extra_peak_bytes": 513110,
+        "net_bytes": 264572,
+        "allocated_bytes": 3923779,
+        "calls": 76801
+      },
+      "verify": {
+        "median_us": 251.34,
+        "extra_peak_bytes": 19779,
+        "net_bytes": 12769,
+        "allocated_bytes": 142847,
+        "calls": 3677
+      },
+      "warm": {
+        "median_us": 180.071,
+        "extra_peak_bytes": 19779,
+        "net_bytes": 12769,
+        "allocated_bytes": 142847,
+        "calls": 3677
+      },
+      "lookup": {
+        "median_us": 0.012828125,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 21.394,
+        "extra_peak_bytes": 4360,
+        "net_bytes": 2393,
+        "allocated_bytes": 11898,
+        "calls": 237
+      },
+      "render": {
+        "median_us": 0.734,
+        "extra_peak_bytes": 99,
+        "net_bytes": 35,
+        "allocated_bytes": 142,
+        "calls": 5
+      }
+    },
+    {
+      "engine": "m06",
+      "family": "doubling",
+      "depth": 4,
+      "input_bytes": 148,
+      "tokens": 17,
+      "formula_bytes": 35,
+      "nodes": 7,
+      "unique_nodes": 6,
+      "equalities": 2,
+      "comparisons": 2,
+      "reuse_hits": 0,
+      "lookup_batch": 128,
+      "trace_steps": 6,
+      "load": {
+        "median_us": 8678.036,
+        "extra_peak_bytes": 577201,
+        "net_bytes": 302786,
+        "allocated_bytes": 4514911,
+        "calls": 87485
+      },
+      "verify": {
+        "median_us": 286.629,
+        "extra_peak_bytes": 23452,
+        "net_bytes": 16764,
+        "allocated_bytes": 149593,
+        "calls": 3874
+      },
+      "warm": {
+        "median_us": 154.662,
+        "extra_peak_bytes": 23452,
+        "net_bytes": 16764,
+        "allocated_bytes": 149593,
+        "calls": 3874
+      },
+      "lookup": {
+        "median_us": 0.0124140625,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 20.842,
+        "extra_peak_bytes": 4360,
+        "net_bytes": 2393,
+        "allocated_bytes": 11898,
+        "calls": 237
+      },
+      "render": {
+        "median_us": 0.787,
+        "extra_peak_bytes": 99,
+        "net_bytes": 35,
+        "allocated_bytes": 142,
+        "calls": 5
+      }
+    },
+    {
+      "engine": "m05",
+      "family": "doubling",
+      "depth": 8,
+      "input_bytes": 152,
+      "tokens": 257,
+      "formula_bytes": 515,
+      "nodes": 11,
+      "unique_nodes": 10,
+      "equalities": null,
+      "comparisons": null,
+      "reuse_hits": null,
+      "lookup_batch": 128,
+      "trace_steps": 10,
+      "load": {
+        "median_us": 6759.572,
+        "extra_peak_bytes": 513114,
+        "net_bytes": 264576,
+        "allocated_bytes": 3923787,
+        "calls": 76801
+      },
+      "verify": {
+        "median_us": 258.4,
+        "extra_peak_bytes": 26171,
+        "net_bytes": 19154,
+        "allocated_bytes": 208237,
+        "calls": 5442
+      },
+      "warm": {
+        "median_us": 258.986,
+        "extra_peak_bytes": 26171,
+        "net_bytes": 19154,
+        "allocated_bytes": 208237,
+        "calls": 5442
+      },
+      "lookup": {
+        "median_us": 0.0189765625,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 26.452,
+        "extra_peak_bytes": 4360,
+        "net_bytes": 3819,
+        "allocated_bytes": 14380,
+        "calls": 282
+      },
+      "render": {
+        "median_us": 2.939,
+        "extra_peak_bytes": 643,
+        "net_bytes": 515,
+        "allocated_bytes": 750,
+        "calls": 6
+      }
+    },
+    {
+      "engine": "m06",
+      "family": "doubling",
+      "depth": 8,
+      "input_bytes": 152,
+      "tokens": 257,
+      "formula_bytes": 515,
+      "nodes": 11,
+      "unique_nodes": 10,
+      "equalities": 2,
+      "comparisons": 2,
+      "reuse_hits": 0,
+      "lookup_batch": 128,
+      "trace_steps": 10,
+      "load": {
+        "median_us": 7859.547,
+        "extra_peak_bytes": 577205,
+        "net_bytes": 302790,
+        "allocated_bytes": 4514919,
+        "calls": 87485
+      },
+      "verify": {
+        "median_us": 328.828,
+        "extra_peak_bytes": 29848,
+        "net_bytes": 23154,
+        "allocated_bytes": 214988,
+        "calls": 5639
+      },
+      "warm": {
+        "median_us": 234.646,
+        "extra_peak_bytes": 29848,
+        "net_bytes": 23154,
+        "allocated_bytes": 214988,
+        "calls": 5639
+      },
+      "lookup": {
+        "median_us": 0.01878125,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 24.832,
+        "extra_peak_bytes": 4360,
+        "net_bytes": 3819,
+        "allocated_bytes": 14380,
+        "calls": 282
+      },
+      "render": {
+        "median_us": 2.929,
+        "extra_peak_bytes": 643,
+        "net_bytes": 515,
+        "allocated_bytes": 750,
+        "calls": 6
+      }
+    },
+    {
+      "engine": "m05",
+      "family": "doubling",
+      "depth": 12,
+      "input_bytes": 156,
+      "tokens": 4097,
+      "formula_bytes": 8195,
+      "nodes": 15,
+      "unique_nodes": 14,
+      "equalities": null,
+      "comparisons": null,
+      "reuse_hits": null,
+      "lookup_batch": 128,
+      "trace_steps": 14,
+      "load": {
+        "median_us": 7429.498,
+        "extra_peak_bytes": 513118,
+        "net_bytes": 264580,
+        "allocated_bytes": 3923795,
+        "calls": 76801
+      },
+      "verify": {
+        "median_us": 449.891,
+        "extra_peak_bytes": 33404,
+        "net_bytes": 23691,
+        "allocated_bytes": 272663,
+        "calls": 7204
+      },
+      "warm": {
+        "median_us": 330.274,
+        "extra_peak_bytes": 33404,
+        "net_bytes": 23691,
+        "allocated_bytes": 272663,
+        "calls": 7204
+      },
+      "lookup": {
+        "median_us": 0.026265625,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 31.268,
+        "extra_peak_bytes": 5070,
+        "net_bytes": 5070,
+        "allocated_bytes": 16495,
+        "calls": 326
+      },
+      "render": {
+        "median_us": 31.573,
+        "extra_peak_bytes": 8323,
+        "net_bytes": 8195,
+        "allocated_bytes": 8430,
+        "calls": 6
+      }
+    },
+    {
+      "engine": "m06",
+      "family": "doubling",
+      "depth": 12,
+      "input_bytes": 156,
+      "tokens": 4097,
+      "formula_bytes": 8195,
+      "nodes": 15,
+      "unique_nodes": 14,
+      "equalities": 2,
+      "comparisons": 2,
+      "reuse_hits": 0,
+      "lookup_batch": 128,
+      "trace_steps": 14,
+      "load": {
+        "median_us": 8301.124,
+        "extra_peak_bytes": 577209,
+        "net_bytes": 302794,
+        "allocated_bytes": 4514927,
+        "calls": 87485
+      },
+      "verify": {
+        "median_us": 420.117,
+        "extra_peak_bytes": 37089,
+        "net_bytes": 27699,
+        "allocated_bytes": 279421,
+        "calls": 7401
+      },
+      "warm": {
+        "median_us": 353.826,
+        "extra_peak_bytes": 37089,
+        "net_bytes": 27699,
+        "allocated_bytes": 279421,
+        "calls": 7401
+      },
+      "lookup": {
+        "median_us": 0.026390625,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 31.324,
+        "extra_peak_bytes": 5070,
+        "net_bytes": 5070,
+        "allocated_bytes": 16495,
+        "calls": 326
+      },
+      "render": {
+        "median_us": 31.403,
+        "extra_peak_bytes": 8323,
+        "net_bytes": 8195,
+        "allocated_bytes": 8430,
+        "calls": 6
+      }
+    },
+    {
+      "engine": "m05",
+      "family": "doubling",
+      "depth": 14,
+      "input_bytes": 158,
+      "tokens": 16385,
+      "formula_bytes": 32771,
+      "nodes": 17,
+      "unique_nodes": 16,
+      "equalities": null,
+      "comparisons": null,
+      "reuse_hits": null,
+      "lookup_batch": 128,
+      "trace_steps": 16,
+      "load": {
+        "median_us": 6974.962,
+        "extra_peak_bytes": 513120,
+        "net_bytes": 264582,
+        "allocated_bytes": 3923799,
+        "calls": 76801
+      },
+      "verify": {
+        "median_us": 367.762,
+        "extra_peak_bytes": 36070,
+        "net_bytes": 27883,
+        "allocated_bytes": 307391,
+        "calls": 8087
+      },
+      "warm": {
+        "median_us": 312.183,
+        "extra_peak_bytes": 36070,
+        "net_bytes": 27883,
+        "allocated_bytes": 307391,
+        "calls": 8087
+      },
+      "lookup": {
+        "median_us": 0.032296875,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 31.677,
+        "extra_peak_bytes": 5699,
+        "net_bytes": 5699,
+        "allocated_bytes": 17556,
+        "calls": 348
+      },
+      "render": {
+        "median_us": 117.967,
+        "extra_peak_bytes": 32899,
+        "net_bytes": 32771,
+        "allocated_bytes": 33006,
+        "calls": 6
+      }
+    },
+    {
+      "engine": "m06",
+      "family": "doubling",
+      "depth": 14,
+      "input_bytes": 158,
+      "tokens": 16385,
+      "formula_bytes": 32771,
+      "nodes": 17,
+      "unique_nodes": 16,
+      "equalities": 2,
+      "comparisons": 2,
+      "reuse_hits": 0,
+      "lookup_batch": 128,
+      "trace_steps": 16,
+      "load": {
+        "median_us": 8114.573,
+        "extra_peak_bytes": 577211,
+        "net_bytes": 302796,
+        "allocated_bytes": 4514931,
+        "calls": 87485
+      },
+      "verify": {
+        "median_us": 448.34,
+        "extra_peak_bytes": 39757,
+        "net_bytes": 31893,
+        "allocated_bytes": 314151,
+        "calls": 8284
+      },
+      "warm": {
+        "median_us": 370.025,
+        "extra_peak_bytes": 39757,
+        "net_bytes": 31893,
+        "allocated_bytes": 314151,
+        "calls": 8284
+      },
+      "lookup": {
+        "median_us": 0.031734375,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 32.646,
+        "extra_peak_bytes": 5699,
+        "net_bytes": 5699,
+        "allocated_bytes": 17556,
+        "calls": 348
+      },
+      "render": {
+        "median_us": 117.614,
+        "extra_peak_bytes": 32899,
+        "net_bytes": 32771,
+        "allocated_bytes": 33006,
+        "calls": 6
+      }
+    },
+    {
+      "engine": "m05",
+      "family": "doubling",
+      "depth": 20,
+      "input_bytes": 164,
+      "tokens": 1048577,
+      "formula_bytes": 2097155,
+      "nodes": 23,
+      "unique_nodes": 22,
+      "equalities": null,
+      "comparisons": null,
+      "reuse_hits": null,
+      "lookup_batch": 128,
+      "trace_steps": 22,
+      "load": {
+        "median_us": 6957.325,
+        "extra_peak_bytes": 513126,
+        "net_bytes": 264588,
+        "allocated_bytes": 3923811,
+        "calls": 76801
+      },
+      "verify": {
+        "median_us": 462.115,
+        "extra_peak_bytes": 47589,
+        "net_bytes": 36644,
+        "allocated_bytes": 405171,
+        "calls": 10728
+      },
+      "warm": {
+        "median_us": 419.936,
+        "extra_peak_bytes": 47589,
+        "net_bytes": 36644,
+        "allocated_bytes": 405171,
+        "calls": 10728
+      },
+      "lookup": {
+        "median_us": 0.043609375,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 36.316,
+        "extra_peak_bytes": 7985,
+        "net_bytes": 7985,
+        "allocated_bytes": 21522,
+        "calls": 415
+      },
+      "render": {
+        "median_us": 10028.152,
+        "extra_peak_bytes": 2097411,
+        "net_bytes": 2097155,
+        "allocated_bytes": 2097646,
+        "calls": 7
+      }
+    },
+    {
+      "engine": "m06",
+      "family": "doubling",
+      "depth": 20,
+      "input_bytes": 164,
+      "tokens": 1048577,
+      "formula_bytes": 2097155,
+      "nodes": 23,
+      "unique_nodes": 22,
+      "equalities": 2,
+      "comparisons": 2,
+      "reuse_hits": 0,
+      "lookup_batch": 128,
+      "trace_steps": 22,
+      "load": {
+        "median_us": 7966.672,
+        "extra_peak_bytes": 577217,
+        "net_bytes": 302802,
+        "allocated_bytes": 4514943,
+        "calls": 87485
+      },
+      "verify": {
+        "median_us": 626.953,
+        "extra_peak_bytes": 51280,
+        "net_bytes": 40658,
+        "allocated_bytes": 411935,
+        "calls": 10925
+      },
+      "warm": {
+        "median_us": 420.027,
+        "extra_peak_bytes": 51280,
+        "net_bytes": 40658,
+        "allocated_bytes": 411935,
+        "calls": 10925
+      },
+      "lookup": {
+        "median_us": 0.04346875,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 35.827,
+        "extra_peak_bytes": 7985,
+        "net_bytes": 7985,
+        "allocated_bytes": 21522,
+        "calls": 415
+      },
+      "render": {
+        "median_us": 9640.267,
+        "extra_peak_bytes": 2097411,
+        "net_bytes": 2097155,
+        "allocated_bytes": 2097646,
+        "calls": 7
+      }
+    },
+    {
+      "engine": "m05",
+      "family": "doubling",
+      "depth": 40,
+      "input_bytes": 184,
+      "tokens": 1099511627777,
+      "formula_bytes": 2199023255555,
+      "nodes": 43,
+      "unique_nodes": 42,
+      "equalities": null,
+      "comparisons": null,
+      "reuse_hits": null,
+      "lookup_batch": 128,
+      "trace_steps": 42,
+      "load": {
+        "median_us": 7787.769,
+        "extra_peak_bytes": 513146,
+        "net_bytes": 264608,
+        "allocated_bytes": 3923851,
+        "calls": 76801
+      },
+      "verify": {
+        "median_us": 908.578,
+        "extra_peak_bytes": 81349,
+        "net_bytes": 67360,
+        "allocated_bytes": 733411,
+        "calls": 19525
+      },
+      "warm": {
+        "median_us": 923.286,
+        "extra_peak_bytes": 81349,
+        "net_bytes": 67360,
+        "allocated_bytes": 733411,
+        "calls": 19525
+      },
+      "lookup": {
+        "median_us": 0.0900546875,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 58.45,
+        "extra_peak_bytes": 15247,
+        "net_bytes": 15247,
+        "allocated_bytes": 33872,
+        "calls": 636
+      },
+      "render": null
+    },
+    {
+      "engine": "m06",
+      "family": "doubling",
+      "depth": 40,
+      "input_bytes": 184,
+      "tokens": 1099511627777,
+      "formula_bytes": 2199023255555,
+      "nodes": 43,
+      "unique_nodes": 42,
+      "equalities": 2,
+      "comparisons": 2,
+      "reuse_hits": 0,
+      "lookup_batch": 128,
+      "trace_steps": 42,
+      "load": {
+        "median_us": 8002.403,
+        "extra_peak_bytes": 577237,
+        "net_bytes": 302822,
+        "allocated_bytes": 4514983,
+        "calls": 87485
+      },
+      "verify": {
+        "median_us": 832.137,
+        "extra_peak_bytes": 85052,
+        "net_bytes": 71386,
+        "allocated_bytes": 740187,
+        "calls": 19722
+      },
+      "warm": {
+        "median_us": 968.545,
+        "extra_peak_bytes": 85052,
+        "net_bytes": 71386,
+        "allocated_bytes": 740187,
+        "calls": 19722
+      },
+      "lookup": {
+        "median_us": 0.09028125,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 58.184,
+        "extra_peak_bytes": 15247,
+        "net_bytes": 15247,
+        "allocated_bytes": 33872,
+        "calls": 636
+      },
+      "render": null
+    },
+    {
+      "engine": "m05",
+      "family": "doubling",
+      "depth": 60,
+      "input_bytes": 204,
+      "tokens": 1152921504606846977,
+      "formula_bytes": 2305843009213693955,
+      "nodes": 63,
+      "unique_nodes": 62,
+      "equalities": null,
+      "comparisons": null,
+      "reuse_hits": null,
+      "lookup_batch": 128,
+      "trace_steps": 62,
+      "load": {
+        "median_us": 7852.237,
+        "extra_peak_bytes": 513166,
+        "net_bytes": 264628,
+        "allocated_bytes": 3923891,
+        "calls": 76801
+      },
+      "verify": {
+        "median_us": 1209.899,
+        "extra_peak_bytes": 108141,
+        "net_bytes": 90756,
+        "allocated_bytes": 1047843,
+        "calls": 28313
+      },
+      "warm": {
+        "median_us": 1169.992,
+        "extra_peak_bytes": 108141,
+        "net_bytes": 90756,
+        "allocated_bytes": 1047843,
+        "calls": 28313
+      },
+      "lookup": {
+        "median_us": 0.1349375,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 81.198,
+        "extra_peak_bytes": 21981,
+        "net_bytes": 21981,
+        "allocated_bytes": 44926,
+        "calls": 856
+      },
+      "render": null
+    },
+    {
+      "engine": "m06",
+      "family": "doubling",
+      "depth": 60,
+      "input_bytes": 204,
+      "tokens": 1152921504606846977,
+      "formula_bytes": 2305843009213693955,
+      "nodes": 63,
+      "unique_nodes": 62,
+      "equalities": 2,
+      "comparisons": 2,
+      "reuse_hits": 0,
+      "lookup_batch": 128,
+      "trace_steps": 62,
+      "load": {
+        "median_us": 8026.922,
+        "extra_peak_bytes": 577257,
+        "net_bytes": 302842,
+        "allocated_bytes": 4515023,
+        "calls": 87485
+      },
+      "verify": {
+        "median_us": 1575.456,
+        "extra_peak_bytes": 111856,
+        "net_bytes": 94794,
+        "allocated_bytes": 1054631,
+        "calls": 28510
+      },
+      "warm": {
+        "median_us": 1187.579,
+        "extra_peak_bytes": 111856,
+        "net_bytes": 94794,
+        "allocated_bytes": 1054631,
+        "calls": 28510
+      },
+      "lookup": {
+        "median_us": 0.134375,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 82.006,
+        "extra_peak_bytes": 21981,
+        "net_bytes": 21981,
+        "allocated_bytes": 44926,
+        "calls": 856
+      },
+      "render": null
+    },
+    {
+      "engine": "m05",
+      "family": "shifted",
+      "depth": 4,
+      "input_bytes": 179,
+      "tokens": 273,
+      "formula_bytes": 547,
+      "nodes": 12,
+      "unique_nodes": 79,
+      "equalities": null,
+      "comparisons": null,
+      "reuse_hits": null,
+      "lookup_batch": 128,
+      "trace_steps": 6,
+      "load": {
+        "median_us": 7683.321,
+        "extra_peak_bytes": 515721,
+        "net_bytes": 266828,
+        "allocated_bytes": 3936954,
+        "calls": 77114
+      },
+      "verify": {
+        "median_us": 376.547,
+        "extra_peak_bytes": 37540,
+        "net_bytes": 23730,
+        "allocated_bytes": 241644,
+        "calls": 6003
+      },
+      "warm": {
+        "median_us": 277.445,
+        "extra_peak_bytes": 37540,
+        "net_bytes": 23730,
+        "allocated_bytes": 241644,
+        "calls": 6003
+      },
+      "lookup": {
+        "median_us": 0.0148046875,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 22.756,
+        "extra_peak_bytes": 4360,
+        "net_bytes": 2412,
+        "allocated_bytes": 11917,
+        "calls": 237
+      },
+      "render": {
+        "median_us": 2.908,
+        "extra_peak_bytes": 675,
+        "net_bytes": 547,
+        "allocated_bytes": 782,
+        "calls": 6
+      }
+    },
+    {
+      "engine": "m06",
+      "family": "shifted",
+      "depth": 4,
+      "input_bytes": 179,
+      "tokens": 273,
+      "formula_bytes": 547,
+      "nodes": 12,
+      "unique_nodes": 12,
+      "equalities": 2,
+      "comparisons": 2,
+      "reuse_hits": 0,
+      "lookup_batch": 128,
+      "trace_steps": 6,
+      "load": {
+        "median_us": 9946.572,
+        "extra_peak_bytes": 579812,
+        "net_bytes": 305042,
+        "allocated_bytes": 4528086,
+        "calls": 87798
+      },
+      "verify": {
+        "median_us": 420.999,
+        "extra_peak_bytes": 30843,
+        "net_bytes": 24142,
+        "allocated_bytes": 234393,
+        "calls": 6176
+      },
+      "warm": {
+        "median_us": 259.706,
+        "extra_peak_bytes": 30843,
+        "net_bytes": 24142,
+        "allocated_bytes": 234393,
+        "calls": 6176
+      },
+      "lookup": {
+        "median_us": 0.0141328125,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 22.69,
+        "extra_peak_bytes": 4360,
+        "net_bytes": 2412,
+        "allocated_bytes": 11917,
+        "calls": 237
+      },
+      "render": {
+        "median_us": 3.051,
+        "extra_peak_bytes": 675,
+        "net_bytes": 547,
+        "allocated_bytes": 782,
+        "calls": 6
+      }
+    },
+    {
+      "engine": "m05",
+      "family": "shifted",
+      "depth": 6,
+      "input_bytes": 183,
+      "tokens": 4161,
+      "formula_bytes": 8323,
+      "nodes": 16,
+      "unique_nodes": 319,
+      "equalities": null,
+      "comparisons": null,
+      "reuse_hits": null,
+      "lookup_batch": 128,
+      "trace_steps": 8,
+      "load": {
+        "median_us": 8287.369,
+        "extra_peak_bytes": 515725,
+        "net_bytes": 266832,
+        "allocated_bytes": 3936962,
+        "calls": 77114
+      },
+      "verify": {
+        "median_us": 683.648,
+        "extra_peak_bytes": 79924,
+        "net_bytes": 40560,
+        "allocated_bytes": 352158,
+        "calls": 7836
+      },
+      "warm": {
+        "median_us": 529.216,
+        "extra_peak_bytes": 79924,
+        "net_bytes": 40560,
+        "allocated_bytes": 352158,
+        "calls": 7836
+      },
+      "lookup": {
+        "median_us": 0.0184140625,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 26.98,
+        "extra_peak_bytes": 4360,
+        "net_bytes": 3049,
+        "allocated_bytes": 12986,
+        "calls": 259
+      },
+      "render": {
+        "median_us": 30.598,
+        "extra_peak_bytes": 8451,
+        "net_bytes": 8323,
+        "allocated_bytes": 8558,
+        "calls": 6
+      }
+    },
+    {
+      "engine": "m06",
+      "family": "shifted",
+      "depth": 6,
+      "input_bytes": 183,
+      "tokens": 4161,
+      "formula_bytes": 8323,
+      "nodes": 16,
+      "unique_nodes": 16,
+      "equalities": 2,
+      "comparisons": 2,
+      "reuse_hits": 0,
+      "lookup_batch": 128,
+      "trace_steps": 8,
+      "load": {
+        "median_us": 8590.394,
+        "extra_peak_bytes": 579816,
+        "net_bytes": 305046,
+        "allocated_bytes": 4528094,
+        "calls": 87798
+      },
+      "verify": {
+        "median_us": 388.071,
+        "extra_peak_bytes": 38083,
+        "net_bytes": 28685,
+        "allocated_bytes": 297465,
+        "calls": 7936
+      },
+      "warm": {
+        "median_us": 358.062,
+        "extra_peak_bytes": 38083,
+        "net_bytes": 28685,
+        "allocated_bytes": 297465,
+        "calls": 7936
+      },
+      "lookup": {
+        "median_us": 0.01796875,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 25.494,
+        "extra_peak_bytes": 4360,
+        "net_bytes": 3049,
+        "allocated_bytes": 12986,
+        "calls": 259
+      },
+      "render": {
+        "median_us": 30.094,
+        "extra_peak_bytes": 8451,
+        "net_bytes": 8323,
+        "allocated_bytes": 8558,
+        "calls": 6
+      }
+    },
+    {
+      "engine": "m05",
+      "family": "shifted",
+      "depth": 8,
+      "input_bytes": 187,
+      "tokens": 65793,
+      "formula_bytes": 131587,
+      "nodes": 20,
+      "unique_nodes": 1279,
+      "equalities": null,
+      "comparisons": null,
+      "reuse_hits": null,
+      "lookup_batch": 128,
+      "trace_steps": 10,
+      "load": {
+        "median_us": 7279.108,
+        "extra_peak_bytes": 515729,
+        "net_bytes": 266836,
+        "allocated_bytes": 3936970,
+        "calls": 77114
+      },
+      "verify": {
+        "median_us": 1097.816,
+        "extra_peak_bytes": 232099,
+        "net_bytes": 97600,
+        "allocated_bytes": 614091,
+        "calls": 9897
+      },
+      "warm": {
+        "median_us": 1089.131,
+        "extra_peak_bytes": 232099,
+        "net_bytes": 97600,
+        "allocated_bytes": 614091,
+        "calls": 9897
+      },
+      "lookup": {
+        "median_us": 0.02140625,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 33.204,
+        "extra_peak_bytes": 4360,
+        "net_bytes": 3884,
+        "allocated_bytes": 14445,
+        "calls": 282
+      },
+      "render": {
+        "median_us": 603.977,
+        "extra_peak_bytes": 131843,
+        "net_bytes": 131587,
+        "allocated_bytes": 132078,
+        "calls": 7
+      }
+    },
+    {
+      "engine": "m06",
+      "family": "shifted",
+      "depth": 8,
+      "input_bytes": 187,
+      "tokens": 65793,
+      "formula_bytes": 131587,
+      "nodes": 20,
+      "unique_nodes": 20,
+      "equalities": 2,
+      "comparisons": 2,
+      "reuse_hits": 0,
+      "lookup_batch": 128,
+      "trace_steps": 10,
+      "load": {
+        "median_us": 8187.809,
+        "extra_peak_bytes": 579820,
+        "net_bytes": 305050,
+        "allocated_bytes": 4528102,
+        "calls": 87798
+      },
+      "verify": {
+        "median_us": 478.739,
+        "extra_peak_bytes": 46489,
+        "net_bytes": 37072,
+        "allocated_bytes": 367560,
+        "calls": 9702
+      },
+      "warm": {
+        "median_us": 446.247,
+        "extra_peak_bytes": 46489,
+        "net_bytes": 37072,
+        "allocated_bytes": 367560,
+        "calls": 9702
+      },
+      "lookup": {
+        "median_us": 0.0210703125,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 26.016,
+        "extra_peak_bytes": 4360,
+        "net_bytes": 3884,
+        "allocated_bytes": 14445,
+        "calls": 282
+      },
+      "render": {
+        "median_us": 564.85,
+        "extra_peak_bytes": 131843,
+        "net_bytes": 131587,
+        "allocated_bytes": 132078,
+        "calls": 7
+      }
+    },
+    {
+      "engine": "m05",
+      "family": "shifted",
+      "depth": 10,
+      "input_bytes": 191,
+      "tokens": 1049601,
+      "formula_bytes": 2099203,
+      "nodes": 24,
+      "unique_nodes": 5119,
+      "equalities": null,
+      "comparisons": null,
+      "reuse_hits": null,
+      "lookup_batch": 128,
+      "trace_steps": 12,
+      "load": {
+        "median_us": 7355.183,
+        "extra_peak_bytes": 515733,
+        "net_bytes": 266840,
+        "allocated_bytes": 3936978,
+        "calls": 77114
+      },
+      "verify": {
+        "median_us": 2827.802,
+        "extra_peak_bytes": 812476,
+        "net_bytes": 298792,
+        "allocated_bytes": 1448425,
+        "calls": 12827
+      },
+      "warm": {
+        "median_us": 2892.378,
+        "extra_peak_bytes": 812476,
+        "net_bytes": 298792,
+        "allocated_bytes": 1448425,
+        "calls": 12827
+      },
+      "lookup": {
+        "median_us": 0.026046875,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 42.461,
+        "extra_peak_bytes": 4534,
+        "net_bytes": 4534,
+        "allocated_bytes": 15527,
+        "calls": 304
+      },
+      "render": null
+    },
+    {
+      "engine": "m06",
+      "family": "shifted",
+      "depth": 10,
+      "input_bytes": 191,
+      "tokens": 1049601,
+      "formula_bytes": 2099203,
+      "nodes": 24,
+      "unique_nodes": 24,
+      "equalities": 2,
+      "comparisons": 2,
+      "reuse_hits": 0,
+      "lookup_batch": 128,
+      "trace_steps": 12,
+      "load": {
+        "median_us": 8345.14,
+        "extra_peak_bytes": 579824,
+        "net_bytes": 305054,
+        "allocated_bytes": 4528110,
+        "calls": 87798
+      },
+      "verify": {
+        "median_us": 528.64,
+        "extra_peak_bytes": 52269,
+        "net_bytes": 41640,
+        "allocated_bytes": 429963,
+        "calls": 11460
+      },
+      "warm": {
+        "median_us": 496.207,
+        "extra_peak_bytes": 52269,
+        "net_bytes": 41640,
+        "allocated_bytes": 429963,
+        "calls": 11460
+      },
+      "lookup": {
+        "median_us": 0.024734375,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 28.393,
+        "extra_peak_bytes": 4534,
+        "net_bytes": 4534,
+        "allocated_bytes": 15527,
+        "calls": 304
+      },
+      "render": null
+    },
+    {
+      "engine": "m05",
+      "family": "shifted",
+      "depth": 12,
+      "input_bytes": 195,
+      "tokens": 16781313,
+      "formula_bytes": 33562627,
+      "nodes": 28,
+      "unique_nodes": 20479,
+      "equalities": null,
+      "comparisons": null,
+      "reuse_hits": null,
+      "lookup_batch": 128,
+      "trace_steps": 14,
+      "load": {
+        "median_us": 7486.246,
+        "extra_peak_bytes": 515737,
+        "net_bytes": 266844,
+        "allocated_bytes": 3936986,
+        "calls": 77114
+      },
+      "verify": {
+        "median_us": 10712.427,
+        "extra_peak_bytes": 3140828,
+        "net_bytes": 1089829,
+        "allocated_bytes": 4621259,
+        "calls": 19354
+      },
+      "warm": {
+        "median_us": 10329.863,
+        "extra_peak_bytes": 3140828,
+        "net_bytes": 1089829,
+        "allocated_bytes": 4621259,
+        "calls": 19354
+      },
+      "lookup": {
+        "median_us": 0.03828125,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 51.702,
+        "extra_peak_bytes": 5187,
+        "net_bytes": 5187,
+        "allocated_bytes": 16612,
+        "calls": 326
+      },
+      "render": null
+    },
+    {
+      "engine": "m06",
+      "family": "shifted",
+      "depth": 12,
+      "input_bytes": 195,
+      "tokens": 16781313,
+      "formula_bytes": 33562627,
+      "nodes": 28,
+      "unique_nodes": 28,
+      "equalities": 2,
+      "comparisons": 2,
+      "reuse_hits": 0,
+      "lookup_batch": 128,
+      "trace_steps": 14,
+      "load": {
+        "median_us": 9283.928,
+        "extra_peak_bytes": 579828,
+        "net_bytes": 305058,
+        "allocated_bytes": 4528118,
+        "calls": 87798
+      },
+      "verify": {
+        "median_us": 655.395,
+        "extra_peak_bytes": 57149,
+        "net_bytes": 46220,
+        "allocated_bytes": 492135,
+        "calls": 13217
+      },
+      "warm": {
+        "median_us": 616.27,
+        "extra_peak_bytes": 57149,
+        "net_bytes": 46220,
+        "allocated_bytes": 492135,
+        "calls": 13217
+      },
+      "lookup": {
+        "median_us": 0.0290546875,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 31.996,
+        "extra_peak_bytes": 5187,
+        "net_bytes": 5187,
+        "allocated_bytes": 16612,
+        "calls": 326
+      },
+      "render": null
+    },
+    {
+      "engine": "m06",
+      "family": "shifted",
+      "depth": 14,
+      "input_bytes": 199,
+      "tokens": 268451841,
+      "formula_bytes": 536903683,
+      "nodes": 32,
+      "unique_nodes": 32,
+      "equalities": 2,
+      "comparisons": 2,
+      "reuse_hits": 0,
+      "lookup_batch": 128,
+      "trace_steps": 16,
+      "load": {
+        "median_us": 8816.137,
+        "extra_peak_bytes": 579832,
+        "net_bytes": 305062,
+        "allocated_bytes": 4528126,
+        "calls": 87798
+      },
+      "verify": {
+        "median_us": 648.224,
+        "extra_peak_bytes": 62677,
+        "net_bytes": 50816,
+        "allocated_bytes": 554994,
+        "calls": 14975
+      },
+      "warm": {
+        "median_us": 712.552,
+        "extra_peak_bytes": 62677,
+        "net_bytes": 50816,
+        "allocated_bytes": 554994,
+        "calls": 14975
+      },
+      "lookup": {
+        "median_us": 0.034390625,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 32.603,
+        "extra_peak_bytes": 5850,
+        "net_bytes": 5850,
+        "allocated_bytes": 17707,
+        "calls": 348
+      },
+      "render": null
+    },
+    {
+      "engine": "m06",
+      "family": "shifted",
+      "depth": 20,
+      "input_bytes": 211,
+      "tokens": 1099512676353,
+      "formula_bytes": 2199025352707,
+      "nodes": 44,
+      "unique_nodes": 44,
+      "equalities": 2,
+      "comparisons": 2,
+      "reuse_hits": 0,
+      "lookup_batch": 128,
+      "trace_steps": 22,
+      "load": {
+        "median_us": 7908.407,
+        "extra_peak_bytes": 579844,
+        "net_bytes": 305074,
+        "allocated_bytes": 4528150,
+        "calls": 87798
+      },
+      "verify": {
+        "median_us": 1011.978,
+        "extra_peak_bytes": 86044,
+        "net_bytes": 72371,
+        "allocated_bytes": 758230,
+        "calls": 20257
+      },
+      "warm": {
+        "median_us": 884.191,
+        "extra_peak_bytes": 86044,
+        "net_bytes": 72371,
+        "allocated_bytes": 758230,
+        "calls": 20257
+      },
+      "lookup": {
+        "median_us": 0.0455859375,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 39.97,
+        "extra_peak_bytes": 8264,
+        "net_bytes": 8264,
+        "allocated_bytes": 21801,
+        "calls": 415
+      },
+      "render": null
+    },
+    {
+      "engine": "m06",
+      "family": "shifted",
+      "depth": 30,
+      "input_bytes": 231,
+      "tokens": 1152921505680588801,
+      "formula_bytes": 2305843011361177603,
+      "nodes": 64,
+      "unique_nodes": 64,
+      "equalities": 2,
+      "comparisons": 2,
+      "reuse_hits": 0,
+      "lookup_batch": 128,
+      "trace_steps": 32,
+      "load": {
+        "median_us": 7966.759,
+        "extra_peak_bytes": 579864,
+        "net_bytes": 305094,
+        "allocated_bytes": 4528190,
+        "calls": 87798
+      },
+      "verify": {
+        "median_us": 1340.338,
+        "extra_peak_bytes": 113131,
+        "net_bytes": 95782,
+        "allocated_bytes": 1072969,
+        "calls": 29046
+      },
+      "warm": {
+        "median_us": 1263.542,
+        "extra_peak_bytes": 113131,
+        "net_bytes": 95782,
+        "allocated_bytes": 1072969,
+        "calls": 29046
+      },
+      "lookup": {
+        "median_us": 0.0689140625,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 49.508,
+        "extra_peak_bytes": 11790,
+        "net_bytes": 11790,
+        "allocated_bytes": 27487,
+        "calls": 525
+      },
+      "render": null
+    },
+    {
+      "engine": "m05",
+      "family": "regroup",
+      "depth": 4,
+      "input_bytes": 214,
+      "tokens": 273,
+      "formula_bytes": 547,
+      "nodes": 17,
+      "unique_nodes": 81,
+      "equalities": null,
+      "comparisons": null,
+      "reuse_hits": null,
+      "lookup_batch": 128,
+      "trace_steps": 4,
+      "load": {
+        "median_us": 7601.992,
+        "extra_peak_bytes": 518216,
+        "net_bytes": 268968,
+        "allocated_bytes": 3949949,
+        "calls": 77423
+      },
+      "verify": {
+        "median_us": 477.273,
+        "extra_peak_bytes": 44109,
+        "net_bytes": 29518,
+        "allocated_bytes": 317174,
+        "calls": 8051
+      },
+      "warm": {
+        "median_us": 381.078,
+        "extra_peak_bytes": 44109,
+        "net_bytes": 29518,
+        "allocated_bytes": 317174,
+        "calls": 8051
+      },
+      "lookup": {
+        "median_us": 0.0142265625,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 21.266,
+        "extra_peak_bytes": 4360,
+        "net_bytes": 1707,
+        "allocated_bytes": 10684,
+        "calls": 214
+      },
+      "render": {
+        "median_us": 3.179,
+        "extra_peak_bytes": 675,
+        "net_bytes": 547,
+        "allocated_bytes": 782,
+        "calls": 6
+      }
+    },
+    {
+      "engine": "m06",
+      "family": "regroup",
+      "depth": 4,
+      "input_bytes": 214,
+      "tokens": 273,
+      "formula_bytes": 547,
+      "nodes": 17,
+      "unique_nodes": 18,
+      "equalities": 9,
+      "comparisons": 14,
+      "reuse_hits": 5,
+      "lookup_batch": 128,
+      "trace_steps": 4,
+      "load": {
+        "median_us": 8178.808,
+        "extra_peak_bytes": 582307,
+        "net_bytes": 307182,
+        "allocated_bytes": 4541081,
+        "calls": 88107
+      },
+      "verify": {
+        "median_us": 649.794,
+        "extra_peak_bytes": 46295,
+        "net_bytes": 38300,
+        "allocated_bytes": 362617,
+        "calls": 9726
+      },
+      "warm": {
+        "median_us": 397.218,
+        "extra_peak_bytes": 46295,
+        "net_bytes": 38300,
+        "allocated_bytes": 362617,
+        "calls": 9726
+      },
+      "lookup": {
+        "median_us": 0.0137265625,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 20.828,
+        "extra_peak_bytes": 4360,
+        "net_bytes": 1707,
+        "allocated_bytes": 10684,
+        "calls": 214
+      },
+      "render": {
+        "median_us": 3.029,
+        "extra_peak_bytes": 675,
+        "net_bytes": 547,
+        "allocated_bytes": 782,
+        "calls": 6
+      }
+    },
+    {
+      "engine": "m05",
+      "family": "regroup",
+      "depth": 6,
+      "input_bytes": 220,
+      "tokens": 4161,
+      "formula_bytes": 8323,
+      "nodes": 23,
+      "unique_nodes": 321,
+      "equalities": null,
+      "comparisons": null,
+      "reuse_hits": null,
+      "lookup_batch": 128,
+      "trace_steps": 6,
+      "load": {
+        "median_us": 7019.786,
+        "extra_peak_bytes": 518222,
+        "net_bytes": 268974,
+        "allocated_bytes": 3949961,
+        "calls": 77423
+      },
+      "verify": {
+        "median_us": 912.349,
+        "extra_peak_bytes": 87940,
+        "net_bytes": 48562,
+        "allocated_bytes": 453615,
+        "calls": 10566
+      },
+      "warm": {
+        "median_us": 624.027,
+        "extra_peak_bytes": 87940,
+        "net_bytes": 48562,
+        "allocated_bytes": 453615,
+        "calls": 10566
+      },
+      "lookup": {
+        "median_us": 0.0181484375,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 26.687,
+        "extra_peak_bytes": 4360,
+        "net_bytes": 2434,
+        "allocated_bytes": 11939,
+        "calls": 237
+      },
+      "render": {
+        "median_us": 32.78,
+        "extra_peak_bytes": 8451,
+        "net_bytes": 8323,
+        "allocated_bytes": 8558,
+        "calls": 6
+      }
+    },
+    {
+      "engine": "m06",
+      "family": "regroup",
+      "depth": 6,
+      "input_bytes": 220,
+      "tokens": 4161,
+      "formula_bytes": 8323,
+      "nodes": 23,
+      "unique_nodes": 24,
+      "equalities": 11,
+      "comparisons": 18,
+      "reuse_hits": 7,
+      "lookup_batch": 128,
+      "trace_steps": 6,
+      "load": {
+        "median_us": 8397.128,
+        "extra_peak_bytes": 582313,
+        "net_bytes": 307188,
+        "allocated_bytes": 4541093,
+        "calls": 88107
+      },
+      "verify": {
+        "median_us": 613.659,
+        "extra_peak_bytes": 59376,
+        "net_bytes": 48753,
+        "allocated_bytes": 474233,
+        "calls": 12803
+      },
+      "warm": {
+        "median_us": 632.012,
+        "extra_peak_bytes": 59376,
+        "net_bytes": 48753,
+        "allocated_bytes": 474233,
+        "calls": 12803
+      },
+      "lookup": {
+        "median_us": 0.0168046875,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 25.716,
+        "extra_peak_bytes": 4360,
+        "net_bytes": 2434,
+        "allocated_bytes": 11939,
+        "calls": 237
+      },
+      "render": {
+        "median_us": 30.059,
+        "extra_peak_bytes": 8451,
+        "net_bytes": 8323,
+        "allocated_bytes": 8558,
+        "calls": 6
+      }
+    },
+    {
+      "engine": "m05",
+      "family": "regroup",
+      "depth": 8,
+      "input_bytes": 226,
+      "tokens": 65793,
+      "formula_bytes": 131587,
+      "nodes": 29,
+      "unique_nodes": 1281,
+      "equalities": null,
+      "comparisons": null,
+      "reuse_hits": null,
+      "lookup_batch": 128,
+      "trace_steps": 8,
+      "load": {
+        "median_us": 11166.222,
+        "extra_peak_bytes": 518228,
+        "net_bytes": 268980,
+        "allocated_bytes": 3949973,
+        "calls": 77423
+      },
+      "verify": {
+        "median_us": 1573.529,
+        "extra_peak_bytes": 240173,
+        "net_bytes": 104747,
+        "allocated_bytes": 736839,
+        "calls": 13305
+      },
+      "warm": {
+        "median_us": 1069.04,
+        "extra_peak_bytes": 240173,
+        "net_bytes": 104747,
+        "allocated_bytes": 736839,
+        "calls": 13305
+      },
+      "lookup": {
+        "median_us": 0.0214453125,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 29.176,
+        "extra_peak_bytes": 4360,
+        "net_bytes": 3069,
+        "allocated_bytes": 13006,
+        "calls": 259
+      },
+      "render": {
+        "median_us": 635.977,
+        "extra_peak_bytes": 131843,
+        "net_bytes": 131587,
+        "allocated_bytes": 132078,
+        "calls": 7
+      }
+    },
+    {
+      "engine": "m06",
+      "family": "regroup",
+      "depth": 8,
+      "input_bytes": 226,
+      "tokens": 65793,
+      "formula_bytes": 131587,
+      "nodes": 29,
+      "unique_nodes": 30,
+      "equalities": 13,
+      "comparisons": 22,
+      "reuse_hits": 9,
+      "lookup_batch": 128,
+      "trace_steps": 8,
+      "load": {
+        "median_us": 7554.366,
+        "extra_peak_bytes": 582319,
+        "net_bytes": 307194,
+        "allocated_bytes": 4541105,
+        "calls": 88107
+      },
+      "verify": {
+        "median_us": 734.351,
+        "extra_peak_bytes": 69855,
+        "net_bytes": 57459,
+        "allocated_bytes": 584266,
+        "calls": 15878
+      },
+      "warm": {
+        "median_us": 640.371,
+        "extra_peak_bytes": 69855,
+        "net_bytes": 57459,
+        "allocated_bytes": 584266,
+        "calls": 15878
+      },
+      "lookup": {
+        "median_us": 0.0192109375,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 25.762,
+        "extra_peak_bytes": 4360,
+        "net_bytes": 3069,
+        "allocated_bytes": 13006,
+        "calls": 259
+      },
+      "render": {
+        "median_us": 509.451,
+        "extra_peak_bytes": 131843,
+        "net_bytes": 131587,
+        "allocated_bytes": 132078,
+        "calls": 7
+      }
+    },
+    {
+      "engine": "m05",
+      "family": "regroup",
+      "depth": 10,
+      "input_bytes": 232,
+      "tokens": 1049601,
+      "formula_bytes": 2099203,
+      "nodes": 35,
+      "unique_nodes": 5121,
+      "equalities": null,
+      "comparisons": null,
+      "reuse_hits": null,
+      "lookup_batch": 128,
+      "trace_steps": 10,
+      "load": {
+        "median_us": 7280.794,
+        "extra_peak_bytes": 518234,
+        "net_bytes": 268986,
+        "allocated_bytes": 3949985,
+        "calls": 77423
+      },
+      "verify": {
+        "median_us": 3106.147,
+        "extra_peak_bytes": 824930,
+        "net_bytes": 311230,
+        "allocated_bytes": 1602941,
+        "calls": 16920
+      },
+      "warm": {
+        "median_us": 2898.893,
+        "extra_peak_bytes": 824930,
+        "net_bytes": 311230,
+        "allocated_bytes": 1602941,
+        "calls": 16920
+      },
+      "lookup": {
+        "median_us": 0.026078125,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 42.637,
+        "extra_peak_bytes": 4360,
+        "net_bytes": 3905,
+        "allocated_bytes": 14466,
+        "calls": 282
+      },
+      "render": null
+    },
+    {
+      "engine": "m06",
+      "family": "regroup",
+      "depth": 10,
+      "input_bytes": 232,
+      "tokens": 1049601,
+      "formula_bytes": 2099203,
+      "nodes": 35,
+      "unique_nodes": 36,
+      "equalities": 15,
+      "comparisons": 26,
+      "reuse_hits": 11,
+      "lookup_batch": 128,
+      "trace_steps": 10,
+      "load": {
+        "median_us": 7893.75,
+        "extra_peak_bytes": 582325,
+        "net_bytes": 307200,
+        "allocated_bytes": 4541117,
+        "calls": 88107
+      },
+      "verify": {
+        "median_us": 969.172,
+        "extra_peak_bytes": 86687,
+        "net_bytes": 72372,
+        "allocated_bytes": 704690,
+        "calls": 18958
+      },
+      "warm": {
+        "median_us": 857.514,
+        "extra_peak_bytes": 86687,
+        "net_bytes": 72372,
+        "allocated_bytes": 704690,
+        "calls": 18958
+      },
+      "lookup": {
+        "median_us": 0.0228359375,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 29.539,
+        "extra_peak_bytes": 4360,
+        "net_bytes": 3905,
+        "allocated_bytes": 14466,
+        "calls": 282
+      },
+      "render": null
+    },
+    {
+      "engine": "m05",
+      "family": "regroup",
+      "depth": 12,
+      "input_bytes": 238,
+      "tokens": 16781313,
+      "formula_bytes": 33562627,
+      "nodes": 41,
+      "unique_nodes": 20481,
+      "equalities": null,
+      "comparisons": null,
+      "reuse_hits": null,
+      "lookup_batch": 128,
+      "trace_steps": 12,
+      "load": {
+        "median_us": 7328.182,
+        "extra_peak_bytes": 518240,
+        "net_bytes": 268992,
+        "allocated_bytes": 3949997,
+        "calls": 77423
+      },
+      "verify": {
+        "median_us": 10414.754,
+        "extra_peak_bytes": 3155662,
+        "net_bytes": 1103710,
+        "allocated_bytes": 4801663,
+        "calls": 24132
+      },
+      "warm": {
+        "median_us": 10473.294,
+        "extra_peak_bytes": 3155662,
+        "net_bytes": 1103710,
+        "allocated_bytes": 4801663,
+        "calls": 24132
+      },
+      "lookup": {
+        "median_us": 0.0367109375,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 47.274,
+        "extra_peak_bytes": 4556,
+        "net_bytes": 4556,
+        "allocated_bytes": 15549,
+        "calls": 304
+      },
+      "render": null
+    },
+    {
+      "engine": "m06",
+      "family": "regroup",
+      "depth": 12,
+      "input_bytes": 238,
+      "tokens": 16781313,
+      "formula_bytes": 33562627,
+      "nodes": 41,
+      "unique_nodes": 42,
+      "equalities": 17,
+      "comparisons": 30,
+      "reuse_hits": 13,
+      "lookup_batch": 128,
+      "trace_steps": 12,
+      "load": {
+        "median_us": 8711.339,
+        "extra_peak_bytes": 582331,
+        "net_bytes": 307206,
+        "allocated_bytes": 4541129,
+        "calls": 88107
+      },
+      "verify": {
+        "median_us": 871.64,
+        "extra_peak_bytes": 97948,
+        "net_bytes": 83071,
+        "allocated_bytes": 816712,
+        "calls": 22032
+      },
+      "warm": {
+        "median_us": 864.269,
+        "extra_peak_bytes": 97948,
+        "net_bytes": 83071,
+        "allocated_bytes": 816712,
+        "calls": 22032
+      },
+      "lookup": {
+        "median_us": 0.026765625,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 32.602,
+        "extra_peak_bytes": 4556,
+        "net_bytes": 4556,
+        "allocated_bytes": 15549,
+        "calls": 304
+      },
+      "render": null
+    },
+    {
+      "engine": "m06",
+      "family": "regroup",
+      "depth": 14,
+      "input_bytes": 244,
+      "tokens": 268451841,
+      "formula_bytes": 536903683,
+      "nodes": 47,
+      "unique_nodes": 48,
+      "equalities": 19,
+      "comparisons": 34,
+      "reuse_hits": 15,
+      "lookup_batch": 128,
+      "trace_steps": 14,
+      "load": {
+        "median_us": 8154.153,
+        "extra_peak_bytes": 582337,
+        "net_bytes": 307212,
+        "allocated_bytes": 4541141,
+        "calls": 88107
+      },
+      "verify": {
+        "median_us": 1001.183,
+        "extra_peak_bytes": 108407,
+        "net_bytes": 92685,
+        "allocated_bytes": 926928,
+        "calls": 25106
+      },
+      "warm": {
+        "median_us": 1149.776,
+        "extra_peak_bytes": 108407,
+        "net_bytes": 92685,
+        "allocated_bytes": 926928,
+        "calls": 25106
+      },
+      "lookup": {
+        "median_us": 0.0326796875,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 34.905,
+        "extra_peak_bytes": 5215,
+        "net_bytes": 5215,
+        "allocated_bytes": 16640,
+        "calls": 326
+      },
+      "render": null
+    },
+    {
+      "engine": "m06",
+      "family": "regroup",
+      "depth": 20,
+      "input_bytes": 262,
+      "tokens": 1099512676353,
+      "formula_bytes": 2199025352707,
+      "nodes": 65,
+      "unique_nodes": 66,
+      "equalities": 25,
+      "comparisons": 46,
+      "reuse_hits": 21,
+      "lookup_batch": 128,
+      "trace_steps": 20,
+      "load": {
+        "median_us": 7795.835,
+        "extra_peak_bytes": 582355,
+        "net_bytes": 307230,
+        "allocated_bytes": 4541177,
+        "calls": 88107
+      },
+      "verify": {
+        "median_us": 1801.786,
+        "extra_peak_bytes": 145708,
+        "net_bytes": 129180,
+        "allocated_bytes": 1275719,
+        "calls": 34332
+      },
+      "warm": {
+        "median_us": 1476.154,
+        "extra_peak_bytes": 145708,
+        "net_bytes": 129180,
+        "allocated_bytes": 1275719,
+        "calls": 34332
+      },
+      "lookup": {
+        "median_us": 0.0431953125,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 42.134,
+        "extra_peak_bytes": 7617,
+        "net_bytes": 7617,
+        "allocated_bytes": 20722,
+        "calls": 393
+      },
+      "render": null
+    },
+    {
+      "engine": "m06",
+      "family": "regroup",
+      "depth": 30,
+      "input_bytes": 292,
+      "tokens": 1152921505680588801,
+      "formula_bytes": 2305843011361177603,
+      "nodes": 95,
+      "unique_nodes": 96,
+      "equalities": 35,
+      "comparisons": 66,
+      "reuse_hits": 31,
+      "lookup_batch": 128,
+      "trace_steps": 30,
+      "load": {
+        "median_us": 8243.822,
+        "extra_peak_bytes": 582385,
+        "net_bytes": 307260,
+        "allocated_bytes": 4541237,
+        "calls": 88107
+      },
+      "verify": {
+        "median_us": 2039.499,
+        "extra_peak_bytes": 209947,
+        "net_bytes": 182588,
+        "allocated_bytes": 1840806,
+        "calls": 49705
+      },
+      "warm": {
+        "median_us": 2191.003,
+        "extra_peak_bytes": 209947,
+        "net_bytes": 182588,
+        "allocated_bytes": 1840806,
+        "calls": 49705
+      },
+      "lookup": {
+        "median_us": 0.0663046875,
+        "extra_peak_bytes": 0,
+        "net_bytes": 0,
+        "allocated_bytes": 0,
+        "calls": 0
+      },
+      "trace": {
+        "median_us": 55.201,
+        "extra_peak_bytes": 11125,
+        "net_bytes": 11125,
+        "allocated_bytes": 26390,
+        "calls": 503
+      },
+      "render": null
+    }
+  ]
+}

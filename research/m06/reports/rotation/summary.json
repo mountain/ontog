@@ -1,0 +1,89 @@
+{
+  "cpu": 8,
+  "rows": [
+    {
+      "depth": 4,
+      "nodes": 21,
+      "steps": 25,
+      "uses": 46,
+      "proofs": 25,
+      "hits": 21,
+      "width": 272,
+      "median_us": 762.836,
+      "extra_peak_bytes": 75325,
+      "net_bytes": 63891,
+      "allocated_bytes": 576454,
+      "calls": 16039
+    },
+    {
+      "depth": 8,
+      "nodes": 37,
+      "steps": 45,
+      "uses": 196,
+      "proofs": 100,
+      "hits": 96,
+      "width": 65792,
+      "median_us": 1798.382,
+      "extra_peak_bytes": 191171,
+      "net_bytes": 170263,
+      "allocated_bytes": 1420313,
+      "calls": 40306
+    },
+    {
+      "depth": 12,
+      "nodes": 53,
+      "steps": 65,
+      "uses": 544,
+      "proofs": 274,
+      "hits": 270,
+      "width": 16781312,
+      "median_us": 3550.838,
+      "extra_peak_bytes": 424986,
+      "net_bytes": 391072,
+      "allocated_bytes": 3019673,
+      "calls": 86158
+    },
+    {
+      "depth": 14,
+      "nodes": 61,
+      "steps": 75,
+      "uses": 824,
+      "proofs": 414,
+      "hits": 410,
+      "width": 268451840,
+      "median_us": 8518.281,
+      "extra_peak_bytes": 587318,
+      "net_bytes": 539918,
+      "allocated_bytes": 4180999,
+      "calls": 120642
+    },
+    {
+      "depth": 20,
+      "nodes": 85,
+      "steps": 105,
+      "uses": 2256,
+      "proofs": 1130,
+      "hits": 1126,
+      "width": 1099512676352,
+      "median_us": 10300.543,
+      "extra_peak_bytes": 1515210,
+      "net_bytes": 1409813,
+      "allocated_bytes": 10113940,
+      "calls": 288674
+    },
+    {
+      "depth": 30,
+      "nodes": 125,
+      "steps": 155,
+      "uses": 7486,
+      "proofs": 3745,
+      "hits": 3741,
+      "width": 1152921505680588800,
+      "median_us": 32895.233,
+      "extra_peak_bytes": 4683535,
+      "net_bytes": 4370189,
+      "allocated_bytes": 30777531,
+      "calls": 878840
+    }
+  ]
+}

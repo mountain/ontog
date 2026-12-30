@@ -1,0 +1,126 @@
+{"cost": 386247, "depth": 4, "hits": 5, "nodes": 18, "profile": "left", "proofs": 9, "round": 0, "uses": 14, "cpu": 8, "method": "time"}
+{"cost": 849200, "depth": 4, "hits": 5, "nodes": 18, "profile": "right", "proofs": 9, "round": 0, "uses": 14, "cpu": 8, "method": "time"}
+{"cost": 806257, "depth": 4, "hits": 0, "nodes": 18, "profile": "fresh", "proofs": 64, "round": 0, "uses": 64, "cpu": 8, "method": "time"}
+{"cost": 1212006, "depth": 4, "hits": 5, "nodes": 18, "profile": "right", "proofs": 9, "round": 1, "uses": 14, "cpu": 8, "method": "time"}
+{"cost": 1268137, "depth": 4, "hits": 0, "nodes": 18, "profile": "fresh", "proofs": 64, "round": 1, "uses": 64, "cpu": 8, "method": "time"}
+{"cost": 702182, "depth": 4, "hits": 5, "nodes": 18, "profile": "left", "proofs": 9, "round": 1, "uses": 14, "cpu": 8, "method": "time"}
+{"cost": 1189777, "depth": 4, "hits": 0, "nodes": 18, "profile": "fresh", "proofs": 64, "round": 2, "uses": 64, "cpu": 8, "method": "time"}
+{"cost": 480290, "depth": 4, "hits": 5, "nodes": 18, "profile": "left", "proofs": 9, "round": 2, "uses": 14, "cpu": 8, "method": "time"}
+{"cost": 404173, "depth": 4, "hits": 5, "nodes": 18, "profile": "right", "proofs": 9, "round": 2, "uses": 14, "cpu": 8, "method": "time"}
+{"cost": 510069, "depth": 4, "hits": 5, "nodes": 18, "profile": "left", "proofs": 9, "round": 3, "uses": 14, "cpu": 8, "method": "time"}
+{"cost": 460238, "depth": 4, "hits": 5, "nodes": 18, "profile": "right", "proofs": 9, "round": 3, "uses": 14, "cpu": 8, "method": "time"}
+{"cost": 863691, "depth": 4, "hits": 0, "nodes": 18, "profile": "fresh", "proofs": 64, "round": 3, "uses": 64, "cpu": 8, "method": "time"}
+{"cost": 592614, "depth": 4, "hits": 5, "nodes": 18, "profile": "right", "proofs": 9, "round": 4, "uses": 14, "cpu": 8, "method": "time"}
+{"cost": 734921, "depth": 4, "hits": 0, "nodes": 18, "profile": "fresh", "proofs": 64, "round": 4, "uses": 64, "cpu": 8, "method": "time"}
+{"cost": 513115, "depth": 4, "hits": 5, "nodes": 18, "profile": "left", "proofs": 9, "round": 4, "uses": 14, "cpu": 8, "method": "time"}
+{"cost": 818664, "depth": 4, "hits": 0, "nodes": 18, "profile": "fresh", "proofs": 64, "round": 5, "uses": 64, "cpu": 8, "method": "time"}
+{"cost": 442678, "depth": 4, "hits": 5, "nodes": 18, "profile": "left", "proofs": 9, "round": 5, "uses": 14, "cpu": 8, "method": "time"}
+{"cost": 397511, "depth": 4, "hits": 5, "nodes": 18, "profile": "right", "proofs": 9, "round": 5, "uses": 14, "cpu": 8, "method": "time"}
+{"cost": 365153, "depth": 4, "hits": 5, "nodes": 18, "profile": "left", "proofs": 9, "round": 6, "uses": 14, "cpu": 8, "method": "time"}
+{"cost": 921181, "depth": 4, "hits": 5, "nodes": 18, "profile": "right", "proofs": 9, "round": 6, "uses": 14, "cpu": 8, "method": "time"}
+{"cost": 873522, "depth": 4, "hits": 0, "nodes": 18, "profile": "fresh", "proofs": 64, "round": 6, "uses": 64, "cpu": 8, "method": "time"}
+{"cost": 1003117, "depth": 8, "hits": 9, "nodes": 30, "profile": "left", "proofs": 13, "round": 0, "uses": 22, "cpu": 8, "method": "time"}
+{"cost": 841455, "depth": 8, "hits": 9, "nodes": 30, "profile": "right", "proofs": 13, "round": 0, "uses": 22, "cpu": 8, "method": "time"}
+{"cost": 6796231, "depth": 8, "hits": 0, "nodes": 30, "profile": "fresh", "proofs": 1024, "round": 0, "uses": 1024, "cpu": 8, "method": "time"}
+{"cost": 814113, "depth": 8, "hits": 9, "nodes": 30, "profile": "right", "proofs": 13, "round": 1, "uses": 22, "cpu": 8, "method": "time"}
+{"cost": 7237872, "depth": 8, "hits": 0, "nodes": 30, "profile": "fresh", "proofs": 1024, "round": 1, "uses": 1024, "cpu": 8, "method": "time"}
+{"cost": 745143, "depth": 8, "hits": 9, "nodes": 30, "profile": "left", "proofs": 13, "round": 1, "uses": 22, "cpu": 8, "method": "time"}
+{"cost": 14180481, "depth": 8, "hits": 0, "nodes": 30, "profile": "fresh", "proofs": 1024, "round": 2, "uses": 1024, "cpu": 8, "method": "time"}
+{"cost": 11150622, "depth": 8, "hits": 9, "nodes": 30, "profile": "left", "proofs": 13, "round": 2, "uses": 22, "cpu": 8, "method": "time"}
+{"cost": 2030559, "depth": 8, "hits": 9, "nodes": 30, "profile": "right", "proofs": 13, "round": 2, "uses": 22, "cpu": 8, "method": "time"}
+{"cost": 1623363, "depth": 8, "hits": 9, "nodes": 30, "profile": "left", "proofs": 13, "round": 3, "uses": 22, "cpu": 8, "method": "time"}
+{"cost": 1354086, "depth": 8, "hits": 9, "nodes": 30, "profile": "right", "proofs": 13, "round": 3, "uses": 22, "cpu": 8, "method": "time"}
+{"cost": 8074889, "depth": 8, "hits": 0, "nodes": 30, "profile": "fresh", "proofs": 1024, "round": 3, "uses": 1024, "cpu": 8, "method": "time"}
+{"cost": 814193, "depth": 8, "hits": 9, "nodes": 30, "profile": "right", "proofs": 13, "round": 4, "uses": 22, "cpu": 8, "method": "time"}
+{"cost": 6632418, "depth": 8, "hits": 0, "nodes": 30, "profile": "fresh", "proofs": 1024, "round": 4, "uses": 1024, "cpu": 8, "method": "time"}
+{"cost": 749899, "depth": 8, "hits": 9, "nodes": 30, "profile": "left", "proofs": 13, "round": 4, "uses": 22, "cpu": 8, "method": "time"}
+{"cost": 6373026, "depth": 8, "hits": 0, "nodes": 30, "profile": "fresh", "proofs": 1024, "round": 5, "uses": 1024, "cpu": 8, "method": "time"}
+{"cost": 737325, "depth": 8, "hits": 9, "nodes": 30, "profile": "left", "proofs": 13, "round": 5, "uses": 22, "cpu": 8, "method": "time"}
+{"cost": 797294, "depth": 8, "hits": 9, "nodes": 30, "profile": "right", "proofs": 13, "round": 5, "uses": 22, "cpu": 8, "method": "time"}
+{"cost": 763745, "depth": 8, "hits": 9, "nodes": 30, "profile": "left", "proofs": 13, "round": 6, "uses": 22, "cpu": 8, "method": "time"}
+{"cost": 760162, "depth": 8, "hits": 9, "nodes": 30, "profile": "right", "proofs": 13, "round": 6, "uses": 22, "cpu": 8, "method": "time"}
+{"cost": 6469052, "depth": 8, "hits": 0, "nodes": 30, "profile": "fresh", "proofs": 1024, "round": 6, "uses": 1024, "cpu": 8, "method": "time"}
+{"cost": 895100, "depth": 10, "hits": 11, "nodes": 36, "profile": "left", "proofs": 15, "round": 0, "uses": 26, "cpu": 8, "method": "time"}
+{"cost": 734949, "depth": 10, "hits": 11, "nodes": 36, "profile": "right", "proofs": 15, "round": 0, "uses": 26, "cpu": 8, "method": "time"}
+{"cost": 26830166, "depth": 10, "hits": 0, "nodes": 36, "profile": "fresh", "proofs": 4096, "round": 0, "uses": 4096, "cpu": 8, "method": "time"}
+{"cost": 1033890, "depth": 10, "hits": 11, "nodes": 36, "profile": "right", "proofs": 15, "round": 1, "uses": 26, "cpu": 8, "method": "time"}
+{"cost": 29007474, "depth": 10, "hits": 0, "nodes": 36, "profile": "fresh", "proofs": 4096, "round": 1, "uses": 4096, "cpu": 8, "method": "time"}
+{"cost": 966127, "depth": 10, "hits": 11, "nodes": 36, "profile": "left", "proofs": 15, "round": 1, "uses": 26, "cpu": 8, "method": "time"}
+{"cost": 26801866, "depth": 10, "hits": 0, "nodes": 36, "profile": "fresh", "proofs": 4096, "round": 2, "uses": 4096, "cpu": 8, "method": "time"}
+{"cost": 2295939, "depth": 10, "hits": 11, "nodes": 36, "profile": "left", "proofs": 15, "round": 2, "uses": 26, "cpu": 8, "method": "time"}
+{"cost": 1051348, "depth": 10, "hits": 11, "nodes": 36, "profile": "right", "proofs": 15, "round": 2, "uses": 26, "cpu": 8, "method": "time"}
+{"cost": 957005, "depth": 10, "hits": 11, "nodes": 36, "profile": "left", "proofs": 15, "round": 3, "uses": 26, "cpu": 8, "method": "time"}
+{"cost": 1007992, "depth": 10, "hits": 11, "nodes": 36, "profile": "right", "proofs": 15, "round": 3, "uses": 26, "cpu": 8, "method": "time"}
+{"cost": 25049386, "depth": 10, "hits": 0, "nodes": 36, "profile": "fresh", "proofs": 4096, "round": 3, "uses": 4096, "cpu": 8, "method": "time"}
+{"cost": 811131, "depth": 10, "hits": 11, "nodes": 36, "profile": "right", "proofs": 15, "round": 4, "uses": 26, "cpu": 8, "method": "time"}
+{"cost": 23544942, "depth": 10, "hits": 0, "nodes": 36, "profile": "fresh", "proofs": 4096, "round": 4, "uses": 4096, "cpu": 8, "method": "time"}
+{"cost": 923127, "depth": 10, "hits": 11, "nodes": 36, "profile": "left", "proofs": 15, "round": 4, "uses": 26, "cpu": 8, "method": "time"}
+{"cost": 25677550, "depth": 10, "hits": 0, "nodes": 36, "profile": "fresh", "proofs": 4096, "round": 5, "uses": 4096, "cpu": 8, "method": "time"}
+{"cost": 1043677, "depth": 10, "hits": 11, "nodes": 36, "profile": "left", "proofs": 15, "round": 5, "uses": 26, "cpu": 8, "method": "time"}
+{"cost": 859515, "depth": 10, "hits": 11, "nodes": 36, "profile": "right", "proofs": 15, "round": 5, "uses": 26, "cpu": 8, "method": "time"}
+{"cost": 889508, "depth": 10, "hits": 11, "nodes": 36, "profile": "left", "proofs": 15, "round": 6, "uses": 26, "cpu": 8, "method": "time"}
+{"cost": 793979, "depth": 10, "hits": 11, "nodes": 36, "profile": "right", "proofs": 15, "round": 6, "uses": 26, "cpu": 8, "method": "time"}
+{"cost": 26909030, "depth": 10, "hits": 0, "nodes": 36, "profile": "fresh", "proofs": 4096, "round": 6, "uses": 4096, "cpu": 8, "method": "time"}
+{"cost": [924460, 46295, 962760, 362617, 9726], "depth": 4, "hits": 5, "nodes": 18, "profile": "left", "proofs": 9, "round": 0, "uses": 14, "cpu": 8, "method": "heap"}
+{"cost": [925484, 46294, 963783, 362630, 9726], "depth": 4, "hits": 5, "nodes": 18, "profile": "right", "proofs": 9, "round": 0, "uses": 14, "cpu": 8, "method": "heap"}
+{"cost": [925484, 79471, 997094, 772792, 20789], "depth": 4, "hits": 0, "nodes": 18, "profile": "fresh", "proofs": 64, "round": 0, "uses": 64, "cpu": 8, "method": "heap"}
+{"cost": [925484, 46294, 963783, 362630, 9726], "depth": 4, "hits": 5, "nodes": 18, "profile": "right", "proofs": 9, "round": 1, "uses": 14, "cpu": 8, "method": "heap"}
+{"cost": [925484, 79471, 997094, 772792, 20789], "depth": 4, "hits": 0, "nodes": 18, "profile": "fresh", "proofs": 64, "round": 1, "uses": 64, "cpu": 8, "method": "heap"}
+{"cost": [925484, 46295, 963784, 362617, 9726], "depth": 4, "hits": 5, "nodes": 18, "profile": "left", "proofs": 9, "round": 1, "uses": 14, "cpu": 8, "method": "heap"}
+{"cost": [925484, 79471, 997094, 772792, 20789], "depth": 4, "hits": 0, "nodes": 18, "profile": "fresh", "proofs": 64, "round": 2, "uses": 64, "cpu": 8, "method": "heap"}
+{"cost": [925484, 46295, 963784, 362617, 9726], "depth": 4, "hits": 5, "nodes": 18, "profile": "left", "proofs": 9, "round": 2, "uses": 14, "cpu": 8, "method": "heap"}
+{"cost": [925484, 46294, 963783, 362630, 9726], "depth": 4, "hits": 5, "nodes": 18, "profile": "right", "proofs": 9, "round": 2, "uses": 14, "cpu": 8, "method": "heap"}
+{"cost": [925484, 46295, 963784, 362617, 9726], "depth": 4, "hits": 5, "nodes": 18, "profile": "left", "proofs": 9, "round": 3, "uses": 14, "cpu": 8, "method": "heap"}
+{"cost": [925484, 46294, 963783, 362630, 9726], "depth": 4, "hits": 5, "nodes": 18, "profile": "right", "proofs": 9, "round": 3, "uses": 14, "cpu": 8, "method": "heap"}
+{"cost": [925484, 79471, 997094, 772792, 20789], "depth": 4, "hits": 0, "nodes": 18, "profile": "fresh", "proofs": 64, "round": 3, "uses": 64, "cpu": 8, "method": "heap"}
+{"cost": [925484, 46294, 963783, 362630, 9726], "depth": 4, "hits": 5, "nodes": 18, "profile": "right", "proofs": 9, "round": 4, "uses": 14, "cpu": 8, "method": "heap"}
+{"cost": [925484, 79471, 997094, 772792, 20789], "depth": 4, "hits": 0, "nodes": 18, "profile": "fresh", "proofs": 64, "round": 4, "uses": 64, "cpu": 8, "method": "heap"}
+{"cost": [925484, 46295, 963784, 362617, 9726], "depth": 4, "hits": 5, "nodes": 18, "profile": "left", "proofs": 9, "round": 4, "uses": 14, "cpu": 8, "method": "heap"}
+{"cost": [925484, 79471, 997094, 772792, 20789], "depth": 4, "hits": 0, "nodes": 18, "profile": "fresh", "proofs": 64, "round": 5, "uses": 64, "cpu": 8, "method": "heap"}
+{"cost": [925484, 46295, 963784, 362617, 9726], "depth": 4, "hits": 5, "nodes": 18, "profile": "left", "proofs": 9, "round": 5, "uses": 14, "cpu": 8, "method": "heap"}
+{"cost": [925484, 46294, 963783, 362630, 9726], "depth": 4, "hits": 5, "nodes": 18, "profile": "right", "proofs": 9, "round": 5, "uses": 14, "cpu": 8, "method": "heap"}
+{"cost": [925484, 46295, 963784, 362617, 9726], "depth": 4, "hits": 5, "nodes": 18, "profile": "left", "proofs": 9, "round": 6, "uses": 14, "cpu": 8, "method": "heap"}
+{"cost": [925484, 46294, 963783, 362630, 9726], "depth": 4, "hits": 5, "nodes": 18, "profile": "right", "proofs": 9, "round": 6, "uses": 14, "cpu": 8, "method": "heap"}
+{"cost": [925484, 79471, 997094, 772792, 20789], "depth": 4, "hits": 0, "nodes": 18, "profile": "fresh", "proofs": 64, "round": 6, "uses": 64, "cpu": 8, "method": "heap"}
+{"cost": [925521, 69855, 982980, 584266, 15878], "depth": 8, "hits": 9, "nodes": 30, "profile": "left", "proofs": 13, "round": 0, "uses": 22, "cpu": 8, "method": "heap"}
+{"cost": [925521, 69853, 982978, 584286, 15878], "depth": 8, "hits": 9, "nodes": 30, "profile": "right", "proofs": 13, "round": 0, "uses": 22, "cpu": 8, "method": "heap"}
+{"cost": [925521, 725921, 1639056, 8579750, 231856], "depth": 8, "hits": 0, "nodes": 30, "profile": "fresh", "proofs": 1024, "round": 0, "uses": 1024, "cpu": 8, "method": "heap"}
+{"cost": [925521, 69853, 982978, 584286, 15878], "depth": 8, "hits": 9, "nodes": 30, "profile": "right", "proofs": 13, "round": 1, "uses": 22, "cpu": 8, "method": "heap"}
+{"cost": [925521, 725921, 1639056, 8579750, 231856], "depth": 8, "hits": 0, "nodes": 30, "profile": "fresh", "proofs": 1024, "round": 1, "uses": 1024, "cpu": 8, "method": "heap"}
+{"cost": [925521, 69855, 982980, 584266, 15878], "depth": 8, "hits": 9, "nodes": 30, "profile": "left", "proofs": 13, "round": 1, "uses": 22, "cpu": 8, "method": "heap"}
+{"cost": [925521, 725921, 1639056, 8579750, 231856], "depth": 8, "hits": 0, "nodes": 30, "profile": "fresh", "proofs": 1024, "round": 2, "uses": 1024, "cpu": 8, "method": "heap"}
+{"cost": [925521, 69855, 982980, 584266, 15878], "depth": 8, "hits": 9, "nodes": 30, "profile": "left", "proofs": 13, "round": 2, "uses": 22, "cpu": 8, "method": "heap"}
+{"cost": [925521, 69853, 982978, 584286, 15878], "depth": 8, "hits": 9, "nodes": 30, "profile": "right", "proofs": 13, "round": 2, "uses": 22, "cpu": 8, "method": "heap"}
+{"cost": [925521, 69855, 982980, 584266, 15878], "depth": 8, "hits": 9, "nodes": 30, "profile": "left", "proofs": 13, "round": 3, "uses": 22, "cpu": 8, "method": "heap"}
+{"cost": [925521, 69853, 982978, 584286, 15878], "depth": 8, "hits": 9, "nodes": 30, "profile": "right", "proofs": 13, "round": 3, "uses": 22, "cpu": 8, "method": "heap"}
+{"cost": [925521, 725921, 1639056, 8579750, 231856], "depth": 8, "hits": 0, "nodes": 30, "profile": "fresh", "proofs": 1024, "round": 3, "uses": 1024, "cpu": 8, "method": "heap"}
+{"cost": [925521, 69853, 982978, 584286, 15878], "depth": 8, "hits": 9, "nodes": 30, "profile": "right", "proofs": 13, "round": 4, "uses": 22, "cpu": 8, "method": "heap"}
+{"cost": [925521, 725921, 1639056, 8579750, 231856], "depth": 8, "hits": 0, "nodes": 30, "profile": "fresh", "proofs": 1024, "round": 4, "uses": 1024, "cpu": 8, "method": "heap"}
+{"cost": [925521, 69855, 982980, 584266, 15878], "depth": 8, "hits": 9, "nodes": 30, "profile": "left", "proofs": 13, "round": 4, "uses": 22, "cpu": 8, "method": "heap"}
+{"cost": [925521, 725921, 1639056, 8579750, 231856], "depth": 8, "hits": 0, "nodes": 30, "profile": "fresh", "proofs": 1024, "round": 5, "uses": 1024, "cpu": 8, "method": "heap"}
+{"cost": [925521, 69855, 982980, 584266, 15878], "depth": 8, "hits": 9, "nodes": 30, "profile": "left", "proofs": 13, "round": 5, "uses": 22, "cpu": 8, "method": "heap"}
+{"cost": [925521, 69853, 982978, 584286, 15878], "depth": 8, "hits": 9, "nodes": 30, "profile": "right", "proofs": 13, "round": 5, "uses": 22, "cpu": 8, "method": "heap"}
+{"cost": [925521, 69855, 982980, 584266, 15878], "depth": 8, "hits": 9, "nodes": 30, "profile": "left", "proofs": 13, "round": 6, "uses": 22, "cpu": 8, "method": "heap"}
+{"cost": [925521, 69853, 982978, 584286, 15878], "depth": 8, "hits": 9, "nodes": 30, "profile": "right", "proofs": 13, "round": 6, "uses": 22, "cpu": 8, "method": "heap"}
+{"cost": [925521, 725921, 1639056, 8579750, 231856], "depth": 8, "hits": 0, "nodes": 30, "profile": "fresh", "proofs": 1024, "round": 6, "uses": 1024, "cpu": 8, "method": "heap"}
+{"cost": [925541, 86687, 997913, 704690, 18958], "depth": 10, "hits": 11, "nodes": 36, "profile": "left", "proofs": 15, "round": 0, "uses": 26, "cpu": 8, "method": "heap"}
+{"cost": [925541, 86684, 997910, 704711, 18958], "depth": 10, "hits": 11, "nodes": 36, "profile": "right", "proofs": 15, "round": 0, "uses": 26, "cpu": 8, "method": "heap"}
+{"cost": [925541, 2780122, 3692334, 33254729, 894674], "depth": 10, "hits": 0, "nodes": 36, "profile": "fresh", "proofs": 4096, "round": 0, "uses": 4096, "cpu": 8, "method": "heap"}
+{"cost": [925541, 86684, 997910, 704711, 18958], "depth": 10, "hits": 11, "nodes": 36, "profile": "right", "proofs": 15, "round": 1, "uses": 26, "cpu": 8, "method": "heap"}
+{"cost": [925541, 2780122, 3692334, 33254729, 894674], "depth": 10, "hits": 0, "nodes": 36, "profile": "fresh", "proofs": 4096, "round": 1, "uses": 4096, "cpu": 8, "method": "heap"}
+{"cost": [925541, 86687, 997913, 704690, 18958], "depth": 10, "hits": 11, "nodes": 36, "profile": "left", "proofs": 15, "round": 1, "uses": 26, "cpu": 8, "method": "heap"}
+{"cost": [925541, 2780122, 3692334, 33254729, 894674], "depth": 10, "hits": 0, "nodes": 36, "profile": "fresh", "proofs": 4096, "round": 2, "uses": 4096, "cpu": 8, "method": "heap"}
+{"cost": [925541, 86687, 997913, 704690, 18958], "depth": 10, "hits": 11, "nodes": 36, "profile": "left", "proofs": 15, "round": 2, "uses": 26, "cpu": 8, "method": "heap"}
+{"cost": [925541, 86684, 997910, 704711, 18958], "depth": 10, "hits": 11, "nodes": 36, "profile": "right", "proofs": 15, "round": 2, "uses": 26, "cpu": 8, "method": "heap"}
+{"cost": [925541, 86687, 997913, 704690, 18958], "depth": 10, "hits": 11, "nodes": 36, "profile": "left", "proofs": 15, "round": 3, "uses": 26, "cpu": 8, "method": "heap"}
+{"cost": [925541, 86684, 997910, 704711, 18958], "depth": 10, "hits": 11, "nodes": 36, "profile": "right", "proofs": 15, "round": 3, "uses": 26, "cpu": 8, "method": "heap"}
+{"cost": [925541, 2780122, 3692334, 33254729, 894674], "depth": 10, "hits": 0, "nodes": 36, "profile": "fresh", "proofs": 4096, "round": 3, "uses": 4096, "cpu": 8, "method": "heap"}
+{"cost": [925541, 86684, 997910, 704711, 18958], "depth": 10, "hits": 11, "nodes": 36, "profile": "right", "proofs": 15, "round": 4, "uses": 26, "cpu": 8, "method": "heap"}
+{"cost": [925541, 2780122, 3692334, 33254729, 894674], "depth": 10, "hits": 0, "nodes": 36, "profile": "fresh", "proofs": 4096, "round": 4, "uses": 4096, "cpu": 8, "method": "heap"}
+{"cost": [925541, 86687, 997913, 704690, 18958], "depth": 10, "hits": 11, "nodes": 36, "profile": "left", "proofs": 15, "round": 4, "uses": 26, "cpu": 8, "method": "heap"}
+{"cost": [925541, 2780122, 3692334, 33254729, 894674], "depth": 10, "hits": 0, "nodes": 36, "profile": "fresh", "proofs": 4096, "round": 5, "uses": 4096, "cpu": 8, "method": "heap"}
+{"cost": [925541, 86687, 997913, 704690, 18958], "depth": 10, "hits": 11, "nodes": 36, "profile": "left", "proofs": 15, "round": 5, "uses": 26, "cpu": 8, "method": "heap"}
+{"cost": [925541, 86684, 997910, 704711, 18958], "depth": 10, "hits": 11, "nodes": 36, "profile": "right", "proofs": 15, "round": 5, "uses": 26, "cpu": 8, "method": "heap"}
+{"cost": [925541, 86687, 997913, 704690, 18958], "depth": 10, "hits": 11, "nodes": 36, "profile": "left", "proofs": 15, "round": 6, "uses": 26, "cpu": 8, "method": "heap"}
+{"cost": [925541, 86684, 997910, 704711, 18958], "depth": 10, "hits": 11, "nodes": 36, "profile": "right", "proofs": 15, "round": 6, "uses": 26, "cpu": 8, "method": "heap"}
+{"cost": [925541, 2780122, 3692334, 33254729, 894674], "depth": 10, "hits": 0, "nodes": 36, "profile": "fresh", "proofs": 4096, "round": 6, "uses": 4096, "cpu": 8, "method": "heap"}

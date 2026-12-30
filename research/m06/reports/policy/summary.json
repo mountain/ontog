@@ -1,0 +1,122 @@
+{
+  "cpu": 8,
+  "results": [
+    {
+      "depth": 4,
+      "profile": "left",
+      "uses": 14,
+      "proofs": 9,
+      "hits": 5,
+      "nodes": 18,
+      "median_us": 480.29,
+      "extra_peak_bytes": 46295,
+      "net_bytes": 38300,
+      "allocated_bytes": 362617,
+      "calls": 9726
+    },
+    {
+      "depth": 4,
+      "profile": "right",
+      "uses": 14,
+      "proofs": 9,
+      "hits": 5,
+      "nodes": 18,
+      "median_us": 592.614,
+      "extra_peak_bytes": 46294,
+      "net_bytes": 38299,
+      "allocated_bytes": 362630,
+      "calls": 9726
+    },
+    {
+      "depth": 4,
+      "profile": "fresh",
+      "uses": 64,
+      "proofs": 64,
+      "hits": 0,
+      "nodes": 18,
+      "median_us": 863.691,
+      "extra_peak_bytes": 79471,
+      "net_bytes": 71610,
+      "allocated_bytes": 772792,
+      "calls": 20789
+    },
+    {
+      "depth": 8,
+      "profile": "left",
+      "uses": 22,
+      "proofs": 13,
+      "hits": 9,
+      "nodes": 30,
+      "median_us": 763.745,
+      "extra_peak_bytes": 69855,
+      "net_bytes": 57459,
+      "allocated_bytes": 584266,
+      "calls": 15878
+    },
+    {
+      "depth": 8,
+      "profile": "right",
+      "uses": 22,
+      "proofs": 13,
+      "hits": 9,
+      "nodes": 30,
+      "median_us": 814.193,
+      "extra_peak_bytes": 69853,
+      "net_bytes": 57457,
+      "allocated_bytes": 584286,
+      "calls": 15878
+    },
+    {
+      "depth": 8,
+      "profile": "fresh",
+      "uses": 1024,
+      "proofs": 1024,
+      "hits": 0,
+      "nodes": 30,
+      "median_us": 6796.231,
+      "extra_peak_bytes": 725921,
+      "net_bytes": 713535,
+      "allocated_bytes": 8579750,
+      "calls": 231856
+    },
+    {
+      "depth": 10,
+      "profile": "left",
+      "uses": 26,
+      "proofs": 15,
+      "hits": 11,
+      "nodes": 36,
+      "median_us": 957.005,
+      "extra_peak_bytes": 86687,
+      "net_bytes": 72372,
+      "allocated_bytes": 704690,
+      "calls": 18958
+    },
+    {
+      "depth": 10,
+      "profile": "right",
+      "uses": 26,
+      "proofs": 15,
+      "hits": 11,
+      "nodes": 36,
+      "median_us": 859.515,
+      "extra_peak_bytes": 86684,
+      "net_bytes": 72369,
+      "allocated_bytes": 704711,
+      "calls": 18958
+    },
+    {
+      "depth": 10,
+      "profile": "fresh",
+      "uses": 4096,
+      "proofs": 4096,
+      "hits": 0,
+      "nodes": 36,
+      "median_us": 26801.866,
+      "extra_peak_bytes": 2780122,
+      "net_bytes": 2766793,
+      "allocated_bytes": 33254729,
+      "calls": 894674
+    }
+  ]
+}

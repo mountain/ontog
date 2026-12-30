@@ -1,0 +1,89 @@
+{
+  "checked": [
+    {
+      "case": "double-60",
+      "bodies": 62,
+      "widths": [
+        1152921504606846976,
+        1
+      ],
+      "proofs": 2,
+      "events": 2,
+      "reused": 0,
+      "reversed": 0
+    },
+    {
+      "case": "shifted-30",
+      "bodies": 95,
+      "widths": [
+        1152921505680588800,
+        1
+      ],
+      "proofs": 35,
+      "events": 64,
+      "reused": 29,
+      "reversed": 0
+    },
+    {
+      "case": "empty-body",
+      "bodies": 2,
+      "widths": [
+        0,
+        1
+      ],
+      "proofs": 2,
+      "events": 2,
+      "reused": 0,
+      "reversed": 0
+    },
+    {
+      "case": "twice-equal",
+      "bodies": 8,
+      "widths": [
+        3,
+        3,
+        1
+      ],
+      "proofs": 5,
+      "events": 7,
+      "reused": 2,
+      "reversed": 0
+    },
+    {
+      "case": "left-associated-claim",
+      "bodies": 8,
+      "widths": [
+        3
+      ],
+      "proofs": 5,
+      "events": 5,
+      "reused": 0,
+      "reversed": 0
+    },
+    {
+      "case": "reverse",
+      "bodies": 8,
+      "widths": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "proofs": 5,
+      "events": 8,
+      "reused": 3,
+      "reversed": 1
+    }
+  ],
+  "rejected_tampering": [
+    "self-reference",
+    "false-leaf",
+    "broken-cut",
+    "wrong-origin",
+    "wrong-position",
+    "wrong-proof",
+    "wrong-request",
+    "wrong-producer",
+    "wrong-width"
+  ]
+}

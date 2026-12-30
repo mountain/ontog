@@ -2,9 +2,33 @@ use super::*;
 use ontog_m01::{Binding, Work as BindingWork};
 use std::borrow::Cow;
 
+/// The two sites at which a verifier demands extensional equality.
+#[derive(Clone, Copy, Debug)]
+pub enum Site<'a> {
+    Premise {
+        label: &'a str,
+        consumer: usize,
+        slot: usize,
+        producer: usize,
+    },
+    Claim {
+        label: &'a str,
+        producer: usize,
+    },
+}
+
 /// Trusted value representation for the same frame checks. Stack entries
 /// are either full strings (the default) or request-local immutable handles.
 pub trait Expressions {
+    /// None keeps the original equality on text or canonical handles.
+    fn compare(
+        &mut self,
+        _site: Site<'_>,
+        _expected: &str,
+        _received: &str,
+    ) -> Result<Option<bool>> {
+        Ok(None)
+    }
     fn literal(&mut self, text: &str) -> Result<String> {
         Ok(text.to_owned())
     }
@@ -72,6 +96,7 @@ impl Machine {
         &self,
         rule: &Rule,
         tail: &[Vec<String>],
+        source: (usize, &[usize]),
         binding: &Binding<'_>,
         values: &mut impl Expressions,
         r: &mut Report,
@@ -87,17 +112,30 @@ impl Machine {
                 &r.bindings,
             )?]);
             received.rows.push(vec![canonical(&tail[premise.slot][0])]);
-            let mut mismatch = false;
-            let sets = self.sub.sets();
-            sets.visit_with(
-                &self.plan.mismatch,
-                &[("expected", &expected), ("received", &received)],
-                |_| {
-                    mismatch = true;
-                    Ok(false)
-                },
-            )?;
-            r.work.visits += sets.work().visits;
+            let site = Site::Premise {
+                label: &premise.label,
+                consumer: source.0,
+                slot: premise.slot + 1,
+                producer: source.1.get(premise.slot).copied().unwrap_or_default(),
+            };
+            let mismatch = if let Some(equal) =
+                values.compare(site, &expected.rows[0][0], &received.rows[0][0])?
+            {
+                !equal
+            } else {
+                let mut mismatch = false;
+                let sets = self.sub.sets();
+                sets.visit_with(
+                    &self.plan.mismatch,
+                    &[("expected", &expected), ("received", &received)],
+                    |_| {
+                        mismatch = true;
+                        Ok(false)
+                    },
+                )?;
+                r.work.visits += sets.work().visits;
+                mismatch
+            };
             if mismatch {
                 let lhs = &expected.rows[0][0];
                 let rhs = &received.rows[0][0];
@@ -153,11 +191,8 @@ impl Machine {
             return Ok(r);
         };
         let tail = &stack.0.rows[start..];
-        values.start(
-            node,
-            origins.get(start..).unwrap_or_default(),
-            &rule.parameters,
-        )?;
+        let producers = origins.get(start..).unwrap_or_default();
+        values.start(node, producers, &rule.parameters)?;
         // The slot number is a position in the mandatory suffix, never a
         // type-based search. Essential entries are read only when reached.
         let mut entries = self.entries.clone();
@@ -218,7 +253,7 @@ impl Machine {
                 r.work.obligations = w.obligations;
                 r.work.visits += w.visits;
             } else {
-                self.match_premises(rule, tail, &binding, values, &mut r)?;
+                self.match_premises(rule, tail, (node, producers), &binding, values, &mut r)?;
             }
             if !r.reason.is_empty() {
                 return Ok(r);

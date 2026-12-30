@@ -98,6 +98,8 @@ impl Plan {
 
 pub(super) struct Store<'a> {
     m: &'a Machine,
+    comparison: Option<&'a mut dyn Comparison>,
+    difference: Option<usize>,
     arena: Arena,
     index: BTreeMap<(String, String), usize>,
     node: usize,
@@ -108,11 +110,17 @@ pub(super) struct Store<'a> {
     bindings: Table,
 }
 impl<'a> Store<'a> {
-    pub fn new(m: &'a Machine) -> Self {
+    pub fn new(m: &'a Machine, comparison: Option<&'a mut dyn Comparison>) -> Self {
         let p = &m.plan;
         Self {
             m,
-            arena: Arena::new(),
+            arena: if comparison.is_some() {
+                Arena::ordered()
+            } else {
+                Arena::new()
+            },
+            comparison,
+            difference: None,
             index: BTreeMap::new(),
             node: 0,
             origins: BTreeMap::new(),
@@ -257,6 +265,18 @@ impl<'a> Store<'a> {
     }
 }
 impl Expressions for Store<'_> {
+    fn compare(&mut self, site: Site<'_>, expected: &str, received: &str) -> Result<Option<bool>> {
+        let Some(c) = self.comparison.as_mut() else {
+            return Ok(None);
+        };
+        self.difference = c.compare(
+            &self.arena,
+            site,
+            self.arena.value(expected)?,
+            self.arena.value(received)?,
+        )?;
+        Ok(Some(self.difference.is_none()))
+    }
     fn literal(&mut self, text: &str) -> Result<String> {
         Ok(self.arena.literal(text)?.to_string())
     }
@@ -334,7 +354,10 @@ impl Expressions for Store<'_> {
         if a == b {
             return Err(bad("checker rejects identical expressions"));
         }
-        let pos = self.arena.difference(a, b)?;
+        let pos = match self.difference.take() {
+            Some(pos) => pos,
+            None => self.arena.difference(a, b)?,
+        };
         r.witness.insert("position".into(), pos.to_string());
         for (k, v) in [("expected", a), ("received", b)] {
             r.witness.insert(format!("{k}-value"), v.to_string());

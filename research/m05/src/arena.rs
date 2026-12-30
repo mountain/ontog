@@ -1,5 +1,5 @@
-//! Canonical ropes. Boundaries depend on token count, never on application order.
-//! Each branch has the largest power-of-two left width strictly below its length.
+//! Canonical ropes by default. A trusted comparison backend can retain original joins.
+//! Each canonical branch has the largest power-of-two left width strictly below its length.
 use super::*;
 pub(crate) type Id = usize;
 
@@ -15,7 +15,8 @@ struct Seq {
     len: usize,
 }
 #[derive(Debug)]
-pub(crate) struct Arena {
+pub struct Arena {
+    ordered: bool,
     atoms: Vec<String>,
     symbols: BTreeMap<String, Id>,
     // Body 0 is the empty sequence. Typed values and bodies have separate IDs.
@@ -27,9 +28,15 @@ pub(crate) struct Arena {
     typed: Vec<(Id, Id)>,
     formulas: BTreeMap<(Id, Id), Id>,
 }
+impl Default for Arena {
+    fn default() -> Self {
+        Self::new()
+    }
+}
 impl Arena {
     pub fn new() -> Self {
         Self {
+            ordered: false,
             atoms: vec![],
             symbols: BTreeMap::new(),
             seq: vec![Seq {
@@ -42,6 +49,20 @@ impl Arena {
             cuts: BTreeMap::new(),
             typed: vec![],
             formulas: BTreeMap::new(),
+        }
+    }
+    /// Preserve the construction DAG for a verifier that checks extensional equality.
+    pub fn ordered() -> Self {
+        Self {
+            ordered: true,
+            ..Self::new()
+        }
+    }
+    pub fn children(&self, body: Id) -> Option<(Id, Id)> {
+        if let Part::Pair(l, r) = self.seq[body].part {
+            Some((l, r))
+        } else {
+            None
         }
     }
     pub fn compact(&mut self) {
@@ -150,7 +171,11 @@ impl Arena {
             .checked_add(self.size(y))
             .filter(|&len| len < usize::MAX)
             .ok_or_else(|| limit("token count exceeds the addressable range"))?;
-        let pivot = 1usize << (len - 1).ilog2();
+        let pivot = if self.ordered {
+            w
+        } else {
+            1usize << (len - 1).ilog2()
+        };
         let (a, b) = if w == pivot {
             (x, y)
         } else if w > pivot {
@@ -219,7 +244,10 @@ impl Arena {
         }
     }
     /// Skip equal canonical subtrees, including a huge common prefix.
-    pub fn difference(&mut self, a: Id, b: Id) -> Result<usize> {
+    pub(crate) fn difference(&mut self, a: Id, b: Id) -> Result<usize> {
+        if self.ordered {
+            return Err(bad("ordered values need a comparison backend"));
+        }
         if self.typed[a].0 != self.typed[b].0 {
             return Ok(0);
         }
