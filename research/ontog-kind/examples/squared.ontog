@@ -1,0 +1,34 @@
+# A pure program. Only a request for area needs both laws.
+flow.schemeta {
+
+    {relation:entry}｜{reading:mode}
+
+    connections.relation
+    program
+}
+
+connections.relation {
+
+    {port:from}｜{port:to}
+
+    {input:leg}
+    {geometry:leg}
+
+    {geometry:hypotenuse}
+    {area:side}
+
+    {geometry:zh}
+    {output:question}
+
+    [geometry:svg]
+    [output:figure]
+
+    {area:area}
+    {output:area}
+
+    {area:zh}
+    {output:zh}
+
+    {area:en}
+    {output:en}
+}

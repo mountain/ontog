@@ -1,0 +1,63 @@
+{prelude.ontog}
+
+entry.relation {
+
+    {relation:root}｜{relation:rules}
+
+    shape.relation
+    area.law
+}
+
+inputs.relation {
+
+    {name:input}｜{template:binding}｜{reading:reading}
+
+    side
+    {n:side}
+    bind
+}
+
+outputs.relation {
+
+    {name:output}｜{relation:source}｜{role:column}｜{form:form}
+
+    area
+    result.relation
+    value
+    text
+
+    zh
+    result.relation
+    area-zh
+    text
+
+    en
+    result.relation
+    area-en
+    text
+}
+
+shape.relation {
+
+    {word:shape-zh}｜{word:shape-en}
+
+    正方形
+    square
+}
+
+area.law {
+
+    {template:zh}｜{template:math}
+
+    {n:side} 的平方为 {n:area}。
+    {n:side}² = {n:area}
+}
+
+result.relation {
+
+    {template:value}｜{template:area-zh}｜{template:area-en}
+
+    {n:area}
+    边长为 {n:side} 的{word:shape-zh}面积为 {n:area}。
+    A {word:shape-en} with side length {n:side} has area {n:area}.
+}

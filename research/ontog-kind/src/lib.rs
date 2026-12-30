@@ -1,5 +1,6 @@
 //! A module is a relation of definitions. An invocation owns a single
 //! WD1 choice witness and deterministic, independently demanded projections.
+pub mod flow;
 mod module;
 pub mod source;
 
@@ -36,6 +37,7 @@ pub struct Trace {
 pub struct Library {
     dir: PathBuf,
     modules: BTreeMap<String, Rc<Module>>,
+    plans: BTreeMap<String, Rc<flow::Plan>>,
     assets: BTreeMap<String, Value>,
 }
 impl Library {
@@ -43,6 +45,7 @@ impl Library {
         Self {
             dir: dir.as_ref().to_owned(),
             modules: BTreeMap::new(),
+            plans: BTreeMap::new(),
             assets: BTreeMap::new(),
         }
     }
@@ -71,6 +74,7 @@ impl Library {
             library: self,
             rng: PyRandom::new(seed),
             calls: BTreeMap::new(),
+            bindings: BTreeMap::new(),
             trace: Trace::default(),
             failed: false,
         }
@@ -154,6 +158,7 @@ pub struct Session<'a> {
     library: &'a mut Library,
     rng: PyRandom,
     calls: BTreeMap<(String, String), Invocation>,
+    bindings: BTreeMap<String, flow::Values>,
     pub trace: Trace,
     failed: bool,
 }
@@ -212,19 +217,33 @@ impl Session<'_> {
                 })
                 .ok_or_else(|| bad("invalid role"))?
         };
+        self.invoke(name, &format!("{name}:{role}"), output, reading, args)
+    }
+    fn invoke(
+        &mut self,
+        name: &str,
+        scope: &str,
+        output: &str,
+        reading: &str,
+        args: &Args,
+    ) -> io::Result<Value> {
         let module = self.library.load(name)?;
+        if module.contains("flow.schemeta")? {
+            let plan = self.library.plan(name)?;
+            return plan.project(self, scope, output, reading, args);
+        }
         let port = module
             .contract()?
             .outputs
             .get(output)
             .ok_or_else(|| bad(format!("unknown output {output}")))?;
-        if port.reading != *reading {
+        if port.reading != reading {
             return Err(bad("incompatible representation"));
         }
-        let call = match self.calls.entry((name.into(), role.into())) {
+        let call = match self.calls.entry((name.into(), scope.into())) {
             std::collections::btree_map::Entry::Occupied(e) => {
                 if e.get().args != *args {
-                    return Err(bad(format!("conflicting inputs for {name}:{role}")));
+                    return Err(bad(format!("conflicting inputs for {scope}")));
                 }
                 e.into_mut()
             }

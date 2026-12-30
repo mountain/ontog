@@ -27,3 +27,14 @@ station.relation {
     {(station.ontog):s}
     {(station.ontog):s}
 }
+
+squared.relation {
+
+    {text:question}｜{bytes:figure}｜{text:area}｜{text:zh}｜{text:en}
+
+    {(squared.ontog):q}
+    [(squared.ontog):q]
+    {(squared.ontog):q}
+    {(squared.ontog):q}
+    {(squared.ontog):q}
+}

@@ -1,0 +1,24 @@
+flow.schemeta {
+
+    {relation:entry}｜{reading:mode}
+
+    connections.relation
+    lines
+}
+
+connections.relation {
+
+    {port:from}｜{port:to}
+
+    {_get:stdin}
+    {weather:city}
+
+    {weather:zh}
+    {notice:body}
+
+    {notice:zh}
+    {_put:stdout}
+
+    {weather:en}
+    {_put:stdout}
+}

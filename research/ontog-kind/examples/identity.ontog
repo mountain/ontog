@@ -1,0 +1,16 @@
+# Pure, reusable byte identity. This definition cannot read or write.
+flow.schemeta {
+
+    {relation:entry}｜{reading:mode}
+
+    copy.relation
+    program
+}
+
+copy.relation {
+
+    {port:from}｜{port:to}
+
+    [input:data]
+    [output:data]
+}

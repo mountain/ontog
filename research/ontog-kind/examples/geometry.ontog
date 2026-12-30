@@ -48,6 +48,11 @@ outputs.relation {
     svg
     vector
 
+    hypotenuse
+    length.relation
+    value
+    text
+
 }
 
 triangles.vocabulary {
@@ -97,6 +102,14 @@ pythagoras.law {
 
     {n:c} 的平方为 {n:cc}。
     {n:c}² = {n:cc}
+
+}
+
+length.relation {
+
+    {template:value}
+
+    {n:c}
 
 }
 

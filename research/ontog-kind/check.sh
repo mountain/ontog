@@ -14,3 +14,8 @@ bin=target/release/ontog-kind
 "$bin" examples page.ontog exercise.relation 42 zh,en,solution-zh,solution-en,svg target/out/geometry leg=5
 cmp target/out/problem/zh.txt target/out/geometry/zh.txt
 python3 preview.py target/preview.html
+python3 tests/echo_cli.py
+printf '3\n6\n5\n8\n' | "$bin" flow examples lines.ontog > target/areas.txt
+printf '25\n100\n169\n289\n' | cmp - target/areas.txt
+"$bin" flow examples diagram.ontog 42 > target/figure.svg
+python3 -c 'import xml.etree.ElementTree as ET; assert ET.parse("target/figure.svg").getroot().tag == "{http://www.w3.org/2000/svg}svg"'

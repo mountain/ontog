@@ -1,0 +1,7 @@
+program	MiB_checked	child_VmHWM_KiB
+echo.ontog	1	2576
+echo.ontog	16	2576
+echo.ontog	64	2576
+relay.ontog	1	2700
+relay.ontog	16	2700
+relay.ontog	64	2700

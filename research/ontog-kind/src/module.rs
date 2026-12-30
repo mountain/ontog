@@ -113,7 +113,7 @@ pub(crate) struct Port {
     pub layout: Option<&'static str>,
 }
 #[derive(Debug)]
-enum Input {
+pub(crate) enum Input {
     Match(usize),
     Bind(String, String),
 }
@@ -121,7 +121,7 @@ enum Input {
 pub(crate) struct Contract {
     pub root: String,
     pub providers: BTreeMap<String, String>,
-    inputs: BTreeMap<String, Input>,
+    pub inputs: BTreeMap<String, Input>,
     pub outputs: BTreeMap<String, Port>,
 }
 
@@ -195,7 +195,7 @@ impl Module {
     pub fn members(&self) -> &Table {
         &self.members
     }
-    fn contains(&self, name: &str) -> io::Result<bool> {
+    pub(crate) fn contains(&self, name: &str) -> io::Result<bool> {
         Ok(self.members.select(&[("member", name)], "origin")?.len() == 1)
     }
     fn table(&self, name: &str) -> io::Result<&Table> {

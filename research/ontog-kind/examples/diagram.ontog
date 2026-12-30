@@ -1,0 +1,15 @@
+flow.schemeta {
+
+    {relation:entry}｜{reading:mode}
+
+    connections.relation
+    once
+}
+
+connections.relation {
+
+    {port:from}｜{port:to}
+
+    [geometry:svg]
+    [_put:stdout]
+}

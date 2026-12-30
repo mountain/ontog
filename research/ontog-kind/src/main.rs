@@ -6,6 +6,26 @@ fn main() -> Result<(), Box<dyn Error>> {
     let help =
         "ontog-kind DIR PAGE.ontog NAME.relation SEED OUTPUT[,OUTPUT...] DEST [KEY=VALUE ...]";
     let dir = args.next().ok_or(help)?;
+    if dir == "flow" {
+        let usage = "ontog-kind flow DIR PROGRAM.ontog [SEED]";
+        let mut lib = Library::new(args.next().ok_or(usage)?);
+        let program = args.next().ok_or(usage)?;
+        let seed = args
+            .next()
+            .map(|s| s.parse::<u64>())
+            .transpose()?
+            .unwrap_or(42);
+        if args.next().is_some() {
+            return Err(usage.into());
+        }
+        lib.run_io(
+            &program,
+            seed,
+            &mut std::io::stdin().lock(),
+            &mut std::io::stdout().lock(),
+        )?;
+        return Ok(());
+    }
     let mut lib = Library::new(dir);
     let page = lib.page(&args.next().ok_or(help)?, &args.next().ok_or(help)?)?;
     let seed = args.next().ok_or(help)?.parse()?;

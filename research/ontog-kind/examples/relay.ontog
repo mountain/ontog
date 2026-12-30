@@ -1,0 +1,34 @@
+# Same observable bytes as echo, through two named calls.
+flow.schemeta {
+
+    {relation:entry}｜{reading:mode}｜{relation:instances}
+
+    connections.relation
+    chunks
+    instances.relation
+}
+
+instances.relation {
+
+    {instance:name}｜{file:source}
+
+    first
+    identity.ontog
+
+    second
+    identity.ontog
+}
+
+connections.relation {
+
+    {port:from}｜{port:to}
+
+    [_get:stdin]
+    [first:data]
+
+    [first:data]
+    [second:data]
+
+    [second:data]
+    [_put:stdout]
+}

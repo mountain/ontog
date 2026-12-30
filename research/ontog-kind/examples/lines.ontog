@@ -1,0 +1,19 @@
+# Each input line names one leg. Write the area of the square on the hypotenuse.
+flow.schemeta {
+
+    {relation:entry}｜{reading:mode}
+
+    connections.relation
+    lines
+}
+
+connections.relation {
+
+    {port:from}｜{port:to}
+
+    {_get:stdin}
+    {squared:leg}
+
+    {squared:area}
+    {_put:stdout}
+}

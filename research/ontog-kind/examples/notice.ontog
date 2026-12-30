@@ -1,0 +1,41 @@
+{prelude.ontog}
+
+entry.relation {
+
+    {relation:root}
+
+    label.relation
+}
+
+inputs.relation {
+
+    {name:input}｜{template:binding}｜{reading:reading}
+
+    body
+    {text:body}
+    bind
+}
+
+outputs.relation {
+
+    {name:output}｜{relation:source}｜{role:column}｜{form:form}
+
+    zh
+    notice.relation
+    message
+    text
+}
+
+label.relation {
+
+    {word:prefix}
+
+    【简报】
+}
+
+notice.relation {
+
+    {template:message}
+
+    {word:prefix}{text:body}
+}

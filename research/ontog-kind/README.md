@@ -1,5 +1,7 @@
 # OntoG as a kind · v0.0.2 experiment
 
+[Follow-up experiment on composition and native I/O](FLOW.md)
+
 [简体中文](README.zh-CN.md) · [Profile](examples/prelude.ontog) · [Consumer](examples/page.ontog) · [Executable tests](tests/program.rs)
 
 **Status.** A research profile on the Rust WD1 engine at `207f076`. It does not install a new loader into the service, reserve an extension in WD1, or change the language specification.

@@ -1,5 +1,7 @@
 # 让 ontog 成为一种 kind
 
+[后续实验 · 程序组合与原生读写](FLOW.zh-CN.md)
+
 [English](README.md) · [解释规则](examples/prelude.ontog) · [调用页](examples/page.ontog) · [可执行用例](tests/program.rs)
 
 这是基于 OntoG `207f076` 的 v0.0.2 研究原型。原有服务、WD1 加载器和规范均未修改。
