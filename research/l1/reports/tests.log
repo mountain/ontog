@@ -1,0 +1,77 @@
+   Compiling version_check v0.9.5
+   Compiling autocfg v1.5.2
+   Compiling typenum v1.20.1
+   Compiling serde_core v1.0.230
+   Compiling serde v1.0.230
+   Compiling libc v0.2.192
+   Compiling serde_json v1.0.138
+   Compiling cfg-if v1.0.5
+   Compiling ryu v1.0.23
+   Compiling itoa v1.0.19
+   Compiling generic-array v0.14.7
+   Compiling memchr v2.7.4
+   Compiling cpufeatures v0.2.17
+   Compiling crc32fast v1.4.2
+   Compiling num-traits v0.2.19
+   Compiling block-buffer v0.10.4
+   Compiling crypto-common v0.1.7
+   Compiling memmap2 v0.9.5
+   Compiling digest v0.10.7
+   Compiling sha2 v0.10.8
+   Compiling num-integer v0.1.46
+   Compiling num-bigint v0.4.6
+   Compiling num-rational v0.4.2
+    Finished `release` profile [optimized] target(s) in 31.72s
+    Finished `release` profile [optimized] target(s) in 6.01s
+     Running unittests src/lib.rs (target/release/deps/ontog_l1-64f96f212f06c244)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/boundaries.rs (target/release/deps/boundaries-0191c309c8081058)
+
+running 2 tests
+test duplicate_paths_big_rank_and_empty_draw ... ok
+test legacy_integer_rows_and_short_circuit ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/geo.rs (target/release/deps/geo-376d8c34da38791c)
+
+running 3 tests
+test place_identity_membership_intersection_and_projection ... ok
+Matched 1000 original place draws and RNG states across all nine city IDs.
+test cascade_matches_original_template_and_stream ... ok
+Matched 2000 WD1 spelling draws and RNG states with and without duplicate occurrences.
+test spelling_occurrences_and_explicit_distinct_match_wd1_draws ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/number.rs (target/release/deps/number-8a0c47feb49e4e71)
+
+running 3 tests
+test both_presentations_agree ... ok
+test paired_setup_works ... ok
+1000 exact position draws and 1000 exact first hits over 15664 proposals.
+test both_sampling_contracts ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+
+     Running tests/ward.rs (target/release/deps/ward-2f182beb8f42cf92)
+
+running 3 tests
+test projecting_people_keeps_occurrences_until_distinct_is_requested ... ok
+test shifts_agree_with_bilingual_w1_and_independent_cases ... ok
+1000 bilingual W1 first hits + answers, complete states and continuations matched over 1907 original proposals.
+test original_proposals_with_live_l1_acceptance ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.23s
+
+   Doc-tests ontog_l1
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+Verified L1, bilingual W1, sampling, data controls, measurements and both MSE replays.

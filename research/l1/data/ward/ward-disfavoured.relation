@@ -1,0 +1,10 @@
+{bool:active}｜{rank:ownRank}｜{word:clue}
+
+# When both allocations are possible, prefer the harder case for the higher rank.
+true
+higher
+easier
+
+true
+lower
+harder

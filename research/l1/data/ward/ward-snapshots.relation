@@ -1,0 +1,73 @@
+{scene:snapshot}｜{scene:shift}｜{word:edit}｜{source:id}｜{event:event}｜{string:person}
+
+# Read the named shift immediately after applying each edit.
+# Both regular and temporary assignments specify the hard case.
+day
+day-2
+read
+-
+-
+-
+
+day-cover
+day-2
+put
+relief
+cover
+Xiao Li
+
+day-restored
+day-2
+delete
+relief
+-
+-
+
+night
+night-2
+read
+-
+-
+-
+
+night-regular
+night-2
+put
+duty
+regular
+Xiao Zhang
+
+night-cover
+night-2
+put
+relief
+cover
+Xiao Li
+
+night-conflict
+night-2
+put
+other
+cover
+Xiao Zhang
+
+night-repaired
+night-2
+delete
+other
+-
+-
+
+night-restored
+night-2
+delete
+relief
+-
+-
+
+night-open
+night-2
+delete
+duty
+-
+-

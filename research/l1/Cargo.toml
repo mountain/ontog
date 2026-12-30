@@ -1,0 +1,18 @@
+[package]
+name = "ontog-l1"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+publish = false
+
+[dependencies]
+ontog = { path = "../../core" }
+ontog-wd1 = { path = "../../wd1" }
+
+[dev-dependencies]
+ontog-w1 = { path = "../w1" }
+ontog-finite = { path = "../mse12" }
+serde_json = "=1.0.138"
+
+[workspace]
+resolver = "2"

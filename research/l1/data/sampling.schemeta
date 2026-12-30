@@ -1,0 +1,9 @@
+{sampler:name}｜{relation:accept}｜{relation:steps}
+
+place
+geo-derived
+geo-steps
+
+divisor
+divisors
+trial-steps

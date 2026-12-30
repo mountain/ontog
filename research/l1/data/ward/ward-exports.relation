@@ -1,0 +1,27 @@
+{relation:source}｜{relation:target}｜{template:columns}
+
+# Preserve the snapshot as scene and retain just the declared columns.
+worlds
+ward-worlds
+{role:referent}｜{rank:ownRank}｜{word:clue}
+
+holders
+ward-holders
+{role:referent}｜{string:person}
+
+roster
+ward-roster
+{string:person}
+
+preference
+ward-preference
+{bool:active}
+
+names
+ward-names
+{role:referent}｜{string:answer}
+
+# The W1 oracle is deliberately absent from the intensional plan.
+answers
+ward-truth
+{string:answer}

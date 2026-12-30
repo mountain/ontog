@@ -1,0 +1,849 @@
+{
+  "heap": {
+    "l1_setup": {
+      "calls": 52032,
+      "peak_kib": 141.8955078125,
+      "retained_kib": 123.8505859375,
+      "traffic_kib": 2316.0283203125
+    },
+    "math": {
+      "cold_peak_deltas_bytes": [
+        2
+      ],
+      "heap_calls": 41883.0,
+      "heap_calls_sum": 104451255,
+      "heap_samples": 240,
+      "heap_traffic_kib": 2362.9912109375,
+      "heap_traffic_sum_kib": 5479919.3642578125,
+      "max_peak_kib": 74.466796875,
+      "median_peak_kib": 33.357421875,
+      "phase_peak_kib": {
+        "answer": 0.7060546875,
+        "construct": 25.85595703125,
+        "parse": 4.0859375,
+        "solve_remaining": 0.0,
+        "verify": 26.41650390625
+      },
+      "phase_traffic_kib": {
+        "answer": 1.3203125,
+        "construct": 157.2177734375,
+        "parse": 69.439453125,
+        "solve_remaining": 2.59423828125,
+        "verify": 1208.205078125
+      }
+    },
+    "resident": {
+      "cold_peak_deltas_bytes": [
+        0
+      ],
+      "heap_calls": 41883.0,
+      "heap_calls_sum": 104451255,
+      "heap_samples": 240,
+      "heap_traffic_kib": 2362.9912109375,
+      "heap_traffic_sum_kib": 5479919.3642578125,
+      "max_peak_kib": 74.466796875,
+      "median_peak_kib": 33.357421875,
+      "phase_peak_kib": {
+        "answer": 0.7060546875,
+        "construct": 25.85595703125,
+        "parse": 4.0859375,
+        "solve_remaining": 0.0,
+        "verify": 26.41650390625
+      },
+      "phase_traffic_kib": {
+        "answer": 1.3203125,
+        "construct": 157.2177734375,
+        "parse": 69.439453125,
+        "solve_remaining": 2.59423828125,
+        "verify": 1208.205078125
+      }
+    }
+  },
+  "math": {
+    "blocks_ms": [
+      2354.439007,
+      2680.222812,
+      2770.1632,
+      2756.852781,
+      1914.792451,
+      3340.349736,
+      2958.19816,
+      2801.625274,
+      4391.782938,
+      2845.245616
+    ],
+    "by_id": {
+      "C1": {
+        "attempts": 1092,
+        "different_questions": 9,
+        "entered": 100,
+        "max_attempts": 58,
+        "median_attempts": 7.0,
+        "median_ms": 0.3412565,
+        "p95_ms": 0.57528,
+        "phase_sum_ms": {
+          "answer": 0.365046,
+          "construct": 15.56728,
+          "parse": 7.037984,
+          "solve_remaining": 0.262945,
+          "verify": 16.773826
+        },
+        "phase_us": {
+          "answer": 2.559,
+          "construct": 128.711,
+          "parse": 60.101,
+          "solve_remaining": 2.1075,
+          "verify": 142.5795
+        },
+        "prefix_cuts": 992,
+        "rows": 100,
+        "samples": 100,
+        "skipped_slots": 0,
+        "sum_ms": 40.167863
+      },
+      "C2": {
+        "attempts": 248083,
+        "different_questions": 25,
+        "entered": 105,
+        "max_attempts": 13664,
+        "median_attempts": 1623.0,
+        "median_ms": 0.8709295,
+        "p95_ms": 2.017741,
+        "phase_sum_ms": {
+          "answer": 0.532379,
+          "construct": 67.732789,
+          "parse": 8.167439,
+          "solve_remaining": 0.222827,
+          "verify": 36.16907
+        },
+        "phase_us": {
+          "answer": 4.3295,
+          "construct": 438.034,
+          "parse": 72.8225,
+          "solve_remaining": 1.602,
+          "verify": 313.164
+        },
+        "prefix_cuts": 247978,
+        "rows": 100,
+        "samples": 100,
+        "skipped_slots": 240158,
+        "sum_ms": 112.971151
+      },
+      "C3": {
+        "attempts": 288,
+        "different_questions": 84,
+        "entered": 100,
+        "max_attempts": 15,
+        "median_attempts": 2.0,
+        "median_ms": 0.461471,
+        "p95_ms": 0.724759,
+        "phase_sum_ms": {
+          "answer": 0.266503,
+          "construct": 5.63674,
+          "parse": 6.480742,
+          "solve_remaining": 12.416863,
+          "verify": 27.201742
+        },
+        "phase_us": {
+          "answer": 2.6755,
+          "construct": 43.4875,
+          "parse": 57.1545,
+          "solve_remaining": 79.4875,
+          "verify": 267.0115
+        },
+        "prefix_cuts": 188,
+        "rows": 238,
+        "samples": 100,
+        "skipped_slots": 0,
+        "sum_ms": 52.141254
+      },
+      "D1": {
+        "attempts": 1044,
+        "different_questions": 19,
+        "entered": 100,
+        "max_attempts": 58,
+        "median_attempts": 7.0,
+        "median_ms": 2.6369265,
+        "p95_ms": 11.778162,
+        "phase_sum_ms": {
+          "answer": 0.279963,
+          "construct": 189.964241,
+          "parse": 8.560999,
+          "solve_remaining": 0.178687,
+          "verify": 200.243952
+        },
+        "phase_us": {
+          "answer": 2.5615,
+          "construct": 1209.765,
+          "parse": 63.153,
+          "solve_remaining": 1.6865,
+          "verify": 1333.969
+        },
+        "prefix_cuts": 944,
+        "rows": 100,
+        "samples": 100,
+        "skipped_slots": 0,
+        "sum_ms": 399.392836
+      },
+      "D2": {
+        "attempts": 1044,
+        "different_questions": 19,
+        "entered": 100,
+        "max_attempts": 58,
+        "median_attempts": 7.0,
+        "median_ms": 0.640519,
+        "p95_ms": 1.768079,
+        "phase_sum_ms": {
+          "answer": 0.184373,
+          "construct": 37.11609,
+          "parse": 4.146084,
+          "solve_remaining": 0.152013,
+          "verify": 38.554864
+        },
+        "phase_us": {
+          "answer": 1.4865,
+          "construct": 302.3835,
+          "parse": 37.283,
+          "solve_remaining": 1.279,
+          "verify": 303.846
+        },
+        "prefix_cuts": 944,
+        "rows": 100,
+        "samples": 100,
+        "skipped_slots": 0,
+        "sum_ms": 80.264776
+      },
+      "D3": {
+        "attempts": 5987,
+        "different_questions": 18,
+        "entered": 139,
+        "max_attempts": 421,
+        "median_attempts": 40.5,
+        "median_ms": 27.8110815,
+        "p95_ms": 52.861039,
+        "phase_sum_ms": {
+          "answer": 0.569683,
+          "construct": 731.363804,
+          "parse": 5.99285,
+          "solve_remaining": 798.646842,
+          "verify": 1390.945208
+        },
+        "phase_us": {
+          "answer": 4.957,
+          "construct": 6159.1235,
+          "parse": 53.5515,
+          "solve_remaining": 6655.613,
+          "verify": 12450.2895
+        },
+        "prefix_cuts": 5848,
+        "rows": 305,
+        "samples": 100,
+        "skipped_slots": 0,
+        "sum_ms": 2927.841756
+      },
+      "L1": {
+        "attempts": 312,
+        "different_questions": 87,
+        "entered": 107,
+        "max_attempts": 15,
+        "median_attempts": 2.0,
+        "median_ms": 2.467539,
+        "p95_ms": 4.637316,
+        "phase_sum_ms": {
+          "answer": 1.80638,
+          "construct": 14.47626,
+          "parse": 4.85682,
+          "solve_remaining": 64.814018,
+          "verify": 163.419063
+        },
+        "phase_us": {
+          "answer": 14.952,
+          "construct": 128.8405,
+          "parse": 45.823,
+          "solve_remaining": 612.3335,
+          "verify": 1652.2115
+        },
+        "prefix_cuts": 205,
+        "rows": 962,
+        "samples": 100,
+        "skipped_slots": 0,
+        "sum_ms": 249.536979
+      },
+      "L2": {
+        "attempts": 297,
+        "different_questions": 84,
+        "entered": 102,
+        "max_attempts": 15,
+        "median_attempts": 2.0,
+        "median_ms": 1.576556,
+        "p95_ms": 3.345439,
+        "phase_sum_ms": {
+          "answer": 0.569284,
+          "construct": 14.534286,
+          "parse": 4.016699,
+          "solve_remaining": 61.559046,
+          "verify": 91.407287
+        },
+        "phase_us": {
+          "answer": 3.9445,
+          "construct": 108.3255,
+          "parse": 40.1445,
+          "solve_remaining": 511.162,
+          "verify": 815.3875
+        },
+        "prefix_cuts": 195,
+        "rows": 276,
+        "samples": 100,
+        "skipped_slots": 0,
+        "sum_ms": 172.237074
+      },
+      "L3": {
+        "attempts": 297,
+        "different_questions": 84,
+        "entered": 102,
+        "max_attempts": 15,
+        "median_attempts": 2.0,
+        "median_ms": 2.1695825,
+        "p95_ms": 27.482179,
+        "phase_sum_ms": {
+          "answer": 0.510069,
+          "construct": 16.5152,
+          "parse": 5.520163,
+          "solve_remaining": 404.629324,
+          "verify": 448.297423
+        },
+        "phase_us": {
+          "answer": 4.8495,
+          "construct": 147.249,
+          "parse": 51.549,
+          "solve_remaining": 704.2225,
+          "verify": 1150.9635
+        },
+        "prefix_cuts": 195,
+        "rows": 386,
+        "samples": 100,
+        "skipped_slots": 0,
+        "sum_ms": 875.641582
+      },
+      "P1": {
+        "attempts": 1293,
+        "different_questions": 97,
+        "entered": 113,
+        "max_attempts": 66,
+        "median_attempts": 8.0,
+        "median_ms": 8.7778605,
+        "p95_ms": 18.378447,
+        "phase_sum_ms": {
+          "answer": 0.347792,
+          "construct": 475.503972,
+          "parse": 8.389753,
+          "solve_remaining": 0.347643,
+          "verify": 359.379079
+        },
+        "phase_us": {
+          "answer": 2.7225,
+          "construct": 4301.4995,
+          "parse": 55.9855,
+          "solve_remaining": 1.8625,
+          "verify": 2963.6165
+        },
+        "prefix_cuts": 1180,
+        "rows": 100,
+        "samples": 100,
+        "skipped_slots": 0,
+        "sum_ms": 844.21791
+      },
+      "P2": {
+        "attempts": 1364,
+        "different_questions": 62,
+        "entered": 222,
+        "max_attempts": 70,
+        "median_attempts": 10.5,
+        "median_ms": 5.5906885,
+        "p95_ms": 10.148183,
+        "phase_sum_ms": {
+          "answer": 0.36821,
+          "construct": 394.647631,
+          "parse": 5.29324,
+          "solve_remaining": 0.195606,
+          "verify": 213.071891
+        },
+        "phase_us": {
+          "answer": 2.597,
+          "construct": 3473.1615,
+          "parse": 49.5935,
+          "solve_remaining": 1.722,
+          "verify": 1955.205
+        },
+        "prefix_cuts": 1142,
+        "rows": 100,
+        "samples": 100,
+        "skipped_slots": 0,
+        "sum_ms": 613.873562
+      },
+      "P3": {
+        "attempts": 1326,
+        "different_questions": 64,
+        "entered": 100,
+        "max_attempts": 61,
+        "median_attempts": 9.5,
+        "median_ms": 181.4471535,
+        "p95_ms": 583.156143,
+        "phase_sum_ms": {
+          "answer": 1.146086,
+          "construct": 10259.131084,
+          "parse": 10.795953,
+          "solve_remaining": 956.055316,
+          "verify": 11217.798988
+        },
+        "phase_us": {
+          "answer": 4.4025,
+          "construct": 76917.459,
+          "parse": 85.4305,
+          "solve_remaining": 8971.516,
+          "verify": 89482.2195
+        },
+        "prefix_cuts": 1226,
+        "rows": 213,
+        "samples": 100,
+        "skipped_slots": 0,
+        "sum_ms": 22445.385232
+      }
+    },
+    "cpu_s": 32.009237999999996,
+    "math_load_ms": 17.7300025,
+    "max_hwm_kib": 4788,
+    "median_hwm_kib": 4768.0,
+    "rss_after_kib": 4438.0,
+    "rss_before_kib": 4438.0,
+    "rss_delta_kib": 0.0,
+    "setup_ms": 0.000143,
+    "warm": {
+      "attempts": 262427,
+      "different_questions": 652,
+      "entered": 1390,
+      "max_attempts": 13664,
+      "median_attempts": 6.0,
+      "median_ms": 2.240857,
+      "p95_ms": 128.146609,
+      "phase_sum_ms": {
+        "answer": 6.945768,
+        "construct": 12222.189377,
+        "parse": 79.258726,
+        "solve_remaining": 2299.48113,
+        "verify": 14203.262393
+      },
+      "phase_us": {
+        "answer": 3.061,
+        "construct": 358.6515,
+        "parse": 54.5245,
+        "solve_remaining": 15.477,
+        "verify": 1154.0615
+      },
+      "prefix_cuts": 261037,
+      "rows": 2980,
+      "samples": 1200,
+      "skipped_slots": 240158,
+      "sum_ms": 28813.671975
+    }
+  },
+  "paired": {
+    "block_median_pct": -1.2970571945238762,
+    "child_cpu_pct": -1.0555515254689785,
+    "leave_one_out_pct_range": [
+      -2.293864980555571,
+      -0.023481621061749447
+    ],
+    "slower_blocks": 4,
+    "total_pct": -1.3085161250087518
+  },
+  "resident": {
+    "blocks_ms": [
+      2327.392097,
+      2634.23051,
+      2666.43274,
+      2534.128199,
+      1925.482169,
+      2969.299741,
+      2915.441784,
+      3021.27496,
+      4549.102024,
+      2893.856207
+    ],
+    "by_id": {
+      "C1": {
+        "attempts": 1092,
+        "different_questions": 9,
+        "entered": 100,
+        "max_attempts": 58,
+        "median_attempts": 7.0,
+        "median_ms": 0.356247,
+        "p95_ms": 0.767894,
+        "phase_sum_ms": {
+          "answer": 0.412002,
+          "construct": 15.641972,
+          "parse": 7.015182,
+          "solve_remaining": 0.252507,
+          "verify": 15.468281
+        },
+        "phase_us": {
+          "answer": 2.717,
+          "construct": 132.044,
+          "parse": 60.7385,
+          "solve_remaining": 2.401,
+          "verify": 142.615
+        },
+        "prefix_cuts": 992,
+        "rows": 100,
+        "samples": 100,
+        "skipped_slots": 0,
+        "sum_ms": 38.960985
+      },
+      "C2": {
+        "attempts": 248083,
+        "different_questions": 25,
+        "entered": 105,
+        "max_attempts": 13664,
+        "median_attempts": 1623.0,
+        "median_ms": 0.91037,
+        "p95_ms": 2.104189,
+        "phase_sum_ms": {
+          "answer": 0.685634,
+          "construct": 59.712634,
+          "parse": 8.62877,
+          "solve_remaining": 0.29185,
+          "verify": 36.140652
+        },
+        "phase_us": {
+          "answer": 4.6515,
+          "construct": 440.988,
+          "parse": 73.244,
+          "solve_remaining": 1.7375,
+          "verify": 323.0985
+        },
+        "prefix_cuts": 247978,
+        "rows": 100,
+        "samples": 100,
+        "skipped_slots": 240158,
+        "sum_ms": 105.602525
+      },
+      "C3": {
+        "attempts": 288,
+        "different_questions": 84,
+        "entered": 100,
+        "max_attempts": 15,
+        "median_attempts": 2.0,
+        "median_ms": 0.4625375,
+        "p95_ms": 0.705471,
+        "phase_sum_ms": {
+          "answer": 0.278865,
+          "construct": 4.95279,
+          "parse": 6.376843,
+          "solve_remaining": 7.980789,
+          "verify": 27.894926
+        },
+        "phase_us": {
+          "answer": 2.798,
+          "construct": 43.756,
+          "parse": 56.902,
+          "solve_remaining": 80.5825,
+          "verify": 264.7265
+        },
+        "prefix_cuts": 188,
+        "rows": 238,
+        "samples": 100,
+        "skipped_slots": 0,
+        "sum_ms": 47.583303
+      },
+      "D1": {
+        "attempts": 1044,
+        "different_questions": 19,
+        "entered": 100,
+        "max_attempts": 58,
+        "median_attempts": 7.0,
+        "median_ms": 2.749044,
+        "p95_ms": 15.500377,
+        "phase_sum_ms": {
+          "answer": 0.374625,
+          "construct": 204.758778,
+          "parse": 7.67341,
+          "solve_remaining": 0.301448,
+          "verify": 207.876009
+        },
+        "phase_us": {
+          "answer": 2.821,
+          "construct": 1242.3235,
+          "parse": 64.26,
+          "solve_remaining": 1.864,
+          "verify": 1293.625
+        },
+        "prefix_cuts": 944,
+        "rows": 100,
+        "samples": 100,
+        "skipped_slots": 0,
+        "sum_ms": 421.164974
+      },
+      "D2": {
+        "attempts": 1044,
+        "different_questions": 19,
+        "entered": 100,
+        "max_attempts": 58,
+        "median_attempts": 7.0,
+        "median_ms": 0.661775,
+        "p95_ms": 1.718942,
+        "phase_sum_ms": {
+          "answer": 0.235208,
+          "construct": 38.857464,
+          "parse": 4.434351,
+          "solve_remaining": 0.147128,
+          "verify": 38.991352
+        },
+        "phase_us": {
+          "answer": 1.6535,
+          "construct": 292.5575,
+          "parse": 36.9645,
+          "solve_remaining": 1.399,
+          "verify": 314.7745
+        },
+        "prefix_cuts": 944,
+        "rows": 100,
+        "samples": 100,
+        "skipped_slots": 0,
+        "sum_ms": 82.777054
+      },
+      "D3": {
+        "attempts": 5987,
+        "different_questions": 18,
+        "entered": 139,
+        "max_attempts": 421,
+        "median_attempts": 40.5,
+        "median_ms": 28.654037,
+        "p95_ms": 52.42122,
+        "phase_sum_ms": {
+          "answer": 0.692122,
+          "construct": 730.771596,
+          "parse": 5.467947,
+          "solve_remaining": 807.198616,
+          "verify": 1381.408848
+        },
+        "phase_us": {
+          "answer": 4.993,
+          "construct": 6466.0155,
+          "parse": 52.82,
+          "solve_remaining": 6460.0775,
+          "verify": 12824.4415
+        },
+        "prefix_cuts": 5848,
+        "rows": 305,
+        "samples": 100,
+        "skipped_slots": 0,
+        "sum_ms": 2925.816785
+      },
+      "L1": {
+        "attempts": 312,
+        "different_questions": 87,
+        "entered": 107,
+        "max_attempts": 15,
+        "median_attempts": 2.0,
+        "median_ms": 2.432541,
+        "p95_ms": 4.637964,
+        "phase_sum_ms": {
+          "answer": 1.873219,
+          "construct": 15.600738,
+          "parse": 5.996813,
+          "solve_remaining": 61.77986,
+          "verify": 156.870403
+        },
+        "phase_us": {
+          "answer": 14.6545,
+          "construct": 129.639,
+          "parse": 47.58,
+          "solve_remaining": 575.056,
+          "verify": 1583.265
+        },
+        "prefix_cuts": 205,
+        "rows": 962,
+        "samples": 100,
+        "skipped_slots": 0,
+        "sum_ms": 242.246698
+      },
+      "L2": {
+        "attempts": 297,
+        "different_questions": 84,
+        "entered": 102,
+        "max_attempts": 15,
+        "median_attempts": 2.0,
+        "median_ms": 1.5501345,
+        "p95_ms": 3.258416,
+        "phase_sum_ms": {
+          "answer": 0.610891,
+          "construct": 14.038223,
+          "parse": 4.233815,
+          "solve_remaining": 65.530676,
+          "verify": 88.997668
+        },
+        "phase_us": {
+          "answer": 3.8995,
+          "construct": 106.971,
+          "parse": 39.5175,
+          "solve_remaining": 504.016,
+          "verify": 833.746
+        },
+        "prefix_cuts": 195,
+        "rows": 276,
+        "samples": 100,
+        "skipped_slots": 0,
+        "sum_ms": 173.562417
+      },
+      "L3": {
+        "attempts": 297,
+        "different_questions": 84,
+        "entered": 102,
+        "max_attempts": 15,
+        "median_attempts": 2.0,
+        "median_ms": 2.152697,
+        "p95_ms": 27.556686,
+        "phase_sum_ms": {
+          "answer": 0.527718,
+          "construct": 16.524981,
+          "parse": 5.081327,
+          "solve_remaining": 403.178755,
+          "verify": 456.246354
+        },
+        "phase_us": {
+          "answer": 5.276,
+          "construct": 146.048,
+          "parse": 50.1375,
+          "solve_remaining": 731.928,
+          "verify": 1171.0795
+        },
+        "prefix_cuts": 195,
+        "rows": 386,
+        "samples": 100,
+        "skipped_slots": 0,
+        "sum_ms": 881.73608
+      },
+      "P1": {
+        "attempts": 1293,
+        "different_questions": 97,
+        "entered": 113,
+        "max_attempts": 66,
+        "median_attempts": 8.0,
+        "median_ms": 8.3821325,
+        "p95_ms": 18.197565,
+        "phase_sum_ms": {
+          "answer": 0.29695,
+          "construct": 457.001842,
+          "parse": 7.515226,
+          "solve_remaining": 0.220682,
+          "verify": 358.196209
+        },
+        "phase_us": {
+          "answer": 2.875,
+          "construct": 4035.349,
+          "parse": 56.234,
+          "solve_remaining": 1.8995,
+          "verify": 3016.0755
+        },
+        "prefix_cuts": 1180,
+        "rows": 100,
+        "samples": 100,
+        "skipped_slots": 0,
+        "sum_ms": 823.443885
+      },
+      "P2": {
+        "attempts": 1364,
+        "different_questions": 62,
+        "entered": 222,
+        "max_attempts": 70,
+        "median_attempts": 10.5,
+        "median_ms": 5.4224895,
+        "p95_ms": 11.469938,
+        "phase_sum_ms": {
+          "answer": 0.250205,
+          "construct": 409.801937,
+          "parse": 5.680478,
+          "solve_remaining": 0.182643,
+          "verify": 205.119781
+        },
+        "phase_us": {
+          "answer": 2.6685,
+          "construct": 3317.7865,
+          "parse": 48.4425,
+          "solve_remaining": 1.7065,
+          "verify": 1953.59
+        },
+        "prefix_cuts": 1142,
+        "rows": 100,
+        "samples": 100,
+        "skipped_slots": 0,
+        "sum_ms": 621.259529
+      },
+      "P3": {
+        "attempts": 1326,
+        "different_questions": 64,
+        "entered": 100,
+        "max_attempts": 61,
+        "median_attempts": 9.5,
+        "median_ms": 181.1489025,
+        "p95_ms": 602.516045,
+        "phase_sum_ms": {
+          "answer": 1.091888,
+          "construct": 10034.456982,
+          "parse": 9.121955,
+          "solve_remaining": 975.740297,
+          "verify": 11051.572373
+        },
+        "phase_us": {
+          "answer": 4.434,
+          "construct": 78514.279,
+          "parse": 78.017,
+          "solve_remaining": 8837.774,
+          "verify": 90884.6375
+        },
+        "prefix_cuts": 1226,
+        "rows": 213,
+        "samples": 100,
+        "skipped_slots": 0,
+        "sum_ms": 22072.486196
+      }
+    },
+    "cpu_s": 31.671364,
+    "math_load_ms": 17.698637,
+    "max_hwm_kib": 4980,
+    "median_hwm_kib": 4952.0,
+    "rss_after_kib": 4648.0,
+    "rss_before_kib": 4442.0,
+    "rss_delta_kib": 208.0,
+    "setup_ms": 2.8030325,
+    "warm": {
+      "attempts": 262427,
+      "different_questions": 652,
+      "entered": 1390,
+      "max_attempts": 13664,
+      "median_attempts": 6.0,
+      "median_ms": 2.2263795,
+      "p95_ms": 123.113268,
+      "phase_sum_ms": {
+        "answer": 7.329327,
+        "construct": 12002.119937,
+        "parse": 77.226117,
+        "solve_remaining": 2322.805251,
+        "verify": 14024.782856
+      },
+      "phase_us": {
+        "answer": 3.2245,
+        "construct": 359.0995,
+        "parse": 54.3735,
+        "solve_remaining": 13.564,
+        "verify": 1144.7485
+      },
+      "prefix_cuts": 261037,
+      "rows": 2980,
+      "samples": 1200,
+      "skipped_slots": 240158,
+      "sum_ms": 28436.640431
+    }
+  },
+  "rng": "Compared 265682 complete RNG states, 264278 cuts and 1212 first hits."
+}

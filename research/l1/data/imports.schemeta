@@ -1,0 +1,7 @@
+{name:local}｜{name:source}
+
+set-readings
+set/finite/readings.schemeta
+
+divides
+math/positive/divides.law

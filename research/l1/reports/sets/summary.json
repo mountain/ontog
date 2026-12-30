@@ -1,0 +1,351 @@
+{
+  "info": {
+    "rss_load_kib": 2672,
+    "rss_first_kib": 2784,
+    "attempts": 4387,
+    "median_attempts": 9.0
+  },
+  "rows": [
+    {
+      "operation": "load",
+      "n": 21,
+      "heaps": 21,
+      "median_us": 2928.469,
+      "p95_us": 10135.616,
+      "extra_peak_bytes": 122436,
+      "net_bytes": 118540,
+      "allocated_bytes": 815895,
+      "calls": 16852
+    },
+    {
+      "operation": "first",
+      "n": 21,
+      "heaps": 21,
+      "median_us": 391.429,
+      "p95_us": 3200.891,
+      "extra_peak_bytes": 26803,
+      "net_bytes": 1374,
+      "allocated_bytes": 71955,
+      "calls": 934
+    },
+    {
+      "operation": "common-divisors.set",
+      "n": 300,
+      "heaps": 40,
+      "median_us": 416.2715,
+      "p95_us": 2526.394,
+      "extra_peak_bytes": 2561.0,
+      "net_bytes": 399.0,
+      "allocated_bytes": 691584.0,
+      "calls": 15440.0
+    },
+    {
+      "operation": "divisor.propose",
+      "n": 300,
+      "heaps": 40,
+      "median_us": 21.0875,
+      "p95_us": 93.561,
+      "extra_peak_bytes": 2197.0,
+      "net_bytes": 26.0,
+      "allocated_bytes": 23988.5,
+      "calls": 470.5
+    },
+    {
+      "operation": "divisors.all",
+      "n": 300,
+      "heaps": 40,
+      "median_us": 385.5925,
+      "p95_us": 2703.58,
+      "extra_peak_bytes": 2615.0,
+      "net_bytes": 1443.0,
+      "allocated_bytes": 654358.0,
+      "calls": 14527.0
+    },
+    {
+      "operation": "divisors.cold",
+      "n": 300,
+      "heaps": 40,
+      "median_us": 403.775,
+      "p95_us": 2420.753,
+      "extra_peak_bytes": 3236.0,
+      "net_bytes": 2517.0,
+      "allocated_bytes": 654866.0,
+      "calls": 14506.0
+    },
+    {
+      "operation": "divisors.hot",
+      "n": 300,
+      "heaps": 40,
+      "median_us": 0.982,
+      "p95_us": 1.382,
+      "extra_peak_bytes": 79.0,
+      "net_bytes": 26.0,
+      "allocated_bytes": 79.0,
+      "calls": 5.0
+    },
+    {
+      "operation": "divisors.member",
+      "n": 300,
+      "heaps": 40,
+      "median_us": 2.122,
+      "p95_us": 4.19,
+      "extra_peak_bytes": 1421.0,
+      "net_bytes": 0.0,
+      "allocated_bytes": 2023.0,
+      "calls": 48.0
+    },
+    {
+      "operation": "divisors.set",
+      "n": 300,
+      "heaps": 40,
+      "median_us": 384.1235,
+      "p95_us": 2541.961,
+      "extra_peak_bytes": 4423.0,
+      "net_bytes": 1443.0,
+      "allocated_bytes": 656193.0,
+      "calls": 14579.0
+    },
+    {
+      "operation": "geo-common.set",
+      "n": 300,
+      "heaps": 40,
+      "median_us": 5.083,
+      "p95_us": 7.302,
+      "extra_peak_bytes": 1157.0,
+      "net_bytes": 413.0,
+      "allocated_bytes": 4739.0,
+      "calls": 157.0
+    },
+    {
+      "operation": "geo-derived.all",
+      "n": 300,
+      "heaps": 40,
+      "median_us": 4.096,
+      "p95_us": 4.958,
+      "extra_peak_bytes": 1279.0,
+      "net_bytes": 1109.0,
+      "allocated_bytes": 4477.0,
+      "calls": 140.0
+    },
+    {
+      "operation": "geo-derived.cold",
+      "n": 300,
+      "heaps": 40,
+      "median_us": 5.7505,
+      "p95_us": 7.822,
+      "extra_peak_bytes": 2803.0,
+      "net_bytes": 2611.0,
+      "allocated_bytes": 5556.0,
+      "calls": 155.0
+    },
+    {
+      "operation": "geo-derived.hot",
+      "n": 300,
+      "heaps": 40,
+      "median_us": 1.0865,
+      "p95_us": 1.198,
+      "extra_peak_bytes": 262.0,
+      "net_bytes": 70.0,
+      "allocated_bytes": 262.0,
+      "calls": 10.0
+    },
+    {
+      "operation": "geo-derived.member",
+      "n": 300,
+      "heaps": 40,
+      "median_us": 2.2715,
+      "p95_us": 3.626,
+      "extra_peak_bytes": 753.0,
+      "net_bytes": 0.0,
+      "allocated_bytes": 857.0,
+      "calls": 23.0
+    },
+    {
+      "operation": "geo-pairs.all",
+      "n": 300,
+      "heaps": 40,
+      "median_us": 1.1485,
+      "p95_us": 2.027,
+      "extra_peak_bytes": 1109.0,
+      "net_bytes": 1109.0,
+      "allocated_bytes": 1397.0,
+      "calls": 35.0
+    },
+    {
+      "operation": "geo-pairs.draw",
+      "n": 300,
+      "heaps": 40,
+      "median_us": 0.979,
+      "p95_us": 1.445,
+      "extra_peak_bytes": 70.0,
+      "net_bytes": 70.0,
+      "allocated_bytes": 70.0,
+      "calls": 3.0
+    },
+    {
+      "operation": "geo-pairs.member",
+      "n": 300,
+      "heaps": 40,
+      "median_us": 0.741,
+      "p95_us": 1.57,
+      "extra_peak_bytes": 145.0,
+      "net_bytes": 0.0,
+      "allocated_bytes": 145.0,
+      "calls": 3.0
+    },
+    {
+      "operation": "geo-projected.set",
+      "n": 300,
+      "heaps": 40,
+      "median_us": 3.9845,
+      "p95_us": 5.071,
+      "extra_peak_bytes": 904.0,
+      "net_bytes": 245.0,
+      "allocated_bytes": 4157.0,
+      "calls": 152.0
+    },
+    {
+      "operation": "listed.all",
+      "n": 300,
+      "heaps": 40,
+      "median_us": 1.7635,
+      "p95_us": 3.079,
+      "extra_peak_bytes": 1443.0,
+      "net_bytes": 1443.0,
+      "allocated_bytes": 2115.0,
+      "calls": 55.0
+    },
+    {
+      "operation": "listed.draw",
+      "n": 300,
+      "heaps": 40,
+      "median_us": 1.4915,
+      "p95_us": 2.162,
+      "extra_peak_bytes": 26.0,
+      "net_bytes": 26.0,
+      "allocated_bytes": 26.0,
+      "calls": 2.0
+    },
+    {
+      "operation": "listed.member",
+      "n": 300,
+      "heaps": 40,
+      "median_us": 0.6765,
+      "p95_us": 1.632,
+      "extra_peak_bytes": 131.0,
+      "net_bytes": 0.0,
+      "allocated_bytes": 131.0,
+      "calls": 2.0
+    },
+    {
+      "operation": "place.propose",
+      "n": 300,
+      "heaps": 40,
+      "median_us": 4.1465,
+      "p95_us": 5.964,
+      "extra_peak_bytes": 1678.5,
+      "net_bytes": 69.5,
+      "allocated_bytes": 2558.5,
+      "calls": 66.0
+    },
+    {
+      "operation": "ward-answers.all",
+      "n": 300,
+      "heaps": 40,
+      "median_us": 62.1905,
+      "p95_us": 631.965,
+      "extra_peak_bytes": 4035.0,
+      "net_bytes": 1228.0,
+      "allocated_bytes": 62406.0,
+      "calls": 1938.0
+    },
+    {
+      "operation": "ward-answers.cold",
+      "n": 300,
+      "heaps": 40,
+      "median_us": 53.9955,
+      "p95_us": 225.27,
+      "extra_peak_bytes": 4035.0,
+      "net_bytes": 1633.0,
+      "allocated_bytes": 62811.0,
+      "calls": 1937.0
+    },
+    {
+      "operation": "ward-answers.hot",
+      "n": 300,
+      "heaps": 40,
+      "median_us": 0.879,
+      "p95_us": 1.093,
+      "extra_peak_bytes": 67.0,
+      "net_bytes": 67.0,
+      "allocated_bytes": 67.0,
+      "calls": 3.0
+    },
+    {
+      "operation": "ward-answers.member",
+      "n": 300,
+      "heaps": 40,
+      "median_us": 7.236,
+      "p95_us": 11.607,
+      "extra_peak_bytes": 2400.0,
+      "net_bytes": 0.0,
+      "allocated_bytes": 4704.0,
+      "calls": 125.0
+    },
+    {
+      "operation": "ward-common.set",
+      "n": 300,
+      "heaps": 40,
+      "median_us": 63.589,
+      "p95_us": 239.052,
+      "extra_peak_bytes": 4328.0,
+      "net_bytes": 697.0,
+      "allocated_bytes": 67128.0,
+      "calls": 2104.0
+    },
+    {
+      "operation": "ward-people.set",
+      "n": 300,
+      "heaps": 40,
+      "median_us": 55.96,
+      "p95_us": 231.25,
+      "extra_peak_bytes": 4320.0,
+      "net_bytes": 221.0,
+      "allocated_bytes": 62103.0,
+      "calls": 1950.0
+    },
+    {
+      "operation": "ward-truth.all",
+      "n": 300,
+      "heaps": 40,
+      "median_us": 1.208,
+      "p95_us": 1.724,
+      "extra_peak_bytes": 1228.0,
+      "net_bytes": 1228.0,
+      "allocated_bytes": 1516.0,
+      "calls": 41.0
+    },
+    {
+      "operation": "ward-truth.draw",
+      "n": 300,
+      "heaps": 40,
+      "median_us": 1.0365,
+      "p95_us": 1.479,
+      "extra_peak_bytes": 67.0,
+      "net_bytes": 67.0,
+      "allocated_bytes": 67.0,
+      "calls": 3.0
+    },
+    {
+      "operation": "ward-truth.member",
+      "n": 300,
+      "heaps": 40,
+      "median_us": 0.4925,
+      "p95_us": 0.85,
+      "extra_peak_bytes": 149.0,
+      "net_bytes": 0.0,
+      "allocated_bytes": 149.0,
+      "calls": 3.0
+    }
+  ]
+}

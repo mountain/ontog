@@ -1,0 +1,407 @@
+{
+  "divisors": {
+    "guards": 360,
+    "output": {
+      "columns": [
+        [
+          "integer",
+          "d"
+        ]
+      ],
+      "rows": [
+        [
+          "1"
+        ],
+        [
+          "2"
+        ],
+        [
+          "3"
+        ],
+        [
+          "4"
+        ],
+        [
+          "5"
+        ],
+        [
+          "6"
+        ],
+        [
+          "8"
+        ],
+        [
+          "9"
+        ],
+        [
+          "10"
+        ],
+        [
+          "12"
+        ],
+        [
+          "15"
+        ],
+        [
+          "18"
+        ],
+        [
+          "20"
+        ],
+        [
+          "24"
+        ],
+        [
+          "30"
+        ],
+        [
+          "36"
+        ],
+        [
+          "40"
+        ],
+        [
+          "45"
+        ],
+        [
+          "60"
+        ],
+        [
+          "72"
+        ],
+        [
+          "90"
+        ],
+        [
+          "120"
+        ],
+        [
+          "180"
+        ],
+        [
+          "360"
+        ]
+      ]
+    },
+    "positions": 360,
+    "visits": 723
+  },
+  "geo-derived": {
+    "guards": 0,
+    "output": {
+      "columns": [
+        [
+          "province",
+          "p"
+        ],
+        [
+          "city",
+          "c"
+        ]
+      ],
+      "rows": [
+        [
+          "zhejiang",
+          "zhejiang-hangzhou"
+        ],
+        [
+          "zhejiang",
+          "zhejiang-ningbo"
+        ],
+        [
+          "zhejiang",
+          "zhejiang-shaoxing"
+        ],
+        [
+          "jiangsu",
+          "jiangsu-nanjing"
+        ],
+        [
+          "jiangsu",
+          "jiangsu-suzhou"
+        ],
+        [
+          "jiangsu",
+          "jiangsu-wuxi"
+        ],
+        [
+          "anhui",
+          "anhui-hefei"
+        ],
+        [
+          "anhui",
+          "anhui-suzhou"
+        ],
+        [
+          "anhui",
+          "anhui-wuhu"
+        ]
+      ]
+    },
+    "positions": 30,
+    "visits": 36
+  },
+  "ward-answers": {
+    "guards": 0,
+    "output": {
+      "columns": [
+        [
+          "scene",
+          "scene"
+        ],
+        [
+          "string",
+          "answer"
+        ]
+      ],
+      "rows": [
+        [
+          "day",
+          "Xiao Li"
+        ],
+        [
+          "day-cover",
+          "Xiao Zhang"
+        ],
+        [
+          "day-restored",
+          "Xiao Li"
+        ],
+        [
+          "night",
+          "Xiao Zhang"
+        ],
+        [
+          "night",
+          "Xiao Li"
+        ],
+        [
+          "night-regular",
+          "Xiao Li"
+        ],
+        [
+          "night-cover",
+          "Xiao Zhang"
+        ],
+        [
+          "night-repaired",
+          "Xiao Zhang"
+        ],
+        [
+          "night-restored",
+          "Xiao Li"
+        ],
+        [
+          "night-open",
+          "Xiao Zhang"
+        ],
+        [
+          "night-open",
+          "Xiao Li"
+        ]
+      ]
+    },
+    "positions": 2428,
+    "visits": 2774
+  },
+  "bounds": [
+    {
+      "upper": 360,
+      "hit": {
+        "guards": 1,
+        "output": true,
+        "positions": 1,
+        "visits": 5
+      },
+      "miss": {
+        "guards": 1,
+        "output": false,
+        "positions": 1,
+        "visits": 5
+      },
+      "first": {
+        "guards": 1,
+        "output": true,
+        "positions": 1,
+        "visits": 5
+      },
+      "draw": {
+        "guards": 0,
+        "output": [
+          "328",
+          "360"
+        ],
+        "positions": 0,
+        "visits": 0
+      }
+    },
+    {
+      "upper": 10000,
+      "hit": {
+        "guards": 1,
+        "output": true,
+        "positions": 1,
+        "visits": 5
+      },
+      "miss": {
+        "guards": 1,
+        "output": false,
+        "positions": 1,
+        "visits": 5
+      },
+      "first": {
+        "guards": 1,
+        "output": true,
+        "positions": 1,
+        "visits": 5
+      },
+      "draw": {
+        "guards": 0,
+        "output": [
+          "1825",
+          "10000"
+        ],
+        "positions": 0,
+        "visits": 0
+      }
+    },
+    {
+      "upper": 1000000,
+      "hit": {
+        "guards": 1,
+        "output": true,
+        "positions": 1,
+        "visits": 5
+      },
+      "miss": {
+        "guards": 1,
+        "output": false,
+        "positions": 1,
+        "visits": 5
+      },
+      "first": {
+        "guards": 1,
+        "output": true,
+        "positions": 1,
+        "visits": 5
+      },
+      "draw": {
+        "guards": 0,
+        "output": [
+          "670488",
+          "1000000"
+        ],
+        "positions": 0,
+        "visits": 0
+      }
+    },
+    {
+      "upper": 1000000000,
+      "hit": {
+        "guards": 1,
+        "output": true,
+        "positions": 1,
+        "visits": 5
+      },
+      "miss": {
+        "guards": 1,
+        "output": false,
+        "positions": 1,
+        "visits": 5
+      },
+      "first": {
+        "guards": 1,
+        "output": true,
+        "positions": 1,
+        "visits": 5
+      },
+      "draw": {
+        "guards": 0,
+        "output": [
+          "686579304",
+          "1000000000"
+        ],
+        "positions": 0,
+        "visits": 0
+      }
+    }
+  ],
+  "geo-without-anhui": [
+    [
+      "jiangsu",
+      "jiangsu-suzhou"
+    ]
+  ],
+  "ward-inverted": [
+    [
+      "day",
+      "Xiao Zhang"
+    ],
+    [
+      "day-cover",
+      "Xiao Zhang"
+    ],
+    [
+      "day-restored",
+      "Xiao Zhang"
+    ],
+    [
+      "night",
+      "Xiao Zhang"
+    ],
+    [
+      "night",
+      "Xiao Li"
+    ],
+    [
+      "night-regular",
+      "Xiao Li"
+    ],
+    [
+      "night-cover",
+      "Xiao Zhang"
+    ],
+    [
+      "night-repaired",
+      "Xiao Zhang"
+    ],
+    [
+      "night-restored",
+      "Xiao Li"
+    ],
+    [
+      "night-open",
+      "Xiao Zhang"
+    ],
+    [
+      "night-open",
+      "Xiao Li"
+    ]
+  ],
+  "preserve-left-occurrences": [
+    [
+      "a",
+      "red"
+    ],
+    [
+      "a",
+      "red"
+    ],
+    [
+      "b",
+      "blue"
+    ]
+  ],
+  "difference-instead": [
+    [
+      "c",
+      "blue"
+    ]
+  ],
+  "recursive": "recursive",
+  "equal typed columns": "equal typed columns",
+  "duplicate definition": "duplicate definition",
+  "type mismatch": "type mismatch",
+  "missing projection": "missing projection",
+  "product": "unkeyed product"
+}
