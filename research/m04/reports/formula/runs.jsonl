@@ -1,0 +1,112 @@
+{"depth": 0, "letters": 3, "nodes": 3, "output": 5, "round": 1, "sample": 70324, "shared": false, "width": 5, "method": "time", "cpu": 8}
+{"depth": 0, "letters": 4, "nodes": 3, "output": 5, "round": 1, "sample": 76156, "shared": true, "width": 5, "method": "time", "cpu": 8}
+{"depth": 4, "letters": 11, "nodes": 11, "output": 5, "round": 1, "sample": 166164, "shared": false, "width": 35, "method": "time", "cpu": 8}
+{"depth": 4, "letters": 8, "nodes": 7, "output": 5, "round": 1, "sample": 125522, "shared": true, "width": 35, "method": "time", "cpu": 8}
+{"depth": 8, "letters": 19, "nodes": 19, "output": 5, "round": 1, "sample": 410773, "shared": false, "width": 515, "method": "time", "cpu": 8}
+{"depth": 8, "letters": 12, "nodes": 11, "output": 5, "round": 1, "sample": 267418, "shared": true, "width": 515, "method": "time", "cpu": 8}
+{"depth": 12, "letters": 27, "nodes": 27, "output": 5, "round": 1, "sample": 7274416, "shared": false, "width": 8195, "method": "time", "cpu": 8}
+{"depth": 12, "letters": 16, "nodes": 15, "output": 5, "round": 1, "sample": 2267302, "shared": true, "width": 8195, "method": "time", "cpu": 8}
+{"depth": 0, "letters": 4, "nodes": 3, "output": 5, "round": 2, "sample": 79611, "shared": true, "width": 5, "method": "time", "cpu": 8}
+{"depth": 0, "letters": 3, "nodes": 3, "output": 5, "round": 2, "sample": 76518, "shared": false, "width": 5, "method": "time", "cpu": 8}
+{"depth": 4, "letters": 8, "nodes": 7, "output": 5, "round": 2, "sample": 157427, "shared": true, "width": 35, "method": "time", "cpu": 8}
+{"depth": 4, "letters": 11, "nodes": 11, "output": 5, "round": 2, "sample": 166639, "shared": false, "width": 35, "method": "time", "cpu": 8}
+{"depth": 8, "letters": 12, "nodes": 11, "output": 5, "round": 2, "sample": 267770, "shared": true, "width": 515, "method": "time", "cpu": 8}
+{"depth": 8, "letters": 19, "nodes": 19, "output": 5, "round": 2, "sample": 435130, "shared": false, "width": 515, "method": "time", "cpu": 8}
+{"depth": 12, "letters": 16, "nodes": 15, "output": 5, "round": 2, "sample": 6250560, "shared": true, "width": 8195, "method": "time", "cpu": 8}
+{"depth": 12, "letters": 27, "nodes": 27, "output": 5, "round": 2, "sample": 7146662, "shared": false, "width": 8195, "method": "time", "cpu": 8}
+{"depth": 0, "letters": 3, "nodes": 3, "output": 5, "round": 3, "sample": 70598, "shared": false, "width": 5, "method": "time", "cpu": 8}
+{"depth": 0, "letters": 4, "nodes": 3, "output": 5, "round": 3, "sample": 96558, "shared": true, "width": 5, "method": "time", "cpu": 8}
+{"depth": 4, "letters": 11, "nodes": 11, "output": 5, "round": 3, "sample": 162894, "shared": false, "width": 35, "method": "time", "cpu": 8}
+{"depth": 4, "letters": 8, "nodes": 7, "output": 5, "round": 3, "sample": 126043, "shared": true, "width": 35, "method": "time", "cpu": 8}
+{"depth": 8, "letters": 19, "nodes": 19, "output": 5, "round": 3, "sample": 426872, "shared": false, "width": 515, "method": "time", "cpu": 8}
+{"depth": 8, "letters": 12, "nodes": 11, "output": 5, "round": 3, "sample": 292011, "shared": true, "width": 515, "method": "time", "cpu": 8}
+{"depth": 12, "letters": 27, "nodes": 27, "output": 5, "round": 3, "sample": 7523454, "shared": false, "width": 8195, "method": "time", "cpu": 8}
+{"depth": 12, "letters": 16, "nodes": 15, "output": 5, "round": 3, "sample": 1728818, "shared": true, "width": 8195, "method": "time", "cpu": 8}
+{"depth": 0, "letters": 4, "nodes": 3, "output": 5, "round": 4, "sample": 81146, "shared": true, "width": 5, "method": "time", "cpu": 8}
+{"depth": 0, "letters": 3, "nodes": 3, "output": 5, "round": 4, "sample": 71844, "shared": false, "width": 5, "method": "time", "cpu": 8}
+{"depth": 4, "letters": 8, "nodes": 7, "output": 5, "round": 4, "sample": 125861, "shared": true, "width": 35, "method": "time", "cpu": 8}
+{"depth": 4, "letters": 11, "nodes": 11, "output": 5, "round": 4, "sample": 160810, "shared": false, "width": 35, "method": "time", "cpu": 8}
+{"depth": 8, "letters": 12, "nodes": 11, "output": 5, "round": 4, "sample": 462910, "shared": true, "width": 515, "method": "time", "cpu": 8}
+{"depth": 8, "letters": 19, "nodes": 19, "output": 5, "round": 4, "sample": 476384, "shared": false, "width": 515, "method": "time", "cpu": 8}
+{"depth": 12, "letters": 16, "nodes": 15, "output": 5, "round": 4, "sample": 5828549, "shared": true, "width": 8195, "method": "time", "cpu": 8}
+{"depth": 12, "letters": 27, "nodes": 27, "output": 5, "round": 4, "sample": 6831712, "shared": false, "width": 8195, "method": "time", "cpu": 8}
+{"depth": 0, "letters": 3, "nodes": 3, "output": 5, "round": 5, "sample": 72864, "shared": false, "width": 5, "method": "time", "cpu": 8}
+{"depth": 0, "letters": 4, "nodes": 3, "output": 5, "round": 5, "sample": 99744, "shared": true, "width": 5, "method": "time", "cpu": 8}
+{"depth": 4, "letters": 11, "nodes": 11, "output": 5, "round": 5, "sample": 162590, "shared": false, "width": 35, "method": "time", "cpu": 8}
+{"depth": 4, "letters": 8, "nodes": 7, "output": 5, "round": 5, "sample": 126634, "shared": true, "width": 35, "method": "time", "cpu": 8}
+{"depth": 8, "letters": 19, "nodes": 19, "output": 5, "round": 5, "sample": 4499365, "shared": false, "width": 515, "method": "time", "cpu": 8}
+{"depth": 8, "letters": 12, "nodes": 11, "output": 5, "round": 5, "sample": 268991, "shared": true, "width": 515, "method": "time", "cpu": 8}
+{"depth": 12, "letters": 27, "nodes": 27, "output": 5, "round": 5, "sample": 3081693, "shared": false, "width": 8195, "method": "time", "cpu": 8}
+{"depth": 12, "letters": 16, "nodes": 15, "output": 5, "round": 5, "sample": 5772054, "shared": true, "width": 8195, "method": "time", "cpu": 8}
+{"depth": 0, "letters": 4, "nodes": 3, "output": 5, "round": 6, "sample": 76813, "shared": true, "width": 5, "method": "time", "cpu": 8}
+{"depth": 0, "letters": 3, "nodes": 3, "output": 5, "round": 6, "sample": 201107, "shared": false, "width": 5, "method": "time", "cpu": 8}
+{"depth": 4, "letters": 8, "nodes": 7, "output": 5, "round": 6, "sample": 242565, "shared": true, "width": 35, "method": "time", "cpu": 8}
+{"depth": 4, "letters": 11, "nodes": 11, "output": 5, "round": 6, "sample": 192945, "shared": false, "width": 35, "method": "time", "cpu": 8}
+{"depth": 8, "letters": 12, "nodes": 11, "output": 5, "round": 6, "sample": 265313, "shared": true, "width": 515, "method": "time", "cpu": 8}
+{"depth": 8, "letters": 19, "nodes": 19, "output": 5, "round": 6, "sample": 414001, "shared": false, "width": 515, "method": "time", "cpu": 8}
+{"depth": 12, "letters": 16, "nodes": 15, "output": 5, "round": 6, "sample": 2081716, "shared": true, "width": 8195, "method": "time", "cpu": 8}
+{"depth": 12, "letters": 27, "nodes": 27, "output": 5, "round": 6, "sample": 3017582, "shared": false, "width": 8195, "method": "time", "cpu": 8}
+{"depth": 0, "letters": 3, "nodes": 3, "output": 5, "round": 7, "sample": 6870386, "shared": false, "width": 5, "method": "time", "cpu": 8}
+{"depth": 0, "letters": 4, "nodes": 3, "output": 5, "round": 7, "sample": 79849, "shared": true, "width": 5, "method": "time", "cpu": 8}
+{"depth": 4, "letters": 11, "nodes": 11, "output": 5, "round": 7, "sample": 158272, "shared": false, "width": 35, "method": "time", "cpu": 8}
+{"depth": 4, "letters": 8, "nodes": 7, "output": 5, "round": 7, "sample": 4229005, "shared": true, "width": 35, "method": "time", "cpu": 8}
+{"depth": 8, "letters": 19, "nodes": 19, "output": 5, "round": 7, "sample": 518961, "shared": false, "width": 515, "method": "time", "cpu": 8}
+{"depth": 8, "letters": 12, "nodes": 11, "output": 5, "round": 7, "sample": 266577, "shared": true, "width": 515, "method": "time", "cpu": 8}
+{"depth": 12, "letters": 27, "nodes": 27, "output": 5, "round": 7, "sample": 7188119, "shared": false, "width": 8195, "method": "time", "cpu": 8}
+{"depth": 12, "letters": 16, "nodes": 15, "output": 5, "round": 7, "sample": 5877365, "shared": true, "width": 8195, "method": "time", "cpu": 8}
+{"depth": 0, "letters": 3, "nodes": 3, "output": 5, "round": 1, "sample": [227501, 8320, 231335, 62189, 1460], "shared": false, "width": 5, "method": "heap", "cpu": 8}
+{"depth": 0, "letters": 4, "nodes": 3, "output": 5, "round": 1, "sample": [228526, 8320, 233042, 64634, 1543], "shared": true, "width": 5, "method": "heap", "cpu": 8}
+{"depth": 4, "letters": 11, "nodes": 11, "output": 5, "round": 1, "sample": [228547, 13514, 237184, 156428, 4006], "shared": false, "width": 35, "method": "heap", "cpu": 8}
+{"depth": 4, "letters": 8, "nodes": 7, "output": 5, "round": 1, "sample": [228536, 11905, 235334, 113719, 2865], "shared": true, "width": 35, "method": "heap", "cpu": 8}
+{"depth": 8, "letters": 19, "nodes": 19, "output": 5, "round": 1, "sample": [228576, 55339, 244132, 468849, 10661], "shared": false, "width": 515, "method": "heap", "cpu": 8}
+{"depth": 8, "letters": 12, "nodes": 11, "output": 5, "round": 1, "sample": [228551, 50932, 239284, 308538, 6920], "shared": true, "width": 515, "method": "heap", "cpu": 8}
+{"depth": 12, "letters": 27, "nodes": 27, "output": 5, "round": 1, "sample": [228604, 665547, 278728, 4275926, 82177], "shared": false, "width": 8195, "method": "heap", "cpu": 8}
+{"depth": 12, "letters": 16, "nodes": 15, "output": 5, "round": 1, "sample": [228567, 651155, 264267, 2831887, 54204], "shared": true, "width": 8195, "method": "heap", "cpu": 8}
+{"depth": 0, "letters": 4, "nodes": 3, "output": 5, "round": 2, "sample": [228526, 8320, 233042, 64634, 1543], "shared": true, "width": 5, "method": "heap", "cpu": 8}
+{"depth": 0, "letters": 3, "nodes": 3, "output": 5, "round": 2, "sample": [228525, 8320, 232359, 62189, 1460], "shared": false, "width": 5, "method": "heap", "cpu": 8}
+{"depth": 4, "letters": 8, "nodes": 7, "output": 5, "round": 2, "sample": [228536, 11905, 235334, 113719, 2865], "shared": true, "width": 35, "method": "heap", "cpu": 8}
+{"depth": 4, "letters": 11, "nodes": 11, "output": 5, "round": 2, "sample": [228547, 13514, 237184, 156428, 4006], "shared": false, "width": 35, "method": "heap", "cpu": 8}
+{"depth": 8, "letters": 12, "nodes": 11, "output": 5, "round": 2, "sample": [228551, 50932, 239284, 308538, 6920], "shared": true, "width": 515, "method": "heap", "cpu": 8}
+{"depth": 8, "letters": 19, "nodes": 19, "output": 5, "round": 2, "sample": [228576, 55339, 244132, 468849, 10661], "shared": false, "width": 515, "method": "heap", "cpu": 8}
+{"depth": 12, "letters": 16, "nodes": 15, "output": 5, "round": 2, "sample": [228567, 651155, 264267, 2831887, 54204], "shared": true, "width": 8195, "method": "heap", "cpu": 8}
+{"depth": 12, "letters": 27, "nodes": 27, "output": 5, "round": 2, "sample": [228604, 665547, 278728, 4275926, 82177], "shared": false, "width": 8195, "method": "heap", "cpu": 8}
+{"depth": 0, "letters": 3, "nodes": 3, "output": 5, "round": 3, "sample": [228525, 8320, 232359, 62189, 1460], "shared": false, "width": 5, "method": "heap", "cpu": 8}
+{"depth": 0, "letters": 4, "nodes": 3, "output": 5, "round": 3, "sample": [228526, 8320, 233042, 64634, 1543], "shared": true, "width": 5, "method": "heap", "cpu": 8}
+{"depth": 4, "letters": 11, "nodes": 11, "output": 5, "round": 3, "sample": [228547, 13514, 237184, 156428, 4006], "shared": false, "width": 35, "method": "heap", "cpu": 8}
+{"depth": 4, "letters": 8, "nodes": 7, "output": 5, "round": 3, "sample": [228536, 11905, 235334, 113719, 2865], "shared": true, "width": 35, "method": "heap", "cpu": 8}
+{"depth": 8, "letters": 19, "nodes": 19, "output": 5, "round": 3, "sample": [228576, 55339, 244132, 468849, 10661], "shared": false, "width": 515, "method": "heap", "cpu": 8}
+{"depth": 8, "letters": 12, "nodes": 11, "output": 5, "round": 3, "sample": [228551, 50932, 239284, 308538, 6920], "shared": true, "width": 515, "method": "heap", "cpu": 8}
+{"depth": 12, "letters": 27, "nodes": 27, "output": 5, "round": 3, "sample": [228604, 665547, 278728, 4275926, 82177], "shared": false, "width": 8195, "method": "heap", "cpu": 8}
+{"depth": 12, "letters": 16, "nodes": 15, "output": 5, "round": 3, "sample": [228567, 651155, 264267, 2831887, 54204], "shared": true, "width": 8195, "method": "heap", "cpu": 8}
+{"depth": 0, "letters": 4, "nodes": 3, "output": 5, "round": 4, "sample": [228526, 8320, 233042, 64634, 1543], "shared": true, "width": 5, "method": "heap", "cpu": 8}
+{"depth": 0, "letters": 3, "nodes": 3, "output": 5, "round": 4, "sample": [228525, 8320, 232359, 62189, 1460], "shared": false, "width": 5, "method": "heap", "cpu": 8}
+{"depth": 4, "letters": 8, "nodes": 7, "output": 5, "round": 4, "sample": [228536, 11905, 235334, 113719, 2865], "shared": true, "width": 35, "method": "heap", "cpu": 8}
+{"depth": 4, "letters": 11, "nodes": 11, "output": 5, "round": 4, "sample": [228547, 13514, 237184, 156428, 4006], "shared": false, "width": 35, "method": "heap", "cpu": 8}
+{"depth": 8, "letters": 12, "nodes": 11, "output": 5, "round": 4, "sample": [228551, 50932, 239284, 308538, 6920], "shared": true, "width": 515, "method": "heap", "cpu": 8}
+{"depth": 8, "letters": 19, "nodes": 19, "output": 5, "round": 4, "sample": [228576, 55339, 244132, 468849, 10661], "shared": false, "width": 515, "method": "heap", "cpu": 8}
+{"depth": 12, "letters": 16, "nodes": 15, "output": 5, "round": 4, "sample": [228567, 651155, 264267, 2831887, 54204], "shared": true, "width": 8195, "method": "heap", "cpu": 8}
+{"depth": 12, "letters": 27, "nodes": 27, "output": 5, "round": 4, "sample": [228604, 665547, 278728, 4275926, 82177], "shared": false, "width": 8195, "method": "heap", "cpu": 8}
+{"depth": 0, "letters": 3, "nodes": 3, "output": 5, "round": 5, "sample": [228525, 8320, 232359, 62189, 1460], "shared": false, "width": 5, "method": "heap", "cpu": 8}
+{"depth": 0, "letters": 4, "nodes": 3, "output": 5, "round": 5, "sample": [228526, 8320, 233042, 64634, 1543], "shared": true, "width": 5, "method": "heap", "cpu": 8}
+{"depth": 4, "letters": 11, "nodes": 11, "output": 5, "round": 5, "sample": [228547, 13514, 237184, 156428, 4006], "shared": false, "width": 35, "method": "heap", "cpu": 8}
+{"depth": 4, "letters": 8, "nodes": 7, "output": 5, "round": 5, "sample": [228536, 11905, 235334, 113719, 2865], "shared": true, "width": 35, "method": "heap", "cpu": 8}
+{"depth": 8, "letters": 19, "nodes": 19, "output": 5, "round": 5, "sample": [228576, 55339, 244132, 468849, 10661], "shared": false, "width": 515, "method": "heap", "cpu": 8}
+{"depth": 8, "letters": 12, "nodes": 11, "output": 5, "round": 5, "sample": [228551, 50932, 239284, 308538, 6920], "shared": true, "width": 515, "method": "heap", "cpu": 8}
+{"depth": 12, "letters": 27, "nodes": 27, "output": 5, "round": 5, "sample": [228604, 665547, 278728, 4275926, 82177], "shared": false, "width": 8195, "method": "heap", "cpu": 8}
+{"depth": 12, "letters": 16, "nodes": 15, "output": 5, "round": 5, "sample": [228567, 651155, 264267, 2831887, 54204], "shared": true, "width": 8195, "method": "heap", "cpu": 8}
+{"depth": 0, "letters": 4, "nodes": 3, "output": 5, "round": 6, "sample": [228526, 8320, 233042, 64634, 1543], "shared": true, "width": 5, "method": "heap", "cpu": 8}
+{"depth": 0, "letters": 3, "nodes": 3, "output": 5, "round": 6, "sample": [228525, 8320, 232359, 62189, 1460], "shared": false, "width": 5, "method": "heap", "cpu": 8}
+{"depth": 4, "letters": 8, "nodes": 7, "output": 5, "round": 6, "sample": [228537, 11905, 235335, 113719, 2865], "shared": true, "width": 35, "method": "heap", "cpu": 8}
+{"depth": 4, "letters": 11, "nodes": 11, "output": 5, "round": 6, "sample": [228548, 13514, 237185, 156428, 4006], "shared": false, "width": 35, "method": "heap", "cpu": 8}
+{"depth": 8, "letters": 12, "nodes": 11, "output": 5, "round": 6, "sample": [228552, 50932, 239285, 308538, 6920], "shared": true, "width": 515, "method": "heap", "cpu": 8}
+{"depth": 8, "letters": 19, "nodes": 19, "output": 5, "round": 6, "sample": [228577, 55339, 244133, 468849, 10661], "shared": false, "width": 515, "method": "heap", "cpu": 8}
+{"depth": 12, "letters": 16, "nodes": 15, "output": 5, "round": 6, "sample": [228568, 651155, 264268, 2831887, 54204], "shared": true, "width": 8195, "method": "heap", "cpu": 8}
+{"depth": 12, "letters": 27, "nodes": 27, "output": 5, "round": 6, "sample": [228605, 665547, 278729, 4275926, 82177], "shared": false, "width": 8195, "method": "heap", "cpu": 8}
+{"depth": 0, "letters": 3, "nodes": 3, "output": 5, "round": 7, "sample": [228526, 8320, 232360, 62189, 1460], "shared": false, "width": 5, "method": "heap", "cpu": 8}
+{"depth": 0, "letters": 4, "nodes": 3, "output": 5, "round": 7, "sample": [228527, 8320, 233043, 64634, 1543], "shared": true, "width": 5, "method": "heap", "cpu": 8}
+{"depth": 4, "letters": 11, "nodes": 11, "output": 5, "round": 7, "sample": [228548, 13514, 237185, 156428, 4006], "shared": false, "width": 35, "method": "heap", "cpu": 8}
+{"depth": 4, "letters": 8, "nodes": 7, "output": 5, "round": 7, "sample": [228537, 11905, 235335, 113719, 2865], "shared": true, "width": 35, "method": "heap", "cpu": 8}
+{"depth": 8, "letters": 19, "nodes": 19, "output": 5, "round": 7, "sample": [228577, 55339, 244133, 468849, 10661], "shared": false, "width": 515, "method": "heap", "cpu": 8}
+{"depth": 8, "letters": 12, "nodes": 11, "output": 5, "round": 7, "sample": [228552, 50932, 239285, 308538, 6920], "shared": true, "width": 515, "method": "heap", "cpu": 8}
+{"depth": 12, "letters": 27, "nodes": 27, "output": 5, "round": 7, "sample": [228605, 665547, 278729, 4275926, 82177], "shared": false, "width": 8195, "method": "heap", "cpu": 8}
+{"depth": 12, "letters": 16, "nodes": 15, "output": 5, "round": 7, "sample": [228568, 651155, 264268, 2831887, 54204], "shared": true, "width": 8195, "method": "heap", "cpu": 8}

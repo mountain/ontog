@@ -46,6 +46,16 @@ fn label(token: &str) -> io::Result<&str> {
 }
 
 pub fn read_mm(text: &str) -> io::Result<(Table, Table)> {
+    parse(text, false)
+}
+
+/// Keep compressed bodies as lexical tokens for an external instruction reader.
+/// The strict M0.3 entry point continues to reject all compressed proofs.
+pub fn read_proof_tokens(text: &str) -> io::Result<(Table, Table)> {
+    parse(text, true)
+}
+
+fn parse(text: &str, encoded: bool) -> io::Result<(Table, Table)> {
     if !text
         .bytes()
         .all(|b| b.is_ascii_graphic() || b.is_ascii_whitespace())
@@ -99,9 +109,19 @@ pub fn read_mm(text: &str) -> io::Result<(Table, Table)> {
             .push(vec![kind.into(), name.into(), body.join(" ")]);
         if kind == "$p" {
             let start = steps.rows.len();
+            let mut compressed = false;
             loop {
                 match tokens.require("unterminated proof")? {
                     "$." => break,
+                    step if encoded
+                        && (compressed || (steps.rows.len() == start && step == "(")) =>
+                    {
+                        if step.contains('$') {
+                            return Err(invalid("unexpected keyword in proof"));
+                        }
+                        compressed = true;
+                        steps.rows.push(vec![name.into(), step.into()]);
+                    }
                     "(" => return Err(invalid("compressed proofs are unsupported")),
                     "?" => return Err(invalid("incomplete proofs are unsupported")),
                     step => steps.rows.push(vec![name.into(), label(step)?.into()]),

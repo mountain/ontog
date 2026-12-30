@@ -1,13 +1,53 @@
 use super::*;
 
-struct Frame<'a> {
+/// A step position belongs to a particular proof, including during descent.
+#[derive(Clone, Copy)]
+pub struct Position<'a> {
+    pub goal: &'a str,
+    pub script: &'a [String],
+    pub step: usize,
+    pub block: usize,
+    pub top: Option<usize>,
+    pub height: usize,
+    pub next_node: usize,
+}
+
+pub enum Instruction<'a> {
+    Label(&'a str),
+    Recall { slot: usize, producer: usize },
+    End,
+    Reject(&'static str),
+}
+
+/// Only trusted readers implement this interface. State is fresh per proof.
+pub trait Instructions {
+    type State: Default;
+    fn next<'a>(
+        &mut self,
+        machine: &'a Machine,
+        position: Position<'a>,
+        state: &mut Self::State,
+    ) -> Result<Instruction<'a>>;
+}
+struct Labels;
+impl Instructions for Labels {
+    type State = ();
+    fn next<'a>(&mut self, _: &'a Machine, p: Position<'a>, _: &mut ()) -> Result<Instruction<'a>> {
+        Ok(p.script
+            .get(p.step - 1)
+            .map_or(Instruction::End, |s| Instruction::Label(s)))
+    }
+}
+
+struct Frame<'a, S> {
     goal: &'a str,
     declaration: &'a Label,
     script: &'a [String],
     pc: usize,
     stack: Stack,
     origins: Vec<usize>,
-    waiting: bool,
+    waiting: Option<&'a str>,
+    state: S,
 }
 impl Report {
     fn new() -> Result<Self> {
@@ -27,13 +67,13 @@ impl Report {
             completed: table("{name:theorem}｜{integer:root}")?,
         })
     }
-    fn reject(mut self, f: &Frame, why: &str) -> Self {
+    fn reject<S>(mut self, f: &Frame<S>, why: &str, reference: Option<&str>) -> Self {
         self.valid = false;
         self.reason = why.into();
         self.failure.insert("theorem".into(), f.goal.into());
         self.failure.insert("step".into(), (f.pc + 1).to_string());
-        if let Some(s) = f.script.get(f.pc) {
-            self.failure.insert("reference".into(), s.clone());
+        if let Some(s) = reference {
+            self.failure.insert("reference".into(), s.into());
         }
         self.failure
             .insert("height".into(), f.origins.len().to_string());
@@ -42,12 +82,12 @@ impl Report {
 }
 
 impl Machine {
-    fn start<'a>(
+    fn start<'a, S: Default>(
         &'a self,
         goal: &'a str,
         script: Option<&'a [String]>,
         report: &mut Report,
-    ) -> Result<Frame<'a>> {
+    ) -> Result<Frame<'a, S>> {
         let d = self
             .labels
             .get(goal)
@@ -64,26 +104,30 @@ impl Machine {
             pc: 0,
             stack: self.app.stack()?,
             origins: vec![],
-            waiting: false,
+            waiting: None,
+            state: S::default(),
         })
     }
 
     // Index one requested declaration. Emit only the applicable order/extent
     // witnesses for this request. The L1 joins decide whether to expose it.
-    fn resolve(&self, f: &Frame, reference: &str, report: &mut Report) -> Result<String> {
-        let at = f.declaration.at;
+    pub fn resolution(&self, goal: &str, step: usize, reference: &str) -> Result<Vec<String>> {
+        let declaration = self
+            .labels
+            .get(goal)
+            .ok_or_else(|| bad("unknown-theorem"))?;
+        let at = declaration.at;
         let mut record = row([
-            f.goal,
+            goal,
             &at.to_string(),
-            &f.declaration.block.to_string(),
-            &(f.pc + 1).to_string(),
+            &declaration.block.to_string(),
+            &step.to_string(),
             reference,
             "-",
             "-",
             "-",
             "unknown-label",
         ]);
-        report.work.steps += 1;
         if let Some(d) = self.labels.get(reference) {
             let kind = self.source.rows[d.at - 1][0].as_str();
             let owner = d.block.to_string();
@@ -128,9 +172,7 @@ impl Machine {
                 _ => return Err(bad("unsafe or ambiguous visibility rule")),
             };
         }
-        let outcome = record[8].clone();
-        report.references.rows.push(record);
-        Ok(outcome)
+        Ok(record)
     }
 
     // A pending caller resumes the same step after a dependency has succeeded.
@@ -140,41 +182,114 @@ impl Machine {
         targets: &[&'a str],
         script: Option<&'a [String]>,
     ) -> Result<Report> {
+        self.execute(targets, script, &mut Labels)
+    }
+    pub(super) fn execute<'a, I: Instructions>(
+        &'a self,
+        targets: &[&'a str],
+        script: Option<&'a [String]>,
+        reader: &mut I,
+    ) -> Result<Report> {
         let mut report = Report::new()?;
         let mut done = BTreeMap::new();
-        let mut frames = vec![];
+        let mut frames: Vec<Frame<'a, I::State>> = vec![];
         for &target in targets {
             if done.contains_key(target) {
                 continue;
             }
             frames.push(self.start(target, script, &mut report)?);
             while let Some(f) = frames.last_mut() {
-                let Some(reference) = f.script.get(f.pc) else {
-                    if f.origins.len() != 1 {
-                        return Ok(report.reject(f, "stack-size"));
-                    }
-                    let expected = &self.source.rows[f.declaration.at - 1][2];
-                    if f.stack.top() != Some(expected.as_str()) {
-                        report.failure.insert("expected".into(), expected.clone());
-                        report
-                            .failure
-                            .insert("derived".into(), f.stack.top().unwrap().into());
-                        return Ok(report.reject(f, "claim-mismatch"));
-                    }
-                    done.insert(f.goal, f.origins[0]);
-                    report
-                        .completed
-                        .rows
-                        .push(row([f.goal, &f.origins[0].to_string()]));
-                    frames.pop();
-                    continue;
+                let node = report.nodes.rows.len() + 1;
+                let position = Position {
+                    goal: f.goal,
+                    script: f.script,
+                    step: f.pc + 1,
+                    block: f.declaration.block,
+                    top: f.origins.last().copied(),
+                    height: f.origins.len(),
+                    next_node: node,
                 };
-                let op = if f.waiting {
+                let instruction = if let Some(reference) = f.waiting {
+                    Instruction::Label(reference)
+                } else {
+                    reader.next(self, position, &mut f.state)?
+                };
+                let reference = match instruction {
+                    Instruction::Label(label) => label,
+                    Instruction::Reject(why) => return Ok(report.reject(f, why, None)),
+                    Instruction::Recall { slot, producer } => {
+                        let Some(saved) = producer
+                            .checked_sub(1)
+                            .and_then(|n| report.nodes.rows.get(n))
+                        else {
+                            return Err(bad("missing producer"));
+                        };
+                        if saved[1] != f.goal {
+                            return Err(bad("non-local producer"));
+                        }
+                        let label = format!("@{slot}");
+                        let step = position.step.to_string();
+                        let block = position.block.to_string();
+                        f.stack.push(&saved[4])?;
+                        f.origins.push(node);
+                        report.work.steps += 1;
+                        report.references.rows.push(row([
+                            f.goal,
+                            &f.declaration.at.to_string(),
+                            &block,
+                            &step,
+                            &label,
+                            "saved",
+                            "-",
+                            &block,
+                            "recall",
+                        ]));
+                        report.dependencies.rows.push(row([
+                            &node.to_string(),
+                            "reuse",
+                            &label,
+                            &producer.to_string(),
+                        ]));
+                        report.nodes.rows.push(row([
+                            &node.to_string(),
+                            f.goal,
+                            &step,
+                            &label,
+                            f.stack.top().unwrap(),
+                        ]));
+                        f.pc += 1;
+                        continue;
+                    }
+                    Instruction::End => {
+                        if f.origins.len() != 1 {
+                            return Ok(report.reject(f, "stack-size", None));
+                        }
+                        let expected = &self.source.rows[f.declaration.at - 1][2];
+                        if f.stack.top() != Some(expected.as_str()) {
+                            report.failure.insert("expected".into(), expected.clone());
+                            report
+                                .failure
+                                .insert("derived".into(), f.stack.top().unwrap().into());
+                            return Ok(report.reject(f, "claim-mismatch", None));
+                        }
+                        done.insert(f.goal, f.origins[0]);
+                        report
+                            .completed
+                            .rows
+                            .push(row([f.goal, &f.origins[0].to_string()]));
+                        frames.pop();
+                        continue;
+                    }
+                };
+                let op = if f.waiting.is_some() {
                     "verify".into()
                 } else {
-                    self.resolve(f, reference, &mut report)?
+                    report.work.steps += 1;
+                    let record = self.resolution(f.goal, position.step, reference)?;
+                    let op = record[8].clone();
+                    report.references.rows.push(record);
+                    op
                 };
-                let node = report.nodes.rows.len() + 1;
                 match op.as_str() {
                     "push" => {
                         let d = &self.labels[reference];
@@ -183,13 +298,13 @@ impl Machine {
                     "apply" | "verify" => {
                         let mut proof = None;
                         if op == "verify" {
-                            if let Some(&root) = done.get(reference.as_str()) {
-                                if !f.waiting {
+                            if let Some(&root) = done.get(reference) {
+                                if f.waiting.is_none() {
                                     report.work.hits += 1
                                 }
                                 proof = Some(root);
                             } else {
-                                f.waiting = true;
+                                f.waiting = Some(reference);
                                 frames.push(self.start(reference, None, &mut report)?);
                                 continue;
                             }
@@ -197,7 +312,7 @@ impl Machine {
                         let result = self.app.apply(reference, f.goal, &mut f.stack)?;
                         if !result.valid {
                             report.failure = result.witness;
-                            return Ok(report.reject(f, &result.reason));
+                            return Ok(report.reject(f, &result.reason, Some(reference)));
                         }
                         let formal = self.app.mandatory(reference)?;
                         let first = f.origins.len() - formal.len();
@@ -218,7 +333,7 @@ impl Machine {
                             ]));
                         }
                     }
-                    _ => return Ok(report.reject(f, &op)),
+                    _ => return Ok(report.reject(f, &op, Some(reference))),
                 }
                 f.origins.push(node);
                 debug_assert_eq!(f.origins.len(), f.stack.table().rows.len());
@@ -230,7 +345,7 @@ impl Machine {
                     f.stack.top().unwrap(),
                 ]));
                 f.pc += 1;
-                f.waiting = false;
+                f.waiting = None;
             }
         }
         Ok(report)

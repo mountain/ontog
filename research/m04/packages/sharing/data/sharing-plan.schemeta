@@ -1,0 +1,34 @@
+{relation:result}｜{relation:reading}｜{relation:source}｜{template:argument}
+
+# Tag the result at the top of this proof's own stack.
+at-top
+join
+save-point
+stack-result
+
+record
+join
+at-top
+effects
+
+# Resolve one numbered use against a previously recorded occurrence.
+in-scope
+join
+read-point
+saved-results
+
+restore
+join
+in-scope
+effects
+
+# Ask for the full lineage only when an explanation is requested.
+history
+join
+read-events
+saved-results
+
+sources
+project
+history
+{name:theorem}｜{integer:step}｜{integer:node}｜{integer:source}｜{integer:root}

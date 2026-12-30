@@ -180,6 +180,7 @@ impl Machine {
         mut b: Bundle,
         source: Table,
         proofs: Table,
+        encoded: bool,
     ) -> Result<Self> {
         shape(&source, "{marker:kind}｜{name:label}｜{sequence:body}")?;
         shape(&proofs, "{name:theorem}｜{name:label}")?;
@@ -306,7 +307,17 @@ impl Machine {
             let dest = labels
                 .get_mut(&r[0])
                 .ok_or_else(|| bad("unknown-theorem"))?;
-            if source.rows[dest.at - 1][0] != "$p" || !label(&r[1]) {
+            let packed = encoded
+                && dest
+                    .script
+                    .first()
+                    .map_or(r[1] == "(", |first| first == "(");
+            let valid_token = if packed {
+                !r[1].is_empty() && r[1].bytes().all(|b| b.is_ascii_graphic() && b != b'$')
+            } else {
+                label(&r[1])
+            };
+            if source.rows[dest.at - 1][0] != "$p" || !valid_token {
                 return Err(bad("invalid-proof-line"));
             }
             dest.script.push(r[1].clone());

@@ -12,6 +12,7 @@ use std::{
 mod link;
 pub mod reader;
 mod verify;
+pub use verify::{Instruction, Instructions, Position};
 
 fn bad(s: impl ToString) -> Error {
     Error::new(ErrorKind::InvalidData, s.to_string())
@@ -93,7 +94,7 @@ impl Machine {
         let config = get(&bundle, ns, "visibility", "schemeta")?;
         let input = |key| get(&bundle, ns, config.one(&[], key)?, "relation").cloned();
         let (s, p) = (input("statements")?, input("proofs")?);
-        Self::link(root, ns, bundle, s, p)
+        Self::link(root, ns, bundle, s, p, false)
     }
     pub fn from_mm(root: impl AsRef<Path>, ns: &str, text: &str) -> Result<Self> {
         let (s, p) = reader::read_mm(text)?;
@@ -101,7 +102,7 @@ impl Machine {
     }
     pub fn from_tables(root: impl AsRef<Path>, ns: &str, s: Table, p: Table) -> Result<Self> {
         let root = root.as_ref();
-        Self::link(root, ns, Bundle::load(root)?, s, p)
+        Self::link(root, ns, Bundle::load(root)?, s, p, false)
     }
 
     pub fn source(&self) -> &Table {
@@ -157,5 +158,38 @@ impl Machine {
                 ("reference-log", &report.references),
             ],
         )
+    }
+}
+
+impl Machine {
+    /// Extension point for a trusted proof reader. Ordinary verify() still
+    /// accepts label instructions only. Token tables preserve script order.
+    pub fn from_token_tables(
+        root: &Path,
+        ns: &str,
+        bundle: Bundle,
+        s: Table,
+        p: Table,
+    ) -> Result<Self> {
+        Self::link(root, ns, bundle, s, p, true)
+    }
+    pub fn applications(&self) -> &Applications {
+        &self.app
+    }
+    pub fn replay<I: Instructions>(
+        &self,
+        target: Option<&str>,
+        script: Option<&[String]>,
+        reader: &mut I,
+    ) -> Result<Report> {
+        match target {
+            Some(name) => self.execute(&[name], script, reader),
+            None if script.is_none() => self.execute(
+                &self.order.iter().map(String::as_str).collect::<Vec<_>>(),
+                None,
+                reader,
+            ),
+            None => Err(bad("script requires a target")),
+        }
     }
 }

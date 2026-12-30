@@ -1,0 +1,1736 @@
+{
+  "proof_scaffold": {
+    "repository": "epistemic-frontier/proof-scaffold",
+    "version": "0.3.1",
+    "commit": "ae2bae2f984caf35765040ba9801d632e18b5109",
+    "path": "src/skfd/verifier/mmverify.py",
+    "sha256": "65c0e68edf5d5c46043599c0794be44a48f7143dff9da82f05e4cabe6ede93e5"
+  },
+  "compressed": 56,
+  "expanded": 33,
+  "comparisons": 89,
+  "expanded_traces": {
+    "save-leaf": [
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "join",
+        "|- T"
+      ]
+    ],
+    "save-composite": [
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "join",
+        "|- T"
+      ],
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "join",
+        "|- T"
+      ],
+      [
+        "join",
+        "|- T"
+      ]
+    ],
+    "save-at-end": [
+      [
+        "t",
+        "|- T"
+      ]
+    ],
+    "save-recall": [
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "join",
+        "|- T"
+      ],
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "join",
+        "|- T"
+      ]
+    ],
+    "three-uses": [
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "join",
+        "|- T"
+      ],
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "join",
+        "|- T"
+      ],
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "join",
+        "|- T"
+      ]
+    ],
+    "two-saves": [
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "change",
+        "|- U"
+      ],
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "arrange",
+        "|- U"
+      ],
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "change",
+        "|- U"
+      ],
+      [
+        "ujoin",
+        "|- U"
+      ]
+    ],
+    "equal-slots": [
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "join",
+        "|- T"
+      ],
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "join",
+        "|- T"
+      ],
+      [
+        "join",
+        "|- T"
+      ]
+    ],
+    "diamond": [
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "change",
+        "|- U"
+      ],
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "same",
+        "|- T"
+      ],
+      [
+        "arrange",
+        "|- U"
+      ]
+    ],
+    "save-does-not-pop": [
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "join",
+        "|- T"
+      ]
+    ],
+    "repeat-local-number": [
+      [
+        "lemma",
+        "|- T"
+      ],
+      [
+        "lemma",
+        "|- T"
+      ],
+      [
+        "join",
+        "|- T"
+      ]
+    ],
+    "caller-resumes": [
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "lemma",
+        "|- U"
+      ],
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "arrange",
+        "|- U"
+      ],
+      [
+        "reverse",
+        "|- U"
+      ]
+    ],
+    "plain-lemma": [
+      [
+        "lemma",
+        "|- T"
+      ],
+      [
+        "lemma",
+        "|- T"
+      ],
+      [
+        "join",
+        "|- T"
+      ]
+    ],
+    "exported-frame": [
+      [
+        "fresh",
+        "|- T"
+      ],
+      [
+        "lemma",
+        "|- T"
+      ],
+      [
+        "fresh",
+        "|- T"
+      ],
+      [
+        "lemma",
+        "|- T"
+      ],
+      [
+        "join",
+        "|- T"
+      ]
+    ],
+    "implicit-e": [
+      [
+        "fresh",
+        "|- T"
+      ],
+      [
+        "fresh",
+        "|- T"
+      ],
+      [
+        "join",
+        "|- T"
+      ]
+    ],
+    "optional-f": [
+      [
+        "fx",
+        "wff x"
+      ],
+      [
+        "fx",
+        "wff x"
+      ],
+      [
+        "drop",
+        "|- T"
+      ]
+    ],
+    "unused-live": [
+      [
+        "t",
+        "|- T"
+      ]
+    ],
+    "mixed-frame": [
+      [
+        "q",
+        "|- T"
+      ],
+      [
+        "fy",
+        "wff y"
+      ],
+      [
+        "rule",
+        "|- y"
+      ]
+    ],
+    "disjoint-saved": [
+      [
+        "fx",
+        "wff x"
+      ],
+      [
+        "fy",
+        "wff y"
+      ],
+      [
+        "fx",
+        "wff x"
+      ],
+      [
+        "fy",
+        "wff y"
+      ],
+      [
+        "pair",
+        "|- x y"
+      ],
+      [
+        "project",
+        "wff x"
+      ],
+      [
+        "fy",
+        "wff y"
+      ],
+      [
+        "pair",
+        "|- x y"
+      ]
+    ],
+    "slot-20": [
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "join",
+        "|- T"
+      ]
+    ],
+    "slot-21": [
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "join",
+        "|- T"
+      ]
+    ],
+    "slot-40": [
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "join",
+        "|- T"
+      ]
+    ],
+    "slot-41": [
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "join",
+        "|- T"
+      ]
+    ],
+    "slot-120": [
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "join",
+        "|- T"
+      ]
+    ],
+    "slot-121": [
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "join",
+        "|- T"
+      ]
+    ],
+    "split-digits": [
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "t",
+        "|- T"
+      ],
+      [
+        "join",
+        "|- T"
+      ]
+    ]
+  },
+  "matched_traces": 25,
+  "accepted": 50,
+  "runs": [
+    {
+      "case": "save-leaf",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= ( t join ) AZCB $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "save-leaf",
+      "form": "expanded",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= t t join $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "save-composite",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= ( t join ) AABZCB $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "save-composite",
+      "form": "expanded",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= t t join t t join join $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "save-at-end",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= ( t ) AZ $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "save-at-end",
+      "form": "expanded",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= t $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "save-recall",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= ( t join ) AZCZBDB $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "save-recall",
+      "form": "expanded",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= t t join t join $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "three-uses",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= ( t join ) AZCBCBCB $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "three-uses",
+      "form": "expanded",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= t t join t join t join $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "two-saves",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\n${ h3 $e |- T $. change $a |- U $. same $a |- T $. $}\n${ h4 $e |- U $. h5 $e |- T $. arrange $a |- U $. $}\n${ h6 $e |- U $. h7 $e |- U $. ujoin $a |- U $. $}\n${ h8 $e |- T $. h9 $e |- U $. reverse $a |- U $. $}\ntest $p |- U $= ( t change arrange ujoin ) AZBZECFD $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "two-saves",
+      "form": "expanded",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\n${ h3 $e |- T $. change $a |- U $. same $a |- T $. $}\n${ h4 $e |- U $. h5 $e |- T $. arrange $a |- U $. $}\n${ h6 $e |- U $. h7 $e |- U $. ujoin $a |- U $. $}\n${ h8 $e |- T $. h9 $e |- U $. reverse $a |- U $. $}\ntest $p |- U $= t change t arrange t change ujoin $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "wrong-slot",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\n${ h3 $e |- T $. change $a |- U $. same $a |- T $. $}\n${ h4 $e |- U $. h5 $e |- T $. arrange $a |- U $. $}\n${ h6 $e |- U $. h7 $e |- U $. ujoin $a |- U $. $}\n${ h8 $e |- T $. h9 $e |- U $. reverse $a |- U $. $}\ntest $p |- U $= ( t change arrange ujoin ) AZBZFCED $.\n",
+      "proof_scaffold": "essential-mismatch",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "essential-mismatch",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "wrong-slot",
+      "form": "expanded",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\n${ h3 $e |- T $. change $a |- U $. same $a |- T $. $}\n${ h4 $e |- U $. h5 $e |- T $. arrange $a |- U $. $}\n${ h6 $e |- U $. h7 $e |- U $. ujoin $a |- U $. $}\n${ h8 $e |- T $. h9 $e |- U $. reverse $a |- U $. $}\ntest $p |- U $= t change t change arrange t ujoin $.\n",
+      "proof_scaffold": "essential-mismatch",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "essential-mismatch",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "equal-slots",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= ( t t join ) AZBZCDECC $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "equal-slots",
+      "form": "expanded",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= t t join t t join join $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "diamond",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\n${ h3 $e |- T $. change $a |- U $. same $a |- T $. $}\n${ h4 $e |- U $. h5 $e |- T $. arrange $a |- U $. $}\n${ h6 $e |- U $. h7 $e |- U $. ujoin $a |- U $. $}\n${ h8 $e |- T $. h9 $e |- U $. reverse $a |- U $. $}\ntest $p |- U $= ( t change same arrange ) AZBECD $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "diamond",
+      "form": "expanded",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\n${ h3 $e |- T $. change $a |- U $. same $a |- T $. $}\n${ h4 $e |- U $. h5 $e |- T $. arrange $a |- U $. $}\n${ h6 $e |- U $. h7 $e |- U $. ujoin $a |- U $. $}\n${ h8 $e |- T $. h9 $e |- U $. reverse $a |- U $. $}\ntest $p |- U $= t change t same arrange $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "wrong-claim",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- U $= ( t join ) AZCB $.\n",
+      "proof_scaffold": "claim-mismatch",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "claim-mismatch",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "wrong-claim",
+      "form": "expanded",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- U $= t t join $.\n",
+      "proof_scaffold": "claim-mismatch",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "claim-mismatch",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "leftover",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= ( t ) AZB $.\n",
+      "proof_scaffold": "stack-size",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "stack-size",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "leftover",
+      "form": "expanded",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= t t $.\n",
+      "proof_scaffold": "stack-size",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "stack-size",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "save-does-not-push",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= ( t join ) AZB $.\n",
+      "proof_scaffold": "stack-underflow",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "stack-underflow",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "save-does-not-push",
+      "form": "expanded",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= t join $.\n",
+      "proof_scaffold": "stack-underflow",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "stack-underflow",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "save-does-not-pop",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= ( t join ) AZAB $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "save-does-not-pop",
+      "form": "expanded",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= t t join $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "lemma-private",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\nlemma $p |- T $= ( t ) AZ $.\ntest $p |- T $= ( lemma join ) ACB $.\n",
+      "proof_scaffold": "unknown-index",
+      "python_entered": [
+        "lemma",
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "unknown-index",
+      "entered": [
+        "lemma",
+        "test"
+      ]
+    },
+    {
+      "case": "repeat-local-number",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\nlemma $p |- T $= ( t ) AZ $.\ntest $p |- T $= ( lemma join ) AZCB $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "lemma",
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "lemma",
+        "test"
+      ]
+    },
+    {
+      "case": "repeat-local-number",
+      "form": "expanded",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\nlemma $p |- T $= ( t ) AZ $.\ntest $p |- T $= lemma lemma join $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "lemma",
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "lemma",
+        "test"
+      ]
+    },
+    {
+      "case": "caller-resumes",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\n${ h3 $e |- T $. change $a |- U $. same $a |- T $. $}\n${ h4 $e |- U $. h5 $e |- T $. arrange $a |- U $. $}\n${ h6 $e |- U $. h7 $e |- U $. ujoin $a |- U $. $}\n${ h8 $e |- T $. h9 $e |- U $. reverse $a |- U $. $}\nlemma $p |- U $= ( u ) AZ $.\ntest $p |- U $= ( t lemma arrange reverse ) AZBECD $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "lemma",
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "lemma",
+        "test"
+      ]
+    },
+    {
+      "case": "caller-resumes",
+      "form": "expanded",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\n${ h3 $e |- T $. change $a |- U $. same $a |- T $. $}\n${ h4 $e |- U $. h5 $e |- T $. arrange $a |- U $. $}\n${ h6 $e |- U $. h7 $e |- U $. ujoin $a |- U $. $}\n${ h8 $e |- T $. h9 $e |- U $. reverse $a |- U $. $}\nlemma $p |- U $= ( u ) AZ $.\ntest $p |- U $= t lemma t arrange reverse $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "lemma",
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "lemma",
+        "test"
+      ]
+    },
+    {
+      "case": "invalid-lemma",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\nlemma $p |- T $= ( u ) AZ $.\ntest $p |- T $= ( lemma join ) AZCB $.\n",
+      "proof_scaffold": "claim-mismatch",
+      "python_entered": [
+        "lemma"
+      ],
+      "m04_valid": false,
+      "reason": "claim-mismatch",
+      "entered": [
+        "lemma"
+      ]
+    },
+    {
+      "case": "plain-lemma",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\nlemma $p |- T $= t $.\ntest $p |- T $= ( lemma join ) AZCB $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "lemma",
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "lemma",
+        "test"
+      ]
+    },
+    {
+      "case": "plain-lemma",
+      "form": "expanded",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\nlemma $p |- T $= t $.\ntest $p |- T $= lemma lemma join $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "lemma",
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "lemma",
+        "test"
+      ]
+    },
+    {
+      "case": "exported-frame",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\n${ old $e |- T $. lemma $p |- T $= ( ) AZ $. $}\n${ fresh $e |- T $.\ntest $p |- T $= ( lemma join ) AZBDBC $.\n$}\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "lemma",
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "lemma",
+        "test"
+      ]
+    },
+    {
+      "case": "exported-frame",
+      "form": "expanded",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\n${ old $e |- T $. lemma $p |- T $= ( ) AZ $. $}\n${ fresh $e |- T $.\ntest $p |- T $= fresh lemma fresh lemma join $.\n$}\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "lemma",
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "lemma",
+        "test"
+      ]
+    },
+    {
+      "case": "missing-caller-premise",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\n${ old $e |- T $. lemma $p |- T $= ( ) AZ $. $}\ntest $p |- T $= ( lemma ) A $.\n",
+      "proof_scaffold": "stack-underflow",
+      "python_entered": [
+        "lemma",
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "stack-underflow",
+      "entered": [
+        "lemma",
+        "test"
+      ]
+    },
+    {
+      "case": "missing-caller-premise",
+      "form": "expanded",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\n${ old $e |- T $. lemma $p |- T $= ( ) AZ $. $}\ntest $p |- T $= lemma $.\n",
+      "proof_scaffold": "stack-underflow",
+      "python_entered": [
+        "lemma",
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "stack-underflow",
+      "entered": [
+        "lemma",
+        "test"
+      ]
+    },
+    {
+      "case": "implicit-e",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\n${ old $e |- T $. $}\n${ fresh $e |- T $.\ntest $p |- T $= ( join ) AZCB $.\n$}\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "implicit-e",
+      "form": "expanded",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\n${ old $e |- T $. $}\n${ fresh $e |- T $.\ntest $p |- T $= fresh fresh join $.\n$}\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "expired-e",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\n${ old $e |- T $. $}\n${ fresh $e |- T $.\ntest $p |- T $= ( old ) B $.\n$}\n",
+      "proof_scaffold": "inactive-hypothesis",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "inactive-hypothesis",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "unused-expired-e",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\n${ old $e |- T $. $}\n${ fresh $e |- T $.\ntest $p |- T $= ( old ) A $.\n$}\n",
+      "proof_scaffold": "inactive-hypothesis",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "inactive-hypothesis",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "unused-mandatory-e",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\n${ old $e |- T $. $}\n${ fresh $e |- T $.\ntest $p |- T $= ( fresh ) A $.\n$}\n",
+      "proof_scaffold": "mandatory-label",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "mandatory-label",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "expired-f",
+      "form": "compressed",
+      "database": "$c wff $. $v x $. ${ old $f wff x $. $} fresh $f wff x $.\ntest $p wff x $= ( old ) B $.\n",
+      "proof_scaffold": "inactive-hypothesis",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "inactive-hypothesis",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "mandatory-f",
+      "form": "compressed",
+      "database": "$c wff |- T $. $v x $. fx $f wff x $.\n${ h $e wff x $. drop $a |- T $. $}\ntest $p wff x $= ( fx ) A $.\n",
+      "proof_scaffold": "mandatory-label",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "mandatory-label",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "optional-f",
+      "form": "compressed",
+      "database": "$c wff |- T $. $v x $. fx $f wff x $.\n${ h $e wff x $. drop $a |- T $. $}\ntest $p |- T $= ( fx drop ) AZCB $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "optional-f",
+      "form": "expanded",
+      "database": "$c wff |- T $. $v x $. fx $f wff x $.\n${ h $e wff x $. drop $a |- T $. $}\ntest $p |- T $= fx fx drop $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "unused-live",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= ( t u ) AZ $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "unused-live",
+      "form": "expanded",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= t $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "unused-absent",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= ( t absent ) A $.\n",
+      "proof_scaffold": "unknown-label",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "unknown-label",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "unused-self",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= ( t test ) A $.\n",
+      "proof_scaffold": "unknown-label",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "self-reference",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "unused-forward",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= ( t later ) A $.\nlater $a |- T $.\n",
+      "proof_scaffold": "unknown-label",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "forward-reference",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "mixed-frame",
+      "form": "compressed",
+      "database": "$c |- T wff $.\n${ p $e |- T $. ${ $v x $. fx $f wff x $. rule $a |- x $. $} $}\n$v y $. q $e |- T $. fy $f wff y $.\ntest $p |- y $= ( rule ) AZBC $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "mixed-frame",
+      "form": "expanded",
+      "database": "$c |- T wff $.\n${ p $e |- T $. ${ $v x $. fx $f wff x $. rule $a |- x $. $} $}\n$v y $. q $e |- T $. fy $f wff y $.\ntest $p |- y $= q fy rule $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "mixed-reordered",
+      "form": "compressed",
+      "database": "$c |- T wff $.\n${ p $e |- T $. ${ $v x $. fx $f wff x $. rule $a |- x $. $} $}\n$v y $. q $e |- T $. fy $f wff y $.\ntest $p |- y $= ( rule ) BZAC $.\n",
+      "proof_scaffold": "type-mismatch",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "type-mismatch",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "mixed-reordered",
+      "form": "expanded",
+      "database": "$c |- T wff $.\n${ p $e |- T $. ${ $v x $. fx $f wff x $. rule $a |- x $. $} $}\n$v y $. q $e |- T $. fy $f wff y $.\ntest $p |- y $= fy q rule $.\n",
+      "proof_scaffold": "type-mismatch",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "type-mismatch",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "disjoint-saved",
+      "form": "compressed",
+      "database": "$c wff |- $. $v x y $. fx $f wff x $. fy $f wff y $.\n${ $d x y $. pair $a |- x y $. $}\n${ xy $e |- x y $. project $a wff x $. $}\n$d x y $.\ntest $p |- x y $= ( pair project ) AZBZEF CDFC $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "disjoint-saved",
+      "form": "expanded",
+      "database": "$c wff |- $. $v x y $. fx $f wff x $. fy $f wff y $.\n${ $d x y $. pair $a |- x y $. $}\n${ xy $e |- x y $. project $a wff x $. $}\n$d x y $.\ntest $p |- x y $= fx fy fx fy pair project fy pair $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "disjoint-expired",
+      "form": "compressed",
+      "database": "$c wff |- $. $v x y $. fx $f wff x $. fy $f wff y $.\n${ $d x y $. pair $a |- x y $. $}\n${ xy $e |- x y $. project $a wff x $. $}\ntest $p |- x y $= ( pair project ) AZBZEF CDFC $.\n",
+      "proof_scaffold": "disjoint-failure",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "disjoint-failure",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "disjoint-expired",
+      "form": "expanded",
+      "database": "$c wff |- $. $v x y $. fx $f wff x $. fy $f wff y $.\n${ $d x y $. pair $a |- x y $. $}\n${ xy $e |- x y $. project $a wff x $. $}\ntest $p |- x y $= fx fy fx fy pair project fy pair $.\n",
+      "proof_scaffold": "disjoint-failure",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "disjoint-failure",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "disjoint-overlap",
+      "form": "compressed",
+      "database": "$c wff |- $. $v x y $. fx $f wff x $. fy $f wff y $.\n${ $d x y $. pair $a |- x y $. $}\n${ xy $e |- x y $. project $a wff x $. $}\n$d x y $.\ntest $p |- x x $= ( pair ) AZCB $.\n",
+      "proof_scaffold": "disjoint-failure",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "disjoint-failure",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "disjoint-overlap",
+      "form": "expanded",
+      "database": "$c wff |- $. $v x y $. fx $f wff x $. fy $f wff y $.\n${ $d x y $. pair $a |- x y $. $}\n${ xy $e |- x y $. project $a wff x $. $}\n$d x y $.\ntest $p |- x x $= fx fx pair $.\n",
+      "proof_scaffold": "disjoint-failure",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "disjoint-failure",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "slot-20",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\npad3 $a |- U $.\npad4 $a |- U $.\npad5 $a |- U $.\npad6 $a |- U $.\npad7 $a |- U $.\npad8 $a |- U $.\npad9 $a |- U $.\npad10 $a |- U $.\npad11 $a |- U $.\npad12 $a |- U $.\npad13 $a |- U $.\npad14 $a |- U $.\npad15 $a |- U $.\npad16 $a |- U $.\npad17 $a |- U $.\npad18 $a |- U $.\npad19 $a |- U $.\ntest $p |- T $= ( t join pad3 pad4 pad5 pad6 pad7 pad8 pad9 pad10 pad11 pad12 pad13 pad14 pad15 pad16 pad17 pad18 pad19 ) AZTB $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "slot-20",
+      "form": "expanded",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\npad3 $a |- U $.\npad4 $a |- U $.\npad5 $a |- U $.\npad6 $a |- U $.\npad7 $a |- U $.\npad8 $a |- U $.\npad9 $a |- U $.\npad10 $a |- U $.\npad11 $a |- U $.\npad12 $a |- U $.\npad13 $a |- U $.\npad14 $a |- U $.\npad15 $a |- U $.\npad16 $a |- U $.\npad17 $a |- U $.\npad18 $a |- U $.\npad19 $a |- U $.\ntest $p |- T $= t t join $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "slot-21",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\npad3 $a |- U $.\npad4 $a |- U $.\npad5 $a |- U $.\npad6 $a |- U $.\npad7 $a |- U $.\npad8 $a |- U $.\npad9 $a |- U $.\npad10 $a |- U $.\npad11 $a |- U $.\npad12 $a |- U $.\npad13 $a |- U $.\npad14 $a |- U $.\npad15 $a |- U $.\npad16 $a |- U $.\npad17 $a |- U $.\npad18 $a |- U $.\npad19 $a |- U $.\npad20 $a |- U $.\ntest $p |- T $= ( t join pad3 pad4 pad5 pad6 pad7 pad8 pad9 pad10 pad11 pad12 pad13 pad14 pad15 pad16 pad17 pad18 pad19 pad20 ) AZUAB $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "slot-21",
+      "form": "expanded",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\npad3 $a |- U $.\npad4 $a |- U $.\npad5 $a |- U $.\npad6 $a |- U $.\npad7 $a |- U $.\npad8 $a |- U $.\npad9 $a |- U $.\npad10 $a |- U $.\npad11 $a |- U $.\npad12 $a |- U $.\npad13 $a |- U $.\npad14 $a |- U $.\npad15 $a |- U $.\npad16 $a |- U $.\npad17 $a |- U $.\npad18 $a |- U $.\npad19 $a |- U $.\npad20 $a |- U $.\ntest $p |- T $= t t join $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "slot-40",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\npad3 $a |- U $.\npad4 $a |- U $.\npad5 $a |- U $.\npad6 $a |- U $.\npad7 $a |- U $.\npad8 $a |- U $.\npad9 $a |- U $.\npad10 $a |- U $.\npad11 $a |- U $.\npad12 $a |- U $.\npad13 $a |- U $.\npad14 $a |- U $.\npad15 $a |- U $.\npad16 $a |- U $.\npad17 $a |- U $.\npad18 $a |- U $.\npad19 $a |- U $.\npad20 $a |- U $.\npad21 $a |- U $.\npad22 $a |- U $.\npad23 $a |- U $.\npad24 $a |- U $.\npad25 $a |- U $.\npad26 $a |- U $.\npad27 $a |- U $.\npad28 $a |- U $.\npad29 $a |- U $.\npad30 $a |- U $.\npad31 $a |- U $.\npad32 $a |- U $.\npad33 $a |- U $.\npad34 $a |- U $.\npad35 $a |- U $.\npad36 $a |- U $.\npad37 $a |- U $.\npad38 $a |- U $.\npad39 $a |- U $.\ntest $p |- T $= ( t join pad3 pad4 pad5 pad6 pad7 pad8 pad9 pad10 pad11 pad12 pad13 pad14 pad15 pad16 pad17 pad18 pad19 pad20 pad21 pad22 pad23 pad24 pad25 pad26 pad27 pad28 pad29 pad30 pad31 pad32 pad33 pad34 pad35 pad36 pad37 pad38 pad39 ) AZUTB $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "slot-40",
+      "form": "expanded",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\npad3 $a |- U $.\npad4 $a |- U $.\npad5 $a |- U $.\npad6 $a |- U $.\npad7 $a |- U $.\npad8 $a |- U $.\npad9 $a |- U $.\npad10 $a |- U $.\npad11 $a |- U $.\npad12 $a |- U $.\npad13 $a |- U $.\npad14 $a |- U $.\npad15 $a |- U $.\npad16 $a |- U $.\npad17 $a |- U $.\npad18 $a |- U $.\npad19 $a |- U $.\npad20 $a |- U $.\npad21 $a |- U $.\npad22 $a |- U $.\npad23 $a |- U $.\npad24 $a |- U $.\npad25 $a |- U $.\npad26 $a |- U $.\npad27 $a |- U $.\npad28 $a |- U $.\npad29 $a |- U $.\npad30 $a |- U $.\npad31 $a |- U $.\npad32 $a |- U $.\npad33 $a |- U $.\npad34 $a |- U $.\npad35 $a |- U $.\npad36 $a |- U $.\npad37 $a |- U $.\npad38 $a |- U $.\npad39 $a |- U $.\ntest $p |- T $= t t join $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "slot-41",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\npad3 $a |- U $.\npad4 $a |- U $.\npad5 $a |- U $.\npad6 $a |- U $.\npad7 $a |- U $.\npad8 $a |- U $.\npad9 $a |- U $.\npad10 $a |- U $.\npad11 $a |- U $.\npad12 $a |- U $.\npad13 $a |- U $.\npad14 $a |- U $.\npad15 $a |- U $.\npad16 $a |- U $.\npad17 $a |- U $.\npad18 $a |- U $.\npad19 $a |- U $.\npad20 $a |- U $.\npad21 $a |- U $.\npad22 $a |- U $.\npad23 $a |- U $.\npad24 $a |- U $.\npad25 $a |- U $.\npad26 $a |- U $.\npad27 $a |- U $.\npad28 $a |- U $.\npad29 $a |- U $.\npad30 $a |- U $.\npad31 $a |- U $.\npad32 $a |- U $.\npad33 $a |- U $.\npad34 $a |- U $.\npad35 $a |- U $.\npad36 $a |- U $.\npad37 $a |- U $.\npad38 $a |- U $.\npad39 $a |- U $.\npad40 $a |- U $.\ntest $p |- T $= ( t join pad3 pad4 pad5 pad6 pad7 pad8 pad9 pad10 pad11 pad12 pad13 pad14 pad15 pad16 pad17 pad18 pad19 pad20 pad21 pad22 pad23 pad24 pad25 pad26 pad27 pad28 pad29 pad30 pad31 pad32 pad33 pad34 pad35 pad36 pad37 pad38 pad39 pad40 ) AZVAB $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "slot-41",
+      "form": "expanded",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\npad3 $a |- U $.\npad4 $a |- U $.\npad5 $a |- U $.\npad6 $a |- U $.\npad7 $a |- U $.\npad8 $a |- U $.\npad9 $a |- U $.\npad10 $a |- U $.\npad11 $a |- U $.\npad12 $a |- U $.\npad13 $a |- U $.\npad14 $a |- U $.\npad15 $a |- U $.\npad16 $a |- U $.\npad17 $a |- U $.\npad18 $a |- U $.\npad19 $a |- U $.\npad20 $a |- U $.\npad21 $a |- U $.\npad22 $a |- U $.\npad23 $a |- U $.\npad24 $a |- U $.\npad25 $a |- U $.\npad26 $a |- U $.\npad27 $a |- U $.\npad28 $a |- U $.\npad29 $a |- U $.\npad30 $a |- U $.\npad31 $a |- U $.\npad32 $a |- U $.\npad33 $a |- U $.\npad34 $a |- U $.\npad35 $a |- U $.\npad36 $a |- U $.\npad37 $a |- U $.\npad38 $a |- U $.\npad39 $a |- U $.\npad40 $a |- U $.\ntest $p |- T $= t t join $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "slot-120",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\npad3 $a |- U $.\npad4 $a |- U $.\npad5 $a |- U $.\npad6 $a |- U $.\npad7 $a |- U $.\npad8 $a |- U $.\npad9 $a |- U $.\npad10 $a |- U $.\npad11 $a |- U $.\npad12 $a |- U $.\npad13 $a |- U $.\npad14 $a |- U $.\npad15 $a |- U $.\npad16 $a |- U $.\npad17 $a |- U $.\npad18 $a |- U $.\npad19 $a |- U $.\npad20 $a |- U $.\npad21 $a |- U $.\npad22 $a |- U $.\npad23 $a |- U $.\npad24 $a |- U $.\npad25 $a |- U $.\npad26 $a |- U $.\npad27 $a |- U $.\npad28 $a |- U $.\npad29 $a |- U $.\npad30 $a |- U $.\npad31 $a |- U $.\npad32 $a |- U $.\npad33 $a |- U $.\npad34 $a |- U $.\npad35 $a |- U $.\npad36 $a |- U $.\npad37 $a |- U $.\npad38 $a |- U $.\npad39 $a |- U $.\npad40 $a |- U $.\npad41 $a |- U $.\npad42 $a |- U $.\npad43 $a |- U $.\npad44 $a |- U $.\npad45 $a |- U $.\npad46 $a |- U $.\npad47 $a |- U $.\npad48 $a |- U $.\npad49 $a |- U $.\npad50 $a |- U $.\npad51 $a |- U $.\npad52 $a |- U $.\npad53 $a |- U $.\npad54 $a |- U $.\npad55 $a |- U $.\npad56 $a |- U $.\npad57 $a |- U $.\npad58 $a |- U $.\npad59 $a |- U $.\npad60 $a |- U $.\npad61 $a |- U $.\npad62 $a |- U $.\npad63 $a |- U $.\npad64 $a |- U $.\npad65 $a |- U $.\npad66 $a |- U $.\npad67 $a |- U $.\npad68 $a |- U $.\npad69 $a |- U $.\npad70 $a |- U $.\npad71 $a |- U $.\npad72 $a |- U $.\npad73 $a |- U $.\npad74 $a |- U $.\npad75 $a |- U $.\npad76 $a |- U $.\npad77 $a |- U $.\npad78 $a |- U $.\npad79 $a |- U $.\npad80 $a |- U $.\npad81 $a |- U $.\npad82 $a |- U $.\npad83 $a |- U $.\npad84 $a |- U $.\npad85 $a |- U $.\npad86 $a |- U $.\npad87 $a |- U $.\npad88 $a |- U $.\npad89 $a |- U $.\npad90 $a |- U $.\npad91 $a |- U $.\npad92 $a |- U $.\npad93 $a |- U $.\npad94 $a |- U $.\npad95 $a |- U $.\npad96 $a |- U $.\npad97 $a |- U $.\npad98 $a |- U $.\npad99 $a |- U $.\npad100 $a |- U $.\npad101 $a |- U $.\npad102 $a |- U $.\npad103 $a |- U $.\npad104 $a |- U $.\npad105 $a |- U $.\npad106 $a |- U $.\npad107 $a |- U $.\npad108 $a |- U $.\npad109 $a |- U $.\npad110 $a |- U $.\npad111 $a |- U $.\npad112 $a |- U $.\npad113 $a |- U $.\npad114 $a |- U $.\npad115 $a |- U $.\npad116 $a |- U $.\npad117 $a |- U $.\npad118 $a |- U $.\npad119 $a |- U $.\ntest $p |- T $= ( t join pad3 pad4 pad5 pad6 pad7 pad8 pad9 pad10 pad11 pad12 pad13 pad14 pad15 pad16 pad17 pad18 pad19 pad20 pad21 pad22 pad23 pad24 pad25 pad26 pad27 pad28 pad29 pad30 pad31 pad32 pad33 pad34 pad35 pad36 pad37 pad38 pad39 pad40 pad41 pad42 pad43 pad44 pad45 pad46 pad47 pad48 pad49 pad50 pad51 pad52 pad53 pad54 pad55 pad56 pad57 pad58 pad59 pad60 pad61 pad62 pad63 pad64 pad65 pad66 pad67 pad68 pad69 pad70 pad71 pad72 pad73 pad74 pad75 pad76 pad77 pad78 pad79 pad80 pad81 pad82 pad83 pad84 pad85 pad86 pad87 pad88 pad89 pad90 pad91 pad92 pad93 pad94 pad95 pad96 pad97 pad98 pad99 pad100 pad101 pad102 pad103 pad104 pad105 pad106 pad107 pad108 pad109 pad110 pad111 pad112 pad113 pad114 pad115 pad116 pad117 pad118 pad119 ) AZYTB $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "slot-120",
+      "form": "expanded",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\npad3 $a |- U $.\npad4 $a |- U $.\npad5 $a |- U $.\npad6 $a |- U $.\npad7 $a |- U $.\npad8 $a |- U $.\npad9 $a |- U $.\npad10 $a |- U $.\npad11 $a |- U $.\npad12 $a |- U $.\npad13 $a |- U $.\npad14 $a |- U $.\npad15 $a |- U $.\npad16 $a |- U $.\npad17 $a |- U $.\npad18 $a |- U $.\npad19 $a |- U $.\npad20 $a |- U $.\npad21 $a |- U $.\npad22 $a |- U $.\npad23 $a |- U $.\npad24 $a |- U $.\npad25 $a |- U $.\npad26 $a |- U $.\npad27 $a |- U $.\npad28 $a |- U $.\npad29 $a |- U $.\npad30 $a |- U $.\npad31 $a |- U $.\npad32 $a |- U $.\npad33 $a |- U $.\npad34 $a |- U $.\npad35 $a |- U $.\npad36 $a |- U $.\npad37 $a |- U $.\npad38 $a |- U $.\npad39 $a |- U $.\npad40 $a |- U $.\npad41 $a |- U $.\npad42 $a |- U $.\npad43 $a |- U $.\npad44 $a |- U $.\npad45 $a |- U $.\npad46 $a |- U $.\npad47 $a |- U $.\npad48 $a |- U $.\npad49 $a |- U $.\npad50 $a |- U $.\npad51 $a |- U $.\npad52 $a |- U $.\npad53 $a |- U $.\npad54 $a |- U $.\npad55 $a |- U $.\npad56 $a |- U $.\npad57 $a |- U $.\npad58 $a |- U $.\npad59 $a |- U $.\npad60 $a |- U $.\npad61 $a |- U $.\npad62 $a |- U $.\npad63 $a |- U $.\npad64 $a |- U $.\npad65 $a |- U $.\npad66 $a |- U $.\npad67 $a |- U $.\npad68 $a |- U $.\npad69 $a |- U $.\npad70 $a |- U $.\npad71 $a |- U $.\npad72 $a |- U $.\npad73 $a |- U $.\npad74 $a |- U $.\npad75 $a |- U $.\npad76 $a |- U $.\npad77 $a |- U $.\npad78 $a |- U $.\npad79 $a |- U $.\npad80 $a |- U $.\npad81 $a |- U $.\npad82 $a |- U $.\npad83 $a |- U $.\npad84 $a |- U $.\npad85 $a |- U $.\npad86 $a |- U $.\npad87 $a |- U $.\npad88 $a |- U $.\npad89 $a |- U $.\npad90 $a |- U $.\npad91 $a |- U $.\npad92 $a |- U $.\npad93 $a |- U $.\npad94 $a |- U $.\npad95 $a |- U $.\npad96 $a |- U $.\npad97 $a |- U $.\npad98 $a |- U $.\npad99 $a |- U $.\npad100 $a |- U $.\npad101 $a |- U $.\npad102 $a |- U $.\npad103 $a |- U $.\npad104 $a |- U $.\npad105 $a |- U $.\npad106 $a |- U $.\npad107 $a |- U $.\npad108 $a |- U $.\npad109 $a |- U $.\npad110 $a |- U $.\npad111 $a |- U $.\npad112 $a |- U $.\npad113 $a |- U $.\npad114 $a |- U $.\npad115 $a |- U $.\npad116 $a |- U $.\npad117 $a |- U $.\npad118 $a |- U $.\npad119 $a |- U $.\ntest $p |- T $= t t join $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "slot-121",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\npad3 $a |- U $.\npad4 $a |- U $.\npad5 $a |- U $.\npad6 $a |- U $.\npad7 $a |- U $.\npad8 $a |- U $.\npad9 $a |- U $.\npad10 $a |- U $.\npad11 $a |- U $.\npad12 $a |- U $.\npad13 $a |- U $.\npad14 $a |- U $.\npad15 $a |- U $.\npad16 $a |- U $.\npad17 $a |- U $.\npad18 $a |- U $.\npad19 $a |- U $.\npad20 $a |- U $.\npad21 $a |- U $.\npad22 $a |- U $.\npad23 $a |- U $.\npad24 $a |- U $.\npad25 $a |- U $.\npad26 $a |- U $.\npad27 $a |- U $.\npad28 $a |- U $.\npad29 $a |- U $.\npad30 $a |- U $.\npad31 $a |- U $.\npad32 $a |- U $.\npad33 $a |- U $.\npad34 $a |- U $.\npad35 $a |- U $.\npad36 $a |- U $.\npad37 $a |- U $.\npad38 $a |- U $.\npad39 $a |- U $.\npad40 $a |- U $.\npad41 $a |- U $.\npad42 $a |- U $.\npad43 $a |- U $.\npad44 $a |- U $.\npad45 $a |- U $.\npad46 $a |- U $.\npad47 $a |- U $.\npad48 $a |- U $.\npad49 $a |- U $.\npad50 $a |- U $.\npad51 $a |- U $.\npad52 $a |- U $.\npad53 $a |- U $.\npad54 $a |- U $.\npad55 $a |- U $.\npad56 $a |- U $.\npad57 $a |- U $.\npad58 $a |- U $.\npad59 $a |- U $.\npad60 $a |- U $.\npad61 $a |- U $.\npad62 $a |- U $.\npad63 $a |- U $.\npad64 $a |- U $.\npad65 $a |- U $.\npad66 $a |- U $.\npad67 $a |- U $.\npad68 $a |- U $.\npad69 $a |- U $.\npad70 $a |- U $.\npad71 $a |- U $.\npad72 $a |- U $.\npad73 $a |- U $.\npad74 $a |- U $.\npad75 $a |- U $.\npad76 $a |- U $.\npad77 $a |- U $.\npad78 $a |- U $.\npad79 $a |- U $.\npad80 $a |- U $.\npad81 $a |- U $.\npad82 $a |- U $.\npad83 $a |- U $.\npad84 $a |- U $.\npad85 $a |- U $.\npad86 $a |- U $.\npad87 $a |- U $.\npad88 $a |- U $.\npad89 $a |- U $.\npad90 $a |- U $.\npad91 $a |- U $.\npad92 $a |- U $.\npad93 $a |- U $.\npad94 $a |- U $.\npad95 $a |- U $.\npad96 $a |- U $.\npad97 $a |- U $.\npad98 $a |- U $.\npad99 $a |- U $.\npad100 $a |- U $.\npad101 $a |- U $.\npad102 $a |- U $.\npad103 $a |- U $.\npad104 $a |- U $.\npad105 $a |- U $.\npad106 $a |- U $.\npad107 $a |- U $.\npad108 $a |- U $.\npad109 $a |- U $.\npad110 $a |- U $.\npad111 $a |- U $.\npad112 $a |- U $.\npad113 $a |- U $.\npad114 $a |- U $.\npad115 $a |- U $.\npad116 $a |- U $.\npad117 $a |- U $.\npad118 $a |- U $.\npad119 $a |- U $.\npad120 $a |- U $.\ntest $p |- T $= ( t join pad3 pad4 pad5 pad6 pad7 pad8 pad9 pad10 pad11 pad12 pad13 pad14 pad15 pad16 pad17 pad18 pad19 pad20 pad21 pad22 pad23 pad24 pad25 pad26 pad27 pad28 pad29 pad30 pad31 pad32 pad33 pad34 pad35 pad36 pad37 pad38 pad39 pad40 pad41 pad42 pad43 pad44 pad45 pad46 pad47 pad48 pad49 pad50 pad51 pad52 pad53 pad54 pad55 pad56 pad57 pad58 pad59 pad60 pad61 pad62 pad63 pad64 pad65 pad66 pad67 pad68 pad69 pad70 pad71 pad72 pad73 pad74 pad75 pad76 pad77 pad78 pad79 pad80 pad81 pad82 pad83 pad84 pad85 pad86 pad87 pad88 pad89 pad90 pad91 pad92 pad93 pad94 pad95 pad96 pad97 pad98 pad99 pad100 pad101 pad102 pad103 pad104 pad105 pad106 pad107 pad108 pad109 pad110 pad111 pad112 pad113 pad114 pad115 pad116 pad117 pad118 pad119 pad120 ) AZUUAB $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "slot-121",
+      "form": "expanded",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\npad3 $a |- U $.\npad4 $a |- U $.\npad5 $a |- U $.\npad6 $a |- U $.\npad7 $a |- U $.\npad8 $a |- U $.\npad9 $a |- U $.\npad10 $a |- U $.\npad11 $a |- U $.\npad12 $a |- U $.\npad13 $a |- U $.\npad14 $a |- U $.\npad15 $a |- U $.\npad16 $a |- U $.\npad17 $a |- U $.\npad18 $a |- U $.\npad19 $a |- U $.\npad20 $a |- U $.\npad21 $a |- U $.\npad22 $a |- U $.\npad23 $a |- U $.\npad24 $a |- U $.\npad25 $a |- U $.\npad26 $a |- U $.\npad27 $a |- U $.\npad28 $a |- U $.\npad29 $a |- U $.\npad30 $a |- U $.\npad31 $a |- U $.\npad32 $a |- U $.\npad33 $a |- U $.\npad34 $a |- U $.\npad35 $a |- U $.\npad36 $a |- U $.\npad37 $a |- U $.\npad38 $a |- U $.\npad39 $a |- U $.\npad40 $a |- U $.\npad41 $a |- U $.\npad42 $a |- U $.\npad43 $a |- U $.\npad44 $a |- U $.\npad45 $a |- U $.\npad46 $a |- U $.\npad47 $a |- U $.\npad48 $a |- U $.\npad49 $a |- U $.\npad50 $a |- U $.\npad51 $a |- U $.\npad52 $a |- U $.\npad53 $a |- U $.\npad54 $a |- U $.\npad55 $a |- U $.\npad56 $a |- U $.\npad57 $a |- U $.\npad58 $a |- U $.\npad59 $a |- U $.\npad60 $a |- U $.\npad61 $a |- U $.\npad62 $a |- U $.\npad63 $a |- U $.\npad64 $a |- U $.\npad65 $a |- U $.\npad66 $a |- U $.\npad67 $a |- U $.\npad68 $a |- U $.\npad69 $a |- U $.\npad70 $a |- U $.\npad71 $a |- U $.\npad72 $a |- U $.\npad73 $a |- U $.\npad74 $a |- U $.\npad75 $a |- U $.\npad76 $a |- U $.\npad77 $a |- U $.\npad78 $a |- U $.\npad79 $a |- U $.\npad80 $a |- U $.\npad81 $a |- U $.\npad82 $a |- U $.\npad83 $a |- U $.\npad84 $a |- U $.\npad85 $a |- U $.\npad86 $a |- U $.\npad87 $a |- U $.\npad88 $a |- U $.\npad89 $a |- U $.\npad90 $a |- U $.\npad91 $a |- U $.\npad92 $a |- U $.\npad93 $a |- U $.\npad94 $a |- U $.\npad95 $a |- U $.\npad96 $a |- U $.\npad97 $a |- U $.\npad98 $a |- U $.\npad99 $a |- U $.\npad100 $a |- U $.\npad101 $a |- U $.\npad102 $a |- U $.\npad103 $a |- U $.\npad104 $a |- U $.\npad105 $a |- U $.\npad106 $a |- U $.\npad107 $a |- U $.\npad108 $a |- U $.\npad109 $a |- U $.\npad110 $a |- U $.\npad111 $a |- U $.\npad112 $a |- U $.\npad113 $a |- U $.\npad114 $a |- U $.\npad115 $a |- U $.\npad116 $a |- U $.\npad117 $a |- U $.\npad118 $a |- U $.\npad119 $a |- U $.\npad120 $a |- U $.\ntest $p |- T $= t t join $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "split-digits",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\npad3 $a |- U $.\npad4 $a |- U $.\npad5 $a |- U $.\npad6 $a |- U $.\npad7 $a |- U $.\npad8 $a |- U $.\npad9 $a |- U $.\npad10 $a |- U $.\npad11 $a |- U $.\npad12 $a |- U $.\npad13 $a |- U $.\npad14 $a |- U $.\npad15 $a |- U $.\npad16 $a |- U $.\npad17 $a |- U $.\npad18 $a |- U $.\npad19 $a |- U $.\npad20 $a |- U $.\npad21 $a |- U $.\npad22 $a |- U $.\npad23 $a |- U $.\npad24 $a |- U $.\npad25 $a |- U $.\npad26 $a |- U $.\npad27 $a |- U $.\npad28 $a |- U $.\npad29 $a |- U $.\npad30 $a |- U $.\npad31 $a |- U $.\npad32 $a |- U $.\npad33 $a |- U $.\npad34 $a |- U $.\npad35 $a |- U $.\npad36 $a |- U $.\npad37 $a |- U $.\npad38 $a |- U $.\npad39 $a |- U $.\npad40 $a |- U $.\npad41 $a |- U $.\npad42 $a |- U $.\npad43 $a |- U $.\npad44 $a |- U $.\npad45 $a |- U $.\npad46 $a |- U $.\npad47 $a |- U $.\npad48 $a |- U $.\npad49 $a |- U $.\npad50 $a |- U $.\npad51 $a |- U $.\npad52 $a |- U $.\npad53 $a |- U $.\npad54 $a |- U $.\npad55 $a |- U $.\npad56 $a |- U $.\npad57 $a |- U $.\npad58 $a |- U $.\npad59 $a |- U $.\npad60 $a |- U $.\npad61 $a |- U $.\npad62 $a |- U $.\npad63 $a |- U $.\npad64 $a |- U $.\npad65 $a |- U $.\npad66 $a |- U $.\npad67 $a |- U $.\npad68 $a |- U $.\npad69 $a |- U $.\npad70 $a |- U $.\npad71 $a |- U $.\npad72 $a |- U $.\npad73 $a |- U $.\npad74 $a |- U $.\npad75 $a |- U $.\npad76 $a |- U $.\npad77 $a |- U $.\npad78 $a |- U $.\npad79 $a |- U $.\npad80 $a |- U $.\npad81 $a |- U $.\npad82 $a |- U $.\npad83 $a |- U $.\npad84 $a |- U $.\npad85 $a |- U $.\npad86 $a |- U $.\npad87 $a |- U $.\npad88 $a |- U $.\npad89 $a |- U $.\npad90 $a |- U $.\npad91 $a |- U $.\npad92 $a |- U $.\npad93 $a |- U $.\npad94 $a |- U $.\npad95 $a |- U $.\npad96 $a |- U $.\npad97 $a |- U $.\npad98 $a |- U $.\npad99 $a |- U $.\npad100 $a |- U $.\npad101 $a |- U $.\npad102 $a |- U $.\npad103 $a |- U $.\npad104 $a |- U $.\npad105 $a |- U $.\npad106 $a |- U $.\npad107 $a |- U $.\npad108 $a |- U $.\npad109 $a |- U $.\npad110 $a |- U $.\npad111 $a |- U $.\npad112 $a |- U $.\npad113 $a |- U $.\npad114 $a |- U $.\npad115 $a |- U $.\npad116 $a |- U $.\npad117 $a |- U $.\npad118 $a |- U $.\npad119 $a |- U $.\npad120 $a |- U $.\ntest $p |- T $= ( t join pad3 pad4 pad5 pad6 pad7 pad8 pad9 pad10 pad11 pad12 pad13 pad14 pad15 pad16 pad17 pad18 pad19 pad20 pad21 pad22 pad23 pad24 pad25 pad26 pad27 pad28 pad29 pad30 pad31 pad32 pad33 pad34 pad35 pad36 pad37 pad38 pad39 pad40 pad41 pad42 pad43 pad44 pad45 pad46 pad47 pad48 pad49 pad50 pad51 pad52 pad53 pad54 pad55 pad56 pad57 pad58 pad59 pad60 pad61 pad62 pad63 pad64 pad65 pad66 pad67 pad68 pad69 pad70 pad71 pad72 pad73 pad74 pad75 pad76 pad77 pad78 pad79 pad80 pad81 pad82 pad83 pad84 pad85 pad86 pad87 pad88 pad89 pad90 pad91 pad92 pad93 pad94 pad95 pad96 pad97 pad98 pad99 pad100 pad101 pad102 pad103 pad104 pad105 pad106 pad107 pad108 pad109 pad110 pad111 pad112 pad113 pad114 pad115 pad116 pad117 pad118 pad119 pad120 ) A Z U $( padding $) U\nA B $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "split-digits",
+      "form": "expanded",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\npad3 $a |- U $.\npad4 $a |- U $.\npad5 $a |- U $.\npad6 $a |- U $.\npad7 $a |- U $.\npad8 $a |- U $.\npad9 $a |- U $.\npad10 $a |- U $.\npad11 $a |- U $.\npad12 $a |- U $.\npad13 $a |- U $.\npad14 $a |- U $.\npad15 $a |- U $.\npad16 $a |- U $.\npad17 $a |- U $.\npad18 $a |- U $.\npad19 $a |- U $.\npad20 $a |- U $.\npad21 $a |- U $.\npad22 $a |- U $.\npad23 $a |- U $.\npad24 $a |- U $.\npad25 $a |- U $.\npad26 $a |- U $.\npad27 $a |- U $.\npad28 $a |- U $.\npad29 $a |- U $.\npad30 $a |- U $.\npad31 $a |- U $.\npad32 $a |- U $.\npad33 $a |- U $.\npad34 $a |- U $.\npad35 $a |- U $.\npad36 $a |- U $.\npad37 $a |- U $.\npad38 $a |- U $.\npad39 $a |- U $.\npad40 $a |- U $.\npad41 $a |- U $.\npad42 $a |- U $.\npad43 $a |- U $.\npad44 $a |- U $.\npad45 $a |- U $.\npad46 $a |- U $.\npad47 $a |- U $.\npad48 $a |- U $.\npad49 $a |- U $.\npad50 $a |- U $.\npad51 $a |- U $.\npad52 $a |- U $.\npad53 $a |- U $.\npad54 $a |- U $.\npad55 $a |- U $.\npad56 $a |- U $.\npad57 $a |- U $.\npad58 $a |- U $.\npad59 $a |- U $.\npad60 $a |- U $.\npad61 $a |- U $.\npad62 $a |- U $.\npad63 $a |- U $.\npad64 $a |- U $.\npad65 $a |- U $.\npad66 $a |- U $.\npad67 $a |- U $.\npad68 $a |- U $.\npad69 $a |- U $.\npad70 $a |- U $.\npad71 $a |- U $.\npad72 $a |- U $.\npad73 $a |- U $.\npad74 $a |- U $.\npad75 $a |- U $.\npad76 $a |- U $.\npad77 $a |- U $.\npad78 $a |- U $.\npad79 $a |- U $.\npad80 $a |- U $.\npad81 $a |- U $.\npad82 $a |- U $.\npad83 $a |- U $.\npad84 $a |- U $.\npad85 $a |- U $.\npad86 $a |- U $.\npad87 $a |- U $.\npad88 $a |- U $.\npad89 $a |- U $.\npad90 $a |- U $.\npad91 $a |- U $.\npad92 $a |- U $.\npad93 $a |- U $.\npad94 $a |- U $.\npad95 $a |- U $.\npad96 $a |- U $.\npad97 $a |- U $.\npad98 $a |- U $.\npad99 $a |- U $.\npad100 $a |- U $.\npad101 $a |- U $.\npad102 $a |- U $.\npad103 $a |- U $.\npad104 $a |- U $.\npad105 $a |- U $.\npad106 $a |- U $.\npad107 $a |- U $.\npad108 $a |- U $.\npad109 $a |- U $.\npad110 $a |- U $.\npad111 $a |- U $.\npad112 $a |- U $.\npad113 $a |- U $.\npad114 $a |- U $.\npad115 $a |- U $.\npad116 $a |- U $.\npad117 $a |- U $.\npad118 $a |- U $.\npad119 $a |- U $.\npad120 $a |- U $.\ntest $p |- T $= t t join $.\n",
+      "proof_scaffold": "ok",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": true,
+      "reason": "ok",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "slot-before-save",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\npad3 $a |- U $.\npad4 $a |- U $.\npad5 $a |- U $.\npad6 $a |- U $.\npad7 $a |- U $.\npad8 $a |- U $.\npad9 $a |- U $.\npad10 $a |- U $.\npad11 $a |- U $.\npad12 $a |- U $.\npad13 $a |- U $.\npad14 $a |- U $.\npad15 $a |- U $.\npad16 $a |- U $.\npad17 $a |- U $.\npad18 $a |- U $.\npad19 $a |- U $.\npad20 $a |- U $.\ntest $p |- T $= ( t join pad3 pad4 pad5 pad6 pad7 pad8 pad9 pad10 pad11 pad12 pad13 pad14 pad15 pad16 pad17 pad18 pad19 pad20 ) AUAB $.\n",
+      "proof_scaffold": "unknown-index",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "unknown-index",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "dangling-prefix",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\npad3 $a |- U $.\npad4 $a |- U $.\npad5 $a |- U $.\npad6 $a |- U $.\npad7 $a |- U $.\npad8 $a |- U $.\npad9 $a |- U $.\npad10 $a |- U $.\npad11 $a |- U $.\npad12 $a |- U $.\npad13 $a |- U $.\npad14 $a |- U $.\npad15 $a |- U $.\npad16 $a |- U $.\npad17 $a |- U $.\npad18 $a |- U $.\npad19 $a |- U $.\npad20 $a |- U $.\npad21 $a |- U $.\ntest $p |- T $= ( t join pad3 pad4 pad5 pad6 pad7 pad8 pad9 pad10 pad11 pad12 pad13 pad14 pad15 pad16 pad17 pad18 pad19 pad20 pad21 ) AU $.\n",
+      "proof_scaffold": "unfinished-index",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "incomplete-index",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "z-inside-index",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\npad3 $a |- U $.\npad4 $a |- U $.\npad5 $a |- U $.\npad6 $a |- U $.\npad7 $a |- U $.\npad8 $a |- U $.\npad9 $a |- U $.\npad10 $a |- U $.\npad11 $a |- U $.\npad12 $a |- U $.\npad13 $a |- U $.\npad14 $a |- U $.\npad15 $a |- U $.\npad16 $a |- U $.\npad17 $a |- U $.\npad18 $a |- U $.\npad19 $a |- U $.\npad20 $a |- U $.\npad21 $a |- U $.\ntest $p |- T $= ( t join pad3 pad4 pad5 pad6 pad7 pad8 pad9 pad10 pad11 pad12 pad13 pad14 pad15 pad16 pad17 pad18 pad19 pad20 pad21 ) AUZA $.\n",
+      "proof_scaffold": "bad-character",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "bad-character",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "z-first",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= ( t ) ZA $.\n",
+      "proof_scaffold": "bad-character",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "bad-character",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "double-z",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= ( t ) AZZ $.\n",
+      "proof_scaffold": "bad-character",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "bad-character",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "unknown-save",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= ( t join ) AZDB $.\n",
+      "proof_scaffold": "unknown-index",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "unknown-index",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "future-save",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= ( t join ) ACZB $.\n",
+      "proof_scaffold": "unknown-index",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "unknown-index",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "large-prefix",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= ( t ) YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYA $.\n",
+      "proof_scaffold": "unknown-index",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "unknown-index",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "lowercase",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= ( t ) a $.\n",
+      "proof_scaffold": "bad-character",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "bad-character",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "digit",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= ( t ) A2 $.\n",
+      "proof_scaffold": "bad-character",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "bad-character",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "unterminated-table",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= ( t A $.\n",
+      "proof_scaffold": "unterminated-table",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "missing-close",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "no-body",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= ( t ) $.\n",
+      "proof_scaffold": "stack-size",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "stack-size",
+      "entered": [
+        "test"
+      ]
+    },
+    {
+      "case": "early-underflow",
+      "form": "compressed",
+      "database": "$c |- T U $.\nt $a |- T $. u $a |- U $.\n${ h1 $e |- T $. h2 $e |- T $. join $a |- T $. $}\ntest $p |- T $= ( join ) AYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY $.\n",
+      "proof_scaffold": "stack-underflow",
+      "python_entered": [
+        "test"
+      ],
+      "m04_valid": false,
+      "reason": "stack-underflow",
+      "entered": [
+        "test"
+      ]
+    }
+  ]
+}
