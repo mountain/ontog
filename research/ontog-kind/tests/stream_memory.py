@@ -1,12 +1,13 @@
 """Linux probe. Check every echoed byte, sampling the same child's VmHWM."""
 from pathlib import Path
+import sys
 from subprocess import PIPE, Popen
 from time import monotonic
 from echo_cli import ROOT, round_trip, check_exit
 
-def measure(program):
+def measure(program, binary):
     block = bytes(range(256)) * 16
-    args = ["target/release/ontog-kind", "flow", "examples", program]
+    args = [binary, "flow", "examples", program]
     with Popen(args, cwd=ROOT, stdin=PIPE, stdout=PIPE, stderr=PIPE) as p:
         try:
             deadline = monotonic() + 60
@@ -26,6 +27,9 @@ def measure(program):
                 p.wait()
 
 if __name__ == "__main__":
+    if len(sys.argv) > 2:
+        raise SystemExit("usage: python3 tests/stream_memory.py [BINARY]")
+    binary = Path(sys.argv[1]).resolve(strict=True) if len(sys.argv) == 2 else ROOT / "target/release/ontog-kind"
     print("program", "MiB_checked", "child_VmHWM_KiB", sep="\t")
     for item in ["echo.ontog", "relay.ontog"]:
-        measure(item)
+        measure(item, binary)

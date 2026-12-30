@@ -1,31 +1,12 @@
 //! One result of a pure module may supply another module's named input.
 //! Native effects occur only in the host's ordered stream driver.
+mod machine;
 mod plan;
 mod stream;
 use crate::{bad, Args, Session, Value};
 use std::{collections::BTreeMap, io};
 pub use stream::Stats;
 
-#[derive(Clone, Copy, PartialEq, Eq)]
-enum Mode {
-    Program,
-    Once,
-    Lines,
-    Chunks,
-}
-impl Mode {
-    fn streaming(self) -> bool {
-        matches!(self, Self::Lines | Self::Chunks)
-    }
-    fn accepts(self, kind: &str) -> bool {
-        match self {
-            Self::Chunks => kind == "bytes",
-            Self::Lines => kind == "text",
-            Self::Once => true,
-            Self::Program => false,
-        }
-    }
-}
 struct Endpoint {
     actor: String,
     port: String,
@@ -36,7 +17,7 @@ struct Endpoint {
 pub(crate) type Values = BTreeMap<String, Value>;
 pub(crate) struct Plan {
     modules: BTreeMap<String, String>,
-    mode: Mode,
+    driver: machine::Driver,
     inputs: BTreeMap<String, &'static str>,
     outputs: BTreeMap<String, Endpoint>,
     effects: Vec<Endpoint>,
@@ -77,7 +58,7 @@ impl Plan {
         reading: &str,
         args: &Values,
     ) -> io::Result<Value> {
-        if self.mode != Mode::Program {
+        if !self.driver.pure() {
             return Err(bad("I/O requires an explicit run_io host"));
         }
         let src = self

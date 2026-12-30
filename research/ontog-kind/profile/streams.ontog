@@ -1,0 +1,152 @@
+# A mode names an initial state and types the host boundary.
+# The pure interface grants neither handle.
+drivers.schemeta {
+
+    {reading:mode}｜{state:start}｜{form:input}｜{form:output}
+
+    program
+    pure
+    none
+    none
+
+    once
+    present
+    none
+    any
+
+    chunks
+    receive
+    bytes
+    bytes
+
+    lines
+    collect
+    text
+    text
+}
+
+# Take at most one available span per step. A matched delimiter counts
+# against the record limit but is excluded from the bound value.
+reads.schemeta {
+
+    {action:name}｜{byte:until}｜{number:limit}
+
+    available
+    none
+    16384
+
+    through-lf
+    10
+    1048576
+}
+
+# Optional removal of one trailing byte is selected by the incoming edge.
+projections.schemeta {
+
+    {action:name}｜{byte:trim}
+
+    resolve
+    none
+
+    resolve-without-cr
+    13
+}
+
+writes.schemeta {
+
+    {action:name}｜{byte:append}
+
+    verbatim
+    none
+
+    end-with-lf
+    10
+}
+
+transitions.relation {
+
+    {state:from}｜{action:apply}｜{event:on}｜{state:to}
+
+    # A single evaluation. Drain its outputs and stop.
+    present
+    resolve
+    ready
+    publish
+
+    publish
+    verbatim
+    more
+    publish
+
+    publish
+    verbatim
+    done
+    stop
+
+    # One available piece is one complete request.
+    receive
+    available
+    piece
+    project
+
+    receive
+    available
+    eof
+    stop
+
+    project
+    resolve
+    ready
+    send
+
+    send
+    verbatim
+    more
+    send
+
+    send
+    verbatim
+    done
+    receive
+
+    # A line can span several reads. Only LF licenses removal of CR.
+    collect
+    through-lf
+    piece
+    collect
+
+    collect
+    through-lf
+    boundary
+    terminated
+
+    collect
+    through-lf
+    tail
+    unterminated
+
+    collect
+    through-lf
+    eof
+    stop
+
+    terminated
+    resolve-without-cr
+    ready
+    print
+
+    unterminated
+    resolve
+    ready
+    print
+
+    print
+    end-with-lf
+    more
+    print
+
+    print
+    end-with-lf
+    done
+    collect
+}

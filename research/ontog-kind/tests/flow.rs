@@ -274,3 +274,6 @@ fn diagram_is_a_single_effect_with_no_stdin_or_solution() -> io::Result<()> {
     assert_eq!(svg, &*from_template.bytes);
     Ok(())
 }
+
+#[path = "flow/transitions.rs"]
+mod transitions;

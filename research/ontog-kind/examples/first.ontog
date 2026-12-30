@@ -1,0 +1,71 @@
+# Reuse the host actions and choose new transitions in data.
+flow.schemeta {
+
+    {relation:entry}｜{reading:mode}
+
+    echo.relation
+    first-line
+}
+
+echo.relation {
+
+    {port:from}｜{port:to}
+
+    {_get:stdin}
+    {_put:stdout}
+}
+
+drivers.schemeta {
+
+    {reading:mode}｜{state:start}｜{form:input}｜{form:output}
+
+    first-line
+    collect
+    text
+    text
+}
+
+transitions.relation {
+
+    {state:from}｜{action:apply}｜{event:on}｜{state:to}
+
+    collect
+    through-lf
+    piece
+    collect
+
+    collect
+    through-lf
+    boundary
+    terminated
+
+    collect
+    through-lf
+    tail
+    unterminated
+
+    collect
+    through-lf
+    eof
+    stop
+
+    terminated
+    resolve-without-cr
+    ready
+    print
+
+    unterminated
+    resolve
+    ready
+    print
+
+    print
+    end-with-lf
+    more
+    print
+
+    print
+    end-with-lf
+    done
+    stop
+}

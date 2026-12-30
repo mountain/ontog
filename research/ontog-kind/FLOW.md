@@ -1,6 +1,8 @@
 # Connecting OntoG programs and streaming values
 
-[简体中文](FLOW.zh-CN.md) · [Module profile](README.md) · [Implementation](src/flow/) · [Tests](tests/flow.rs)
+[简体中文](FLOW.zh-CN.md) · [Module profile](README.md) · [Implementation](src/flow/) · [Tests](tests/flow.rs) · [Execution policies as relations](TRANSITIONS.md)
+
+This page describes the original driver at `8225542`. See the transition study above for the current implementation and measurements.
 
 This experiment extends the v0.0.2 research branch at `1f66f90`. It keeps the WD1 loader, ordinary field syntax and original service unchanged. There is no native echo operation. The whole echo program is [echo.ontog](examples/echo.ontog).
 

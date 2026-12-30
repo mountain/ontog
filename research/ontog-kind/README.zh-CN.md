@@ -1,6 +1,6 @@
 # 让 ontog 成为一种 kind
 
-[后续实验 · 程序组合与原生读写](FLOW.zh-CN.md)
+[后续实验 · 程序组合与原生读写](FLOW.zh-CN.md) · [用关系表达执行策略](TRANSITIONS.zh-CN.md)
 
 [English](README.md) · [解释规则](examples/prelude.ontog) · [调用页](examples/page.ontog) · [可执行用例](tests/program.rs)
 

@@ -1,6 +1,6 @@
 # OntoG as a kind · v0.0.2 experiment
 
-[Follow-up experiment on composition and native I/O](FLOW.md)
+[Follow-up experiment on composition and native I/O](FLOW.md) · [Execution policies as relations](TRANSITIONS.md)
 
 [简体中文](README.zh-CN.md) · [Profile](examples/prelude.ontog) · [Consumer](examples/page.ontog) · [Executable tests](tests/program.rs)
 

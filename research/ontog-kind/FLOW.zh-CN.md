@@ -1,6 +1,8 @@
 # 程序怎样相连，读写何时发生
 
-[English](FLOW.md) · [上一轮模块研究](README.zh-CN.md) · [Rust 实现](src/flow/) · [验证用例](tests/flow.rs)
+[English](FLOW.md) · [上一轮模块研究](README.zh-CN.md) · [Rust 实现](src/flow/) · [验证用例](tests/flow.rs) · [用关系表达执行策略](TRANSITIONS.zh-CN.md)
+
+本页记录 `8225542` 的原始实现。当前版本的执行策略与实测数据见上方的后续研究。
 
 本轮在 v0.0.2 研究原型 `1f66f90` 上继续实验。原有 WD1 及服务不变。Rust 提供读写，echo 的全部行为由下面两张关系给出。
 

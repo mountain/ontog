@@ -1,6 +1,6 @@
 //! Flow tables are WD1 facts. Resolve and check the whole static interface
 //! before the host grants either capability. This pass performs no draws.
-use super::{Endpoint, Mode, Plan};
+use super::{machine::Driver, Endpoint, Plan};
 use crate::{bad, module::Input, source::valid_atom, Library, Module};
 use std::{
     collections::{BTreeMap, BTreeSet},
@@ -66,7 +66,7 @@ impl Library {
         let module = self.load(name)?;
         if module.contains("flow.schemeta")? {
             let sub = self.compile(name, active)?;
-            if sub.mode != Mode::Program {
+            if !sub.driver.pure() {
                 return Err(bad("cannot nest an effectful program"));
             }
             return Ok(Interface {
@@ -104,13 +104,8 @@ impl Plan {
         active: &mut BTreeSet<String>,
     ) -> io::Result<Self> {
         let profile = module.facts("flow.schemeta")?;
-        let mode = match profile.one(&[], "mode")? {
-            "chunks" => Mode::Chunks,
-            "lines" => Mode::Lines,
-            "once" => Mode::Once,
-            "program" => Mode::Program,
-            other => return Err(bad(format!("unknown flow reading {other}"))),
-        };
+        let driver = Driver::compile(module, profile.one(&[], "mode")?)?;
+        let pure = driver.pure();
         let links = module.facts(profile.one(&[], "entry")?)?;
         let mut aliases = BTreeMap::new();
         if profile.keys.iter().any(|(_, r)| r == "instances") {
@@ -128,7 +123,7 @@ impl Plan {
         }
         let mut plan = Plan {
             modules: Default::default(),
-            mode,
+            driver,
             inputs: Default::default(),
             outputs: Default::default(),
             effects: vec![],
@@ -153,10 +148,14 @@ impl Plan {
                 }
             }
             match src.actor.as_str() {
-                "_get" if mode.streaming() && src.port == "stdin" && mode.accepts(src.reading) => {
+                "_get"
+                    if plan.driver.reads()
+                        && src.port == "stdin"
+                        && plan.driver.input == src.reading =>
+                {
                     ()
                 }
-                "input" if mode == Mode::Program => {
+                "input" if pure => {
                     if plan
                         .inputs
                         .insert(src.port.clone(), src.reading)
@@ -175,14 +174,14 @@ impl Plan {
             }
             match dst.actor.as_str() {
                 "_put"
-                    if mode != Mode::Program
+                    if !pure
                         && dst.port == "stdout"
-                        && mode.accepts(dst.reading) =>
+                        && (plan.driver.output == "any" || plan.driver.output == dst.reading) =>
                 {
                     // A sequence of occurrences, even if the rows are identical.
                     plan.effects.push(src);
                 }
-                "output" if mode == Mode::Program => {
+                "output" if pure => {
                     if plan.outputs.insert(dst.port, src).is_some() {
                         return Err(bad(format!("duplicate output {to}")));
                     }
@@ -219,13 +218,20 @@ impl Plan {
         for name in actors.keys() {
             plan.check(name, &mut BTreeSet::new(), &mut checked)?;
         }
-        if mode.streaming()
+        if plan.driver.reads()
             && !plan
                 .effects
                 .iter()
                 .any(|e| e.actor == "_get" || checked[&e.actor].0)
         {
             return Err(bad("stream has no input reachable from an output"));
+        }
+        if let Some(machine) = &plan.driver.machine {
+            machine.check(
+                plan.driver.reads(),
+                plan.driver.output == "text",
+                plan.effects.len(),
+            )?;
         }
         Ok(plan)
     }

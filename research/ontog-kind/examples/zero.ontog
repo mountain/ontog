@@ -1,0 +1,83 @@
+# Split at a zero byte and terminate each output with a vertical bar.
+flow.schemeta {
+
+    {relation:entry}｜{reading:mode}
+
+    echo.relation
+    zero-to-bar
+}
+
+echo.relation {
+
+    {port:from}｜{port:to}
+
+    [_get:stdin]
+    [_put:stdout]
+}
+
+drivers.schemeta {
+
+    {reading:mode}｜{state:start}｜{form:input}｜{form:output}
+
+    zero-to-bar
+    gather
+    bytes
+    bytes
+}
+
+reads.schemeta {
+
+    {action:name}｜{byte:until}｜{number:limit}
+
+    through-zero
+    0
+    4096
+}
+
+writes.schemeta {
+
+    {action:name}｜{byte:append}
+
+    end-with-bar
+    124
+}
+
+transitions.relation {
+
+    {state:from}｜{action:apply}｜{event:on}｜{state:to}
+
+    gather
+    through-zero
+    piece
+    gather
+
+    gather
+    through-zero
+    boundary
+    project
+
+    gather
+    through-zero
+    tail
+    project
+
+    gather
+    through-zero
+    eof
+    stop
+
+    project
+    resolve
+    ready
+    emit
+
+    emit
+    end-with-bar
+    more
+    emit
+
+    emit
+    end-with-bar
+    done
+    gather
+}
