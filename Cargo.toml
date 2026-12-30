@@ -1,6 +1,6 @@
 [workspace]
-members = ["core", "geometry"]
-default-members = [".", "core", "geometry"]
+members = ["core", "geometry", "wd1"]
+default-members = [".", "core", "geometry", "wd1"]
 resolver = "2"
 
 [package]

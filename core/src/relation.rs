@@ -145,7 +145,14 @@ impl Relation {
 impl Engine {
     pub(crate) fn link(&mut self) -> io::Result<()> {
         let mut pairs = HashMap::new();
-        for (id, table) in self.snapshot.tables.iter().enumerate() {
+        // Historic rel-/facts- declarations apply only to a flat corpus.
+        // A namespace such as rel-demo must not activate this shortcut.
+        let declarations = if self.namespaced {
+            &[][..]
+        } else {
+            self.snapshot.tables.as_slice()
+        };
+        for (id, table) in declarations.iter().enumerate() {
             if let Some(suffix) = table.kind.strip_prefix("facts-") {
                 if !self.ids.contains_key(&format!("rel-{suffix}")) {
                     return Err(invalid(format!("{} missing rel-{suffix}", table.kind)));

@@ -455,7 +455,7 @@ fn three_braces_are_independent_of_cascade_length() {
 }
 
 #[test]
-fn directory_spelling_matches_flat_and_cannot_duplicate_it() {
+fn every_directory_uses_the_file_stem_only() {
     let d = family();
     d.put("a-j-end.txt", "末\nEnd");
     d.put("a-h-end.txt", "首\nStart");
@@ -464,19 +464,61 @@ fn directory_spelling_matches_flat_and_cannot_duplicate_it() {
         "only.txt",
         "{{{a:p}-value:c}-end:d}\n{{{a:p}-value:c}-end:d}",
     );
-    let before = d.open();
-    fs::create_dir_all(d.0.join("@/a/j")).unwrap();
-    fs::rename(d.0.join("a-j-end.txt"), d.0.join("@/a/j/end.txt")).unwrap();
-    let after = d.open();
-    let mut l = PyRandom::new(914);
-    let mut r = l.clone();
-    for _ in 0..128 {
-        assert_eq!(
-            before.traced(before.id("only").unwrap(), &mut l),
-            after.traced(after.id("only").unwrap(), &mut r)
-        );
+    let snap = d.0.join("data.ogi");
+    ontog::snapshot::build(&d.0, &snap).unwrap();
+    let original = fs::read(&snap).unwrap();
+    let before = Engine::open(&snap).unwrap();
+
+    for dirname in ["@/a/j", "labels/a/j"] {
+        let dir = d.0.join(dirname);
+        fs::create_dir_all(&dir).unwrap();
+        let flat = d.0.join("a-j-end.txt");
+        let full = dir.join("a-j-end.txt");
+        let short = dir.join("end.txt");
+
+        // Directories never supply the missing ancestor keys.
+        fs::rename(&flat, &short).unwrap();
+        let sources = ontog::snapshot::sources(&d.0).unwrap();
+        assert!(sources
+            .iter()
+            .any(|(key, file)| key == "end" && file == &short));
+        let err = Engine::from_dir(&d.0).err().unwrap().to_string();
+        assert!(err.contains("requires table a-j-end"), "{err}");
+
+        // Moving the fully named file preserves both compiled bytes and sampling.
+        fs::rename(&short, &full).unwrap();
+        let relocated = d.0.join("moved.ogi");
+        ontog::snapshot::build(&d.0, &relocated).unwrap();
+        assert_eq!(fs::read(relocated).unwrap(), original);
+        let after = d.open();
+        let mut l = PyRandom::new(914);
+        let mut r = l.clone();
+        for _ in 0..128 {
+            assert_eq!(
+                before.traced(before.id("only").unwrap(), &mut l),
+                after.traced(after.id("only").unwrap(), &mut r)
+            );
+        }
+        assert_eq!(l.state(), r.state());
+        d.put("kb/a-j-end.ontog", "另\nOther");
+        let err = Engine::from_dir(&d.0).err().unwrap().to_string();
+        assert!(err.contains("duplicate table a-j-end"), "{err}");
+        fs::remove_file(d.0.join("kb/a-j-end.ontog")).unwrap();
+        fs::rename(full, flat).unwrap();
     }
-    d.put("a-j-end.txt", "末\nEnd");
+}
+
+#[test]
+fn at_directory_adds_no_implicit_aliases() {
+    let d = family();
+    fs::create_dir_all(d.0.join("@/a/j")).unwrap();
+    d.put("@/a/j/end.txt", "末\nEnd");
+    d.put("a-j-end.txt", "首\nStart");
+    let e = d.open();
+    let draw = |key| e.draw(e.id(key).unwrap(), &mut PyRandom::new(0));
+    assert_eq!(draw("end"), ["末", "End"]);
+    assert_eq!(draw("a-j-end"), ["首", "Start"]);
+    d.put("kb/end.ontog", "另\nOther");
     let err = Engine::from_dir(&d.0).err().unwrap().to_string();
-    assert!(err.contains("duplicate table a-j-end"), "{err}");
+    assert!(err.contains("duplicate table end"), "{err}");
 }

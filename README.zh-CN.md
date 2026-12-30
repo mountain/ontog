@@ -4,7 +4,7 @@
 
 **OntoG 是一个用 Rust 编写的模板引擎。** 用词表和模板写清事物之间的关系，就能按需生成双语文本，也能从完整文本反查每一处取值。
 
-本仓库维护引擎、工具和教学示例。正式标准库由 `ontog-stdlib` 仓库独立维护。[`demo/`](demo/README.zh-CN.md) 只收录足以讲清用法的词表，运行示例无需安装标准库。
+本仓库维护引擎、工具和教学示例。正式标准库由 [ontog-stdlib](https://github.com/mountain/ontog-stdlib) 仓库独立维护。[`demo/`](demo/README.zh-CN.md) 只收录足以讲清用法的词表，运行示例无需安装标准库。
 
 苏州和宿州都写作 Suzhou。如果一份简历只留下英文地名 `Suzhou, Anhui`，怎样确定它指的是哪一座城？
 
@@ -100,6 +100,7 @@ target/release/ontog-service serve demo 127.0.0.1:8731 var
 
 只读服务启动时加载目录，一次请求收发一组 UTF-8 字串。支持 VarInt + Bytes、Netstring 和 RESP2 子集。默认供可信本地客户端使用。详见[协议和预算](docs/service.zh-CN.md)、[Rust 调用](docs/templates.zh-CN.md#从-rust-调用)。
 
+- [wd1](docs/wd1.zh-CN.md) 实现工作草案中的名字空间与库引用。用 `ontog-wd1` 运行挂载的项目。名字空间和完整文件名共同确定一个定义，子目录只整理文件。
 - [core](core/src/) 实现编译、绑定、按需生成、精确反查、索引和队列执行。
 - [src](src/) 提供本地命令、TCP 服务、快照和规则展开工具。
 - [geometry](geometry/README.zh-CN.md) 在同一个内核上解释几何关系和图层，通用数学操作由 Rust 提供。

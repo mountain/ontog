@@ -57,7 +57,7 @@ target/release/ontog-service reverse target/first-tables where en 'Shaoxing is i
 target/release/ontog-service related target/first-tables province zh 浙江 city
 ~~~
 
-Add a city to its province's table and run the commands again. The template and code can stay as they are. Keep vocabulary pairs and templates with slots in separate files. Both `.txt` and `.ontog` work. Names must be unique across subdirectories. Only paths under the top-level `@/` contribute to a table name, so `@/zhejiang/city.txt` is equivalent to `zhejiang-city.txt`.
+Add a city to its province's table and run the commands again. The template and code can stay as they are. Keep vocabulary pairs and templates with slots in separate files. Both `.txt` and `.ontog` work. Subdirectories only organize files. Moving `zhejiang-city.txt` into `places/` keeps its name `zhejiang-city`. A file named `zhejiang/city.txt` defines `city`. A second `city.txt` anywhere in this dataset would cause a duplicate-name error. See [the WD1 guide](wd1.md) for projects with multiple namespaces.
 
 ## Reading slots
 

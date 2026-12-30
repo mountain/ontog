@@ -31,6 +31,7 @@ struct Origin {
 
 #[derive(Default)]
 pub(crate) struct Names {
+    namespaced: bool,
     claimed: HashMap<String, Origin>,
     // A child table inherits the bound English path, excluding the type
     // suffix. Only needed while compiling; requests use table and row IDs.
@@ -39,8 +40,11 @@ pub(crate) struct Names {
     ambiguous: HashMap<String, (usize, usize)>,
 }
 impl Names {
-    pub fn new(snapshot: &Snapshot) -> Self {
-        let mut names = Self::default();
+    pub fn new(snapshot: &Snapshot, namespaced: bool) -> Self {
+        let mut names = Self {
+            namespaced,
+            ..Self::default()
+        };
         let mut seen = HashMap::new();
         for (i, tab) in snapshot.tables.iter().enumerate() {
             let key = tab.kind.to_ascii_lowercase();
@@ -101,11 +105,25 @@ impl Names {
                 };
                 prefix = prefix.map(|local| format!("{base}-{local}"));
             }
-            let current = prefix.as_ref().map(|v| format!("{v}-{suffix}"));
+            // The physical row supplies the defining namespace at every
+            // depth. A child's qualified name participates in collision checks
+            // and is looked up directly in the snapshot, never among imports.
+            let current = prefix.as_ref().map(|v| {
+                if self.namespaced {
+                    let (space, _) = s.tables[table]
+                        .kind
+                        .rsplit_once('/')
+                        .expect("checked in Snapshot::load");
+                    format!("{space}/{v}-{suffix}.vocabulary")
+                } else {
+                    format!("{v}-{suffix}")
+                }
+            });
             if let Some(key) = &current {
                 self.claim(s, key, origin)?;
             }
-            let legacy = (!scoped && !zh.is_empty()).then(|| format!("{zh}-{suffix}"));
+            let legacy =
+                (!self.namespaced && !scoped && !zh.is_empty()).then(|| format!("{zh}-{suffix}"));
             keys.push((origin, prefix, current, legacy));
         }
         let mut out = Vec::with_capacity(n);

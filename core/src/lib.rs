@@ -261,6 +261,7 @@ impl Rule {
 
 pub type Pair = [String; 2];
 pub struct Engine {
+    namespaced: bool,
     program: Option<Program>,
     pub snapshot: Snapshot,
     ids: HashMap<String, usize>,
@@ -305,20 +306,66 @@ impl Engine {
         Self::open_with_policy(path, IndexPolicy::Auto)
     }
     pub fn open_with_policy(path: impl AsRef<Path>, policy: IndexPolicy) -> io::Result<Self> {
-        let snapshot = Snapshot::open(path.as_ref())?;
+        Self::load(path.as_ref(), policy, None)
+    }
+
+    /// Link a snapshot with qualified names and an explicit lexical environment
+    /// per defining namespace. Only these bindings are visible to static slots.
+    /// An import alias is not an alternate physical owner of a child table.
+    pub fn open_scoped(
+        path: impl AsRef<Path>,
+        locals: &HashMap<String, HashMap<String, String>>,
+    ) -> io::Result<Self> {
+        Self::load(path.as_ref(), IndexPolicy::Auto, Some(locals))
+    }
+
+    fn load(
+        path: &Path,
+        policy: IndexPolicy,
+        locals: Option<&HashMap<String, HashMap<String, String>>>,
+    ) -> io::Result<Self> {
+        let namespaced = locals.is_some();
+        let snapshot = Snapshot::load(path, namespaced)?;
         let ids: HashMap<_, _> = snapshot
             .tables
             .iter()
             .enumerate()
             .map(|(i, t)| (t.kind.clone(), i))
             .collect();
+        let mut scopes = HashMap::new();
+        if let Some(locals) = locals {
+            for (space, names) in locals {
+                let mut scope = HashMap::with_capacity(names.len());
+                for (name, target) in names {
+                    if name.is_empty() || name.contains('/') {
+                        return Err(invalid(format!("{space}: invalid local name {name}")));
+                    }
+                    let id = ids.get(target).ok_or_else(|| {
+                        invalid(format!("{space}: unknown binding {name} = {target}"))
+                    })?;
+                    scope.insert(name.clone(), *id);
+                }
+                scopes.insert(space.as_str(), scope);
+            }
+        }
         let mut rules = Vec::with_capacity(ids.len());
         for (i, table) in snapshot.tables.iter().enumerate() {
             let mut rows = vec![];
             if table.rule {
+                let visible = if namespaced {
+                    let (space, _) = table
+                        .kind
+                        .rsplit_once('/')
+                        .expect("checked in Snapshot::load");
+                    scopes
+                        .get(space)
+                        .ok_or_else(|| invalid(format!("{}: missing bindings", table.kind)))?
+                } else {
+                    &ids
+                };
                 for j in 0..table.n {
                     rows.push(
-                        Rule::compile(&ids, snapshot.row(i, j))
+                        Rule::compile(visible, snapshot.row(i, j))
                             .map_err(|e| invalid(format!("{} row {}: {e}", table.kind, j + 1)))?,
                     );
                 }
@@ -326,6 +373,7 @@ impl Engine {
             rules.push(rows);
         }
         let mut eng = Self {
+            namespaced,
             program: None,
             snapshot,
             ids,

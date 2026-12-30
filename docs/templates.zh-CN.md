@@ -57,7 +57,7 @@ target/release/ontog-service reverse target/first-tables where en 'Shaoxing is i
 target/release/ontog-service related target/first-tables province zh 浙江 city
 ~~~
 
-试着在对应城市表加入一对词项，再运行。模板和代码都不必动。词表与带槽模板要分开存放。`.txt` 与 `.ontog` 都可用，子目录下同名文件会被视作重名。只有根目录下 `@/` 内的目录名参与表名拼接，`@/zhejiang/city.txt` 等价于 `zhejiang-city.txt`。
+试着在对应城市表加入一对词项，再运行。模板和代码都不必动。词表与带槽模板要分开存放。`.txt` 与 `.ontog` 都可用。子目录只整理文件。把 `zhejiang-city.txt` 移到 `places/` 下，表名仍是 `zhejiang-city`。`zhejiang/city.txt` 的表名是 `city`，同一数据集里再有一份 `city.txt` 就会报重名。需要多个名字空间时，请参阅 [WD1 指南](wd1.zh-CN.md)。
 
 ## 读懂槽位
 

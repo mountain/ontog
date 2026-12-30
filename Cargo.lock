@@ -169,6 +169,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "ontog-wd1"
+version = "0.13.0"
+dependencies = [
+ "ontog",
+ "ontog-geo",
+ "sha2",
+]
+
+[[package]]
 name = "proc-macro2"
 version = "1.0.113"
 source = "registry+https://github.com/rust-lang/crates.io-index"

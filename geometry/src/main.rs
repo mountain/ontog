@@ -1,7 +1,7 @@
 //! A question, a proof and a sequence of diagrams share one assignment.
 //! Each family supplies its own laws, construction and SVG layers.
 mod compile;
-mod math;
+use ontog_geo::{math, Result};
 mod paint;
 use compile::{Catalog, Model};
 use math::{Numbers, Points};
@@ -12,7 +12,6 @@ use std::{
     io::Write,
     path::{Path, PathBuf},
 };
-type Result<T> = std::result::Result<T, Box<dyn std::error::Error>>;
 
 fn text(t: &Bound, n: &Numbers) -> Result<Pair> {
     t.expand(|ty, name| {

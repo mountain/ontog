@@ -289,6 +289,11 @@ impl Engine {
             if !forward && !(to == name && from == f.suffix) {
                 continue;
             }
+            // Bare virtual suffixes have no defining namespace. Never union
+            // unrelated families when asked about two such labels.
+            if self.namespaced && self.family(f.parent).is_some() {
+                return Some(Err(invalid("related requires a qualified physical parent")));
+            }
             match f.neighbors(self, forward, z, e) {
                 Err(err) => return Some(Err(err)),
                 Ok(rows) => {
@@ -307,7 +312,7 @@ impl Engine {
     pub(crate) fn dependent(&mut self) -> io::Result<()> {
         let base = self.snapshot.tables.len();
         let mut cache = HashMap::new();
-        let mut names = crate::naming::Names::new(&self.snapshot);
+        let mut names = crate::naming::Names::new(&self.snapshot, self.namespaced);
         for (id, rs) in self.rules.iter_mut().enumerate() {
             for (row, r) in rs.iter_mut().enumerate() {
                 if r.slots.iter().all(|s| s.selector.is_none()) {
@@ -320,7 +325,7 @@ impl Engine {
                         row + 1
                     ))
                 };
-                if self.snapshot.tables[id].kind.starts_with("rel-") {
+                if !self.namespaced && self.snapshot.tables[id].kind.starts_with("rel-") {
                     return Err(bad("dependent names cannot be used in a rel- declaration"));
                 }
                 let plan = Plan::new(r, &self.snapshot).map_err(|e| bad(&e.to_string()))?;

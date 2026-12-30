@@ -4,7 +4,7 @@
 
 **OntoG is a template engine written in Rust.** Describe how concepts relate in ordinary text files. The engine can generate bilingual text on demand or work backwards from an exact input to recover the choices that produced it.
 
-This repository contains the engine, tools and teaching examples. The **standard library** has its own repository, `ontog-stdlib`. The small tables in [`demo/`](demo/README.md) illustrate how the engine works. You can run every example here without installing the standard library.
+This repository contains the engine, tools and teaching examples. The **standard library** has its own repository, [ontog-stdlib](https://github.com/mountain/ontog-stdlib). The small tables in [`demo/`](demo/README.md) illustrate how the engine works. You can run every example here without installing the standard library.
 
 Two Chinese cities share the English name Suzhou. If a résumé says only `Suzhou, Anhui`, how do we tell whether the author meant 苏州 or 宿州?
 
@@ -100,6 +100,7 @@ target/release/ontog-service serve demo 127.0.0.1:8731 var
 
 The read-only service loads a directory at startup and exchanges lists of UTF-8 strings over VarInt + Bytes, Netstring or a subset of RESP2. It is intended for trusted local clients. See [protocols and limits](docs/service.md) and [using OntoG from Rust](docs/templates.md#using-ontog-from-rust).
 
+- [wd1](docs/wd1.md) implements the working draft's namespaces and library imports. Use `ontog-wd1` to run a mounted project. Each definition takes its name from the namespace and the complete filename. Subdirectories only organize files.
 - [core](core/src/) compiles tables and handles bindings, on-demand generation, exact reverse lookup, indexes and queue execution.
 - [src](src/) provides the CLI, TCP service, snapshot tools and rule compiler.
 - [geometry](geometry/README.md) interprets geometric relations and drawing layers on the same engine. Rust supplies general mathematical operations.

@@ -1,0 +1,12 @@
+[package]
+name = "ontog-wd1"
+version = "0.13.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/mountain/ontog"
+description = "OntoG Working Draft 1 reader, namespace loader and conformance adapter"
+
+[dependencies]
+ontog = { path = "../core" }
+ontog-geo = { path = "../geometry" }
+sha2 = "=0.10.8"

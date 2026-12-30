@@ -170,27 +170,14 @@ fn write_table(src: &Path, out: &mut File, pos: u64) -> io::Result<(Value, u64)>
     ))
 }
 
-// Ordinary directories retain the original global stem semantics. Only an
-// explicit @ directory directly below the data root contributes path segments.
-// The resulting name is subject to the same duplicate checks as flat files.
-fn table_name(root: &Path, source: &Path) -> io::Result<String> {
-    let stem = source
+// Only the final stem identifies a table. Moving a source between directories
+// cannot introduce a prefix or disambiguate two definitions.
+fn table_name(source: &Path) -> io::Result<String> {
+    source
         .file_stem()
         .and_then(|s| s.to_str())
-        .ok_or_else(|| invalid("Non-UTF8 table stem"))?;
-    let Ok(relative) = source.strip_prefix(root.join("@")) else {
-        return Ok(stem.to_owned());
-    };
-    let mut name = String::new();
-    for component in relative.parent().unwrap_or_else(|| Path::new("")).iter() {
-        let word = component
-            .to_str()
-            .ok_or_else(|| invalid("Non-UTF8 table scope"))?;
-        name.push_str(word);
-        name.push('-');
-    }
-    name.push_str(stem);
-    Ok(name)
+        .map(str::to_owned)
+        .ok_or_else(|| invalid("Non-UTF8 table stem"))
 }
 
 /// Return the same logical table names and paths used to compile a directory.
@@ -214,22 +201,28 @@ pub fn sources(directory: &Path) -> io::Result<Vec<(String, std::path::PathBuf)>
                     Some("txt" | "ontog" | "article")
                 )
             {
-                files.push(p);
+                files.push((table_name(&p)?, p));
             }
         }
     }
     if files.is_empty() {
         return Err(invalid("Empty corpus"));
     }
+    // Serialization order must not change when an author reorganizes folders.
     files.sort();
-    files
-        .into_iter()
-        .map(|p| Ok((table_name(directory, &p)?, p)))
-        .collect()
+    Ok(files)
 }
 
 pub fn build(directory: &Path, target: &Path) -> io::Result<()> {
-    let files = sources(directory)?;
+    build_named(sources(directory)?, target)
+}
+
+/// Store exactly the caller-supplied logical names in the snapshot. The
+/// paths identify input bytes only. The caller controls serialization order.
+pub fn build_named(files: Vec<(String, std::path::PathBuf)>, target: &Path) -> io::Result<()> {
+    if files.is_empty() {
+        return Err(invalid("Empty corpus"));
+    }
     // Never modify a mapped inode. Publish only after a complete, durable write.
     let tmp = target.with_extension(format!("{}.tmp", std::process::id()));
     let mut out = File::create_new(&tmp)?;
@@ -364,6 +357,10 @@ impl Snapshot {
     }
 
     pub fn open(path: &Path) -> io::Result<Self> {
+        Self::load(path, false)
+    }
+
+    pub(crate) fn load(path: &Path, namespaced: bool) -> io::Result<Self> {
         let file = File::open(path)?;
         // SAFETY: snapshots are immutable while mapped. Our builder uses atomic replacement,
         // and callers must likewise never truncate or edit the mapped file in place.
@@ -405,7 +402,17 @@ impl Snapshot {
                 return Err(bad());
             }
             ranges.push((base, if rule { buckets } else { buckets + 8 * size }));
-            let cap = kind.ends_with("name") && !kind.contains("morpheme");
+            let instance = if namespaced {
+                let (space, local) = kind.rsplit_once('/').ok_or_else(bad)?;
+                let (instance, ty) = local.rsplit_once('.').ok_or_else(bad)?;
+                if space.is_empty() || instance.is_empty() || ty.is_empty() {
+                    return Err(bad());
+                }
+                instance
+            } else {
+                kind.as_str()
+            };
+            let cap = instance.ends_with("name") && !instance.contains("morpheme");
             tables.push(Table {
                 kind,
                 n,

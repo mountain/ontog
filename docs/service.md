@@ -107,7 +107,9 @@ Expect `['ok', 'pong']` followed by `['ok', '1', '浙江', 'Zhejiang']`.
 
 ## Startup checks
 
-Run `target/release/ontog-service stats demo` to check the directory before listening. Dynamic selection looks up the English value in the parent row. For instance, `Zhejiang` selects `zhejiang-city.txt`. If the English name is missing, a legacy Chinese filename works at this first level. Further selections require the full English path. Loading fails if both filenames exist, distinct parent entries claim the same derived name or a referenced child table is missing. A selector resolves the English name automatically. To query a child table directly, give its full name without the extension. Relative paths under the root's `@/` join with hyphens. Elsewhere, subdirectories only organize files and table names are global. The loader recognizes `.txt`, `.ontog` and `.article` files and ignores symbolic links.
+Run `target/release/ontog-service stats demo` to check the directory before listening. Dynamic selection looks up the English value in the parent row. For instance, `Zhejiang` selects `zhejiang-city.txt`. If the English name is missing, a legacy Chinese filename works at this first level. Further selections require all ancestor keys in the filename, as in `jiangsu-suzhou-district.txt`. Loading fails if both filenames exist, distinct parent entries claim the same derived name or a referenced child table is missing. A selector resolves the English name automatically. To query a child table directly, give its full name without the extension.
+
+The loader recognizes `.txt`, `.ontog` and `.article` files and ignores symbolic links. Each table takes its name from the filename without the extension. The service rejects duplicate names across the entire dataset, even in separate subdirectories. If you relied on directory names to supply prefixes, put those prefixes in the filenames, rebuild any saved snapshots from source and restart the service. Existing snapshots retain the names recorded at compilation.
 
 ## Cascading selections
 
